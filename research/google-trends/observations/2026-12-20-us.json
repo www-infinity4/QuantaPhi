@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-20T17:30:42.079157Z",
+  "checked_at": "2026-12-20T18:01:20.736827Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "flyers vs bruins",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-20T17:10:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/bruins/news/need-to-know-bruins-vs-flyers-x1941",
-        "https://sports.yahoo.com/nhl/articles/public-skate-bruins-vs-flyers-170000590.html",
-        "https://www.sportsgambler.com/betting-tips/ice-hockey/philadelphia-flyers-vs-boston-bruins-prediction-odds-2026-12-20/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFBBxJ9nt07mzTYWLGxqQ2LJn6j4vpldP-FwkM3g_hkFAP6rVin3VwLsLwVHc",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/bruins/news/need-to-know-bruins-vs-flyers-x1941",
-          "title": "Need to Know: Bruins vs. Flyers",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFBBxJ9nt07mzTYWLGxqQ2LJn6j4vpldP-FwkM3g_hkFAP6rVin3VwLsLwVHc"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/public-skate-bruins-vs-flyers-170000590.html",
-          "title": "Public Skate: Bruins vs. Flyers",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTVZZmfdQUcCNZBKeALYp6yROOV73axc5wxckb6oCOx9_56zRiMA1b8iI5DIyo"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/philadelphia-flyers-vs-boston-bruins-prediction-odds-2026-12-20/",
-          "title": "Philadelphia Flyers vs Boston Bruins Prediction, Picks & Odds | 20 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPLdvV_9KRHrOo4DousU32vrAvsxClWp48yaVdCiqO6KtwYq9NngqzSAon2pY"
-        }
-      ]
-    },
-    {
-      "query": "ajax",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T17:10:00Z",
-      "related_news_urls": [
-        "https://www.ad.nl/voetbal/live-eredivisie-ajax-met-dies-janse-op-plek-van-niet-fitte-youri-baas-begonnen-in-deventer~abb3e6e0/",
-        "https://www.telegraaf.nl/sport/voetbal/live-eredivisie-ajax-na-rode-kaart-bissouma-met-tien-man-verder-tegen-go-ahead-eagles-nog-altijd-geen-goals-in-deventer/166527755.html",
-        "https://www.nu.nl/voetbal/6420508/eredivisie-ajax-en-go-ahead-halverwege-in-evenwicht.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAbFx2s94UE-SYVZQMNA5xjT9tnqoLEi_UtzZ2sal6xQvjFdnDWqyNb7103Qc",
-      "image_credit": "AD.nl",
-      "news": [
-        {
-          "url": "https://www.ad.nl/voetbal/live-eredivisie-ajax-met-dies-janse-op-plek-van-niet-fitte-youri-baas-begonnen-in-deventer~abb3e6e0/",
-          "title": "LIVE eredivisie | Ajax met Dies Janse op plek van niet fitte Youri Baas begonnen in Deventer",
-          "publisher": "AD.nl",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAbFx2s94UE-SYVZQMNA5xjT9tnqoLEi_UtzZ2sal6xQvjFdnDWqyNb7103Qc"
-        },
-        {
-          "url": "https://www.telegraaf.nl/sport/voetbal/live-eredivisie-ajax-na-rode-kaart-bissouma-met-tien-man-verder-tegen-go-ahead-eagles-nog-altijd-geen-goals-in-deventer/166527755.html",
-          "title": "Live: Go Ahead Eagles maakt het Ajax lastig in Deventer",
-          "publisher": "De Telegraaf",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4Us3hQeMnwqtMBQMzSUbwwqTe988kJmZg0XsayPhshZQ1-l9iwBSULTiNPNY"
-        },
-        {
-          "url": "https://www.nu.nl/voetbal/6420508/eredivisie-ajax-en-go-ahead-halverwege-in-evenwicht.html",
-          "title": "Eredivisie | Ajax en Go Ahead halverwege in evenwicht",
-          "publisher": "NU",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpG8dPp2MC4XF9JaulLI9SJC38-qocEJrf9O8sbFIBAuVKWWi-hKxASH1raEQ"
-        }
-      ]
-    },
-    {
-      "query": "tj hockenson",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T17:10:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/t-j-hockenson-is-expected-to-play-on-sunday-night",
-        "https://bringmethenews.com/minnesota-sports/sunday-morning-reports-vikings-get-good-news-lions-make-risky-o-line-decision",
-        "https://www.startribune.com/minnesota-vikings-detroit-lions-injury-report-nfl-week-15-isaiah-rodgers-myles-price-jahmyr-gibbs/601945213"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiO6O4F8dhCzHpTV96LZZqALO_0caoT7lughtinTrh4k8s38YEvzw-hweRyCs",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/t-j-hockenson-is-expected-to-play-on-sunday-night",
-          "title": "T.J. Hockenson is expected to play on Sunday night",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiO6O4F8dhCzHpTV96LZZqALO_0caoT7lughtinTrh4k8s38YEvzw-hweRyCs"
-        },
-        {
-          "url": "https://bringmethenews.com/minnesota-sports/sunday-morning-reports-vikings-get-good-news-lions-make-risky-o-line-decision",
-          "title": "Sunday morning reports: Vikings get good news, Lions make risky O-line decision",
-          "publisher": "Bring Me The News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQE8sK4ZfhO4WP529JXVhGOqVCqAokgK4w8OYTeU66sDibaDIQwIPs7tGmnduM"
-        },
-        {
-          "url": "https://www.startribune.com/minnesota-vikings-detroit-lions-injury-report-nfl-week-15-isaiah-rodgers-myles-price-jahmyr-gibbs/601945213",
-          "title": "Vikings-Lions injury updates: Two key players set to return, one big question remains",
-          "publisher": "Star Tribune",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsVCTbe4O55K1Y5SBNII1OEgAVKNc8GZlsr1uU1Rur_9q_MGxpGEBIJGxguBU"
-        }
-      ]
-    },
-    {
-      "query": "ajax fc",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T17:10:00Z",
-      "related_news_urls": [
-        "https://english.ajax.nl/articles/berghuis-scored-ajax-s-best-goal-of-november/",
-        "https://www.goal.com/en/news/i-don-t-think-i-d-ever-say-no-to-ajax/blte4ee468ab2b9533d",
-        "https://cwibc.co.id/en/ajax-feyenoord-groningen-dutch-football"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4JtJBfdAqzdEuMTyOrZMi_cbffI7yY-OqPNgVym23T1AOhCGrPPO83b74S2s",
-      "image_credit": "AFC Ajax Amsterdam",
-      "news": [
-        {
-          "url": "https://english.ajax.nl/articles/berghuis-scored-ajax-s-best-goal-of-november/",
-          "title": "Berghuis scored Ajax’s best goal of November",
-          "publisher": "AFC Ajax Amsterdam",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4JtJBfdAqzdEuMTyOrZMi_cbffI7yY-OqPNgVym23T1AOhCGrPPO83b74S2s"
-        },
-        {
-          "url": "https://www.goal.com/en/news/i-don-t-think-i-d-ever-say-no-to-ajax/blte4ee468ab2b9533d",
-          "title": "\"I don't think I'd ever say 'no' to Ajax\"",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9vLDBbb4J5buITutX0QwVlexH0uNeofMgf4QDY9Q15_s72m1kbZfP51bWW7E"
-        },
-        {
-          "url": "https://cwibc.co.id/en/ajax-feyenoord-groningen-dutch-football",
-          "title": "Ajax and Feyenoord Fall as Groningen Secures Victory",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-teq78YI-XukAkFyu4kF7EGwYlZHt5THhf2H-5gju2Y2yPwzIZloOKOLHYog"
-        }
-      ]
-    },
-    {
-      "query": "kc concepcion",
+      "query": "steelers game today",
       "approx_searches": "2000+",
-      "published_at": "2026-12-20T17:00:00Z",
+      "published_at": "2026-12-20T17:40:00Z",
       "related_news_urls": [
-        "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785565/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
-        "https://bleacherreport.com/liveblogs/25547083-nfl-week-15-live-fantasy-football-start-em-sit-em-lineup-advice-and-latest-injury-updates",
-        "https://www.nfl.com/news/nfl-week-15-fantasy-sleepers-rb-justice-hill-wr-konata-mumpfield-have-sneaky-upside-in-playoffs"
+        "https://www.espn.com/nfl/story/_/id/50838112/steelers-downgrade-kicker-chris-boswell-due-back",
+        "https://www.steelers.com/news/week-15-injury-report-ravens",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-announce-chris-boswell-will-not-play-on-sunday"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqZDojAa_1MMZEmrXBuYj0HvORU1ZkDBrbK-R-Fbl5LCRPd5ZznJU1u7BRDPo",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfapwRIpZgoG9A1dMHnDuTawlMtjAVxR_4B1K7e4dOPNtDU6AnHbysB6YWRcc",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785565/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
-          "title": "Fantasy football rankings for Week 15: Wide receiver",
+          "url": "https://www.espn.com/nfl/story/_/id/50838112/steelers-downgrade-kicker-chris-boswell-due-back",
+          "title": "Steelers downgrade kicker Chris Boswell to out, heightening red zone concerns",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqZDojAa_1MMZEmrXBuYj0HvORU1ZkDBrbK-R-Fbl5LCRPd5ZznJU1u7BRDPo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfapwRIpZgoG9A1dMHnDuTawlMtjAVxR_4B1K7e4dOPNtDU6AnHbysB6YWRcc"
         },
         {
-          "url": "https://bleacherreport.com/liveblogs/25547083-nfl-week-15-live-fantasy-football-start-em-sit-em-lineup-advice-and-latest-injury-updates",
-          "title": "NFL Week 15 Live Fantasy Football Start 'Em Sit 'Em Lineup Advice and Latest Injury Updates",
+          "url": "https://www.steelers.com/news/week-15-injury-report-ravens",
+          "title": "Week 15 Injury Report (Ravens) - UPDATED",
+          "publisher": "Steelers.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQg70nn22x1OG1TpKtsEgkb_ndtmquhe79Xcoco1KHhpOhEccxuc_8gXBMop0"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-announce-chris-boswell-will-not-play-on-sunday",
+          "title": "Steelers announce Chris Boswell will not play on Sunday",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgJM_5FNu_xq1nVauSSR5zFZF4-37rfmXMdLypVwLNqo0Om-d8DpX7pOHqOm8"
+        }
+      ]
+    },
+    {
+      "query": "adam schefter",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-20T17:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50834001/sources-buccaneers-focused-supporting-bucky-irving",
+        "https://bleacherreport.com/articles/25547077-bucky-irving-reportedly-returned-bucs-facility-after-posts-hinting-nfl-retirement",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/rap-theres-a-chance-bucky-returns-in-week-17"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9XlzQzVadVGjyCSoqOUaIxGEl194WlThasnG7HlK4R3wL5PECrsYP8JlnSTk",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50834001/sources-buccaneers-focused-supporting-bucky-irving",
+          "title": "Sources: Buccaneers focused on supporting Bucky Irving, not RB's football future",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9XlzQzVadVGjyCSoqOUaIxGEl194WlThasnG7HlK4R3wL5PECrsYP8JlnSTk"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25547077-bucky-irving-reportedly-returned-bucs-facility-after-posts-hinting-nfl-retirement",
+          "title": "Bucky Irving Reportedly Returned to Bucs Facility After Posts Hinting at NFL Retirement",
           "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc_9t7VtrEhiDMYoo_kXt9X4HiQA3f1drIej3Nk2aZRF6cF9ZVtCckPC-DZjU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyRUuzhyAW5FTTbbgB5WUBuPYzjdtLVfclFN_Emdfn3L00_3tH4Eu0fC-6huc"
         },
         {
-          "url": "https://www.nfl.com/news/nfl-week-15-fantasy-sleepers-rb-justice-hill-wr-konata-mumpfield-have-sneaky-upside-in-playoffs",
-          "title": "NFL Week 15 fantasy sleepers: RB Justice Hill, WR Konata Mumpfield have sneaky upside in playoffs",
-          "publisher": "NFL.com",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/rap-theres-a-chance-bucky-returns-in-week-17",
+          "title": "Rap: There’s a chance Bucky returns in Week 17",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnESstJ0SbXlygGkPttIQloUeP2QIPPDe8GA3FhSbsUv06AWSir60y_vPGQFg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSG7GOD4BUnWn13iaf2zFAhTGwO-Gui6u2H9jIsdOU6Ycf7i4zpAZnlT4k5-IA"
         }
       ]
     },
     {
-      "query": "piero hincapié",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T17:00:00Z",
+      "query": "dexter lawrence",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-20T17:30:00Z",
       "related_news_urls": [
-        "https://www.si.com/es-us/a-que-hora-es-el-partido-arsenal-vs-manchester-united-y-como-verlo-en-tv-y-streaming-online",
-        "https://dknetwork.draftkings.com/es/arsenal-vs-man-united-pronostico-apuesta/",
-        "https://es-us.noticias.yahoo.com/deportes/locura-odegaard-avisa-arsenal-calidad-161551020.html"
+        "https://www.cincyjungle.com/cincinnati-bengals-news/208797/bengals-news-amarius-mims-and-dexter-lawrence-deserve-more-pro-bowl-love",
+        "https://www.si.com/nfl/bengals/onsi/cincinnati-bengals-put-9-players-in-top-10-of-initial-pro-bowl-balloting-release-01m9xfrtkefa",
+        "https://atozsports.com/nfl/cincinnati-bengals-news/bengals-pro-bowl-voting-dexter-lawrence-amarius-mims-disrespected/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjvRSJCTZbVjxIwBXNnWPWA7eAQJ_bNdY-T0T3vXp1v_e74MJl7R7BPra36os",
-      "image_credit": "Sports Illustrated",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUvvkJTm0psAUnRpTerWDfQbXKxhrwQD1IDwzaHhCZw74PloMkkbcisCtlYMU",
+      "image_credit": "Cincy Jungle",
       "news": [
         {
-          "url": "https://www.si.com/es-us/a-que-hora-es-el-partido-arsenal-vs-manchester-united-y-como-verlo-en-tv-y-streaming-online",
-          "title": "¿A qué hora es el partido Arsenal vs Manchester United y cómo verlo en TV y streaming online?",
+          "url": "https://www.cincyjungle.com/cincinnati-bengals-news/208797/bengals-news-amarius-mims-and-dexter-lawrence-deserve-more-pro-bowl-love",
+          "title": "Bengals News: Amarius Mims and Dexter Lawrence deserve more Pro Bowl love",
+          "publisher": "Cincy Jungle",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUvvkJTm0psAUnRpTerWDfQbXKxhrwQD1IDwzaHhCZw74PloMkkbcisCtlYMU"
+        },
+        {
+          "url": "https://www.si.com/nfl/bengals/onsi/cincinnati-bengals-put-9-players-in-top-10-of-initial-pro-bowl-balloting-release-01m9xfrtkefa",
+          "title": "Cincinnati Bengals Put 9 Players in Top 10 of Initial Pro Bowl Balloting Release",
           "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjvRSJCTZbVjxIwBXNnWPWA7eAQJ_bNdY-T0T3vXp1v_e74MJl7R7BPra36os"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUkjtVh-LW01iwoGlHgfJLcDJd_986lf2-rUHy2HN4RqG0r4hCm4rC5B9jZT8"
         },
         {
-          "url": "https://dknetwork.draftkings.com/es/arsenal-vs-man-united-pronostico-apuesta/",
-          "title": "Arsenal vs. Man United: pronóstico y mejor apuesta",
-          "publisher": "DraftKings Network",
+          "url": "https://atozsports.com/nfl/cincinnati-bengals-news/bengals-pro-bowl-voting-dexter-lawrence-amarius-mims-disrespected/",
+          "title": "2 of the Bengals’ best players, who should be All-Pro favorites, are being disrespected in early Pro Bowl voting",
+          "publisher": "A to Z Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBNpBuobfeZwdvYI6lM7yqSC7LQYk_Zjka_2qYFCzimkdAsX56v97EtBJFmT8"
-        },
-        {
-          "url": "https://es-us.noticias.yahoo.com/deportes/locura-odegaard-avisa-arsenal-calidad-161551020.html",
-          "title": "«¡Es una locura ahora mismo!»: Odegaard avisa al Arsenal de la calidad del Manchester United y Pochettino anuncia sus decisiones sobre Rashford y Cunha",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdlJWD6AtoJgxXvK_khqpIlPSIfomctn-TuIasAv8yc4SGzuIvuTlgKsvfINM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnKs7leK-ylLPAdyKBGWlu_KebYrSl8JBFmIgOi9q3TvZl8_xtK3PlM7f566M"
         }
       ]
     },
     {
-      "query": "getafe - levante",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T17:00:00Z",
+      "query": "rc celta de vigo vs atlético madrid",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-20T17:30:00Z",
       "related_news_urls": [
-        "https://bolavip.com/pe/futbol-europeo/alineaciones-de-getafe-y-levante-por-la-laliga-formaciones-probables",
-        "https://as.com/futbol/primera/calatrava-y-roson-para-paliar-las-bajas-en-el-centro-del-campo-f202612-n/",
-        "https://plazadeportiva.valenciaplaza.com/plazadeportiva/levanteud/el-levante-quiere-comerse-los-turrones-fuera-del-descenso"
+        "https://www.espn.com/video/clip/_/id/50838409/celta-vigo-vs-atletico-madrid-game-highlights",
+        "https://www.marca.com/en/soccer/laliga-ea-sports/celta-atletico/2026/12/20/01_0101_20261220_176_175-live.html",
+        "https://www.sportsmole.co.uk/football/rayo-vallecano/la-liga-predictions/feature/can-real-madrid-keep-the-pressure-on-barcelona-sundays-la-liga-predictions_611514.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRGMhMnTYYmnmmOd3BxFSyrmCcyXNS1anM5TFSJoqd-weP0OyHi6UbeK0xvHs",
-      "image_credit": "Bolavip Perú",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIt4-XiTGphTsi0i1vTagU1-1AWxmyo8MEjnfSZRRpZ0388F0c0op2Apnd0tw",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://bolavip.com/pe/futbol-europeo/alineaciones-de-getafe-y-levante-por-la-laliga-formaciones-probables",
-          "title": "Alineaciones de Getafe y Levante por la LaLiga: formaciones probables",
-          "publisher": "Bolavip Perú",
+          "url": "https://www.espn.com/video/clip/_/id/50838409/celta-vigo-vs-atletico-madrid-game-highlights",
+          "title": "Celta Vigo vs. Atletico Madrid - Game Highlights",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRGMhMnTYYmnmmOd3BxFSyrmCcyXNS1anM5TFSJoqd-weP0OyHi6UbeK0xvHs"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIt4-XiTGphTsi0i1vTagU1-1AWxmyo8MEjnfSZRRpZ0388F0c0op2Apnd0tw"
         },
         {
-          "url": "https://as.com/futbol/primera/calatrava-y-roson-para-paliar-las-bajas-en-el-centro-del-campo-f202612-n/",
-          "title": "Calatrava y Rosón para paliar las bajas en el centro del campo",
-          "publisher": "Diario AS",
+          "url": "https://www.marca.com/en/soccer/laliga-ea-sports/celta-atletico/2026/12/20/01_0101_20261220_176_175-live.html",
+          "title": "Celta - Atletico LIVE. LALIGA EA Sports latest updates",
+          "publisher": "MARCA",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPHYWat_L1R_X8ZVYaMIbqTLUDL7MYXjK9gJEk1-j_y4FD6kf38fx6hNaSqzM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-7e4ONuwuLeScbPSkzdc-iXh8UQJKEuJxMQaEX3FlNpisH2eg77JE0_rrQBI"
         },
         {
-          "url": "https://plazadeportiva.valenciaplaza.com/plazadeportiva/levanteud/el-levante-quiere-comerse-los-turrones-fuera-del-descenso",
-          "title": "El Levante quiere 'comerse los turrones' fuera del descenso",
-          "publisher": "Plaza Deportiva",
+          "url": "https://www.sportsmole.co.uk/football/rayo-vallecano/la-liga-predictions/feature/can-real-madrid-keep-the-pressure-on-barcelona-sundays-la-liga-predictions_611514.html",
+          "title": "Sunday's La Liga predictions including Celta Vigo vs Atletico Madrid, Deportivo vs Real Madrid",
+          "publisher": "Sports Mole",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5bHP4rcELzpWdR6Srki9PPpDH6lPt1iW_Vxkst8sqrslph45XwPBlGr_xrTs"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3e7jxM2kfJubY5TMUMe-9no_oAjx4NPa98lPGVwqVSZJBoe_0iILgKXxVDqE"
         }
       ]
     },
     {
-      "query": "bruno fernandes",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T17:00:00Z",
+      "query": "weather forecast snow storm",
+      "approx_searches": "200000+",
+      "published_at": "2026-12-20T17:30:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/athletic/7870402/2026/12/20/bottom-premier-league-christmas-relegation-history/",
-        "https://www.skysports.com/football/news/13624811/bruno-fernandes-sums-up-man-utds-shooting-problem-as-ben-whites-overlaps-unlock-arsenals-attack-the-radar",
-        "https://www.bbc.com/sport/football/articles/cm79p57xg881o"
+        "https://www.nytimes.com/2026/12/19/weather/king-tides-christmas-storm-oregon-washington-california.html",
+        "https://www.opb.org/article/2026/12/20/christmas-week-storms-threaten-travel-for-millions/",
+        "https://apnews.com/article/weather-snow-rain-christmas-travel-c942ee3c4aee9c25d021020842536f7b"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxqHAV8o4na2of57FZmx8Ecp1A5EqE2WARMdcRBQFjy3baeBN1dYv4YyyNr48",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUbs9x7TYxJeINOef9MiCeSi6fBasyg-xlj6-g7ycHnr9k56kZPBLwbZzqrPE",
       "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.nytimes.com/athletic/7870402/2026/12/20/bottom-premier-league-christmas-relegation-history/",
-          "title": "Does being bottom of the Premier League at Christmas doom a team to relegation?",
+          "url": "https://www.nytimes.com/2026/12/19/weather/king-tides-christmas-storm-oregon-washington-california.html",
+          "title": "Multiple Storms Expected Across the Washington, Oregon and California Over Christmas Week",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxqHAV8o4na2of57FZmx8Ecp1A5EqE2WARMdcRBQFjy3baeBN1dYv4YyyNr48"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUbs9x7TYxJeINOef9MiCeSi6fBasyg-xlj6-g7ycHnr9k56kZPBLwbZzqrPE"
         },
         {
-          "url": "https://www.skysports.com/football/news/13624811/bruno-fernandes-sums-up-man-utds-shooting-problem-as-ben-whites-overlaps-unlock-arsenals-attack-the-radar",
-          "title": "Bruno Fernandes sums up Man Utd's shooting problem as Ben White's overlaps unlock Arsenal - The Radar",
-          "publisher": "Sky Sports",
+          "url": "https://www.opb.org/article/2026/12/20/christmas-week-storms-threaten-travel-for-millions/",
+          "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+          "publisher": "Oregon Public Broadcasting - OPB",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdBvJf4exirzdV8q864FnL58vOX6Dhy0XwX8zqx_cL1kEvwPP1N81LR1NFdfA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbclx1P_n7i9a_zA7P9vLJDyAeobxRcvOYd8PwVlOlE82msRfLTLqiMndvuhU"
         },
         {
-          "url": "https://www.bbc.com/sport/football/articles/cm79p57xg881o",
-          "title": "'Bring on relegation' - why some Man Utd fans want the drop",
-          "publisher": "BBC",
+          "url": "https://apnews.com/article/weather-snow-rain-christmas-travel-c942ee3c4aee9c25d021020842536f7b",
+          "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
+          "publisher": "AP News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-8ocp36xtrC5PBK_kU5Yw7iGd90br2vWWkhY1qEXyXWv4AjCZO9DjIv91QvY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQekT3IACGLIgdoMvsF4kfWi22Dk7p58Knggs2AnWGfQ9PjKikMXZD4_2eessE"
         }
       ]
     },
     {
-      "query": "getafe vs levante",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T17:00:00Z",
+      "query": "posiciones de olympiacos contra panetolikos",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T17:20:00Z",
       "related_news_urls": [
-        "https://www.sportsgambler.com/betting-tips/football/getafe-vs-levante-prediction-lineups-odds-2026-12-20/",
-        "https://www.sportsmole.co.uk/football/levante/preview/getafe-vs-levante-prediction-team-news-lineups_611448.html",
-        "https://www.tufutbolero.com/en/news/getafe-levante-sunday-in-laliga-getafe-arrive-with-seven-1116a2"
+        "https://espndeportes.espn.com/futbol/nota/_/id/17661610/armando-gonzalez-gol-olympiacos-vs-panaitolikos-liga-grecia",
+        "https://www.clarosports.com/en-vivo/hormiga-gonzalez-en-vivo-transmision-del-olympiacos-vs-panetolikos-en-la-superliga-de-grecia-goles-y-resultado-de-la-jornada-15/",
+        "https://www.sopitas.com/deportes/hormiga-gonzalez-doblete-olympiacos/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSDQqhpkkn97GC5JOj-BD9f9tjnSnzQXPc4tqqLMQLaJiw60mKlFoI0ebqnLU",
-      "image_credit": "Sportsgambler",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTY4gr6XNQ40DyU18ndPCizEh-HPKYLzktBX626gOVFYCLthexL2ZH8ZzKMuzw",
+      "image_credit": "ESPN Deportes",
       "news": [
         {
-          "url": "https://www.sportsgambler.com/betting-tips/football/getafe-vs-levante-prediction-lineups-odds-2026-12-20/",
-          "title": "Getafe vs Levante Prediction, Betting Tips, Lineups & Odds | 20 Dec 2026",
-          "publisher": "Sportsgambler",
+          "url": "https://espndeportes.espn.com/futbol/nota/_/id/17661610/armando-gonzalez-gol-olympiacos-vs-panaitolikos-liga-grecia",
+          "title": "Armando González marcó doblete en triunfo de Olympiacos",
+          "publisher": "ESPN Deportes",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSDQqhpkkn97GC5JOj-BD9f9tjnSnzQXPc4tqqLMQLaJiw60mKlFoI0ebqnLU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTY4gr6XNQ40DyU18ndPCizEh-HPKYLzktBX626gOVFYCLthexL2ZH8ZzKMuzw"
         },
         {
-          "url": "https://www.sportsmole.co.uk/football/levante/preview/getafe-vs-levante-prediction-team-news-lineups_611448.html",
-          "title": "Preview: Getafe vs Levante - prediction, team news, lineups",
-          "publisher": "Sports Mole",
+          "url": "https://www.clarosports.com/en-vivo/hormiga-gonzalez-en-vivo-transmision-del-olympiacos-vs-panetolikos-en-la-superliga-de-grecia-goles-y-resultado-de-la-jornada-15/",
+          "title": "Transmisión Hormiga González en vivo: resultado del Olympiacos vs Panetolikos, hoy en la Superliga de Grecia",
+          "publisher": "Claro Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY7oAZTRA4LfEglGaK3zj_FnCbXZKqJiPXWvhXZuVursfzhG4ew9TRDMOeohc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9m374xGbV6t_irbZY4lseldYyTe1DvtRr0T7059Fuf77Jj_Gfi4DW_ChHAA0"
         },
         {
-          "url": "https://www.tufutbolero.com/en/news/getafe-levante-sunday-in-laliga-getafe-arrive-with-seven-1116a2",
-          "title": "Getafe-Levante, Sunday in LaLiga: Getafe arrive with seven absences",
-          "publisher": "Tu Futbolero",
+          "url": "https://www.sopitas.com/deportes/hormiga-gonzalez-doblete-olympiacos/",
+          "title": "Pásale a ver el doblete de 'La Hormiga' González y la pinturita que se mandó en la goleada del Olympiacos",
+          "publisher": "Sopitas.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZpzZsYQy4iDYLhrFKR7g9k13702UVfZHkDu2GdkXJpmpG_ufR_OW23D-lT-M"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjaZEqnC6dAnrUhf3aiMVgNakjRoP4I7VJY5nBS3kH69OqX82JI1w0VMXsLJo"
         }
       ]
     },
     {
-      "query": "harry maguire",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T17:00:00Z",
+      "query": "budget airline shuts down forever",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-20T17:20:00Z",
       "related_news_urls": [
-        "https://www.thesun.co.uk/sport/41462639/sir-jim-ratcliffe-angry-arsenal-goal-tzolis-harry-maguire/",
-        "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
-        "https://www.arsenal.com/news/team-news-konsa-and-hincapie-come-into-defence-amjaq6t9ymZu"
+        "https://www.newsnationnow.com/travel/asiana-airlines-korean-air-ends-flights-shutdown-international/",
+        "https://www.thestreet.com/travel/38-year-old-budget-airline-shuts-down-forever-cancels-all-flights",
+        "https://www.koreatimes.co.kr/entertainment/20261219/please-dont-forget-asiana-stars-former-flight-attendant-mourn-airlines-farewell"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4p1Pw7_UWIP5f-GG96icwmutVTIYZ3WqUvlxr8n48yK2vE0UYXkDAsb8dCPQ",
-      "image_credit": "The Sun",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRljyZmwE18UkNjvAk7y-WFGTcYSmpihrneOuvAUgZ_HqAQ_VE1sNaVlPB32iM",
+      "image_credit": "NewsNation",
       "news": [
         {
-          "url": "https://www.thesun.co.uk/sport/41462639/sir-jim-ratcliffe-angry-arsenal-goal-tzolis-harry-maguire/",
-          "title": "Ratcliffe seething as Arsenal take early lead after Maguire gaffe for Man Utd",
-          "publisher": "The Sun",
+          "url": "https://www.newsnationnow.com/travel/asiana-airlines-korean-air-ends-flights-shutdown-international/",
+          "title": "Major international airline ends flights after nearly 40 years",
+          "publisher": "NewsNation",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4p1Pw7_UWIP5f-GG96icwmutVTIYZ3WqUvlxr8n48yK2vE0UYXkDAsb8dCPQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRljyZmwE18UkNjvAk7y-WFGTcYSmpihrneOuvAUgZ_HqAQ_VE1sNaVlPB32iM"
         },
         {
-          "url": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
-          "title": "Arsenal v Manchester United: Premier League – live",
-          "publisher": "The Guardian",
+          "url": "https://www.thestreet.com/travel/38-year-old-budget-airline-shuts-down-forever-cancels-all-flights",
+          "title": "38-year-old budget airline shuts down forever, cancels all flights",
+          "publisher": "TheStreet",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9FI6mh4BPgv0R3QVMGApmikiJ3Amc1nC5ZqB00D8CjRXpsv-Opi1BAkPhXFc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCtJ6tyEAxNzDisvW8Rv5JfZQcQSfpNTy41OCCYs7zvwsyrAEDcB1pPxHfVRk"
         },
         {
-          "url": "https://www.arsenal.com/news/team-news-konsa-and-hincapie-come-into-defence-amjaq6t9ymZu",
-          "title": "Team news: Konsa and Hincapie come into defence",
-          "publisher": "Arsenal.com",
+          "url": "https://www.koreatimes.co.kr/entertainment/20261219/please-dont-forget-asiana-stars-former-flight-attendant-mourn-airlines-farewell",
+          "title": "'Please don't forget Asiana': Stars, former flight attendant mourn airline's farewell",
+          "publisher": "The Korea Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxFXC0r0elXFiZN1QKxNhFb-NWaj9eiues3_WQQ7d75vEE60ASkrXdO-YXfic"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs2PeL5_jmIN2gaKfkiG6POK9AgmpvTPxuTeCcO2slrYawRJhUax70_ppX_YQ"
+        }
+      ]
+    },
+    {
+      "query": "marvel multiverse after avengers doomsday",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T17:20:00Z",
+      "related_news_urls": [
+        "https://theplaylist.net/kevin-feige-avengers-secret-wars-mcu-reboot-kang-20261218/",
+        "https://people.com/marvel-movies-coming-in-2027-what-to-know-12364752",
+        "https://comicbookmovie.com/avengers/avengers-doomsday/marvel-studios-mcu-reset-explained-as-kevin-feige-promises-a-new-direction-after-avengers-secret-wars-a231603"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUDthJnT86pIC9SsX0-sBdnNsa2lXtmicQaTns9k8uk_In_XDRxCkQHQTlJAA",
+      "image_credit": "The Playlist",
+      "news": [
+        {
+          "url": "https://theplaylist.net/kevin-feige-avengers-secret-wars-mcu-reboot-kang-20261218/",
+          "title": "Kevin Feige Teases “Streamlined....Some-New, Some-Different” MCU Reboot After ‘Avengers: Secret Wars,’ Says Kang Could Still Return",
+          "publisher": "The Playlist",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUDthJnT86pIC9SsX0-sBdnNsa2lXtmicQaTns9k8uk_In_XDRxCkQHQTlJAA"
+        },
+        {
+          "url": "https://people.com/marvel-movies-coming-in-2027-what-to-know-12364752",
+          "title": "All About the New Marvel Movies Coming in 2027",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX7iCfQO2DieLEaTkxlw7neVTEb7fwm8VShlvdCrMdwRfUfJ8Mib7xWAXQIPI"
+        },
+        {
+          "url": "https://comicbookmovie.com/avengers/avengers-doomsday/marvel-studios-mcu-reset-explained-as-kevin-feige-promises-a-new-direction-after-avengers-secret-wars-a231603",
+          "title": "Marvel Studios' MCU Reset Explained As Kevin Feige Promises A New Direction After Avengers: Secret Wars",
+          "publisher": "ComicBookMovie.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNTkrRdKAlLyCyOtf6iipu0hkxq4R_7ThvcqAoyhAkUHhTmgVwqU8Tut2armA"
+        }
+      ]
+    },
+    {
+      "query": "kyren williams",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-20T17:20:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50809979/week-15-predictions-upsets-fantasy-sleepers-stats-2026",
+        "https://www.fanduel.com/research/nfl-dfs-picks-today-fanduel-week-15",
+        "https://www.sportsline.com/insiders/nfl-dfs-week-15-2026-sunday-main-slate-optimal-fanduel-draftkings-lineups-from-a-daily-fantasy-pro/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmWf02tUmIvhoD0WgXwQaeUTCDudOlj6B3-2fQlwqVIMKokL0tVCjW32ibt1M",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50809979/week-15-predictions-upsets-fantasy-sleepers-stats-2026",
+          "title": "NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmWf02tUmIvhoD0WgXwQaeUTCDudOlj6B3-2fQlwqVIMKokL0tVCjW32ibt1M"
+        },
+        {
+          "url": "https://www.fanduel.com/research/nfl-dfs-picks-today-fanduel-week-15",
+          "title": "NFL DFS Picks Today: Best FanDuel Plays for Week 15",
+          "publisher": "FanDuel",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG8M4LkLQbUyOQbYdJyz_YD_k3-1xz_bK5Yw8P8nYWoujb6S0ETXZvauQUBMs"
+        },
+        {
+          "url": "https://www.sportsline.com/insiders/nfl-dfs-week-15-2026-sunday-main-slate-optimal-fanduel-draftkings-lineups-from-a-daily-fantasy-pro/",
+          "title": "NFL DFS, Week 15, 2026: Sunday main slate optimal FanDuel, DraftKings lineups from a daily Fantasy pro",
+          "publisher": "SportsLine",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRS_SPAz_U9cWAfy5rJoLdufMEggfyjZxQMSAYVi2xyyk5Un65PLICM9aanWq4"
+        }
+      ]
+    },
+    {
+      "query": "drew brees",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T17:20:00Z",
+      "related_news_urls": [
+        "https://nesn.com/new-england-patriots/news/patriots-cam-newton-better-tom-brady/33241a2a51ac499070142a49",
+        "https://bleacherreport.com/articles/25546797-cam-newton-says-he-has-more-fire-better-career-tom-brady-mahomes-and-more-qbs-new-video",
+        "https://awfulannouncing.com/nfl/cam-newton-totality-career-greater-tom-brady-patrick-mahomes.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRe8DoOqWDkQA20NHobIHq0WIAicqsa_GjUT4qY77hQ93XAIsqERXubDrXrjVw",
+      "image_credit": "NESN",
+      "news": [
+        {
+          "url": "https://nesn.com/new-england-patriots/news/patriots-cam-newton-better-tom-brady/33241a2a51ac499070142a49",
+          "title": "Former Patriots QB Cam Newton Believes He Was Better Than Tom Brady",
+          "publisher": "NESN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRe8DoOqWDkQA20NHobIHq0WIAicqsa_GjUT4qY77hQ93XAIsqERXubDrXrjVw"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25546797-cam-newton-says-he-has-more-fire-better-career-tom-brady-mahomes-and-more-qbs-new-video",
+          "title": "Cam Newton Says He Has 'More Fire' & Better Career Than Tom Brady, Mahomes and More QBs in New Video",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLV3AIVz9eHx1I-2gR86O1uK2A70cJe9xwaJaorl77Ft_Cv5A9ls2nGtaRmIk"
+        },
+        {
+          "url": "https://awfulannouncing.com/nfl/cam-newton-totality-career-greater-tom-brady-patrick-mahomes.html",
+          "title": "Cam Newton argues ‘totality’ of his career puts him above Tom Brady and Patrick Mahomes",
+          "publisher": "Awful Announcing",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRR4yj2ZLXerUb_GlT3u1oL8nILA0G4C7WZpeRrwEUKa0Kjww8J96M946JX2UM"
         }
       ]
     }
