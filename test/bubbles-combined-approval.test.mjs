@@ -2,7 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 const source=fs.readFileSync('workers/bubbles-cloud-browser/consent.mjs','utf8')
- .replace("import {DurableObject} from 'cloudflare:workers';","class DurableObject {constructor(ctx){this.ctx=ctx}}");
+ .replace("import {DurableObject} from 'cloudflare:workers';","class DurableObject {constructor(ctx){this.ctx=ctx}}")
+ .replace("'./signed-assist-statements.mjs'",JSON.stringify(new URL('../workers/bubbles-cloud-browser/signed-assist-statements.mjs',import.meta.url).href));
 const {BrowserConsentStore}=await import('data:text/javascript;base64,'+Buffer.from(source).toString('base64'));
 function fixture(){const rows=new Map(),writes=[];const store=new BrowserConsentStore({storage:{
  get:async key=>rows.get(key),put:async(key,value)=>{writes.push(key);if(typeof key==='string')rows.set(key,value);else for(const [k,v] of Object.entries(key))rows.set(k,v);}
@@ -66,4 +67,28 @@ test('bridge abort is a recoverable message check failure, not raw signal text',
  assert.ok(src.includes("controller.signal.aborted)throw Error('bubbles_message_check_timed_out')"));
  assert.ok(src.includes("consumerState('retrying','Bubbles message check timed out"));
  assert.ok(src.includes('No message was confirmed'));
+});
+
+test('three busy heartbeats while a reply is pending, no duplicate claim, cleanup after completion',async()=>{
+ const ui=fs.readFileSync('bubbles-cloud-browser.mjs','utf8');
+ const poll=ui.slice(ui.indexOf('async function pollChatGPT()'),ui.indexOf('// The session and owner token remain'));
+ let pulse,respond,cleared=false;
+ const calls=[];
+ const bridge=async(op,data)=>{
+  calls.push(op);
+  if(op==='heartbeat')assert.deepEqual(data,{state:'busy'});
+  return op==='process'?{jobId:'test',status:'needs_bubbles_reply',message:'test'}:{ok:true};
+ };
+ const win={dispatchEvent(e){if(e.type==='bubbles:chatgpt-ready')e.detail.respond(true);else respond=e.detail.respond}};
+ const Event=class{constructor(type,{detail}){Object.assign(this,{type,detail})}};
+ const run=new Function('bridgeCall','window','consumerState','CustomEvent','bridgeStatus','setInterval','clearInterval',
+  'let chatgptApproved=true,bridgePolling=false,state=null;'+poll+';return pollChatGPT;')(
+   bridge,win,()=>{},Event,{},(fn,ms)=>{assert.equal(ms,8000);pulse=fn;return 42},id=>{cleared=id===42});
+ const pending=run();
+ await new Promise(r=>setImmediate(r));
+ for(let i=0;i<3;i++){await run();await pulse();}
+ respond({ok:true});
+ await pending;
+ assert.deepEqual(calls,['process','heartbeat','heartbeat','heartbeat','complete']);
+ assert.equal(cleared,true);
 });

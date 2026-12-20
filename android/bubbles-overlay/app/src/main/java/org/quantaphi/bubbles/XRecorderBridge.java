@@ -42,11 +42,12 @@ final class XRecorderBridge {
         if ("toggle".equals(action)) action = BrainNotes.prefs(context)
             .getBoolean("x_recorder_verified", false) ? "stop" : "start";
         final String wanted = action;
+        final long generation = BrainLearningService.consentGeneration();
         update(context, wanted.equals("start") ? "starting" : "stopping",
             wanted.equals("start") ? "Starting…" : "Stopping…", false);
         String tapped = BrainLearningService.tapXRecorderControl(wanted);
         if (tapped.startsWith("XRecorder tap sent:")) {
-            verify(context, wanted, main, feedback, 0);
+            verify(context, wanted, main, feedback, 0, generation);
             return;
         }
         Intent launch = context.getPackageManager().getLaunchIntentForPackage(PACKAGE);
@@ -57,7 +58,7 @@ final class XRecorderBridge {
         try {
             context.startActivity(launch.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK
                 | Intent.FLAG_ACTIVITY_SINGLE_TOP));
-            tapAfterLaunch(context, wanted, main, feedback, 0);
+            tapAfterLaunch(context, wanted, main, feedback, 0, generation);
         } catch (RuntimeException error) {
             update(context, "unavailable", "XRecorder couldn't open.", false);
         }
@@ -65,13 +66,14 @@ final class XRecorderBridge {
     // App UI can take longer than one animation frame; retry only the labeled
     // control, never use fixed screen coordinates or Android consent buttons.
     private static void tapAfterLaunch(Context context, String wanted, Handler main,
-            Consumer<String> feedback, int attempt) {
+            Consumer<String> feedback, int attempt, long generation) {
         main.postDelayed(() -> {
+            if (!BrainLearningService.consentStillValid(generation)) return;
             String result = BrainLearningService.tapXRecorderControl(wanted);
             if (result.startsWith("XRecorder tap sent:")) {
-                verify(context, wanted, main, feedback, 0);
+                verify(context, wanted, main, feedback, 0, generation);
             } else if (attempt < 8) {
-                tapAfterLaunch(context, wanted, main, feedback, attempt + 1);
+                tapAfterLaunch(context, wanted, main, feedback, attempt + 1, generation);
             } else {
                 update(context, "needs_tap", "stop".equals(wanted)
                     ? "Tap XRecorder's Stop control." : "Tap XRecorder to record.", false);
@@ -79,8 +81,9 @@ final class XRecorderBridge {
         }, attempt == 0 ? 450L : 350L);
     }
 
-    private static void verify(Context context, String wanted, Handler main, Consumer<String> feedback, int attempt) {
+    private static void verify(Context context, String wanted, Handler main, Consumer<String> feedback, int attempt, long generation) {
         main.postDelayed(() -> {
+            if (!BrainLearningService.consentStillValid(generation)) return;
             boolean visible = BrainLearningService.xControlVisible("start".equals(wanted) ? "stop" : "start");
             if (visible) {
                 boolean recording = "start".equals(wanted);
@@ -88,7 +91,7 @@ final class XRecorderBridge {
                     recording ? "Recording." : "Stopped.", recording);
                 if (feedback != null) feedback.accept(recording ? "recording" : "stopped");
             } else if (attempt < 5) {
-                verify(context, wanted, main, feedback, attempt + 1);
+                verify(context, wanted, main, feedback, attempt + 1, generation);
             } else update(context, "needs_tap",
                 "start".equals(wanted) ? "Check XRecorder's recording control." : "Check XRecorder's Stop control.", false);
         }, 400L);
