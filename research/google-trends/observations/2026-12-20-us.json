@@ -3,9 +3,184 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-20T08:30:56.316518Z",
+  "checked_at": "2026-12-20T09:01:13.838891Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "harrison ford",
+      "approx_searches": "100+",
+      "published_at": "2026-12-20T08:30:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/movies/articles/harrison-ford-big-budget-sci-134512494.html",
+        "https://collider.com/harrison-ford-sci-fi-enders-game-leaving-tubi-january-2027/",
+        "https://adigitalboom.com/culture/harrison-ford-movies-and-tv-shows/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5VQoXTfQMQiHJ63feQryddskSntvHo9LjtDDn3N320WtBWTmCfhYK5j23yqI",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/harrison-ford-big-budget-sci-134512494.html",
+          "title": "Harrison Ford’s Big-Budget Sci-Fi Adaptation Is Being Cut From Free Streaming",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5VQoXTfQMQiHJ63feQryddskSntvHo9LjtDDn3N320WtBWTmCfhYK5j23yqI"
+        },
+        {
+          "url": "https://collider.com/harrison-ford-sci-fi-enders-game-leaving-tubi-january-2027/",
+          "title": "Harrison Ford’s Big-Budget Sci-Fi Adaptation Is Being Cut From Free Streaming",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_tACZlTEiFwqV2y27yvvHGyEv51lzhvUqmAMnfsQblHCDkYXJo5nQdm0S53E"
+        },
+        {
+          "url": "https://adigitalboom.com/culture/harrison-ford-movies-and-tv-shows/",
+          "title": "Harrison Ford Movies and TV Shows: Shrinking to Star Wars",
+          "publisher": "Digital Boom",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeMn06yH46-slY60Sztu4_CRkJIovbRkculOopWo6kEvMco0Fp1XdYVozBVbo"
+        }
+      ]
+    },
+    {
+      "query": "marvel",
+      "approx_searches": "100+",
+      "published_at": "2026-12-20T08:30:00Z",
+      "related_news_urls": [
+        "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d",
+        "https://www.imdb.com/news/ni66161431/?ref_=ttnw_art_perm",
+        "https://reactormag.com/kevin-feige-marvel-studios-mcu-homework-problem/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJf58UsPdxE4syRKFJuH8G38Js-15ek8dUwqI8JGpHGv0vniU2cn_VBXnE7ws",
+      "image_credit": "WSJ",
+      "news": [
+        {
+          "url": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d",
+          "title": "Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJf58UsPdxE4syRKFJuH8G38Js-15ek8dUwqI8JGpHGv0vniU2cn_VBXnE7ws"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66161431/?ref_=ttnw_art_perm",
+          "title": "Kevin Feige Admits The MCU’s Greatest Achievement Has Become Its Biggest Problem",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9xFR26uTlDH3yErIXB6zwlrF74Wt-LTUXqlwCi51WEUzu-qUTFqCrFkVGBfQ"
+        },
+        {
+          "url": "https://reactormag.com/kevin-feige-marvel-studios-mcu-homework-problem/",
+          "title": "Kevin Feige Admits Marvel Studios Helped Create the MCU’s Homework Problem",
+          "publisher": "reactormag.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTziP7XTZjNpRGFp9qRSM2a2r-Twg5NNXUX18p9lmKCCvAy20wVhKWlJggOt0E"
+        }
+      ]
+    },
+    {
+      "query": "ted bundy",
+      "approx_searches": "100+",
+      "published_at": "2026-12-20T08:20:00Z",
+      "related_news_urls": [
+        "https://www.crimeandinvestigation.co.uk/articles/carole-ann-boone-ted-bundys-courtroom-marriage",
+        "https://demokratis.co.id/en/carole-ann-boone-ted-bundy-marriage",
+        "https://beritajejaring.co.id/en/boone-bundy-courtroom-marriage"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhfhWlxe95lyqb3z4GhV_6SXVblMfmB1I4x-U1-VdqL1r7-m13PcL5HPaZZ0w",
+      "image_credit": "Crime+Investigation UK",
+      "news": [
+        {
+          "url": "https://www.crimeandinvestigation.co.uk/articles/carole-ann-boone-ted-bundys-courtroom-marriage",
+          "title": "Carole Ann Boone: Ted Bundy's courtroom marriage",
+          "publisher": "Crime+Investigation UK",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhfhWlxe95lyqb3z4GhV_6SXVblMfmB1I4x-U1-VdqL1r7-m13PcL5HPaZZ0w"
+        },
+        {
+          "url": "https://demokratis.co.id/en/carole-ann-boone-ted-bundy-marriage",
+          "title": "Carole Ann Boone Married Ted Bundy During Murder Trial",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDdu3IldM-XjeOeoNwFcsxq-YQn-bGv-TcnOo9HVeDVzKcdXEPgvh6lPRL7ks"
+        },
+        {
+          "url": "https://beritajejaring.co.id/en/boone-bundy-courtroom-marriage",
+          "title": "Carole Ann Boone Married Ted Bundy in Florida Courtroom",
+          "publisher": "BeritaJejaring.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQoZrQbIcQz8FImluJdQNrU75fFl9IsA-jF8E-tTQF-4AmM2fSc_WngTUNU-8s"
+        }
+      ]
+    },
+    {
+      "query": "cillian murphy",
+      "approx_searches": "100+",
+      "published_at": "2026-12-20T08:20:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/danny-boyle-sony-wants-gap-before-28-years-later-iii-1237255113/",
+        "https://collider.com/28-years-later-third-film-danny-boyle-alex-garland-script-longer-wait-update/",
+        "https://www.facebook.com/deadline/photos/with-a-script-completed-for-the-concluding-installment-in-his-28-years-later-tri/1528449952488673/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQA-oOk1DTd8oetwUvj9i76oDIH_sHhfqqSzqpz6Org7_NAifKUhDiO7PbPdoI",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/danny-boyle-sony-wants-gap-before-28-years-later-iii-1237255113/",
+          "title": "Danny Boyle Says Sony Wants To Wait To Make '28 Years Later III'",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQA-oOk1DTd8oetwUvj9i76oDIH_sHhfqqSzqpz6Org7_NAifKUhDiO7PbPdoI"
+        },
+        {
+          "url": "https://collider.com/28-years-later-third-film-danny-boyle-alex-garland-script-longer-wait-update/",
+          "title": "Cillian Murphy’s ‘28 Years Later’ Sequel Gets a Complicated Update",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwufi3zoro1RuCKjmLxE6CgPKQ6Xqo3MphXga9z6yxCj_Mgflyn9a2QovjvWs"
+        },
+        {
+          "url": "https://www.facebook.com/deadline/photos/with-a-script-completed-for-the-concluding-installment-in-his-28-years-later-tri/1528449952488673/",
+          "title": "With a script completed for the concluding installment in his '28 Years Later' trilogy, Danny Boyle hopes it won't take another three decades to make. Read more below.",
+          "publisher": "Facebook",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQiE6nWJpXn0EsuisL1YP9DSeZFm9eNx3WJrlNC2dUwy7VP5VpAwBfZggDCV6c"
+        }
+      ]
+    },
+    {
+      "query": "bengals vs panthers",
+      "approx_searches": "100+",
+      "published_at": "2026-12-20T08:10:00Z",
+      "related_news_urls": [
+        "https://www.bengals.com/news/how-to-watch-listen-stream-panthers-bengals-week-15-2026",
+        "https://www.panthers.com/news/5-things-to-watch-as-two-top-offenses-face-off-in-week-15",
+        "https://pantherswire.usatoday.com/story/sports/nfl/panthers/2026/12/19/panthers-bengals-2026-nfl-expert-picks-week-15/93288665007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPqO7mhMkzYcphgvH2nxDCKDrM784TeQ5wRAX18ZrJC5ji0h8sC-nHGzCZQFc",
+      "image_credit": "Cincinnati Bengals",
+      "news": [
+        {
+          "url": "https://www.bengals.com/news/how-to-watch-listen-stream-panthers-bengals-week-15-2026",
+          "title": "How To Watch Bengals at Panthers Week 15: TV, Streaming and Radio Information",
+          "publisher": "Cincinnati Bengals",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPqO7mhMkzYcphgvH2nxDCKDrM784TeQ5wRAX18ZrJC5ji0h8sC-nHGzCZQFc"
+        },
+        {
+          "url": "https://www.panthers.com/news/5-things-to-watch-as-two-top-offenses-face-off-in-week-15",
+          "title": "5 things to watch as two top offenses face off in Week 15",
+          "publisher": "Carolina Panthers",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfR91M-mVwncSRINJvl1BtTXx2RtJgCkY2g3hj3hmV2AsxirzDnCwrli2eIFw"
+        },
+        {
+          "url": "https://pantherswire.usatoday.com/story/sports/nfl/panthers/2026/12/19/panthers-bengals-2026-nfl-expert-picks-week-15/93288665007/",
+          "title": "NFL expert picks for Panthers vs. Bengals in Week 15",
+          "publisher": "Panthers Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9dd4tI0Hcy3lmSQLhImJZ4XkO-C_jXkuMlvO9S_ze-2pCHPOQevR4cMd4VP8"
+        }
+      ]
+    },
     {
       "query": "loki",
       "approx_searches": "200+",
@@ -43,12 +218,12 @@
     },
     {
       "query": "kathryn newton",
-      "approx_searches": "200+",
+      "approx_searches": "100+",
       "published_at": "2026-12-20T08:00:00Z",
       "related_news_urls": [
         "https://people.com/kathryn-newton-reveals-the-advice-paul-rudd-gave-her-on-her-first-day-on-a-marvel-set-exclusive-12383450",
         "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-kathryn-newton-suits-up-as-stature-in-new-behind-the-scenes-photo-a231600",
-        "https://bamsmackpow.com/marvel-cassie-lang-avengers-doomsday-mcu-recast-explained"
+        "https://www.tmz.com/2026/12/20/kathryn-newton-sexy-pictures/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAc7B5BW_uQwO-rv61qbDD0U0a7HkTbnQ79PVO_ipnLwsZxSHolMYVEjcS5rM",
       "image_credit": "People.com",
@@ -68,11 +243,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTduPvrDDCG3nO7bLz5CUwh7canKPtvwQQeopTUJdbDs7b_3QykQXkijcFFQA"
         },
         {
-          "url": "https://bamsmackpow.com/marvel-cassie-lang-avengers-doomsday-mcu-recast-explained",
-          "title": "Why Marvel recast [SPOILER] for Avengers: Doomsday",
-          "publisher": "Bam Smack Pow",
+          "url": "https://www.tmz.com/2026/12/20/kathryn-newton-sexy-pictures/",
+          "title": "Sunday Slay: Kathryn Newton's Hot Shots Are Marvel-ous!",
+          "publisher": "TMZ",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReKTHpeDUOwZQ9UdiRC9L8E1Yyb_GTkIGPyx7STcVkORVAliFKpCc9p4FAIE0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvj5w0xLonDLw8IRpvSuFnwxmqglcdLL3slMin1XyLC8nrX7Nr-BCBbCwz-CQ"
         }
       ]
     },
@@ -153,7 +328,7 @@
       "related_news_urls": [
         "https://www.boyens-medien.de/artikelansicht/burg-burg-streicht-135100-euro-fuer-petri-kindergarten-134042.html",
         "https://www.nussbaum.de/entdecken/news/die-kinder-des-kindergarten-sparki-starteten-mit-eltern-geschwister-und-grosseltern-in-den-nikolausmorgen-3883519",
-        "https://www.yahoo.com/news/videos/kindergarten-teacher-sends-gingerbread-man-012124971.html"
+        "https://www.vietnam.vn/de/co-giao-mam-non-bi-choang-trong-lop-hoc-sinh-3-tuoi-phan-ung-cuc-nhanh"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTK8J06J5oCfnazWqWO2f1R918yXABOpv-eZoYJ4QVVVNpAlzIKfp112u7JmfY",
       "image_credit": "Boyens Medien",
@@ -173,186 +348,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-ZFbFhaPPN401ocBIZ0Nas6CM209Svb2omjVqTkGd3HGiQTe7qiM_8SnGZ1A"
         },
         {
-          "url": "https://www.yahoo.com/news/videos/kindergarten-teacher-sends-gingerbread-man-012124971.html",
-          "title": "Kindergarten teacher sends gingerbread man on worldwide adventure",
-          "publisher": "Yahoo",
+          "url": "https://www.vietnam.vn/de/co-giao-mam-non-bi-choang-trong-lop-hoc-sinh-3-tuoi-phan-ung-cuc-nhanh",
+          "title": "Vorschullehrerin im Klassenzimmer verblüfft, 3-jähriges Kind reagiert „extrem schnell“",
+          "publisher": "Vietnam.vn",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1vQL6c3Ix7Z6hgr_Z_NxzR8kZChbaJZ-iiLljyK9gDb2VUJ-baCLykMeqtnw"
-        }
-      ]
-    },
-    {
-      "query": "daycare",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T07:40:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/17/health/justin-timberlake-abuse-docuseries-wellness",
-        "https://pitchfork.com/story/justin-timberlake-alleges-childhood-sexual-abuse-by-daycare-worker/",
-        "https://www.theguardian.com/news/video/2026/dec/18/why-everyone-is-talking-about-the-justin-timberlake-documentary-the-latest"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmWS8grK16NQvshgsrGLMAjAZHK_tXMlzuAzlTaH5-RSv9P8XtAMW4J-4TVnE",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/17/health/justin-timberlake-abuse-docuseries-wellness",
-          "title": "Justin Timberlake says he was abused as a child. Why his story matters",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmWS8grK16NQvshgsrGLMAjAZHK_tXMlzuAzlTaH5-RSv9P8XtAMW4J-4TVnE"
-        },
-        {
-          "url": "https://pitchfork.com/story/justin-timberlake-alleges-childhood-sexual-abuse-by-daycare-worker/",
-          "title": "Justin Timberlake Alleges Childhood Sexual Abuse by Daycare Worker",
-          "publisher": "Pitchfork",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRh6tqY8XeH7nmdHrm756Kbn1iO83p9LV3PSqHkedWwZ8wYaTk8sn8w16PuT9A"
-        },
-        {
-          "url": "https://www.theguardian.com/news/video/2026/dec/18/why-everyone-is-talking-about-the-justin-timberlake-documentary-the-latest",
-          "title": "Why everyone is talking about the Justin Timberlake documentary - The Latest",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMOdNtFImEDwouCEfZ6synTJuOy7S9H1Aq07jN7GqBXferT80T36q2sKkrZnw"
-        }
-      ]
-    },
-    {
-      "query": "deadpool and wolverine",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T07:40:00Z",
-      "related_news_urls": [
-        "https://www.superherohype.com/movies/718023-hugh-jackman-wolverine-avengers-doomsday-return",
-        "https://www.yahoo.com/entertainment/movies/articles/ryan-reynolds-latest-superhero-film-020011008.html",
-        "https://cuatower.com/2026/12/deadpool-and-wolverine-remains-an-incredibly-fun-buddy-comedy/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPHoldSGrGOxWsH05URQhcZqtdMzCuzzTyFhZyBval2gPO4lifT3HiaZa6k2M",
-      "image_credit": "SuperHeroHype",
-      "news": [
-        {
-          "url": "https://www.superherohype.com/movies/718023-hugh-jackman-wolverine-avengers-doomsday-return",
-          "title": "Avengers: Doomsday Finally Answers if Hugh Jackman’s Wolverine Really Returns",
-          "publisher": "SuperHeroHype",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPHoldSGrGOxWsH05URQhcZqtdMzCuzzTyFhZyBval2gPO4lifT3HiaZa6k2M"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/ryan-reynolds-latest-superhero-film-020011008.html",
-          "title": "Ryan Reynolds' Latest Superhero Film Is a Global Streaming Hit 2 Days Before Franchise Return",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ89O4yDFDCLI9xlYC8IXt-pKhUoD7bPYzZHXN3EcMp_IAnnSmmP-vwKwqhMgM"
-        },
-        {
-          "url": "https://cuatower.com/2026/12/deadpool-and-wolverine-remains-an-incredibly-fun-buddy-comedy/",
-          "title": "Deadpool and Wolverine Remains an Incredibly Fun Buddy Comedy -",
-          "publisher": "Catholic University of America The Tower",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6Ixawe3DfOkrvrBheLFKUNxvC_2LtRAXAA5cEVbPfYSsy42euJvnH8YsnBy8"
-        }
-      ]
-    },
-    {
-      "query": "avengers secret wars comic",
-      "approx_searches": "100+",
-      "published_at": "2026-12-20T07:40:00Z",
-      "related_news_urls": [
-        "https://comicbook.com/movies/feature/avengers-doomsday-reveals-sue-storms-new-form-for-secret-wars-with-deep-comic-book-roots/",
-        "https://www.suaralandak.co.id/en/vanessa-kirby-sue-storm-malice",
-        "https://fandomwire.com/vanessa-kirby-sue-storm-doctor-doom-dynamic-avengers-doomsday-rewatch/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSLJqId46Ue5q4m4pVXuP8jXSOiKU2xPWE9AFPHwnMVY1CD1ZAWWsJVLhUheY",
-      "image_credit": "ComicBook.com",
-      "news": [
-        {
-          "url": "https://comicbook.com/movies/feature/avengers-doomsday-reveals-sue-storms-new-form-for-secret-wars-with-deep-comic-book-roots/",
-          "title": "Avengers: Doomsday Reveals Sue Storm's New Form for Secret Wars, With Deep Comic Book Roots",
-          "publisher": "ComicBook.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSLJqId46Ue5q4m4pVXuP8jXSOiKU2xPWE9AFPHwnMVY1CD1ZAWWsJVLhUheY"
-        },
-        {
-          "url": "https://www.suaralandak.co.id/en/vanessa-kirby-sue-storm-malice",
-          "title": "Vanessa Kirby Discusses Sue Storms Dark Side in the MCU",
-          "publisher": "www.suaralandak.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmPrRpdD3QVVd07RrOhZLe1-shrtPM07d8P_q3Z2O_TUdnjeZMYQAT4lae7po"
-        },
-        {
-          "url": "https://fandomwire.com/vanessa-kirby-sue-storm-doctor-doom-dynamic-avengers-doomsday-rewatch/",
-          "title": "Vanessa Kirby’s Doom Confession Makes Avengers: Doomsday Worthy of a Rewatch",
-          "publisher": "FandomWire",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAAQ8eB1izhYMKzMXsgI_qwbOJ4plUzwa4EvD6_TbJjciv1sP8hhKSYosh7O4"
-        }
-      ]
-    },
-    {
-      "query": "pedro pascal",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T07:30:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/movies/articles/fallout-meets-mcu-pedro-pascal-170012429.html",
-        "https://collider.com/the-fantastic-four-first-steps-streaming-hit-disney-plus-december-2026/",
-        "https://www.superherohype.com/movies/719067-pedro-pascal-avengers-doomsday-snl-skit-comparison"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTmTv8-8ipeXrOsJFsrUM72EY-HPKmRJN2t5vzhMX6E0W4Znoe4t4cISfisg0",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/fallout-meets-mcu-pedro-pascal-170012429.html",
-          "title": "‘Fallout’ Meets the MCU in Pedro Pascal’s Latest Streaming Sensation",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTmTv8-8ipeXrOsJFsrUM72EY-HPKmRJN2t5vzhMX6E0W4Znoe4t4cISfisg0"
-        },
-        {
-          "url": "https://collider.com/the-fantastic-four-first-steps-streaming-hit-disney-plus-december-2026/",
-          "title": "‘Fallout’ Meets the MCU in Pedro Pascal’s Latest Streaming Sensation",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRCnO6gyRaAsi7iQBHCA24IGncn3QustHIubPAhC655Ua9qS7V9bUShLkYQT0"
-        },
-        {
-          "url": "https://www.superherohype.com/movies/719067-pedro-pascal-avengers-doomsday-snl-skit-comparison",
-          "title": "Pedro Pascal’s Most Important Avengers: Doomsday Scene Is Causing Controversy, Here’s Why",
-          "publisher": "SuperHeroHype",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQwohrtHioGtfDqecWPEftZYiR7cxnBsvY_ggz6HBncaOuHNi6oWB16R_IKjQ"
-        }
-      ]
-    },
-    {
-      "query": "where were the guardians of the galaxy in doomsday",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-20T07:20:00Z",
-      "related_news_urls": [
-        "https://ew.com/avengers-doomsday-surprise-cameos-spoilers-12390249",
-        "https://www.slashfilm.com/2350985/avengers-doomsday-missing-marvel-characters/",
-        "https://mashable.com/entertainment/avengers-doomsday-doctor-doom-prison-spider-man-doctor-strange-captain"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdkDT3wU_Boog7ZTNCVTPnAS4g8LWiRyahoWZrkeL9HNciYECF9GQHAAGwpqA",
-      "image_credit": "Entertainment Weekly",
-      "news": [
-        {
-          "url": "https://ew.com/avengers-doomsday-surprise-cameos-spoilers-12390249",
-          "title": "‘Avengers: Doomsday’ surprise superhero cameos: [SPOILER] as Spider-Man and more",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdkDT3wU_Boog7ZTNCVTPnAS4g8LWiRyahoWZrkeL9HNciYECF9GQHAAGwpqA"
-        },
-        {
-          "url": "https://www.slashfilm.com/2350985/avengers-doomsday-missing-marvel-characters/",
-          "title": "Every Major Marvel Character Missing From Avengers: Doomsday",
-          "publisher": "SlashFilm",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQufnikRrCdiMxBIBkamA59cl0G0Y6H_Mq2t4DFW9FTCm9_TnOERK33hMvapNI"
-        },
-        {
-          "url": "https://mashable.com/entertainment/avengers-doomsday-doctor-doom-prison-spider-man-doctor-strange-captain",
-          "title": "'Avengers: Doomsday': Every MCU hero we spotted in Doctor Doom's prison",
-          "publisher": "Mashable",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEwiBIYzCmlD99U_kF3VhZbOYp3_gm5OGfkH9Mpfrn-lNmWuCWNUEUO12etsk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRT-lFkiAFVd0wbV5y20glxI-ythLbT_brhvoRCGH3bXVNJd5AhsY3iHfXgvtA"
         }
       ]
     }
