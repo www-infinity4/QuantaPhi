@@ -9,7 +9,8 @@
   // One shared catalog for QuantaPhi, Oracle Octaves, and the full station.
   const CATALOG_URL = '/infinity-radio/oracle-track-feed.json?v=20261102-full-catalog1';
   const CACHE_KEY = 'infinityRadio:quickFullCatalog:v1';
-  const STABLE_CATALOG='https://raw.githubusercontent.com/www-infinity4/Alien-Radio/2a9476cf50fe8c2a2a2f7aa6a4d6ce27ab6aae66/oracle-track-feed.json';
+  // Same-origin copy of the verified 274-track feed (see ticket 1915).
+  const STABLE_CATALOG='/quick-radio-catalog.json';
   const allowedHosts = new Set(['archive.org','www.archive.org','orangefreesounds.com','www.orangefreesounds.com']);
   let tracks = [];
   function validTrack(track) {
@@ -35,7 +36,8 @@
       box-shadow:0 4px 15px #184e4d12}
     #irQuickPlay{flex:none;width:48px;height:48px;min-height:48px;border:0;border-radius:50%;padding:0;
       display:grid;place-items:center;background:#136a76;color:#fff;font-size:22px;cursor:pointer}
-    #irQuickNext{flex:none;min-width:44px;min-height:44px;border:1px solid #b5d6d7;border-radius:10px;background:#fff;color:#155164;font-size:18px;cursor:pointer}\n    #irQuickPlay:disabled,#irQuickNext:disabled{opacity:.5;cursor:default}\n    #irQuickPlay:focus-visible,#irQuickNext:focus-visible,#irQuickStation:focus-visible{outline:3px solid #9c5dd6;outline-offset:3px}
+    #irQuickShuffle[aria-pressed="true"]{background:#136a76;color:white}
+    #irQuickShuffle,#irQuickNext{flex:none;min-width:44px;min-height:44px;border:1px solid #b5d6d7;border-radius:10px;background:#fff;color:#155164;font-size:18px;cursor:pointer}\n    #irQuickPlay:disabled,#irQuickNext:disabled{opacity:.5;cursor:default}\n    #irQuickPlay:focus-visible,#irQuickNext:focus-visible,#irQuickStation:focus-visible{outline:3px solid #9c5dd6;outline-offset:3px}
     #infinityRadioQuick .ir-quick-copy{flex:1 1 auto;min-width:0}
     #infinityRadioQuick .ir-quick-title{display:block;font-weight:900;font-size:14px;line-height:1.3}
     #infinityRadioQuick .ir-quick-status{display:block;max-width:100%;color:#43646a;font-size:11px;line-height:1.3;overflow-wrap:anywhere}
@@ -94,7 +96,18 @@
   searchButton.type='submit';
   searchButton.textContent='Search & Listen';
   searchForm.append(searchInput,searchButton);
-  bar.append(play,next,copy,open,searchForm);
+  const shuffle=document.createElement('button');
+  shuffle.id='irQuickShuffle';shuffle.type='button';shuffle.textContent='Shuffle';
+  shuffle.setAttribute('aria-pressed','false');
+  let shuffled=false;
+  const heard=new Set();
+  shuffle.addEventListener('click',()=>{
+    shuffled=!shuffled;
+    shuffle.setAttribute('aria-pressed',String(shuffled));
+    heard.clear();
+    if(!playbackRequested)status.textContent=songCount();
+  });
+  bar.append(play,next,copy,open,searchForm,shuffle);
   anchor.insertAdjacentElement('afterend',bar);
   // Attach source-backed local radio cards beside the existing Infinity Radio.
   // The browser loads one small module rather than adding seven player iframes.
@@ -117,7 +130,7 @@
   // Playback failures are source-specific; a broken recording must not end the station.
   const unavailableSources = new Set();
   let skippedSinceSuccess = 0;
-  const songCount = () => tracks.length+' songs · newest first';
+  const songCount = () => tracks.length+' songs · '+(shuffled?'shuffle':'newest first');
   function applyCatalog(incoming,origin) {
     const before = new Set(tracks.map(track=>track.url));
     const selected=tracks[trackIndex]?.url;
@@ -134,6 +147,12 @@
     emitRadioState();
     try{localStorage.setItem(CACHE_KEY,JSON.stringify(tracks));}catch(_){}
   }
+  async function snapshot(){
+    const response=await fetch(STABLE_CATALOG,{cache:'no-store'});
+    if(!response.ok)return [];
+    const {tracks:rows}=await response.json();
+    return Array.isArray(rows)&&rows.length>=274?mergeTracks(rows,[]):[];
+  }
   async function refreshCatalog() {
     try{
       const response=await fetch(CATALOG_URL,{cache:'no-store'});
@@ -147,16 +166,15 @@
         // A verified additive snapshot fills the gap while GitHub's moving
         // main branch and the edge JSON cache are still propagating.
         try{
-          const stable=await fetch(STABLE_CATALOG,{cache:'no-store'});
-          if(stable.ok){
-            const snapshot=await stable.json();
-            if(Array.isArray(snapshot.tracks)&&snapshot.tracks.length>=274)
-              valid=mergeTracks(snapshot.tracks,valid);
-          }
+          valid=mergeTracks(await snapshot(),valid);
         }catch(error){console.warn('Quick radio snapshot unavailable',error)}
       }
       applyCatalog(valid,'live');
     }catch(error){
+      if(!tracks.length){
+        try{applyCatalog(await snapshot(),'live')}
+        catch(snapshotError){console.warn('Quick radio snapshot unavailable',snapshotError)}
+      }
       if(!tracks.length)status.textContent='Song catalog unavailable · open Full station';
       console.warn('Infinity Radio catalog not loaded',error);
     }
@@ -182,8 +200,11 @@
     const current = ++generation;
     status.textContent = 'Connecting · ' + tracks[trackIndex].title+' · '+songCount();
     const request = audio.play();
+    // A connection can hang before the browser raises a buffering event.
+    recoverStall();
     if (request && typeof request.then === 'function') request.then(() => {
       if (current !== generation) return;
+      clearStall();
       failures = 0;
       setPlaying(true);
       status.textContent = tracks[trackIndex].title+' · '+songCount()+
@@ -191,6 +212,7 @@
       skippedSinceSuccess=0;
     }).catch(error => {
       if (current !== generation || !playbackRequested) return;
+      clearStall();
       // Android blocks unattended starts: respect that policy rather than
       // racing through songs without a fresh user tap.
       if (error?.name === 'NotAllowedError' || error?.name === 'SecurityError') {
@@ -205,6 +227,27 @@
       advance('unavailable');
     });
   }
+  function chooseNext(){
+    const current=tracks[trackIndex].url;
+    if(shuffled){
+      heard.add(current);
+      const other=tracks.filter(t=>t.url!==current&&!unavailableSources.has(t.url));
+      let choices=other.filter(t=>!heard.has(t.url));
+      if(!choices.length){
+        heard.clear();
+        choices=other;
+      }
+      if(choices.length)return tracks.indexOf(choices[Math.floor(Math.random()*choices.length)]);
+      return trackIndex;
+    }
+    const startIndex=trackIndex;
+    let index=startIndex;
+    do {
+      index=newArrivalWaiting?0:(index+1)%tracks.length;
+      newArrivalWaiting=false;
+    } while(unavailableSources.has(tracks[index].url)&&index!==startIndex);
+    return index;
+  }
   function advance(reason='ended') {
     // A completed song is healthy; only actual failures count toward the retry limit.
     if (!playbackRequested || !tracks.length) return;
@@ -214,11 +257,7 @@
       status.textContent = 'Several audio sources could not play. Tap Play to retry.';
       return;
     }
-    const startIndex=trackIndex;
-    do {
-      trackIndex = newArrivalWaiting ? 0 : (trackIndex+1)%tracks.length;
-      newArrivalWaiting=false;
-    } while(unavailableSources.has(tracks[trackIndex].url) && trackIndex!==startIndex);
+    trackIndex=chooseNext();
     if (unavailableSources.has(tracks[trackIndex].url)) {
       playbackRequested=false;audio.pause();++generation;setPlaying(false);
       status.textContent='No playable songs remain in this session. Tap Play to retry.';
@@ -248,11 +287,10 @@
   });
   next.addEventListener('click',()=>{
     if(!tracks.length)return;
-    if(playbackRequested){
-      ++generation;
-      trackIndex=newArrivalWaiting?0:(trackIndex+1)%tracks.length;
-      newArrivalWaiting=false;setTrack();start();
-    }else{trackIndex=(trackIndex+1)%tracks.length;setTrack();}
+    ++generation;
+    trackIndex=chooseNext();
+    setTrack();
+    if(playbackRequested)start();
   });
   // Shared transport: both music Quick Cards control THIS existing Infinity
   // Radio audio element, never a new iframe or a second audio element.
