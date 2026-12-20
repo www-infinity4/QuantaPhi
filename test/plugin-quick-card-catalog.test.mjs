@@ -95,3 +95,18 @@ test('reader readiness clearly blocks old Worker registries and unconfigured bac
  })}),/awaiting activation/i);
  await assert.rejects(checkCardWebsiteReadiness('plugin-missing'),/not connected/i);
 });
+
+test('plugin reads check readiness on shared entry and stop on navigation',async()=>{
+ const {readCardWebsite}=await import('../tinyfish-card-reader.mjs');
+ for(const cancel of [false,true]){
+  const controller=new AbortController(),calls=[];
+  const fetcher=async(_,opts)=>{
+   calls.push(JSON.parse(opts.body).action);
+   if(cancel)controller.abort();
+   return Response.json({ok:true,cardId:'plugin-etsy',provider:'TinyFish',configured:cancel,
+    actions:['inspect','search'],sourceUrl:'https://www.etsy.com/'});
+  };
+  await assert.rejects(readCardWebsite('plugin-etsy','inspect','',{fetcher,signal:controller.signal}),cancel?/abort/i:/activation/i);
+  assert.deepEqual(calls,['capabilities']);
+ }
+});

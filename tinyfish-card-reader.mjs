@@ -38,8 +38,15 @@ export async function checkCardWebsiteReadiness(cardId,{fetcher=fetch,signal}={}
  }finally{clearTimeout(timer);signal?.removeEventListener('abort',cancel)}
 }
 
+const readyByRender=new WeakMap();
 export async function readCardWebsite(cardId,action='inspect',query='',{fetcher=fetch,signal}={}){
  const card=tinyfishCard(cardId);if(!card)throw Error('This website card is not connected yet.');
+ signal?.throwIfAborted();
+ if(cardId.startsWith('plugin-')&&(!signal||readyByRender.get(signal)!==cardId)){
+  await checkCardWebsiteReadiness(cardId,{fetcher,signal});
+  signal?.throwIfAborted();
+  if(signal)readyByRender.set(signal,cardId);
+ }
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),26000);
  const cancel=()=>controller.abort();signal?.addEventListener('abort',cancel,{once:true});if(signal?.aborted)cancel();
  try{

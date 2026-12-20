@@ -724,3 +724,16 @@ at zero traffic, with all 14 existing bindings equal and production unchanged.
 Its 25 module bodies match the source repair; this metadata-only Android
 correction does not change the tools module graph. Recheck the new exact PR head
 before merge or tools promotion.
+
+## Continuation · QuantaPhi writer authority alignment, 2026-11-27 UTC
+
+Fourth documented source session in this checkpoint, base `f1512344b93cf0f9eb627cc9c8871a46d3a6710c`, isolated branch `fix/brain-writer-origin-1907-20261127`. No signed production coordinator lease/fence/task ID/expiry obtained; all remain null. Overall acceptance percentage and remaining sessions unknown. Moltnook #287 already supports explicit HTTPS authority; QuantaPhi's signed writer and workflow still hardcoded the old origin. Previous observed remote HTTP 503 and latest historical HTTP 429 do not establish an invalid credential.
+
+Source change: select a single configured `BRAIN_RUNNER_ORIGIN` once per QuantaPhi writer run, preserving the default, OIDC audience, manual redirect rejection, lease handling and existing receipt parser. Reject cleartext, credentials, path, query, fragment and ambiguous values. Workflow consumes the existing-style repository variable. No variable, endpoint, credentials, live route or writer authority changed. No automatic failover.
+
+Local standalone regression RED: missing module; GREEN: 2/2 origin tests passed. Existing brain-writer test entrypoint imports them. Full repository suite, exact-head CI, independent security/CI review and merge are pending; no live response or deployment verified. Do not configure any origin until actual model binding, authoritative state export/import, old-writer fence, TLS/reachability and rollback are independently verified. Next source action: inspect draft exact-head checks and review; next live dependency remains original inference binding and private host access. No new production claim attempted.
+
+
+### Codex reconciliation · PR #2156 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with 40a42104dd and ran 3 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.

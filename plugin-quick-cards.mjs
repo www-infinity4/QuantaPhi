@@ -1,7 +1,7 @@
 import {PLUGIN_QUICK_CARDS,PLUGIN_CATEGORIES,pluginQuickCard} from './plugin-quick-card-catalog.mjs';
 import {createCardArtwork} from './quanta-card-experience.mjs';
 import {mountCardActions} from './quanta-card-actions.mjs';
-import {checkCardWebsiteReadiness,showCardWebsiteResults} from './tinyfish-card-reader.mjs';
+import {showCardWebsiteResults} from './tinyfish-card-reader.mjs';
 const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e};
 const params=new URLSearchParams(location.search);
 const filterInput=document.getElementById('iqpFilter');
@@ -39,7 +39,7 @@ function filterCards(){
  const category=categoryInput.value;
  eligible=PLUGIN_QUICK_CARDS.filter(c=>(!category||c.category===category)&&(!term||(c.name+' '+c.feature+' '+c.category).toLowerCase().includes(term)));
  if(!eligible.some(c=>c.id===active))active=eligible[0]?.id||'';
- render();
+ render(true);
 }
 function move(delta){
  if(!eligible.length)return;
@@ -47,13 +47,17 @@ function move(delta){
  active=eligible[(index+delta+eligible.length)%eligible.length].id;
  render(true);
 }
+let cardLifetime;
 function render(updateUrl=false){
+ cardLifetime?.abort();
+ cardLifetime=new AbortController();
+ const {signal}=cardLifetime;
  cardHost.replaceChildren();
  const card=pluginQuickCard(active);
  const index=eligible.findIndex(c=>c.id===active);
  count.textContent=eligible.length?(index+1)+' / '+eligible.length+' Quick Cards':'No matching cards';
  previous.disabled=next.disabled=eligible.length<=1;
- if(!card){cardHost.append(el('p','iqp-empty','No matching website cards. Try another category or keyword.'));return}
+ if(!card){const uri=new URL(location.href);uri.searchParams.delete('card');history.replaceState(null,'',uri);cardHost.append(el('p','iqp-empty','No matching website cards. Try another category or keyword.'));return}
  if(updateUrl){const uri=new URL(location.href);uri.searchParams.set('card',card.id);history.replaceState(null,'',uri)}
  document.title=card.name+' · Infinity Plugin Quick Cards';
  const header=el('header','iqp-card-head');header.append(el('p','iqp-kicker','INFINITY 2026® · '+card.category),el('h2','',card.name),el('p','iqp-desc',card.feature));
@@ -76,21 +80,12 @@ function render(updateUrl=false){
   searchForm.append(query,searchButton);
   const controls=el('div','iqp-actions');controls.append(readButton);
   const results=el('div','iqp-public-results');results.hidden=true;results.setAttribute('aria-live','polite');
-  let verifiedReader=false;
   const run=async(action,term='')=>{
    readButton.disabled=searchButton.disabled=true;results.hidden=false;
    try{
-    if(!verifiedReader){
-     results.replaceChildren(el('p','iqp-message','Checking the website reader connection…'));
-     await checkCardWebsiteReadiness(card.id);
-     verifiedReader=true;
-    }
-    await showCardWebsiteResults(results,card.id,action,term);
-   }catch(error){
-    // Read failures are already shown by the reader. A capability failure
-    // instead reports its real blocker; never invent a website receipt.
-    if(!verifiedReader)results.replaceChildren(el('p','iqp-message',String(error.message||'Website reader is unavailable.')));
-   }finally{readButton.disabled=searchButton.disabled=false}
+    await showCardWebsiteResults(results,card.id,action,term,{signal});
+   }catch{/* The shared reader displays readiness and read errors. */}
+   finally{readButton.disabled=searchButton.disabled=false}
   };
   readButton.addEventListener('click',()=>run('inspect'));
   searchForm.addEventListener('submit',event=>{
