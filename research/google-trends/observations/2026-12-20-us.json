@@ -3,9 +3,254 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-20T07:31:08.756850Z",
+  "checked_at": "2026-12-20T08:00:55.092353Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "kindergarten",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T07:40:00Z",
+      "related_news_urls": [
+        "https://www.boyens-medien.de/artikelansicht/burg-burg-streicht-135100-euro-fuer-petri-kindergarten-134042.html",
+        "https://www.nussbaum.de/entdecken/news/die-kinder-des-kindergarten-sparki-starteten-mit-eltern-geschwister-und-grosseltern-in-den-nikolausmorgen-3883519",
+        "https://www.yahoo.com/news/videos/kindergarten-teacher-sends-gingerbread-man-012124971.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTK8J06J5oCfnazWqWO2f1R918yXABOpv-eZoYJ4QVVVNpAlzIKfp112u7JmfY",
+      "image_credit": "Boyens Medien",
+      "news": [
+        {
+          "url": "https://www.boyens-medien.de/artikelansicht/burg-burg-streicht-135100-euro-fuer-petri-kindergarten-134042.html",
+          "title": "Burg streicht 135.100 Euro für Petri-Kindergarten",
+          "publisher": "Boyens Medien",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTK8J06J5oCfnazWqWO2f1R918yXABOpv-eZoYJ4QVVVNpAlzIKfp112u7JmfY"
+        },
+        {
+          "url": "https://www.nussbaum.de/entdecken/news/die-kinder-des-kindergarten-sparki-starteten-mit-eltern-geschwister-und-grosseltern-in-den-nikolausmorgen-3883519",
+          "title": "Die Kinder des Kindergarten SparKi starteten mit Eltern, Geschwister und Großeltern in den Nikolausmorgen",
+          "publisher": "NUSSBAUM.de",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-ZFbFhaPPN401ocBIZ0Nas6CM209Svb2omjVqTkGd3HGiQTe7qiM_8SnGZ1A"
+        },
+        {
+          "url": "https://www.yahoo.com/news/videos/kindergarten-teacher-sends-gingerbread-man-012124971.html",
+          "title": "Kindergarten teacher sends gingerbread man on worldwide adventure",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1vQL6c3Ix7Z6hgr_Z_NxzR8kZChbaJZ-iiLljyK9gDb2VUJ-baCLykMeqtnw"
+        }
+      ]
+    },
+    {
+      "query": "daycare",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T07:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/17/arts/music/justin-timberlake-abuse-documentary.html",
+        "https://pitchfork.com/story/justin-timberlake-alleges-childhood-sexual-abuse-by-daycare-worker/",
+        "https://www.theguardian.com/news/video/2026/dec/18/why-everyone-is-talking-about-the-justin-timberlake-documentary-the-latest"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQVc2-otPbFNkVFRwfi-IxGWdPqzTE9k2ySwNF_Y-beqeMhBqO6jrKV7VJ0T0",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/17/arts/music/justin-timberlake-abuse-documentary.html",
+          "title": "Justin Timberlake Says He Was Abused as a Young Child",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQVc2-otPbFNkVFRwfi-IxGWdPqzTE9k2ySwNF_Y-beqeMhBqO6jrKV7VJ0T0"
+        },
+        {
+          "url": "https://pitchfork.com/story/justin-timberlake-alleges-childhood-sexual-abuse-by-daycare-worker/",
+          "title": "Justin Timberlake Alleges Childhood Sexual Abuse by Daycare Worker",
+          "publisher": "Pitchfork",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRh6tqY8XeH7nmdHrm756Kbn1iO83p9LV3PSqHkedWwZ8wYaTk8sn8w16PuT9A"
+        },
+        {
+          "url": "https://www.theguardian.com/news/video/2026/dec/18/why-everyone-is-talking-about-the-justin-timberlake-documentary-the-latest",
+          "title": "Why everyone is talking about the Justin Timberlake documentary - The Latest",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMOdNtFImEDwouCEfZ6synTJuOy7S9H1Aq07jN7GqBXferT80T36q2sKkrZnw"
+        }
+      ]
+    },
+    {
+      "query": "doomsday budget",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-20T07:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
+        "https://www.boxofficepro.com/early-weekend-estimates-domestic-box-office-on-pace-for-record-weekend-as-avengers-doomsday-tracks-to-377m-dune-part-three-to-79m-debuts/",
+        "https://www.theringer.com/2026/12/18/marvel/is-avengers-doomsday-the-most-star-studded-movie-ever-endgame-mcu-dunesday"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGTejqsElQC4zbbJs1OWX1IpYf5A1txFuwR_3TD0uglcKHtRg5jcKsAyf6PK8",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
+          "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGTejqsElQC4zbbJs1OWX1IpYf5A1txFuwR_3TD0uglcKHtRg5jcKsAyf6PK8"
+        },
+        {
+          "url": "https://www.boxofficepro.com/early-weekend-estimates-domestic-box-office-on-pace-for-record-weekend-as-avengers-doomsday-tracks-to-377m-dune-part-three-to-79m-debuts/",
+          "title": "EARLY WEEKEND ESTIMATES: Domestic Box Office on Pace for Record Weekend as AVENGERS: DOOMSDAY Track to $377M, DUNE: PART THREE to $79M Debuts",
+          "publisher": "Boxoffice Pro",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNAfl8o7qMFuMYCqhHU4UjNcoHibexZI4egQyinFYI53VpcAfkU8aRzssd888"
+        },
+        {
+          "url": "https://www.theringer.com/2026/12/18/marvel/is-avengers-doomsday-the-most-star-studded-movie-ever-endgame-mcu-dunesday",
+          "title": "Is ‘Avengers: Doomsday’ the Most Star-Studded Movie Ever?",
+          "publisher": "The Ringer",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSv2NOLchiCjTXLY78v-PZOECMRjyN11I2jW_lj-AtHGZ7eMjKEAqnsKIx4Fqs"
+        }
+      ]
+    },
+    {
+      "query": "deadpool and wolverine",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T07:40:00Z",
+      "related_news_urls": [
+        "https://www.superherohype.com/movies/718023-hugh-jackman-wolverine-avengers-doomsday-return",
+        "https://www.yahoo.com/entertainment/movies/articles/ryan-reynolds-latest-superhero-film-020011008.html",
+        "https://cuatower.com/2026/12/deadpool-and-wolverine-remains-an-incredibly-fun-buddy-comedy/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPHoldSGrGOxWsH05URQhcZqtdMzCuzzTyFhZyBval2gPO4lifT3HiaZa6k2M",
+      "image_credit": "SuperHeroHype",
+      "news": [
+        {
+          "url": "https://www.superherohype.com/movies/718023-hugh-jackman-wolverine-avengers-doomsday-return",
+          "title": "Avengers: Doomsday Finally Answers if Hugh Jackman’s Wolverine Really Returns",
+          "publisher": "SuperHeroHype",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPHoldSGrGOxWsH05URQhcZqtdMzCuzzTyFhZyBval2gPO4lifT3HiaZa6k2M"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/ryan-reynolds-latest-superhero-film-020011008.html",
+          "title": "Ryan Reynolds' Latest Superhero Film Is a Global Streaming Hit 2 Days Before Franchise Return",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ89O4yDFDCLI9xlYC8IXt-pKhUoD7bPYzZHXN3EcMp_IAnnSmmP-vwKwqhMgM"
+        },
+        {
+          "url": "https://cuatower.com/2026/12/deadpool-and-wolverine-remains-an-incredibly-fun-buddy-comedy/",
+          "title": "Deadpool and Wolverine Remains an Incredibly Fun Buddy Comedy -",
+          "publisher": "Catholic University of America The Tower",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6Ixawe3DfOkrvrBheLFKUNxvC_2LtRAXAA5cEVbPfYSsy42euJvnH8YsnBy8"
+        }
+      ]
+    },
+    {
+      "query": "avengers secret wars comic",
+      "approx_searches": "100+",
+      "published_at": "2026-12-20T07:40:00Z",
+      "related_news_urls": [
+        "https://comicbook.com/movies/feature/avengers-doomsday-reveals-sue-storms-new-form-for-secret-wars-with-deep-comic-book-roots/",
+        "https://www.suaralandak.co.id/en/vanessa-kirby-sue-storm-malice",
+        "https://fandomwire.com/vanessa-kirby-sue-storm-doctor-doom-dynamic-avengers-doomsday-rewatch/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSLJqId46Ue5q4m4pVXuP8jXSOiKU2xPWE9AFPHwnMVY1CD1ZAWWsJVLhUheY",
+      "image_credit": "ComicBook.com",
+      "news": [
+        {
+          "url": "https://comicbook.com/movies/feature/avengers-doomsday-reveals-sue-storms-new-form-for-secret-wars-with-deep-comic-book-roots/",
+          "title": "Avengers: Doomsday Reveals Sue Storm's New Form for Secret Wars, With Deep Comic Book Roots",
+          "publisher": "ComicBook.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSLJqId46Ue5q4m4pVXuP8jXSOiKU2xPWE9AFPHwnMVY1CD1ZAWWsJVLhUheY"
+        },
+        {
+          "url": "https://www.suaralandak.co.id/en/vanessa-kirby-sue-storm-malice",
+          "title": "Vanessa Kirby Discusses Sue Storms Dark Side in the MCU",
+          "publisher": "www.suaralandak.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmPrRpdD3QVVd07RrOhZLe1-shrtPM07d8P_q3Z2O_TUdnjeZMYQAT4lae7po"
+        },
+        {
+          "url": "https://fandomwire.com/vanessa-kirby-sue-storm-doctor-doom-dynamic-avengers-doomsday-rewatch/",
+          "title": "Vanessa Kirby’s Doom Confession Makes Avengers: Doomsday Worthy of a Rewatch",
+          "publisher": "FandomWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAAQ8eB1izhYMKzMXsgI_qwbOJ4plUzwa4EvD6_TbJjciv1sP8hhKSYosh7O4"
+        }
+      ]
+    },
+    {
+      "query": "pedro pascal",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T07:30:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/movies/articles/fallout-meets-mcu-pedro-pascal-170012429.html",
+        "https://collider.com/the-fantastic-four-first-steps-streaming-hit-disney-plus-december-2026/",
+        "https://www.superherohype.com/movies/719067-pedro-pascal-avengers-doomsday-snl-skit-comparison"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTmTv8-8ipeXrOsJFsrUM72EY-HPKmRJN2t5vzhMX6E0W4Znoe4t4cISfisg0",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/fallout-meets-mcu-pedro-pascal-170012429.html",
+          "title": "‘Fallout’ Meets the MCU in Pedro Pascal’s Latest Streaming Sensation",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTmTv8-8ipeXrOsJFsrUM72EY-HPKmRJN2t5vzhMX6E0W4Znoe4t4cISfisg0"
+        },
+        {
+          "url": "https://collider.com/the-fantastic-four-first-steps-streaming-hit-disney-plus-december-2026/",
+          "title": "‘Fallout’ Meets the MCU in Pedro Pascal’s Latest Streaming Sensation",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRCnO6gyRaAsi7iQBHCA24IGncn3QustHIubPAhC655Ua9qS7V9bUShLkYQT0"
+        },
+        {
+          "url": "https://www.superherohype.com/movies/719067-pedro-pascal-avengers-doomsday-snl-skit-comparison",
+          "title": "Pedro Pascal’s Most Important Avengers: Doomsday Scene Is Causing Controversy, Here’s Why",
+          "publisher": "SuperHeroHype",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQwohrtHioGtfDqecWPEftZYiR7cxnBsvY_ggz6HBncaOuHNi6oWB16R_IKjQ"
+        }
+      ]
+    },
+    {
+      "query": "when will secret wars come out",
+      "approx_searches": "100+",
+      "published_at": "2026-12-20T07:30:00Z",
+      "related_news_urls": [
+        "https://deadline.com/lists/avengers-secret-wars-news-updates-everything-we-know/",
+        "https://collider.com/marvel-avengers-secret-wars-production-update/",
+        "https://hypebeast.com/2026/12/kevin-feige-confirms-avengers-secret-wars-already-filmed-scenes-ahead-of-2027-production-start"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjbEcwtqus0ftFfLr5xWFcRq3w-3VGP0SMq7usbVvy21hJHnXm2lkO6KBNmS4",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/lists/avengers-secret-wars-news-updates-everything-we-know/",
+          "title": "'Avengers: Secret Wars' News & Updates: Everything We Know",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjbEcwtqus0ftFfLr5xWFcRq3w-3VGP0SMq7usbVvy21hJHnXm2lkO6KBNmS4"
+        },
+        {
+          "url": "https://collider.com/marvel-avengers-secret-wars-production-update/",
+          "title": "Marvel Boss Reveals ‘Avengers: Secret Wars’ Has Already Started Filming",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHVNDre_RpdBjde_rBJhWnjhWYLc1EX-x7Cx_GPYJjnOBLU0WMrIbdPpVRuBc"
+        },
+        {
+          "url": "https://hypebeast.com/2026/12/kevin-feige-confirms-avengers-secret-wars-already-filmed-scenes-ahead-of-2027-production-start",
+          "title": "Kevin Feige Confirms 'Avengers: Secret Wars' Already Filmed Scenes Ahead of 2027 Production Start",
+          "publisher": "Hypebeast",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgHN8jDhGt6n9vmtFAunYPjE_CH5kcVqarP9LHMfN10uhTbLCCJcAAaUvYbwk"
+        }
+      ]
+    },
     {
       "query": "jake gyllenhaal",
       "approx_searches": "200+",
@@ -42,37 +287,37 @@
       ]
     },
     {
-      "query": "kit connor",
-      "approx_searches": "100+",
+      "query": "elsa pataky",
+      "approx_searches": "200+",
       "published_at": "2026-12-20T07:10:00Z",
       "related_news_urls": [
-        "https://www.imdb.com/news/ni66159793/?ref_=nwc_art_perm",
-        "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/original-x-men-star-says-172005639.html",
-        "https://people.com/avengers-doomsday-cast-share-never-before-seen-photos-12393567"
+        "https://www.news.com.au/entertainment/books-magazines/magazines/elsa-pataky-poses-nude-for-magazine-shoot-amid-chris-hemsworth-marriage-split-rumours/news-story/f871aaa4ef9907cbdbff1e03ea57d610",
+        "https://www.hellomagazine.com/us/941904/elsa-pataky-poses-nude-in-striking-new-photos/",
+        "https://www.dailystar.co.uk/showbiz/avengers-star-chris-hemsworths-famous-37995425"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTO8t557zrY6BHAudK08USK3e03jTnMir5fyBtFg-pzjp3D6BWlbLTygUq2vkM",
-      "image_credit": "IMDb",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbrYl7VldD_YL3s7TKLSKTPGxkP3lAB9lpGNG9sW8EaJyqhwiEV27oVwb14eA",
+      "image_credit": "News.com.au",
       "news": [
         {
-          "url": "https://www.imdb.com/news/ni66159793/?ref_=nwc_art_perm",
-          "title": "James Marsden Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’ Movie",
-          "publisher": "IMDb",
+          "url": "https://www.news.com.au/entertainment/books-magazines/magazines/elsa-pataky-poses-nude-for-magazine-shoot-amid-chris-hemsworth-marriage-split-rumours/news-story/f871aaa4ef9907cbdbff1e03ea57d610",
+          "title": "Star poses nude amid split rumours",
+          "publisher": "News.com.au",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTO8t557zrY6BHAudK08USK3e03jTnMir5fyBtFg-pzjp3D6BWlbLTygUq2vkM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbrYl7VldD_YL3s7TKLSKTPGxkP3lAB9lpGNG9sW8EaJyqhwiEV27oVwb14eA"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/original-x-men-star-says-172005639.html",
-          "title": "Original X-Men Star Says Goodbye to Marvel After Avengers: Doomsday",
-          "publisher": "Yahoo",
+          "url": "https://www.hellomagazine.com/us/941904/elsa-pataky-poses-nude-in-striking-new-photos/",
+          "title": "Elsa Pataky poses nude in striking new photos",
+          "publisher": "HELLO!",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTo4DTpg2cMJ0ZGX9IkCMO4dKzKbV4L5z9pTpCHXiwFcuDz48TVm3uDFsXL5sY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQs7Ca-I31lfhwp9N-wPfttX9IWdj0ejgkk3gAIJO9JjfviDJKW_wjq4AT-U8E"
         },
         {
-          "url": "https://people.com/avengers-doomsday-cast-share-never-before-seen-photos-12393567",
-          "title": "‘Avengers: Doomsday’ Cast Share Never-Before-Seen BTS Photos from the Movie’s Set",
-          "publisher": "People.com",
+          "url": "https://www.dailystar.co.uk/showbiz/avengers-star-chris-hemsworths-famous-37995425",
+          "title": "Avengers star Chris Hemsworth's famous wife strips bare with snake around curves",
+          "publisher": "Daily Star",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSj8A0k3acJewFQUV7r07TbnOy5QRJ5TAEPaVkhxjocW4IkXmRZ3tXU0v4ELrI"
+          "image_url": null
         }
       ]
     },
@@ -81,262 +326,33 @@
       "approx_searches": "100+",
       "published_at": "2026-12-20T07:10:00Z",
       "related_news_urls": [
-        "https://www.original-cin.ca/posts/2026/12/17/original-cin-qampa-iman-vellanis-super-power-is-transforming-from-ms-marvel-to-mouse",
-        "https://demokratis.co.id/en/iman-vellani-avengers-doomsday-mouse",
-        "https://cwibc.co.id/en/iman-vellani-avengers-mouse"
+        "https://www.inverse.com/entertainment/avengers-doomsday-ms-marvel-iman-vellani",
+        "https://screenrant.com/avengers-doomsday-iman-vellani-ms-marvel-return-young-avengers-disney-plus-show/",
+        "https://www.imdb.com/news/ni66149034/?ref_=nmnw_art_perm"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGl1It1jl-kj0s8krfns-pMkm7D_Y2lY1QYcuMgRzNTyTJjVL0Cn_lMM3T8vs",
-      "image_credit": "Original Cin",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2VGlZ63Ih-3sz6MDvOa_SZP_N-ykUBHvLU7v4QwhS-MDPBA2Ukjmo-dJu4MI",
+      "image_credit": "Inverse",
       "news": [
         {
-          "url": "https://www.original-cin.ca/posts/2026/12/17/original-cin-qampa-iman-vellanis-super-power-is-transforming-from-ms-marvel-to-mouse",
-          "title": "Original-Cin Q&A: Iman Vellani's Super-Power is Transforming from Ms Marvel to Mouse",
-          "publisher": "Original Cin",
+          "url": "https://www.inverse.com/entertainment/avengers-doomsday-ms-marvel-iman-vellani",
+          "title": "'Avengers: Doomsday' Just Added Another Young Avenger To Its Lineup",
+          "publisher": "Inverse",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGl1It1jl-kj0s8krfns-pMkm7D_Y2lY1QYcuMgRzNTyTJjVL0Cn_lMM3T8vs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2VGlZ63Ih-3sz6MDvOa_SZP_N-ykUBHvLU7v4QwhS-MDPBA2Ukjmo-dJu4MI"
         },
         {
-          "url": "https://demokratis.co.id/en/iman-vellani-avengers-doomsday-mouse",
-          "title": "Iman Vellani Joins Avengers Doomsday While Starring in Mouse",
-          "publisher": "Demokratis.co.id",
+          "url": "https://screenrant.com/avengers-doomsday-iman-vellani-ms-marvel-return-young-avengers-disney-plus-show/",
+          "title": "Marvel Officially Confirms Major Doomsday Return That Sets Up The Perfect Avengers TV Show",
+          "publisher": "ScreenRant",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbDHAiOXX8t7cB-Nh6YlxIkFUi3c0FpYhOjQAWtJ1BLMgED95bD95f_5mmzkQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdqrpRzNGI4g6xx_nCm-VmWEIMxz5Li2Ya-rriyVzhRLJLrqL76bd8H6u7abQ"
         },
         {
-          "url": "https://cwibc.co.id/en/iman-vellani-avengers-mouse",
-          "title": "Iman Vellani Balances Avengers Doomsday With Indie Drama Mouse",
-          "publisher": "cwibc.co.id",
+          "url": "https://www.imdb.com/news/ni66149034/?ref_=nmnw_art_perm",
+          "title": "Iman Vellani is Added to the Cast of Avengers: Doomsday",
+          "publisher": "IMDb",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbDHAiOXX8t7cB-Nh6YlxIkFUi3c0FpYhOjQAWtJ1BLMgED95bD95f_5mmzkQ"
-        }
-      ]
-    },
-    {
-      "query": "protect college sports act",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-20T07:00:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
-        "https://sports.yahoo.com/college-football/breaking-news/article/us-senate-passes-modified-protect-college-sports-act-bill-in-decisive-final-vote-065059693.html",
-        "https://apnews.com/article/college-sports-act-senate-athlete-pay-rules-97d175c45cdc117b49c986e8622997bf"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBxqi5BOr1Tv-KxBjmzLeQ_Xz_rG3SwTJWSWTByw7zQtefszn2Js9_XFdRWew",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
-          "title": "Congress Gives Final Approval to Landmark College Sports Bill",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBxqi5BOr1Tv-KxBjmzLeQ_Xz_rG3SwTJWSWTByw7zQtefszn2Js9_XFdRWew"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/breaking-news/article/us-senate-passes-modified-protect-college-sports-act-bill-in-decisive-final-vote-065059693.html",
-          "title": "U.S. Senate passes modified 'Protect College Sports Act' bill in decisive final vote",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSav01cPJPjTEEMbLwirHGnukRLgzrpyJ8bcTwXcuFA1Ngb1H1m8nYVMv0elgQ"
-        },
-        {
-          "url": "https://apnews.com/article/college-sports-act-senate-athlete-pay-rules-97d175c45cdc117b49c986e8622997bf",
-          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMjNrgbJYUJbLiH0DrqeWnUpKEahCCG4KJdWZxdsh3r21MHCM1PaxplPR4-oY"
-        }
-      ]
-    },
-    {
-      "query": "san jose sharks vs canucks",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-20T07:00:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/news/san-jose-sharks-vancouver-canucks-game-recap-december-19-2026",
-        "https://www.espn.com/video/clip/_/id/50835333/game-highlights",
-        "https://sports.yahoo.com/nhl/articles/cam-lund-scores-second-period-063440296.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxNbi2eypdtufHNLQf8Djq4Ty74NhJbkGC4i7MVRUc4D2hqh1G6qEmVAr9A8g",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/news/san-jose-sharks-vancouver-canucks-game-recap-december-19-2026",
-          "title": "Celebrini, Stenberg push point streaks to 12 in Sharks win against Canucks",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxNbi2eypdtufHNLQf8Djq4Ty74NhJbkGC4i7MVRUc4D2hqh1G6qEmVAr9A8g"
-        },
-        {
-          "url": "https://www.espn.com/video/clip/_/id/50835333/game-highlights",
-          "title": "San Jose Sharks vs. Vancouver Canucks: Game Highlights",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKEN33oPRRYN3Re_4sNIic0uDv29CjWfiPnDygw5iL6Ht9r8Jsz0B3XlQYA0E"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/cam-lund-scores-second-period-063440296.html",
-          "title": "Cam Lund scores late in the second period as the Sharks beat the Canucks 2-1",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaGEcUB-WB0iir3OjeuvU3PESNqhTz_9Nkfjn02TDBRW2DyFQ5hoE4n1uvUhI"
-        }
-      ]
-    },
-    {
-      "query": "49ers playoff picture bears loss",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T07:00:00Z",
-      "related_news_urls": [
-        "https://www.ninersnation.com/san-francisco-49ers-nfl-playoffs/167170/49ers-playoff-picture-niners-get-an-early-christmas-gift-with-the-bears-loss",
-        "https://ninernoise.com/week-15-rooting-guide-49ers-josh-allen-dismantle-bears",
-        "https://heavy.com/sports/nfl/san-francisco-49ers/san-francisco-49ers-get-massive-playoff-boost-after-bears-loss-to-bills/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7Q6RRr7bGg7B34LyjWpZUzvg1I9HdDfgDI_gzMmt0VSlld9byhmBO3JuRpZo",
-      "image_credit": "Niners Nation",
-      "news": [
-        {
-          "url": "https://www.ninersnation.com/san-francisco-49ers-nfl-playoffs/167170/49ers-playoff-picture-niners-get-an-early-christmas-gift-with-the-bears-loss",
-          "title": "The 49ers are in first, but what’s the rest of the NFC playoff picture look like?",
-          "publisher": "Niners Nation",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7Q6RRr7bGg7B34LyjWpZUzvg1I9HdDfgDI_gzMmt0VSlld9byhmBO3JuRpZo"
-        },
-        {
-          "url": "https://ninernoise.com/week-15-rooting-guide-49ers-josh-allen-dismantle-bears",
-          "title": "Week 15 rooting guide: 49ers want nothing more than Josh Allen to dismantle Bears",
-          "publisher": "Niner Noise",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsYZPqAfxx0lEle8y-JOju4exhQmIMZAPw8IADJY_t8_W6_DmRdg8gTRh6oNU"
-        },
-        {
-          "url": "https://heavy.com/sports/nfl/san-francisco-49ers/san-francisco-49ers-get-massive-playoff-boost-after-bears-loss-to-bills/",
-          "title": "San Francisco 49ers Get Massive Playoff Boost After Bears’ Loss to Bills",
-          "publisher": "Heavy.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ94tvbt2nOF2nUoyRqOqRJQA1omCW5dRuBOVt6mTJXiomBJCGaHM3ICBgHdx0"
-        }
-      ]
-    },
-    {
-      "query": "insurance",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-20T07:00:00Z",
-      "related_news_urls": [
-        "https://nypost.com/business/how-to-save-on-car-insurance/",
-        "https://www.businessinsider.com/personal-finance/why-same-driver-gets-different-car-insurance-quotes",
-        "https://www.aol.com/articles/car-insurance-rates-change-age-152246000.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCcmF_8VDTOw09JiKc6QQebh0BuDX8FJnnGXVVyHS-6U0eqqZlgy8BzRCRxiU",
-      "image_credit": "New York Post",
-      "news": [
-        {
-          "url": "https://nypost.com/business/how-to-save-on-car-insurance/",
-          "title": "3 tricks to save money on car insurance before your next renewal",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCcmF_8VDTOw09JiKc6QQebh0BuDX8FJnnGXVVyHS-6U0eqqZlgy8BzRCRxiU"
-        },
-        {
-          "url": "https://www.businessinsider.com/personal-finance/why-same-driver-gets-different-car-insurance-quotes",
-          "title": "Why the same driver gets different car insurance quotes on different websites",
-          "publisher": "Business Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEaBW--0JxKwVpqgNZOBHL4PFg9NMYdcsRKbQ2EWXFQAJM0hrSHI3FP9YsxqU"
-        },
-        {
-          "url": "https://www.aol.com/articles/car-insurance-rates-change-age-152246000.html",
-          "title": "How Car Insurance Rates Change With Age",
-          "publisher": "AOL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-bVqEWTa_U06FEC7AA3h9dyPMnbAolC2G9iSaQS9JRB8rF8prW7ifQqijQd0"
-        }
-      ]
-    },
-    {
-      "query": "dane cook",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T06:50:00Z",
-      "related_news_urls": [
-        "https://popculture.com/celebrity/news/dane-cook-and-kelsi-cook-expecting-baby/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaAZcB3-BUizu6dqPL6mtNnaRD6YnjgfU2glzkS40UrQTXBvlePbjZ3qc1nzI",
-      "image_credit": "PopCulture.com",
-      "news": [
-        {
-          "url": "https://popculture.com/celebrity/news/dane-cook-and-kelsi-cook-expecting-baby/",
-          "title": "54-Year-Old Comic Expecting Baby With His Wife, Who Is 26 Years His Junior",
-          "publisher": "PopCulture.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaAZcB3-BUizu6dqPL6mtNnaRD6YnjgfU2glzkS40UrQTXBvlePbjZ3qc1nzI"
-        }
-      ]
-    },
-    {
-      "query": "lluvia",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T06:50:00Z",
-      "related_news_urls": [
-        "https://www.lagacetadesalamanca.es/salamanca/noticias-importantes-salamanca-hoy-sabado-diciembre-20261219213246-nt.html",
-        "https://www.tribunaavila.com/noticias/471062/avila-registra-cinco-obstaculos-en-la-calzada-y-dos-avisos-por-caida-de-objetos",
-        "https://www.laopiniondezamora.es/castilla-leon/2026/12/19/centena-emergencias-siete-horas-huella-137675019.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTz_nLQUTYETbn2Nvv86iotXB5cPG8ELa0yqatThUx3tBWP0CYHuH8fB6hc9WM",
-      "image_credit": "La Gaceta de Salamanca",
-      "news": [
-        {
-          "url": "https://www.lagacetadesalamanca.es/salamanca/noticias-importantes-salamanca-hoy-sabado-diciembre-20261219213246-nt.html",
-          "title": "Las noticias más importantes en Salamanca hoy sábado 19 de diciembre",
-          "publisher": "La Gaceta de Salamanca",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTz_nLQUTYETbn2Nvv86iotXB5cPG8ELa0yqatThUx3tBWP0CYHuH8fB6hc9WM"
-        },
-        {
-          "url": "https://www.tribunaavila.com/noticias/471062/avila-registra-cinco-obstaculos-en-la-calzada-y-dos-avisos-por-caida-de-objetos",
-          "title": "Ávila registra cinco obstáculos en la calzada y dos avisos por caída de objetos",
-          "publisher": "Tribuna de Ávila.",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTT5nP_XDjVVKJEfnpFJq2EOh_uRb4n0ZWasT9C0s4D1K2kJkkrIF91sq9GusU"
-        },
-        {
-          "url": "https://www.laopiniondezamora.es/castilla-leon/2026/12/19/centena-emergencias-siete-horas-huella-137675019.html",
-          "title": "Más de un centenar de emergencias en siete horas: la huella del mal tiempo en las carreteras de Castilla y Léon",
-          "publisher": "La Opinión de Zamora",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgki4gDFTDmXzc4vvU5AQobGNCp1tuVecYBvc9hKVhGUjqKLiskh-7EekIyQ4"
-        }
-      ]
-    },
-    {
-      "query": "jlo",
-      "approx_searches": "100+",
-      "published_at": "2026-12-20T06:50:00Z",
-      "related_news_urls": [
-        "https://www.instyle.com/jennifer-lopez-black-string-bikini-white-cover-up-12396260",
-        "https://www.tmz.com/2026/12/19/jennifer-lopez-ex-casper-smart-arrested/",
-        "https://www.jubileecast.com/articles/42049/20261220/jennifer-lopez-s-ex-casper-smart-arrested-on-felony-domestic-violence-allegations-released-on-50-000-bond.htm"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcbTAXKBmBe2AibmpC5VSXlVgHzBKluvGpFoFnAblPm1cwbTPdEUw2DvVqzhI",
-      "image_credit": "InStyle",
-      "news": [
-        {
-          "url": "https://www.instyle.com/jennifer-lopez-black-string-bikini-white-cover-up-12396260",
-          "title": "Jennifer Lopez Radiates in a Black String Bikini and Cropped White Cover-Up on Sun-Kissed Getaway",
-          "publisher": "InStyle",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcbTAXKBmBe2AibmpC5VSXlVgHzBKluvGpFoFnAblPm1cwbTPdEUw2DvVqzhI"
-        },
-        {
-          "url": "https://www.tmz.com/2026/12/19/jennifer-lopez-ex-casper-smart-arrested/",
-          "title": "Jennifer Lopez's Ex Casper Smart Arrested for Alleged Domestic Violence",
-          "publisher": "TMZ",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2ZC1FVwqFUNCw8vlJh5IqrC3MVgz7SCL4LmjnW0vDKZAr2Id-Fc813uVVi_4"
-        },
-        {
-          "url": "https://www.jubileecast.com/articles/42049/20261220/jennifer-lopez-s-ex-casper-smart-arrested-on-felony-domestic-violence-allegations-released-on-50-000-bond.htm",
-          "title": "Jennifer Lopez’s Ex Casper Smart Arrested on Felony Domestic Violence Allegations, Released on $50,000 Bond",
-          "publisher": "JubileeCast",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLICwuYrUi3YpS0H4shPuQqKBev4eY12z9UYkch2liaZsiFmrkPMzwPYWl2h8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXecjRpe8OdEL6U_HDGMZZ6spgklQ4fAISnBzcg4uHkpBQyt34mF92p90doVk"
         }
       ]
     }
