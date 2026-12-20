@@ -137,7 +137,7 @@ test('completed story images automatically attach and update is not a redundant 
  assert.match(bridge,/\['remove','Clear image'\]/,'reader can clear a stored story illustration');
  assert.match(source('phi-image-builder.js'),/\['clear','Clear image'\]/,'builder can clear finished pixels independently');
  assert.match(source('phi-image-builder.js'),/if\(action==='clear'\)/,'clear has a real click handler');
- assert.match(source('phi-image-builder.css'),/Electric purple reader/,'review card uses electric-purple palette');
+ assert.match(source('phi-image-builder.css'),/Professional image studio/,'review card uses the professional blue palette');
 });
 
 test('one bounded automatic repair is scored against the original image',()=>{
@@ -177,7 +177,7 @@ test('Workers image route permits text-only generation with no synthetic image a
  const workerSource=source('workers/infinity-rogers/worker.js');
 // This test exercises the fetch router, not the Cloudflare-only BrainModels RPC
 // re-export. A relative export cannot resolve from a data: URL in Node.
-const isolated=workerSource.replace(/export \{ BrainModels \} from "\.\/brain-models\.js";/, '');
+const isolated=require('./rogers-node-source.cjs')(workerSource);
 assert.notEqual(isolated,workerSource,'Expected external RPC export in Worker source');
 const worker=await import('data:text/javascript;base64,'+Buffer.from(isolated).toString('base64'));
  const calls=[];

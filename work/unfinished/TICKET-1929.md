@@ -46,3 +46,8 @@ live_verified: false
 - Review approvals: **none**. Main branch/rules required gate read could not be confirmed (GitHub integration returned `403` on branch-protection read). No merge or deployment.
 - Public feed still initialized with `last_run_utc: null`; live scheduled page changes cannot be claimed before merging and verifying real checks.
 - Current next action: independent code review and all remaining exact-head CI; when permitted, merge and verify Cloudflare/browser/mobile + first official source receipt.
+
+
+### Codex reconciliation · PR #1930 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with aff7635c1b and ran 2 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.
