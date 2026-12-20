@@ -18,24 +18,80 @@ test('KYOU opens as one 16:9 image-ready watch screen, never a station website i
  await expect(page.locator('#oracleCardLive')).toHaveCount(0);
  await expect(page.locator('#oracleCardChooser optgroup[label="Live game · pinned first"]')).toHaveCount(0);
 });
-test('FOX news shows poster first and swaps only that screen for the actual video player',async({page})=>{
+test('FOX news shows the source first, opts in to video, and restores the source on leaving',async({page})=>{
  await prepare(page);await page.goto(base+'/?card=fox-live-news',{waitUntil:'domcontentloaded'});
  const root=page.locator('#liveFoxNewsCard'),screen=root.locator('.ltv-screen');
- await expect(root.locator('.ltv-poster')).toBeVisible();
+ await expect(root.locator('.ltv-source-first')).toBeVisible();
+ await expect(root.getByRole('link',{name:'Watch at LiveNOW from FOX'})).toHaveAttribute('href','https://www.livenowfox.com/live');
+ await expect(root.getByRole('link',{name:'TV Guide'})).toHaveAttribute('href','/infinity-tv/guide.html#livenow');
  await expect(root.locator('iframe')).toHaveCount(0);
- await root.getByRole('button',{name:'Play LiveNOW from FOX news video'}).click();
+ await root.getByRole('button',{name:'Try in-card video'}).click();
  const frame=screen.locator('iframe');await expect(frame).toHaveCount(1);
  const src=new URL(await frame.getAttribute('src'));
  expect(src.origin).toBe('https://www.youtube-nocookie.com');
  expect(src.pathname).toBe('/embed/live_stream');
  expect(src.searchParams.get('controls')).toBe('1');
+ expect(src.searchParams.get('autoplay')).toBe('1');
+ expect(src.searchParams.get('mute')).toBe('1');
+ await expect(root.locator('.ltv-playback')).toContainText('does not confirm video playback');
+ await expect(root.getByRole('button',{name:'Video unavailable? Show source'})).toBeVisible();
  await page.locator('#oracleCardInventory').click();
  await page.locator('#oracleCardChooser').selectOption('liveFoxGameCard');
  await expect(root.locator('iframe')).toHaveCount(0);
- await expect(root.locator('.ltv-poster')).not.toHaveAttribute('hidden');
+ await expect(root.locator('.ltv-source-first')).not.toHaveAttribute('hidden');
  await page.locator('#oracleCardChooser').selectOption('liveFoxNewsCard');
- await expect(root.locator('.ltv-poster')).toBeVisible();
+ await expect(root.locator('.ltv-source-first')).toBeVisible();
+ await expect(root.locator('iframe')).toHaveCount(0);
 });
+test('FOX news recovers from player failures and ignores unrelated messages',async({page})=>{
+ await prepare(page);await page.goto(base+'/?card=fox-live-news',{waitUntil:'domcontentloaded'});
+ const root=page.locator('#liveFoxNewsCard'),tryPlayer=root.getByRole('button',{name:'Try in-card video'});
+ await tryPlayer.click();
+ await expect(root.locator('.ltv-playback')).toContainText('does not confirm video playback');
+ await page.evaluate(()=>window.postMessage(JSON.stringify({event:'onError'}),'*'));
+ await expect(root.locator('iframe')).toHaveCount(1);
+ await page.frameLocator('#liveFoxNewsCard iframe').locator('body').evaluate(()=>parent.postMessage(JSON.stringify({event:'onError'}),'*'));
+ await expect(root.locator('iframe')).toHaveCount(0);
+ await expect(root.locator('.ltv-source-first')).toBeVisible();
+ await expect(root.locator('.ltv-playback')).toContainText('provider reported a playback error');
+ await tryPlayer.click();
+ await root.locator('iframe').dispatchEvent('error');
+ await expect(root.locator('.ltv-source-first')).toBeVisible();
+ await expect(root.locator('.ltv-playback')).toContainText('could not load');
+ await tryPlayer.click();
+ await root.getByRole('button',{name:'Video unavailable? Show source'}).click();
+ await expect(root.locator('iframe')).toHaveCount(0);
+ await expect(root.locator('.ltv-source-first')).toBeVisible();
+});
+test('FOX news stops when off screen, hidden, or another player takes over',async({page})=>{
+ await prepare(page);await page.goto(base+'/?card=fox-live-news',{waitUntil:'domcontentloaded'});
+ const root=page.locator('#liveFoxNewsCard'),tryPlayer=root.getByRole('button',{name:'Try in-card video'});
+ await tryPlayer.click();await expect(root.locator('iframe')).toHaveCount(1);
+ await page.evaluate(()=>window.scrollTo(0,document.documentElement.scrollHeight));
+ await expect(root.locator('iframe')).toHaveCount(0);
+ await tryPlayer.click();await expect(root.locator('iframe')).toHaveCount(1);
+ await page.evaluate(()=>{
+  Object.defineProperty(document,'hidden',{configurable:true,value:true});
+  document.dispatchEvent(new Event('visibilitychange'));
+ });
+ await expect(root.locator('iframe')).toHaveCount(0);
+ await page.evaluate(()=>{delete document.hidden;document.dispatchEvent(new Event('visibilitychange'))});
+ await tryPlayer.click();await expect(root.locator('iframe')).toHaveCount(1);
+ await page.evaluate(()=>document.dispatchEvent(new CustomEvent('quantaphi:tv-playback-request',{detail:{owner:'another-player'}})));
+ await expect(root.locator('iframe')).toHaveCount(0);
+ await expect(root.locator('.ltv-source-first')).toBeVisible();
+});
+for(const width of [320,360,393,430]){
+ test(`FOX source and recovery fit at ${width}px`,async({page})=>{
+  await page.setViewportSize({width,height:800});
+  await prepare(page);await page.goto(base+'/?card=fox-live-news',{waitUntil:'domcontentloaded'});
+  const root=page.locator('#liveFoxNewsCard');
+  await expect(root.locator('.ltv-source-first')).toBeVisible();
+  expect(await root.evaluate(n=>n.getBoundingClientRect().width<=innerWidth)).toBe(true);
+  await root.getByRole('button',{name:'Try in-card video'}).click();
+  await expect(root.getByRole('button',{name:'Video unavailable? Show source'})).toBeVisible();
+ });
+}
 test('the KYOU TV wall has immediate publisher art and only plays actual in-card video for supported channels',async({page})=>{
  await prepare(page);await page.goto(base+'/infinity-tv/kyou.html',{waitUntil:'domcontentloaded'});
  const wall=page.locator('#phiChannelCards'),kyou=wall.locator('.channelphi-kyou');
