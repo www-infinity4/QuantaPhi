@@ -57,6 +57,7 @@ final class FloatingOracleWindow {
     private WebView website;
     private boolean websiteReady = false;
     private boolean robotOwnerConnected = false;
+    private long ownerVoiceConfirmedAt;
     private long lastRobotStatusAt = 0L;
     private String lastCaptureSnapshot = "";
     private long lastPhonePollAt;
@@ -76,9 +77,15 @@ final class FloatingOracleWindow {
     private static final class QueuedMessage {
         final String text;
         final String evidence;
+        final boolean screenEvidence;
+        final long consentGeneration;
         final String id = java.util.UUID.randomUUID().toString();
         QueuedMessage(String text) { this(text, ""); }
-        QueuedMessage(String text, String evidence) { this.text = text; this.evidence = evidence; }
+        QueuedMessage(String text, String evidence) { this(text, evidence, false); }
+        QueuedMessage(String text, String evidence, boolean screenEvidence) {
+            this.text = text; this.evidence = evidence; this.screenEvidence = screenEvidence;
+            this.consentGeneration = BrainLearningService.consentGeneration();
+        }
     }
     private int loadGeneration = 0;
     // Bound automatic recovery if Android kills the WebView renderer.
@@ -217,7 +224,7 @@ final class FloatingOracleWindow {
         title.setTypeface(null, Typeface.BOLD);
         header.addView(title, new LinearLayout.LayoutParams(0, -2, 1));
         Button menu = button("☰", false);
-        menu.setContentDescription("Chats, sign-in and options");
+        menu.setContentDescription("Chats, sign-in and options. Hold for chat history.");
         menu.setBackgroundColor(Color.TRANSPARENT);
         menu.setElevation(0);
         menu.setTextSize(18);
@@ -226,9 +233,16 @@ final class FloatingOracleWindow {
                 website.evaluateJavascript("window.QuantaBubbles?.toggleNativeMenu?.()", null);
             }
         });
-        header.addView(menu, new LinearLayout.LayoutParams(dp(46), dp(48)));
+        menu.setOnLongClickListener(v -> {
+            if (!websiteReady || !trustedChat(website)) return false;
+            website.evaluateJavascript("window.QuantaBubbles?.openHistory?.()", null);
+            return true;
+        });
+        header.addView(menu, new LinearLayout.LayoutParams(dp(48), dp(48)));
         liveBack = button("Live", false);
-        liveBack.setMinHeight(dp(44));
+        liveBack.setMinHeight(dp(48));
+        liveBack.setMinWidth(dp(48));
+        liveBack.setPadding(dp(4), 0, dp(4), 0);
         liveBack.setContentDescription("Open GPT-Live owner setup");
         liveBack.setOnClickListener(v -> {
             if (website == null) return;
@@ -248,11 +262,12 @@ final class FloatingOracleWindow {
         // No model instruction, synthetic screen tap or hidden Options menu.
         recordToggle = button("●", false);
         recordToggle.setTextSize(21);
-        recordToggle.setMinWidth(dp(46));
+        recordToggle.setMinWidth(dp(48));
+        recordToggle.setPadding(dp(4), 0, dp(4), 0);
         recordToggle.setTextColor(Color.rgb(204, 31, 47));
         recordToggle.setBackgroundColor(Color.TRANSPARENT);
         recordToggle.setElevation(0);
-        recordToggle.setMinHeight(dp(44));
+        recordToggle.setMinHeight(dp(48));
         recordToggle.setContentDescription("Start screen recording; requires Android screen sharing approval");
         recordToggle.setOnClickListener(v -> {
             boolean active = ScreenCaptureService.isRunning()
@@ -292,7 +307,7 @@ final class FloatingOracleWindow {
         close.setMinHeight(dp(48));
         close.setContentDescription("Hide Bubbles chat and keep voice listening");
         close.setOnClickListener(v -> hide());
-        header.addView(close);
+
         page.addView(header);
 
         status = text("● Listening", 13, Color.rgb(51, 112, 85));
@@ -311,12 +326,13 @@ final class FloatingOracleWindow {
             }
         });
         page.addView(retryButton);
+        page.addView(close, new LinearLayout.LayoutParams(-1, dp(48)));
         // The website owns the only composer and conversation. Never substitute
         // a second local chat when loading, offline, or owner sync is unavailable.
         createWebsite(page);
 
-        // The shared Chats menu opens history. Hide stays in the header.
-        int width = Math.min(service.getResources().getDisplayMetrics().widthPixels - dp(24), dp(550));
+        // The shared Chats menu opens history. Hide stays below the website.
+        int width = Math.min(service.getResources().getDisplayMetrics().widthPixels - dp(12), dp(550));
         int height = Math.min((int)(service.getResources().getDisplayMetrics().heightPixels * .86f), dp(780));
         WindowManager.LayoutParams params = new WindowManager.LayoutParams(
                 width, height, WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY,
@@ -338,6 +354,15 @@ final class FloatingOracleWindow {
     /** The website remains the only chat UI. Reuse this setup after a
      * renderer crash without resetting queued speech, typed messages or IDs.
      * A remote page update does not confer new native Android permissions. */
+    boolean isChatVisible() {
+        return root != null && root.isShown();
+    }
+
+    boolean ownerReadyForVoice() {
+        return websiteReady && trustedChat(website) && robotOwnerConnected
+            && android.os.SystemClock.elapsedRealtime() - ownerVoiceConfirmedAt < 5000L;
+    }
+
     private void createWebsite(LinearLayout page) {
         try {
             website = new WebView(service);
@@ -554,7 +579,7 @@ final class FloatingOracleWindow {
                     return true;
                 }
             });
-            page.addView(website, new LinearLayout.LayoutParams(-1, 0, 1));
+            page.addView(website, page.getChildCount() - 1, new LinearLayout.LayoutParams(-1, 0, 1));
             website.loadUrl(SITE_URL);
         } catch (RuntimeException error) {
             // Keep the failure visible; never open a different assistant.
@@ -758,6 +783,7 @@ final class FloatingOracleWindow {
     }
 
     private void deliverQueuedSpeech() {
+        discardRevokedScreenEvidence(pendingSpeech);
         if (!websiteReady || website == null || pendingSpeech.isEmpty() || dispatchInFlight) return;
         final QueuedMessage item = pendingSpeech.peekFirst();
         final String spoken = item.text;
@@ -787,18 +813,23 @@ final class FloatingOracleWindow {
         return true;
     }
     boolean sendScreenEvidence(String question, String observation, boolean typed) {
-        if (root == null || question == null || question.trim().isEmpty()) return false;
+        if (root == null || question == null || question.trim().isEmpty() || !BrainLearningService.isConnected()) return false;
         java.util.ArrayDeque<QueuedMessage> queue = typed ? pendingTyped : pendingSpeech;
         if (queue.size() >= 24) return false;
         String evidence = observation == null || observation.trim().isEmpty()
             ? "Android returned no readable screen text." : observation;
         queue.addLast(new QueuedMessage(question.substring(0, Math.min(1800, question.length())),
-            evidence.substring(0, Math.min(ScreenAwareness.MAX_OBSERVATION, evidence.length()))));
+            evidence.substring(0, Math.min(ScreenAwareness.MAX_OBSERVATION, evidence.length())), true));
         if (typed) deliverQueuedText(); else deliverQueuedSpeech();
         return true;
     }
 
+    private void discardRevokedScreenEvidence(java.util.ArrayDeque<QueuedMessage> queue) {
+        queue.removeIf(item -> item.screenEvidence && !BrainLearningService.consentStillValid(item.consentGeneration));
+    }
+
     private void deliverQueuedText() {
+        discardRevokedScreenEvidence(pendingTyped);
         if (!websiteReady || website == null || pendingTyped.isEmpty() || typedDispatchInFlight) return;
         final QueuedMessage item = pendingTyped.peekFirst();
         final String message = item.text;
@@ -880,8 +911,14 @@ final class FloatingOracleWindow {
         long now = android.os.SystemClock.elapsedRealtime();
         if (now - lastRobotStatusAt > 2000L) {
             lastRobotStatusAt = now;
+            final int ownerGeneration = loadGeneration;
             website.evaluateJavascript("Boolean(window.QuantaBubbles && window.QuantaBubbles.ownerToolConnected())",
-                value -> robotOwnerConnected = "true".equals(value));
+                value -> {
+                    if (ownerGeneration != loadGeneration || lastRobotStatusAt != now
+                            || !websiteReady || !trustedChat(website)) return;
+                    robotOwnerConnected = "true".equals(value);
+                    ownerVoiceConfirmedAt = now;
+                });
         }
         website.evaluateJavascript("window.QuantaBubbles && window.QuantaBubbles.setNativeGPTAvailable("
                 + (ChatGPTSignIn.hasPlan(service) ? "true" : "false") + ")", null);

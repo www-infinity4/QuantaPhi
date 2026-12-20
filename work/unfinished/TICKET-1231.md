@@ -70,3 +70,14 @@ Physical Moto G Pure microphone/speaker quality, Start/Stop/save, provider sign-
 QuantaPhi fix/keyboard-resolver-1231 based on 90696ea. No coordinator lease issued.
 Reproduced clipping at 320×260 in nativeOverlay. After limiting status height and reserving composer space, scripts/keyboard-fit.py passed four sizes with unsent text preserved. Added API 30+ overlay IME padding and activity resize. Direct GitHub suite passed 30 checks, including implicit repair verbs and explicit repository names. Server creation validation retained.
 Next confirm Android CI and test the floating keyboard with a physical device. No deployment or device acceptance claimed.
+
+### 2026-12-18 06:05 UTC · Codex · Bubbles media tools
+🟡 Pending review, estimated 65% of the media slice, one session spent and 1–2 remaining.
+feat/mall-media-993 from 4d720ff. No coordinator lease issued.
+Owner reports keyboard repair complete. Added Bubbles links to Mine-Sweeper and Cloud Record.
+Offline Chromium at 320/360/393 verified photo re-encoding, opt-in reader failure, local save,
+timeline seek, fake mic capture, deduplication and encrypted backup round trip including wrong password.
+Next verify Android file selection, screen capture support and cloud drive export. No unattended capture,
+automatic upload or GitHub media storage. Device-specific results pending.
+## 2026-12-18 09:36 UTC · staging/apk71 · a26005d
+Yellow 60%, one session spent, one estimated remaining. #kivxg2. Footer, ambient guard and consent source checks passed. Next verify Android build and phone with owner connected, hidden wake, revoke and playback. No lease or release.

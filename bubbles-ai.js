@@ -10,6 +10,9 @@ window.__QuantaBubblesMounted=true;
 const AI='https://bubbles-tools.marvaseater.workers.dev/v1/assist';
 const FOLDER_API='https://bubbles-chat-folders.marvaseater.workers.dev/v1/folders';
 const STREAM_VOICE_URL=(document.currentScript?.src||location.origin+'/bubbles-ai.js').replace(/[^/]*$/,'bubbles-stream-voice.js?v=20261019-words1');
+// Vendored A- catalog, commit 70d23d8d109931eb40c3128d59e3501b9ed23a3e; routing metadata, never authorization.
+const LOCAL_PROGRAM_ROUTER_URL=(document.currentScript?.src||location.origin+'/bubbles-ai.js').replace(/[^/]*$/,'bubbles-program-router.mjs');
+const LOCAL_RESONANCE_URL=(document.currentScript?.src||location.origin+'/bubbles-ai.js').replace(/[^/]*$/,'workers/bubbles-tools/resonance.mjs');
 let streamVoice=null,voiceGeneration=0;
 // Core job acknowledgements must work in Android WebView even if module imports fail.
 const humanReplies=()=>({
@@ -380,6 +383,7 @@ if(!threadIndex.some(t=>t.id===activeThread)){
  save(THREAD_INDEX,threadIndex);
 }
 const readThread=id=>(data(THREAD_PREFIX+id,[])||[]).filter(m=>m&&['user','assistant'].includes(m.role)&&typeof m.text==='string').slice(-400);
+let zeusArchive=null;
 let messages=keepChat?readThread(activeThread):[];
 messages=messages.map(m=>({...m,sessionId:activeThread,id:m.id||crypto.randomUUID(),at:m.at||Date.now(),text:m.text.slice(0,6000)}));
 let greeted=messages.length>0,busy=false,turnPending=false,listening=null,ownerToken='',ownerHeaders=null,ownerReady=false,showing=false;
@@ -441,8 +445,16 @@ async function currentOwnerContext(query){
  try{
   const submitted=typeof keepChat!=='undefined'&&keepChat?{id:crypto.randomUUID(),role:'user',text:String(query).slice(0,6000),at:Date.now(),sessionId:thread}:null;
   currentSubmittedMessage=submitted;
-  let walletToken;
-  try{if(submitted)walletToken=await Promise.race([Promise.resolve(window.QuantaCloudConnection?.resolveDeviceToken?.()),new Promise(resolve=>setTimeout(resolve,500))]);}catch{}
+  let walletToken,timer;
+  try{
+   // Device recovery can require a five-second ledger lookup. Bound the
+   // wait without substituting another account or inventing a recipient.
+   if(submitted)walletToken=await Promise.race([
+    Promise.resolve(window.QuantaCloudConnection?.resolveDeviceToken?.()),
+    new Promise(resolve=>{timer=setTimeout(resolve,5500)})
+   ]);
+  }catch{}finally{if(timer!==undefined&&typeof clearTimeout==="function")clearTimeout(timer)}
+  if(ownerHeaders!==headers||activeThread!==thread||!ownerReady)return empty;
   const response=await bubblesFetch(BRAIN+'/owner/conversation',{method:'POST',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({messages:submitted?[submitted]:[],submittedMessageId:submitted?.id,query,sessionId:thread,bitContext:!!submitted,...(walletToken?{walletToken}:{})})},6500);
   const result=await response.json();
   if(!response.ok||!result.ok||ownerHeaders!==headers||activeThread!==thread||!ownerReady)return empty;
@@ -511,6 +523,10 @@ function persistChat(){
  void longMemory?.appendAll(messages.slice(-3));
  const saved=saveThread();
  if(saved&&!embedded&&ownerReady)void syncCloudFolder(activeThread,messages.slice(-3));
+ if(saved&&zeusArchive){
+  const row=threadIndex.find(t=>t.id===activeThread);
+  zeusArchive.queue(activeThread,messages,row);
+ }
  return saved;
 }
 const card=create('section','ba-card ba-studio-card');
@@ -1270,6 +1286,16 @@ const importLabel=create('label','ba-privacy-label','Import ChatGPT or Gemini hi
 const importGPT=create('input','ba-field');importGPT.type='file';importGPT.accept='.json,application/json';
 importGPT.setAttribute('aria-label','Import ChatGPT conversations.json or Gemini Apps MyActivity.json from Google Takeout');
 const importStatus=create('p','ba-muted','ChatGPT sign-in does not share old chats. Choose each ChatGPT conversations.json or Google Takeout Gemini Apps MyActivity.json file. Bubbles indexes only the records actually present in that export.');
+// Deleting an owner backup is separate from clearing the visible chat.
+const advancedDeletion=create('details','ba-danger-zone');
+const deletePhraseLabel=create('label','ba-privacy-label','Type ERASE BACKUP to delete only the optional Bubbles transcript backup');
+const deletePhrase=create('input','ba-field');deletePhrase.type='text';
+deletePhrase.autocomplete='off';deletePhrase.spellcheck=false;
+deletePhrase.setAttribute('aria-label','Type ERASE BACKUP to confirm transcript backup deletion');
+deletePhraseLabel.append(deletePhrase);
+cloudDelete.disabled=true;
+deletePhrase.addEventListener('input',()=>{cloudDelete.disabled=deletePhrase.value!=='ERASE BACKUP';});
+advancedDeletion.append(create('summary','','Advanced · delete saved backup'),deletePhraseLabel,cloudDelete);
 // Google/Gemini exports are explicitly user-initiated downloads, not an
 // automatic Google API backup. A verified wallet scope is required.
 const googleGeminiArchiveHeading=create('p','ba-muted','Google handoff · Your own saved chats and searches');
@@ -1288,7 +1314,7 @@ googleGeminiDownload.type='button';
 const googleGeminiBackupStatus=create('p','ba-muted','Your data stays with QuantaPhi until you select a download. Gemini and Google Drive do not automatically receive it.');googleGeminiBackupStatus.setAttribute('role','status');
 const googleGeminiHelp=create('a','ba-muted','Open Gemini for manual file attachment');
 googleGeminiHelp.href='https://gemini.google.com/';googleGeminiHelp.target='_blank';googleGeminiHelp.rel='noopener noreferrer';
-privacy.append(privacyLabel,cloudLabel,clearChat,cloudDelete,importLabel,importGPT,importStatus,
+privacy.append(privacyLabel,cloudLabel,clearChat,advancedDeletion,importLabel,importGPT,importStatus,
  googleGeminiArchiveHeading,includeSearchLabel,googleBackupPassphrase,googleEncryptedDownload,googleGeminiDownload,googleGeminiBackupStatus,googleGeminiHelp);
 const noteText=create('textarea','ba-field');noteText.rows=2;noteText.maxLength=3000;noteText.placeholder='Write a note you choose to keep on this device…';noteText.setAttribute('aria-label','Bubbles private note');
 const saveNote=create('button','ba-control','Save note');saveNote.type='button';
@@ -1582,6 +1608,13 @@ if(embedded){
  const program=create('details','ba-program');program.append(create('summary','','Program this bubble'),edit);
  panel.insertBefore(program,composer);
 }
+if(!embedded){
+ for(const [name,path] of [['Mine-Sweeper · review a photo','/mine-sweeper/'],['Cloud Record · recordings','/cloud-record/']]){
+  const link=create('a','ba-control',name);
+  link.href=path;link.target='_blank';link.rel='noopener noreferrer';
+  tools.append(link);
+ }
+}
 // The RecordB project owns the reusable recorder-card source. This first-party
 // QuantaPhi bundle gives the Android WebView actual device commands and status.
 // Do not mount a nonfunctional recorder button in ordinary website browsers.
@@ -1709,6 +1742,35 @@ if(!embedded){
  void refreshApproval();
 }
 document.body.append(launcher,panel);
+
+/* Zeus 6.2 uses the real Bubbles transcript, not a disconnected demo archive.
+ * Only a verified wallet and explicit consent enable private cloud upload. */
+if(embedded&&bubbleId==='coliseum-zeus-assistant'){
+ void import('/coliseum/zeus-history-client.mjs?v=20261031-private1').then(({mountZeusArchive})=>{
+  zeusArchive=mountZeusArchive({
+   root:chatsPanel,
+   snapshot:()=>({id:activeThread,messages:messages.slice(),thread:threadIndex.find(t=>t.id===activeThread),keepChat}),
+   localArchive:()=>threadIndex.map(t=>({id:t.id,messages:t.id===activeThread?messages.slice():readThread(t.id),thread:t})),
+   openThread:async(thread,rows)=>{
+    if(busy||turnPending)throw Error('Finish the current AI reply before changing conversations');
+    if(keepChat)saveThread();
+    const id=thread.id;
+    if(!threadIndex.some(t=>t.id===id))threadIndex.push({id,title:thread.title||'Zeus conversation',updated:Date.parse(thread.updated_at)||Date.now()});
+    else{const existing=threadIndex.find(t=>t.id===id);existing.title=thread.title||existing.title;}
+    activeThread=id;
+    try{sessionStorage.setItem(TAB_THREAD,id);sessionStorage.setItem(EXPLICIT_THREAD,'1')}catch{}
+    messages=rows.filter(m=>m&&['user','assistant'].includes(m.role)&&typeof m.text==='string')
+     .map(m=>({id:m.id,role:m.role,text:m.text,at:Date.parse(m.created_at)||Date.now(),sessionId:id}));
+    conversation.replaceChildren();
+    for(const item of messages)display(item.text,item.role==='user'?'you':'ai');
+    greeted=messages.length>0;saveThread();renderConversationFolders();
+    chatsPanel.open=false;
+    status.textContent='Zeus conversation recovered from your verified Cloudflare history.';
+   }
+  });
+ }).catch(()=>{status.textContent='Zeus cloud history controls could not load. This device history is unchanged.';});
+}
+
 // One messenger with evidence-backed cognitive/activity bubbles; no extra AI session.
 void import('/bubbles-iteration-bubbles.mjs?v=20261104-iteration-credit1')
  .then(({mountBubbleIterations})=>mountBubbleIterations({launcher,panel,status,chatScroll,conversation}))
@@ -2488,10 +2550,18 @@ cloudToggle.addEventListener('change',async()=>{
 clearChat.textContent=embedded?'New card chat':'Start new chat';
 clearChat.addEventListener('click',()=>void startConversation());
 cloudDelete.addEventListener('click',async()=>{
- if(!cloudChat||!confirm('Erase the extra Bubbles transcript stored under your verified wallet? This will not erase the separate Robot Brain job records.'))return;
- try{await longMemory.clear({cloudToo:true});cloudChat=false;cloudToggle.checked=false;cloudDelete.hidden=true;
-  save(CLOUD_MEMORY_KEY,false);memoryHint.textContent='Optional wallet-scoped transcript erased. Owner Brain archive is unchanged.'}
- catch(error){memoryHint.textContent='Could not erase wallet archive: '+String(error.message||error)}
+ if(!cloudChat)return;
+ if(deletePhrase.value!=='ERASE BACKUP'){
+  memoryHint.textContent='Backup unchanged. Type ERASE BACKUP exactly in Advanced settings first.';
+  return;
+ }
+ try{
+  await longMemory.deleteCloudBackup();
+  cloudChat=false;cloudToggle.checked=false;cloudDelete.hidden=true;
+  deletePhrase.value='';cloudDelete.disabled=true;advancedDeletion.open=false;
+  save(CLOUD_MEMORY_KEY,false);
+  memoryHint.textContent='Optional wallet-scoped transcript erased. Owner Brain archive is unchanged.';
+ }catch(error){memoryHint.textContent='Could not erase wallet archive: '+String(error.message||error)}
 });
 let panelWasOpened=false;
 function toggle(open){
@@ -2796,6 +2866,30 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
   const confirmed=await askClaudeSteward(decision.prompt,decision.mode);
   if(confirmed)clearSentComposer();
   return;
+ }
+ // Explicit local resonance program: no owner-context, AI or remote execution request.
+ if(/^local resonance\s*:/i.test(spoken)){
+  if(pendingImage||pendingImages.length){status.textContent='Local resonance accepts numbers only. Your attachment and draft were preserved.';return;}
+  const thread=activeThread;
+  let result;
+  try{
+   const {routeProgram}=await import(LOCAL_PROGRAM_ROUTER_URL);
+   const route=routeProgram('resonance.calculate');
+   if(route.lane!=='browser'||route.status!=='route_only')throw Error('local_program_route_unavailable');
+   const {localResonanceReply}=await import(LOCAL_RESONANCE_URL);
+   result=localResonanceReply(spoken);
+  }catch{
+   status.textContent='Local resonance program unavailable. Your draft was preserved.';return;
+  }
+  if(thread!==activeThread)return;
+  if(!result?.ok){status.textContent=result?.text||'Invalid local resonance request.';return;}
+  display(spoken,'you');display(result.text,'ai');clearSentComposer();
+  messages.push({role:'user',text:spoken},{role:'assistant',text:result.text});messages=messages.slice(-400);
+  persistChat(); // Existing user-selected history/sync policy; not required for computation.
+  status.textContent=result.text;
+  if(nativeOverlay&&fromVoice)nativeSpeechReply=result.text;
+  else if(fromVoice&&config.voice&&!nativeOverlay)speakText(result.text);
+  nativeSpeechPending=false;return;
  }
  // A new turn begins without granting credits; Personal Context must verify first.
  if(typeof CustomEvent==='function')window.dispatchEvent(new CustomEvent('bubbles:iteration',{detail:{type:'turn_started'}}));

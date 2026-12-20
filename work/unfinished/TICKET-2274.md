@@ -5,8 +5,8 @@ source_requests: ["https://github.com/www-infinity4/QuantaPhi/issues/2274"]
 state: source_tested
 dot: "🟠"
 progress_percent: 50
-progress_basis: "Creator scope only. Local worker and mobile browser checks passed. Deployment and phone acceptance still open."
-sessions_spent: 2
+progress_basis: "Reconciled creator snapshots and background refresh, awaiting CI"
+sessions_spent: 4
 sessions_remaining_estimate: "2-4"
 agent: "Codex"
 lease_id: null
@@ -17,7 +17,7 @@ last_observed_at_utc: "2026-12-18T01:12:40Z"
 repo: "www-infinity4/QuantaPhi"
 branch: "codex/creator-2274-phone-retests-1218"
 head_sha: "f60997d6588db385fa33491e74eadb72bedfd6a7"
-pr: null
+pr: 2306
 tests: ["312 Node", "36 browser", "4 SQLite pilot"]
 ci: ["pending for the new branch"]
 merged: false
@@ -31,6 +31,10 @@ next_action: "Inspect exact-head checks and preview a slow channel with waitUnti
 2026-12-17 14:26 UTC · Codex · 🟠 25% estimated · session 1 for cache repair, 2–4 remaining.
 
 Branch repair/creator-cache-2274-20261217 from b01b8d60f5c713dacfbeca5c3fb5d835765ee9ee. Two failing cases reproduced, six isolated Node checks passed after the fix. Next run exact-head CI. Pending review, deployment, Android retest, comparable 503/504 metrics and remaining ticket scopes. Roll back by reverting this patch.
+
+Session 2 · #2305 merged after 8/8 checks and deployed. Dec 18 API still reports stale. Three card tests failed before preserving saved status. All ten focused checks passed after repair. Roll back by reverting the label change. No fresh RSS or phone claim.
+
+Session 3 · #2322 merged with matching served source. Five 503s and one saved result on Dec 19. Five additional channel snapshots verified against feed and entry IDs. Seven new tests failed before implementation. Revert this change for rollback. Fresh RSS and phone acceptance pending.
 
 ## 2026-12-18 01:12 UTC · Codex · session 2
 
@@ -54,3 +58,8 @@ Volume and quota errors changed substantially. No causal improvement established
 - #1315. Synthetic discovery decisions only. No live ranking change. Test with node --test test/discovery-pilot.test.mjs.
 - #1284 and #2155. Read-only X text from existing authorized posts. No Facebook read adapter is connected. The card reports unsupported. No automatic sharing or redirects.
 - Browser regression file test/phone-retest.browser.spec.mjs uses Playwright with a local HTTP server on 127.0.0.1 port 8799. Synthetic inputs only. Prior PR workflow IDs and names in creator-2274-runs.json refer to the earlier changes only.
+
+
+### Codex reconciliation · PR #2306 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 57fd85498 locally with 8072b12a75 and ran 4 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.

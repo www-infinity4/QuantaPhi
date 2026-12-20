@@ -47,6 +47,33 @@ test('valid fresh Atom data is parsed and reused on the next request',async t=>{
  for(let i=0;i<2;i++)assert.equal((await (await creatorUploadsApi(request,get)).json()).videos[0].title,'Sample');
  assert.equal(calls,1);
 });
+
+// Verified public Atom IDs, 2026-12-19. A saved result is never fresh.
+const expected={"UC4ZlERGU2sUoBP_ssCagn5g": "1yMH9eexq7w", "UCFsg41h5GN7TAxFUK3Sl00w": "-hfOTwJRwOk", "UCQU1zvNELO2AatGXMRQ2bSw": "2TIeq9HEDjA", "UCjht-pbc_924v1ovsKHZd9Q": "VnDurY3dysA", "UCt_P3xPrrnOkYT5UQQ4vUIg": "VHqCwPA0XAk"};
+for(const [channel,first] of Object.entries(expected)){
+ test('timeout has a same-channel snapshot '+channel,async()=>{
+  const req=new Request(request.url.replace(id,channel));
+  const r=await creatorUploadsApi(req,async()=>{throw new DOMException('expired','TimeoutError')});
+  assert.equal(r.status,200);
+  const data=await r.json();
+  assert.equal(data.failure,'timeout');
+  assert.equal(data.delivery,'saved');
+  assert.equal(data.stale,true);
+  assert.equal(data.videos.length,6);
+  assert.equal(data.videos[0].videoId,first);
+  assert.ok(data.videos.every(v=>v.channelId===channel&&v.origin==='snapshot'&&v.sourceUrl==='https://www.youtube.com/watch?v='+v.videoId));
+ });
+}
+test('request errors omit exception details',async()=>{
+ const r=await creatorUploadsApi(request,async()=>{throw Error('private detail')});
+ const data=await r.json();
+ assert.equal(data.failure,'fetch_error');
+ assert.ok(!JSON.stringify(data).includes('private detail'));
+});
+test('upstream HTTP failures are distinct',async()=>{
+ const r=await creatorUploadsApi(request,async()=>new Response(null,{status:503}));
+ assert.equal((await r.json()).failure,'upstream_http');
+});
 test('one slow publisher read fills cache after the response deadline',async t=>{
  cache(t,{});
  let stored,finish,work,calls=0;

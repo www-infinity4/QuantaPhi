@@ -95,7 +95,7 @@ export function mountMixedCreatorCard(root,card){
   // Preserve a separate owner-only view without claiming verified uploader IDs.
   const owner=REVIEWED_OWNER_VIDEO_LINKS.map(v=>({
    channelId:'owner',videoId:v.videoId,sourceUrl:v.sourceUrl,
-   title:v.title,publishedAt:null,origin:'owner'
+   title:v.displayTitle||v.title,sourceTitle:v.title,publishedAt:null,origin:'owner'
   }));
   if(filter==='owner')rows.push(...owner);
   for(const channel of chs){
@@ -116,7 +116,7 @@ export function mountMixedCreatorCard(root,card){
    if(requested>0)mixed.unshift(...mixed.splice(requested,1));
   }
   return mixed.filter(v=>(filter==='all'||filter===v.channelId)&&
-   (!query||[v.title,titleFor(v,chs)].join(' ').toLocaleLowerCase().includes(query)));
+   (!query||[v.title,v.sourceTitle,titleFor(v,chs)].join(' ').toLocaleLowerCase().includes(query)));
  }
  function setChannelFilter(chs){
   const options=[{id:'all',name:'All channels'},{id:'owner',name:'Owner-submitted videos'},...chs.map(c=>({id:c.key,name:c.name}))];
@@ -151,7 +151,8 @@ export function mountMixedCreatorCard(root,card){
    image.loading='lazy';image.decoding='async';image.addEventListener('error',()=>image.remove(),{once:true});
    const heading=el('h4','',video.title);
    const original=el('p','qcx-note',titleFor(video,chs)+' · '+
-    (video.origin==='rss'&&video.publishedAt?'YouTube published '+new Date(video.publishedAt).toLocaleDateString():
+    (video.origin==='snapshot'?'Saved upload · may be outdated':
+      video.origin==='rss'&&video.publishedAt?'YouTube published '+new Date(video.publishedAt).toLocaleDateString():
       video.origin==='personal'?'owner-added link, publisher/title unverified':
       video.origin==='owner'?'owner source link, uploader/date not confirmed':'reviewed public link, date unverified'));
    const actions=el('div','qcx-controls'),playback=el('div','qcx-player');
@@ -180,7 +181,8 @@ export function mountMixedCreatorCard(root,card){
   failed.delete(channel.key);
   if(data.stale||data.delivery==='saved')savedAt.set(channel.key,Date.parse(data.checkedAt));
   else savedAt.delete(channel.key);
-  const rows=data.videos.slice(0,15).map(v=>({...v,channelId:channel.key,origin:'rss'})).filter(validCreatorVideo);
+  const rows=data.videos.slice(0,15).map(v=>({...v,channelId:channel.key,origin:data.stale||v.origin==='snapshot'?'snapshot':'rss'})).filter(validCreatorVideo);
+  if(rows.length!==data.videos.slice(0,15).length)failed.add(channel.key);
   live.set(channel.key,rows);
  }
  async function refresh(){
