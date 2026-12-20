@@ -1,6 +1,6 @@
 import {cardProvider,quickCardManifest} from './quanta-card-provider.mjs?v=20261031-heritage-signin1';
 import {mountXComposer} from './quanta-x-composer.mjs';
-import {FEED_STORAGE_KEY,cleanFeedState,toggleFollowing} from './quanta-feed-rank.mjs';
+import {FEED_STORAGE_KEY,cleanFeedState,commitFollowing} from './quanta-feed-rank.mjs';
 import {mountTinyFishCardReader} from './tinyfish-card-reader.mjs';
 import {openQuickCardPreview,safeLocalCardUrl,safePreviewImage} from './quick-card-preview.mjs';
 import {currentSpotlightCreative,spotlightCardDestination} from './card-spotlight-creative.mjs';
@@ -48,16 +48,17 @@ export function mountCardActions(host,card,options={}){
  status.setAttribute('role','status');status.setAttribute('aria-live','polite');
  const b=(label,fn,action)=>{const n=element('button','qca-button',label);n.type='button';if(action)n.dataset.action=action;n.addEventListener('click',fn);controls.append(n);return n};
  const key='quick-card|'+id,followId=id.slice(0,70);
- const followed=()=>cleanFeedState(read(FEED_STORAGE_KEY,{})).following.includes(followId);
- const follow=b(followed()?'✓ Following':'+ Follow',()=>{
-  const state=cleanFeedState(read(FEED_STORAGE_KEY,{}));
-  const next=toggleFollowing(state,followId);
-  if(!write(FEED_STORAGE_KEY,next))return notify(status,'Could not save Follow on this device.');
-  const yes=next.following.includes(followId);
-  follow.textContent=yes?'✓ Following':'+ Follow';follow.setAttribute('aria-pressed',String(yes));
-  notify(status,yes?'Following saved on this device.':'Unfollowed on this device.');
-  window.dispatchEvent(new CustomEvent('quantaphi:feed-updated',{detail:{origin:'card-actions',id:followId}}));
- },'follow');follow.setAttribute('aria-pressed',String(followed()));
+ if(options.showFollow!==false){
+  const followed=()=>cleanFeedState(read(FEED_STORAGE_KEY,{})).following.includes(followId);
+  const follow=b(followed()?'✓ Following':'+ Follow',()=>{
+   const saved=commitFollowing(localStorage,followId);
+   if(!saved.ok)return notify(status,'Could not save or confirm Follow on this device.');
+   const yes=saved.followed;
+   follow.textContent=yes?'✓ Following':'+ Follow';follow.setAttribute('aria-pressed',String(yes));
+   notify(status,yes?'Following saved on this device.':'Unfollowed on this device.');
+   window.dispatchEvent(new CustomEvent('quantaphi:feed-updated',{detail:{origin:'card-actions',id:followId}}));
+  },'follow');follow.setAttribute('aria-pressed',String(followed()));
+ }
  const starred=()=>Boolean(read(STORE_STARS,{})[id]);
  const star=b(starred()?'★ Starred':'☆ Star',()=>{
   const next={...read(STORE_STARS,{})};
@@ -122,7 +123,7 @@ export function mountCardActions(host,card,options={}){
   }
  }
  b('+1 Build',()=>{
-  const request='Build one improvement for the '+name+' QuantaPhi Quick Card. Preserve original graphics and functional controls; use real verified provider sources. Card: '+previewUrl(card)+'. Keep Star, Collect, Share, +1 Build and Quick Search. Verify build results and receipts before marking complete.';
+  const request='Build one improvement for the '+name+' QuantaPhi Quick Card. Preserve original graphics and functional controls; use real verified provider sources. Card: '+previewUrl(card)+'. Follow the repository instructions in docs/QUANT-AI-QUICK-CARD-AGENT-DIRECTIVES.md and production/quant-ai-quick-card-agent-directives.json before building. Preserve Star, Collect, Share, +1 Build and one compact Power Search (Quick Search) control; use a generic search field only for a verified original-provider search feature. For sports prefer the next verified game and show final recaps once per viewer. Verify build results, original-source freshness, permissions and deployment receipts before marking complete.';
   const builder=document.getElementById('robotDirectionsInput');
   if(builder){
    builder.value=request;builder.dispatchEvent(new Event('input',{bubbles:true}));

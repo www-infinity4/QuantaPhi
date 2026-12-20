@@ -68,3 +68,40 @@ test('authenticated Bubbles archive lookup precedes tool routing and is reused b
  assert.ok(start>=0&&context>start&&router>context&&reuse>router);
  assert.equal(js.slice(start).split('currentOwnerContext(spoken)').length-1,1);
 });
+
+import {gitsSummary} from '../bubbles-bit-session.mjs';
+test('commit confirmation upgrades pending GITs once and survives stale retries',()=>{
+ const ready=applyBitObservation(newBitSession(),{type:'memory',state:'retrieved'});
+ const receiptId='commit_1234';
+ const observe=(state,flags,tool='github.commit')=>applyBitObservation(state,{
+  type:'tool_receipt',status:'complete',tool,receiptId,
+  credit:{status:'credited',asset:'BUBBLE_BIT',amount:1,receiptId,creditId:receiptId,...flags}
+ });
+ assert.equal(gitsSummary(observe(ready,{})),'');
+ assert.equal(gitsSummary(observe(ready,{gitsConfirmed:true,creditId:'mismatch'})),'');
+ assert.equal(gitsSummary(observe(ready,{gitsConfirmed:true},'github.search')),'');
+ const pending=observe(ready,{gitsPending:true});
+ const done=observe(pending,{gitsConfirmed:true});
+ const replay=observe(done,{gitsPending:true});
+ assert.match(gitsSummary(pending),/0 confirmed, 1 pending/);
+ assert.match(gitsSummary(replay),/1 confirmed, 0 pending/);
+ assert.equal(replay.creditedBits,1);
+ assert.equal(replay.candidateCount,1);
+ assert.equal(gitsSummary(applyBitObservation(done,{type:'session_changed'})),'');
+});
+
+import {deliverBitCredit} from '../workers/infinity-brain-clock/iteration-credit.mjs';
+test('only a matching commit with successful GITS proof gets confirmation',async()=>{
+ const id='commit_1234';
+ const proof={ok:true,asset:'BUBBLE_BIT',receiptId:id,creditId:id,amount:1};
+ const env={BUBBLE_BITS_ENABLED:'1',BOT_WORK_SECRET:'test',BOT_WALLET:{fetch:async()=>Response.json(proof)}};
+ const deliver=(tool='github.commit')=>deliverBitCredit(env,{receipt:{id},credit:{tool}});
+ assert.equal((await deliver()).gitsPending,true);
+ proof.gits={ok:true,asset:'GITS'};
+ assert.equal((await deliver()).gitsConfirmed,true);
+ assert.equal((await deliver('github.search')).gitsConfirmed,undefined);
+ proof.gitsPending=true;
+ assert.equal((await deliver()).gitsPending,true);
+ proof.creditId='unrelated';
+ assert.equal((await deliver()).status,'pending');
+});

@@ -42,3 +42,8 @@ Reuse canonical [issue #1704](https://github.com/www-infinity4/QuantaPhi/issues/
 - Personal uploaded medical/child photographs were excluded from the research page, with no upload or biometric profiling.
 - State: source_staged, not merged/deployed/live verified; no signed coordinator lease claim. Preserve open draft review protections.
 - Next single action: inspect exact-head GitHub CI after the new commits, then review and Android-width/browser proof before permitted merge.
+
+
+### Codex reconciliation · PR #1960 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with df366886be and ran 3 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.
