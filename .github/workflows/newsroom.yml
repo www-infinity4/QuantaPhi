@@ -3,6 +3,9 @@ on:
   pull_request:
     paths:
       - 'newsroom/**'
+      - 'news-phi-quick-card.mjs'
+      - 'news-phi-quick-card.css'
+      - 'test/news-phi-quick-card.test.mjs'
       - 'index.html'
       - 'sitemap.xml'
       - 'test/newsroom.test.mjs'
@@ -17,6 +20,9 @@ on:
     branches: [main, 'feat/newsroom-adsense-readiness-20261101']
     paths:
       - 'newsroom/**'
+      - 'news-phi-quick-card.mjs'
+      - 'news-phi-quick-card.css'
+      - 'test/news-phi-quick-card.test.mjs'
       - 'index.html'
       - 'sitemap.xml'
       - 'test/newsroom.test.mjs'
@@ -39,10 +45,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: News Phi Quick Card
+        run: node --test test/news-phi-quick-card.test.mjs
       - name: Syntax
         run: |
           node --check newsroom/live.mjs
           node --check newsroom/fresh-reports.mjs
+          node --check news-phi-quick-card.mjs
           node --check scripts/newsroom-draft.mjs
       - name: Original article, discovery, news freshness and existing privacy tests
         run: node --test test/newsroom-daily.test.mjs test/newsroom-freshness.test.mjs test/newsroom-edge-origin.test.cjs test/newsroom.test.mjs test/privacy-policy.test.mjs test/audience-audit.test.mjs
