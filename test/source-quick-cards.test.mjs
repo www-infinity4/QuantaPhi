@@ -7,7 +7,7 @@ import {AI_VENTURES} from '../infinity-ai-ventures.mjs';
 import {CREATOR_SOURCES} from '../creator-post-catalog.mjs';
 import {YOUTUBE_CREATOR_SOURCES} from '../youtube-creator-catalog.mjs';
 import {JULIE_DERU_SOURCES} from '../julie-deru-catalog.mjs';
-import {CREATOR_MIX_SOURCE,LANDING_AUTISM_SOURCE,AGORA_SOU_MAE_SOURCE,AUTISM_OUT_LOUD_SOURCE} from '../youtube-creator-mixed-core.mjs';
+import {CREATOR_MIX_SOURCE,LANDING_AUTISM_SOURCE,FAMOUS_MOMMY_SOURCE,MAXINE_SOURCE,AGORA_SOU_MAE_SOURCE,AUTISM_OUT_LOUD_SOURCE} from '../youtube-creator-mixed-core.mjs';
 import {REVIEWED_OWNER_VIDEO_CARDS} from '../youtube-owner-video-links.mjs';
 import {FAMILY_TV_SOURCE} from '../family-parenting-tv-core.mjs';
 import {MILK_MAMAS_SOURCE} from '../milk-mamas-catalog.mjs';
@@ -130,14 +130,16 @@ test('functional source cards enter Public while link-only integrations remain s
   ...JULIE_DERU_SOURCES.map(c=>c.id),
   CREATOR_MIX_SOURCE.id,
   LANDING_AUTISM_SOURCE.id,
+  FAMOUS_MOMMY_SOURCE.id,
+  MAXINE_SOURCE.id,
   AGORA_SOU_MAE_SOURCE.id,
- AUTISM_OUT_LOUD_SOURCE.id,
+  AUTISM_OUT_LOUD_SOURCE.id,
   ...REVIEWED_OWNER_VIDEO_CARDS.map(c=>c.id),
   FAMILY_TV_SOURCE.id,
   MILK_MAMAS_SOURCE.id,
   ...AI_VENTURES.map(v=>v.id)
  ]);
- assert.equal(PUBLIC_SOURCE_IDS.length,31+CREATOR_SOURCES.length+YOUTUBE_CREATOR_SOURCES.length+JULIE_DERU_SOURCES.length+REVIEWED_OWNER_VIDEO_CARDS.length+AI_VENTURES.length);
+ assert.equal(PUBLIC_SOURCE_IDS.length,33+CREATOR_SOURCES.length+YOUTUBE_CREATOR_SOURCES.length+JULIE_DERU_SOURCES.length+REVIEWED_OWNER_VIDEO_CARDS.length+AI_VENTURES.length);
  assert.equal(new Set(PUBLIC_SOURCE_IDS).size,PUBLIC_SOURCE_IDS.length);
  assert.equal(isPublicSourceCard(findSourceCard('chatgpt')),true);
  for(const card of QUICK_CARD_SOURCES)assert.equal(isPublicSourceCard(card),PUBLIC_SOURCE_IDS.includes(card.id));
