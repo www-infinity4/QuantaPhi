@@ -83,6 +83,7 @@ test('backup deletion is located in a collapsed Advanced settings section', () =
   assert.match(code, /deletePhrase\.addEventListener\('input'/);
 });
 
+const syntheticDeviceToken = 'synthetic-token';
 function memoryHarness() {
   const profile = 'a'.repeat(64);
   const records = [{id: 'local-msg-1', role: 'user', text: 'Keep local history', at: 1000, scope: profile, synced: true}];
@@ -109,7 +110,7 @@ function memoryHarness() {
       return url.endsWith('/v1/profile') ? {ok: true, profile} : {ok: true, events: []};
     }};
   };
-  const window = {indexedDB, QuantaCloudConnection: {resolveDeviceToken: async () => 'synthetic-token'}};
+  const window = {indexedDB, QuantaCloudConnection: {resolveDeviceToken: async () => syntheticDeviceToken}};
   const context = {
     window, indexedDB, localStorage: {getItem: () => profile, setItem() {}},
     document: {hidden: false}, setInterval: () => 1, clearInterval() {},
@@ -131,7 +132,7 @@ test('real backup deletion preserves local history and disconnects sync after th
   assert.equal(memory.cloudConnected, false);
   assert.equal(requests.at(-1)[0].endsWith('/v1/history'), true);
   assert.equal(requests.at(-1)[1].method, 'DELETE');
-  assert.equal(requests.at(-1)[1].headers.authorization, '******');
+  assert.equal(requests.at(-1)[1].headers.authorization, `Bearer ${syntheticDeviceToken}`);
 });
 
 test('real backup deletion fails closed when disconnected or the server rejects deletion', async () => {
