@@ -5,3 +5,11 @@ export function buildAvatarPrompt(focus=''){
  const cleaned=String(focus??'').replace(/\s+/g,' ').trim().slice(0,180);
  return AVATAR_PROMPT+(cleaned?'\n\nMy optional focus: '+cleaned:'');
 }
+
+// A project brief contains only the explicit focus, never the personal-context prompt.
+export function buildCompleteMeBrief(focus) {
+  if (typeof focus !== 'string') return '';
+  const goal = focus.replace(/\s+/g, ' ').trim();
+  if (goal.length > 180) throw new RangeError('Keep the project focus within 180 characters.');
+  return goal ? 'Complete Me AI — ' + goal : '';
+}
