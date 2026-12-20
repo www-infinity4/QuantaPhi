@@ -76,3 +76,8 @@ next_action: "Run exact-head coupon and unfinished-ledger CI for PR #1621, then 
 - This remains a draft/non-deployed PR. The source offer file still has zero entries, signed-in D1 wallet and merchant-authorized redemption are not integrated, and no live retailer discount has been observed.
 
 **Next concrete engineering gate:** confirm exact-head CI; then implement authenticated per-user storage and approved issuer ingestion. Store-ready claims remain forbidden until a merchant-authorized sandbox and real receipt are independently verified.
+
+
+### Codex reconciliation · PR #1621 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 15d8d1ea3 locally with 75952fc875 and ran 3 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.

@@ -39,3 +39,9 @@ test('history labels partial loads without claiming 500-row excerpt is complete'
  assert.match(ui,/Complete available Infinity ledger history/);
  assert.match(ui,/page\.next/);
 });
+
+test('all four Bubbles entrypoints load the current voucher-capable wallet client',()=>{
+ for(const path of ['index.html','bubbles.html','bubbles/index.html','bubbles-chrome.html']){
+  assert.match(fs.readFileSync(path,'utf8'),/cloud-wallet-client\.js\?v=20261203-wallet-vouchers1/,path);
+ }
+});
