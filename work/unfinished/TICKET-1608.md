@@ -77,3 +77,8 @@ CodeQL completed Actions/Python/JavaScript analyses with **13 alerts**, then tim
 - `scripts/obsidian-vault-export.mjs:16`: regex stripping in source-ticket Markdown text, not an HTML safety guarantee; unchanged, no ad integration path. `test-ground-ai/engine.mjs:37–38`: structural draft scoring, explicitly not sanitization or browser execution. No sanitizer guarantee is claimed; any broader hardening remains separate.
 
 No finding was silently repaired or treated as a completed clean security scan. Progress remains an estimated **35%**, yellow for review pending, with **2–4+** further source/review sessions plus authenticated/device verification still estimated. The 2026-11-06 additive D1 receipt above is historical, not reverified this session. Account-wide atomic signed-in claims, other placements, genuinely approved inventory, independent root review, exact-head CI, deployment/readback and Android acceptance remain open. No credits, spend, SQL mutation, deployment, force-push or PR merge was performed.
+
+
+### Codex reconciliation · PR #1734 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with 8287f17178 and ran 3 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.
