@@ -388,6 +388,24 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 - **Status:** source implemented, focused exact-head tests and independent review pending as of checkpoint. Scoped estimate 3/7 gates complete (source link/title, code placement, assertion), remaining: focused CI, independent review/guarded merge, Cloudflare readback, physical Android player/Stop verification. One documented session; additional sessions unknown. No signed Moltnook job lease was issued from this connector session.
 - **Next safe action:** read PR #2088 exact-head Creator post Quick Cards and other required GitHub Actions. Fix actual failures on its branch. Verify current base/mergeability, review, then eligible policy-compliant merge; confirm Cloudflare and real Android separately.
 
+## Session · owner video pXBv8GgDNg0 · 2026-11-22
+
+- **Owner source:** https://youtu.be/pXBv8GgDNg0?is=AudX3f0ZcpQcb3YO → canonical https://www.youtube.com/watch?v=pXBv8GgDNg0. No independent public title/channel/upload date, embedding or rights verification; display a plainly unverified title and do not imply full-channel import.
+- **Canonical tracking:** existing issue #1603, draft PR #2091, branch `feat/youtube-owner-pXBv8GgDNg0-1603-20261122`; existing Oracle owner-media source, single opt-in YouTube player, source thumbnail and View More feed. No new card viewer, wallet/Star Coin/payout mutation or video download.
+- **Verified TDD RED:** test-first commit `36515f6636916a23a60caf16b345e41a035210b0`; [Creator post Quick Cards run 45024979932](https://github.com/www-infinity4/QuantaPhi/actions/runs/45024979932) failed exactly the missing source record: `owner pXBv8GgDNg0...`, `0 !== 1`, 127 passed / 1 failed.
+- **Source patch:** commit `4767f3d358a21fed2d8aa87751950b72a234e64a` adds exactly one validated owner URL with null publish date, false publisher verification and general-media boundary.
+- **Progress:** source intake, regression RED and catalog patch verified (3/7 scoped gates). Current exact-head Creator workflow, source review, GitHub guarded merge, Cloudflare/browser and physical Android acceptance remain pending; percent estimate ~43%. One documented session; remaining sessions unknown.
+- **Lease:** no signed Moltnook lease claimed from this GitHub connector session; no existing lease overwritten.
+- **Next single executable action:** inspect #2091 exact-head Creator post Quick Cards and required CI results, repair any source failures on this branch; then independent review and allowed merge, with separate live Cloudflare/Android verification.
+
+## Session · PR #2091 main integration · 2026-12-03
+
+- **Scope:** reconcile PR #2091 with main `f52d6422ad69dd24e9a1f82572d5362ca13c96a6`, preserving the owner video, newer catalog entries, tests and checkpoints. Existing issue #1603 remains open.
+- **Evidence:** earlier Creator run [45025050667](https://github.com/www-infinity4/QuantaPhi/actions/runs/45025050667) passed on pre-integration head `fbb342f3093355867f78c2b59d17965865dd1786`; it does not validate the integrated tree.
+- **Integrated source:** merge commit `ebc545b5116a31a07b910c3d8afdb2bd0f763dc4` has the previous PR head and current main as parents. Existing Creator workflow Node suite passed 134/134 tests locally; its module syntax checks passed. CodeQL reported zero Actions/Python alerts but timed out before all languages finished.
+- **State:** 🔴 source-tested, estimated 3/7 scoped gates from the preceding source session; exact-head CI, review/merge, live browser and physical Android acceptance remain unverified. Two documented sessions for this video; remaining sessions unknown.
+- **Lease:** no signed Moltnook lease claimed for this session; no runner lease or grant extension inferred.
+- **Next single executable action:** inspect exact-head CI for PR #2091 after publishing the integrated tree.
 
 ## Owner video intake · bDZam9unNYk · 2026-11-22
 
