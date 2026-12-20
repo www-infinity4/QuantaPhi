@@ -29,5 +29,7 @@ jobs:
       - run: node --check workers/infinity-brain-clock/worker.js
       - run: node --check robot-directions.js
       - run: node --test test/bot-work-credit.test.mjs test/bot-work-earnings-status.test.mjs test/bot-earnings-auto.test.mjs test/pink-review-anchors.test.mjs
+      - name: Watson writer regression tests
+        run: node --test workers/infinity-brain-clock/watson-writer.test.mjs
       - name: Wallet privacy regression tests
         run: node --test workers/unified-wallet/value-privacy.test.mjs workers/unified-wallet/value-privacy-security.test.mjs workers/unified-wallet/value-privacy-asset.test.mjs
