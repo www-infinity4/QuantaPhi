@@ -21,7 +21,7 @@ final class SpokenWorkflowRunner {
     private SpokenWorkflowPlan plan;
     private boolean running, verifyingOpen, verifyingType;
     private int index;
-    private long stepStart, jobStart;
+    private long stepStart, jobStart, consentGeneration;
     private String expectedPackage = "", latest = "No UI job started.";
     private boolean lastActionVerified;
     private final Runnable pulse = this::tick;
@@ -44,6 +44,7 @@ final class SpokenWorkflowRunner {
             return;
         }
         this.plan = next;
+        this.consentGeneration = BrainLearningService.consentGeneration();
         this.running = true;
         this.verifyingOpen = false;
         this.verifyingType = false;
@@ -107,7 +108,7 @@ final class SpokenWorkflowRunner {
         long now = SystemClock.elapsedRealtime();
         if (now - jobStart > JOB_TIMEOUT_MS) { fail("overall time limit reached"); return; }
         if (now - stepStart > STEP_TIMEOUT_MS) { fail("expected visible control did not appear"); return; }
-        if (!BrainLearningService.isConnected()) { fail("Accessibility was disconnected"); return; }
+        if (!BrainLearningService.consentStillValid(consentGeneration)) { fail("Accessibility was disconnected"); return; }
         KeyguardManager lock = (KeyguardManager) context.getSystemService(Context.KEYGUARD_SERVICE);
         PowerManager power = (PowerManager) context.getSystemService(Context.POWER_SERVICE);
         if ((lock != null && lock.isKeyguardLocked()) || power == null || !power.isInteractive()) {
