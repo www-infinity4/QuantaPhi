@@ -63,3 +63,8 @@ GitHub issue created during the owner-request scoping session; checkpoint staged
 **AdSense:** the existing homepage includes a Google AdSense snippet and `ads.txt`, but this is NOT account approval or earned payment. Official verification: `https://support.google.com/adsense/answer/12170222`.
 
 **Legal/compliance:** FTC sponsored label and CAN-SPAM opt-out/address required, Google forbids artificial/rewarded ordinary ad clicks. Direct sponsorship must stay separate from Google ads, Quants, Star Coins, GIT and wallet settlements. No email sent. Next action: exact-head PR CI and review, plus real deduped viewable sponsored impressions and real user-initiated clicks in a separate consent-aware analytics service.
+
+
+### Codex reconciliation · PR #1839 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with 1de340c656 and ran 2 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.
