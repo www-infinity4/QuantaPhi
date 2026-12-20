@@ -1,4 +1,5 @@
 import {publishReviewed} from './brain-publish.mjs';
+import {readBrainRunnerResponse} from './brain-runner-response.mjs';
 import {archiveScreenshots} from './archive-screenshots.mjs';
 import fs from 'node:fs/promises';
 import crypto from 'node:crypto';
@@ -14,8 +15,8 @@ async function call(path,body){
  const identity=await fetch(identityUrl,{headers:{Authorization:'Bearer '+process.env.ACTIONS_ID_TOKEN_REQUEST_TOKEN},signal:AbortSignal.timeout(15000)});
  if(!identity.ok)throw Error('GitHub runner identity HTTP '+identity.status);
  const token=(await identity.json()).value;
- const response=await fetch(API+'/runner/'+path,{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+token},body:JSON.stringify({...body,key:lease?.key,leaseId:lease?.leaseId}),signal:AbortSignal.timeout(120000)});
- const data=await response.json();if(!response.ok||!data.ok)throw Error(data.error||'Runner HTTP '+response.status);return data;
+ const response=await fetch(API+'/runner/'+path,{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+token},body:JSON.stringify({...body,key:lease?.key,leaseId:lease?.leaseId}),signal:AbortSignal.timeout(120000),redirect:'manual'});
+ return readBrainRunnerResponse(response,path);
 }
 async function event(agent,message,receipt={}){report.events.push({agent,message,when:new Date().toISOString()});await call('event',{agent,message,...receipt});}
 async function browserCheck(){
@@ -39,22 +40,31 @@ async function browserCheck(){
 }
 try{
  await fs.mkdir('brain-receipts',{recursive:true});
- lease=(await call('claim',{})).lease;
+ const claimed=await call('claim',{});
+ lease=claimed.lease;
+ if(claimed.claimObservations)report.claimObservations=claimed.claimObservations;
  if(!lease){
   report.status='idle';console.log('No eligible brain-interface job.');
-  const last=git('log','-1','--author=infinity-brain','--grep=^Repair .* after GPT review and tests$','--format=%H');
-  if(/^[a-f0-9]{40}$/.test(last)){
-   const baseSha=git('rev-parse',last+'^'),paths=git('diff-tree','--no-commit-id','--name-only','-r',last).split('\n').filter(Boolean);
-   const pair=await capturePair({baseSha,commitSha:last,paths,summary:git('show','-s','--format=%s',last)});
-   await fs.writeFile('brain-receipts/work-preview.json',JSON.stringify(pair));
-   await call('preview',{preview:pair,verificationToken:process.env.GITHUB_TOKEN});report.previewCommit=last;
-  }
+  // An idle claim authorizes no new repair or historical preview publication.
+  // Preserve prior evidence; reconciliation belongs to its existing agent.
+  if(['owner_queue_empty','admission_deferred','no_matching_runner_adapter','eligible_but_not_claimed','runner_attempt_already_claimed'].includes(claimed.idle?.code))
+   report.idleCode=claimed.idle.code;
  }
  else{
   report.jobId=lease.ticketId+'/'+lease.jobId;report.baseSha=git('rev-parse','HEAD');
   await event('greenbeans','Claimed '+report.jobId+'. Reading exact repository files before editing.');
   const original={};for(const path of allowedFiles)original[path]=await fs.readFile(path,'utf8');
-  const clearJob=/clear\s+(?:text|input)/i.test(lease.job.instructions);
+  // Validate repository slug and base SHA before performing source‑routing actions
+  if (!lease.job.repository || !/^[^\/]+\/[^\/]+$/.test(lease.job.repository)) {
+    throw Error('source_adapter_invalid_repository');
+  }
+  // Prefer an explicit SHA from the lease; fall back to the current HEAD if available
+  const providedSha = lease.job.sha || lease.job.baseSha;
+  const headSha = git('rev-parse','HEAD');
+  if (!providedSha && !headSha) {
+    throw Error('source_adapter_missing_sha');
+  }
+  const clearJob = /clear\s+(?:text|input)/i.test(lease.job.instructions);
   let edits=clearJob?clearButtonPatch(original):(await call('propose',{source:original})).edits;
   // Never exit successfully with an active lease. An early exit bypassed
   // the runner result, retry backoff, and saved receipt. This left

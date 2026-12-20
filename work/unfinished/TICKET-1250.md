@@ -128,6 +128,40 @@ This ticket is a **durable source checkpoint**, not an assertion of autonomous b
 - **Next single action:** obtain exact-head PR CI and independent security review for this branch, then implement signed server-side Quant AI verification and authenticated idempotent D1 settlement on a reviewed service branch.
 
 
+## 2026-11-05 UTC · authenticated GIT settlement source continuation
+
+- Continued existing GIT PR #1675 rather than creating another coin collector. Added server-only settlement after independent immutable diff/default-branch/CI/Quant AI checks, with required attribution evidence and exactly 1 GIT per verified line. Human and signed provider/operator recipients remain distinct.
+- Transactional isolated D1 statements, immutable awards, recipient-conflict guards, historical repository/path/content dedupe, prior-pilot fingerprint backfill, and readback. Replay and delete/re-add do not remint the same source. Bound each call to 200 verified lines; no silent partial truncation.
+- Local tests: 14/14 GIT tests passed, including full settlement and readback against real SQLite, duplicate retries, historical re-add, recipient conflict and failed verification before any write. Exact-head GitHub CI remains to be recorded on the PR.
+- YELLOW / source_tested / review_pending; overall progress and remaining sessions unknown. One additional documented source session. No coordinator lease claimed; lease_id/fence/task_session_id null. No deployment, database mutation, live GIT issue, transfer, cash payout, provider adoption, or bypass of Gitpal/Copilot holds.
+- Next action: independent exact-head review and CI, then implement the production authenticated GitHub/Quant AI adapters and reviewed wallet runtime route before attempting a live credit.
+
+
+## 2026-11-05 UTC · owner correction: all Bubbles-generated GIT belongs to the executor
+
+- Owner explicitly corrected the prior recipient description: Kris collects the GIT generated through Bubbles for every user. Customers cannot collect their own GIT through Bubbles. Customer Bubble Bits remain separate. This correction supersedes earlier Bubbles/provider recipient wording in this ticket.
+- Reused #1675/#1250 and preserved concurrent HTML collector work. Added authenticated execution-channel checks, signed customer-job authorization and a server-only singleton verified owner/executor binding. Bubbles refuses customer-recipient receipts, changed owner bindings, missing configuration and builder-label/channel spoofing.
+- `settleGitClaim` supplies its own database-backed owner resolver, not a caller-selected resolver. D1 claims retain customer/channel/binding/policy separately; the SQL award guard rejects customer GIT even if an internal result is forged. No public owner-registration or wallet-redirect endpoint was added.
+- Tests first: four new owner-routing tests failed against the prior source. Green verification: 20/20 GIT tests pass locally, including a real SQLite two-customer run paying 4 total GIT only to the fixture executor wallet, replay protection and SQL rollback of forged customer credit. Fixtures are not production payments.
+- State YELLOW/source_tested/review_pending; overall completion and remaining sessions unknown. One additional documented source session; no coordinator lease, lease_id/fence/task_session_id null. No live migration, actual owner-wallet provisioning, existing-balance change, payout, merge or deployment is claimed.
+- Next action: exact-head CI and independent review, then reviewed setup from the existing verified executor identity and live acceptance demonstrating customers receive zero Bubbles-generated GIT.
+## Session · 2026-11-03 Central · Radio quick-player regression and Bubbles source recall
+- Owner reported Radio Search & Listen dropping listeners out to YouTube and Bubbles not recalling cross-session changes. This scoped source repair does NOT import private ChatGPT transcripts, claim Bubbles authored another assistant's work, or modify wallet/credentials.
+- Branch: `fix/quick-radio-search-listen-20261103`, from `main` on 2026-11-03; no coordinator lease or fence was available or claimed.
+- Quick radio changes: one on-page audio element, title/artist text search against the already verified station catalog, explicit user submit to play a matching track, no YouTube redirect, clear no-match state. Existing Pause/Next, new-first catalog, Full Station link and wallet boundaries preserved.
+- Bubbles changes: explicit retrospective work/status question can retrieve recent PUBLIC `www-infinity4/QuantaPhi` main commits and open PRs, with Central-day filtering and separate source/merge/deployment classifications. Private conversation memory remains a distinct, opt-in store. GitHub API connectivity, Android and owner session remain unverified.
+- Test-first commits include radio regression tests and Bubbles build-source tests; manual isolated JavaScript checks verified module parse, Central date classification, one-audio playback and no-match behavior. Full repository CI and browser/Android source readback outstanding.
+- State: 🟡 `source_tested` (not CI verified); estimated 55% of this bounded regression repair (source+isolated mock complete; CI/review/merge/live acceptance outstanding). One documented session; remaining sessions unknown; no auth, wallet or Brain execution writes.
+- Next single action: obtain exact-head CI results and independent review of the radio/Bubbles change PR, then merge only if safe and separately confirm Cloudflare live playback.
+
+
+## 2026-12-03 UTC · owner-authorized PR #1675 source integration
+
+- Continued existing #1250/#1675 after independent source review; preserved all current-main ticket history together with the original per-line provenance, authenticated settlement and corrected Bubbles owner/executor evidence above. Only this checkpoint required conflict resolution; settlement source and production configuration were not changed.
+- Original branch head `6d0bae5145f75bcb0ff58d954afb97a149d7188c`; integrated main `d52e06f17da8b993b1fc0a8bde24fb6bb26c698b`. Source integration is under the owner's current all-PR repair/merge authorization. No production coordinator lease was acquired; lease_id/fence/task_session_id remain null.
+- Progress remains source-tested/review-pending; overall live acceptance percentage and remaining sessions are unknown. This is one additional documented integration session. No live migration, verified executor-wallet setup, provider adapter activation, GIT issuance, wallet mutation, payout or deployment is claimed.
+- Next executable action: verify this integrated tree's focused GIT tests and exact-head CI, then root reviews a guarded source merge. Existing independent production adapter, owner binding, signed-job attribution and two-customer acceptance gates remain.
+
 ## 2026-11-05 00:03 UTC · GIT local SQLite collector and Bubbles attribution milestone
 
 - Owner intent: add a Termux-ready GIT collector, QuantaPhi page link, and Bubbles-to-owner candidate attribution without copying whole code files or inventing wallet balances.
@@ -148,3 +182,8 @@ This ticket is a **durable source checkpoint**, not an assertion of autonomous b
 - Source-only `review_pending`; no direct termux-device proof, signed end-to-end Bubbles Bits settlement, Gitcoin D1 award, GPT-provider token issuance or third-party merchant acceptance. All wallet credits remain zero/unverified.
 - No coordinator lease claimed; `lease_id`, `fence`, `task_session_id` remain null. Other agent work not overridden.
 - Next executable action: inspect exact-head PR #1679 GitHub CI for the new carousel tests; repair any failure, then obtain independent security review and Android acceptance before release.
+
+
+### Codex reconciliation · PR #1679 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged target f71b55a3f locally with dc30ec987e and ran 6 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.

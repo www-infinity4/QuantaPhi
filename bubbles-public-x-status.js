@@ -1,6 +1,7 @@
 const status=document.getElementById('bubblesPublicXLiveStatus');
 const detail=document.getElementById('bubblesPublicXLiveDetail');
 const secondary=document.getElementById('bubblesPublicXSecondaryStatus');
+const starcraft=document.getElementById('bubblesPublicXStarCraftStatus');
 if(status){
  fetch('/api/bubbles/public-x/health',{cache:'no-store'})
  .then(r=>r.ok?r.json():Promise.reject(Error('HTTP '+r.status)))
@@ -30,9 +31,50 @@ if(status){
     secondary.textContent='Integra · read-only context not verified yet. This does not affect the owner reader.';
    }
   }
+  if(starcraft){
+   const source=Array.isArray(v.sources)?v.sources.find(item=>item.account==='StarCraftCo'&&item.authority==='reference_only'):null;
+   const sc=source?.readStatus;
+   if(sc?.status==='public_posts_observed')starcraft.textContent='StarCraftCo · public context verified: '+(sc.last_success||'unverified')+' · Visible: '+(sc.visible_count??0)+' · New: '+(sc.new_count??0)+'. Read-only, not owner authorization.';
+   else if(sc?.status==='blocked')starcraft.textContent='StarCraftCo · public context blocked at '+(sc.last_checked||'unknown')+' · '+(sc.error||'no error detail')+'. Last success: '+(sc.last_success||'none verified')+'.';
+   else starcraft.textContent='StarCraftCo · source registered, public scan not yet verified. Other sources remain separate.';
+  }
  }).catch(()=>{
   status.textContent='Reader status not available';
   if(detail)detail.textContent='The browser scan has not been verified here; check the service health or Cloudflare logs.';
   if(secondary)secondary.textContent='Integra read-only context status unavailable; no successful secondary scan is claimed.';
+  if(starcraft)starcraft.textContent='StarCraftCo context status unavailable; no successful scan is claimed.';
  });
+}
+
+
+const starReferences=document.getElementById('starCraftPublicObservations');
+if(starReferences){
+ const list=document.getElementById('starCraftPublicObservationList');
+ const note=document.getElementById('starCraftPublicObservationStatus');
+ fetch('/api/bubbles/public-x/context?account=StarCraftCo',{cache:'no-store'})
+ .then(r=>r.ok?r.json():Promise.reject(Error('HTTP '+r.status)))
+ .then(data=>{
+  if(!list||!note)return;
+  const items=Array.isArray(data.observations)?data.observations:[];
+  const seen=new Set();
+  for(const item of items){
+   if(item?.account!=='StarCraftCo'||item?.authority!=='reference_only'||item?.audience!=='general'||item?.source_method!=='tinyfish_public_browser')continue;
+   const id=String(item.post_id||'');
+   if(!/^\d{15,22}$/.test(id)||item.url!=='https://x.com/StarCraftCo/status/'+id||seen.has(id))continue;
+   const summary=String(item.summary||'').trim();
+   if(!summary||summary.length>240)continue;
+   seen.add(id);
+   const li=document.createElement('li');
+   const link=document.createElement('a');
+   link.href=item.url;link.target='_blank';link.rel='noopener noreferrer';
+   link.textContent='Open StarCraftCo post '+id;
+   const description=document.createElement('p');
+   description.textContent=summary+' · Public-browser reference, not a live X feed';
+   li.append(link,description);
+   list.appendChild(li);
+  }
+  note.textContent=seen.size?'Saved reviewed public references: '+seen.size+'. Cloudflare scheduled X scans are tracked separately.':
+    'No verified public references are available here. '+(data.observationState==='storage_unavailable'?'Reference storage is unavailable.':'The scheduled public reader may still be blocked.');
+ })
+ .catch(()=>{if(note)note.textContent='Public reference lookup unavailable. No new X scan or import is claimed.';});
 }

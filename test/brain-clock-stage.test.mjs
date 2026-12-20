@@ -42,3 +42,20 @@ test('staging preflight checks every sensitive binding BEFORE upload and then ex
  assert.match(script,/canaryPromoted:false/);
  assert.doesNotMatch(script,/method:\s*['"](?:POST|PUT|PATCH|DELETE)['"]/);
 });
+
+test('staging admits only the owner-approved additive Bubble Bits flag, keeping every existing binding identical',()=>{
+ const start=script.indexOf('function compareBindings(');
+ const end=script.indexOf("\nif(mode==='before')",start);
+ assert.ok(start>=0&&end>start);
+ const compare=new Function(script.slice(start,end)+'\nreturn compareBindings;')();
+ const before={WORK_DB:{name:'WORK_DB',type:'d1',id:'original'},BOT_WORK_SECRET:{name:'BOT_WORK_SECRET',type:'secret_text'}};
+ const flag={name:'BUBBLE_BITS_ENABLED',type:'plain_text',text:'1'};
+ assert.doesNotThrow(()=>compare(before,before));
+ assert.doesNotThrow(()=>compare(before,{...before,BUBBLE_BITS_ENABLED:flag}));
+ assert.throws(()=>compare(before,{...before,BUBBLE_BITS_ENABLED:{...flag,text:'0'}}),/candidate_binding/);
+ assert.throws(()=>compare(before,{...before,BUBBLE_BITS_ENABLED:{...flag,type:'secret_text'}}),/candidate_binding/);
+ assert.throws(()=>compare(before,{...before,BUBBLE_BITS_ENABLED:flag,UNAPPROVED:{name:'UNAPPROVED',type:'plain_text',text:'1'}}),/candidate_binding/);
+ assert.throws(()=>compare(before,{...before,WORK_DB:{...before.WORK_DB,id:'different'},BUBBLE_BITS_ENABLED:flag}),/candidate_binding/);
+ assert.throws(()=>compare(before,{WORK_DB:before.WORK_DB,BUBBLE_BITS_ENABLED:flag}),/candidate_binding/);
+ assert.throws(()=>compare({...before,BUBBLE_BITS_ENABLED:flag},{...before,BUBBLE_BITS_ENABLED:{...flag,text:'0'}}),/candidate_binding/);
+});
