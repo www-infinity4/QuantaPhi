@@ -3,8 +3,8 @@ issue: 1923
 project: "Infinity OS Cart 003/004 · Nuance Discovery"
 state: source_tested
 dot: "🟡"
-progress_percent: unknown
-progress_basis: "Earlier Avatar/Nuance cards merged in PR #1924. The initial Nuance source-card phase was estimated at 44%; overall five-thread pilot completion remains unknown. Visual builder and community perspectives acceptance remain pending."
+progress_percent: 44
+progress_basis: "44% estimate applies only to initial Nuance source-card phase; overall five-thread Avatar AI pilot and production acceptance remain incomplete. Public prompt and owner-scoped audit source integrated pending CI, independent review and live checks."
 sessions_spent: 6
 sessions_remaining_estimate: unknown
 agent: GPT
@@ -127,9 +127,25 @@ Check the PR's exact-head CI, especially `test/avatar-ai-card.test.mjs`, `test/s
 
 **Next:** exact-head PR #2118 CI and source review; only source-only merge if permitted, preserve disabled production beta until privacy acceptance and actual provider access are verified. Then build the real signed cross-tool job handoff and opt-in contributor onboarding without changing existing wallet/D1 authorizations.
 
+
+## 2026-12-13 · Bubbles builder and Avatar project brief
+
+🟡 Source tested. One additional source session, remaining effort unknown. Branch feat/omni-bubbles-build-1927-1923 from 7f2b330deefe7617e452a17aa0b36fa87c4faf6d. No signed lease claimed. Related issues #1923 and #1927.
+
+Avatar can prepare a short Complete Me command from the explicit project focus. The owner still chooses whether to paste it in Bubbles and start the project. No owner API calls or account state were added to the public card. A read-only build packages the browser modules and Termux brief generator. The new parser regression failed before implementation. All 81 focused Node tests passed locally after the change. Overall acceptance remains unknown. Next verify the PR build, mobile check and protected merge. Production deployment, signed two-job execution and physical Android acceptance require separate receipts.
+
+## 2026-12-16 · Avatar guide handoff
+
+Codex on fix/avatar-guide-1923-20261216 from 39bed1ac128f5863c1d3fde0428ad6a8ac7d950b. One source session, no lease claimed. Guide wiring 60% estimate pending CI and Android. The regression failed before wiring the shared card and six local Node tests passed after. Keep manual prompt available. Next verify copy, focus-only brief and cleared input on Android before merge. No deployment or signed job claimed.
+
 ## December 3, 2026 · Media Star Chromium regression
 
 - On PR #1991, run https://github.com/www-infinity4/QuantaPhi/actions/runs/47024568298/job/143974187392 failed at head `84f8ea801d2788834a79272ae9ecc188dac76dad`: the builder hid the Bubbles launcher while visible, preventing chat from opening.
 - The launcher remains available and chooses a viewport corner with the least overlap with visible builder and site navigation controls. Added real-browser chat, navigation and scrolled playback hit checks.
 - Local receipts: the Media Star, fresh-chat and component browser scripts and nine action-driver tests passed; the builder browser suite passed 9/9, and 65 targeted source checks passed. Exact-head GitHub CI, merge, deployment and Android acceptance remain unverified.
 - Overall pilot progress remains unknown; six documented sessions, remaining estimate unknown. No executor lease claimed. Next action: inspect the new PR head's GitHub CI and review before any permitted merge or separately authorized release.
+
+
+### Codex reconciliation · PR #1991 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with 1164df2514 and ran 7 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.
