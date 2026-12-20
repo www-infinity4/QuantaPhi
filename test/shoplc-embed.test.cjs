@@ -17,6 +17,11 @@ test('ISHA Rulebook is framed only on QuantaPhi and keeps strict no-network poli
  assert.equal((await request('/isha-rulebook-core.mjs','application/javascript')).headers.get('X-Frame-Options'),'DENY');
 });
 test('existing Crusher same-origin embedding is preserved',async()=>{assert.equal((await request('/bitcoin-crusher/')).headers.get('X-Frame-Options'),'SAMEORIGIN');});
+test('Stripe business studio alone permits same-origin HTML framing',async()=>{
+ assert.equal((await request('/stripe-business-studio.html')).headers.get('X-Frame-Options'),'SAMEORIGIN');
+ for(const [path,type] of [['/stripe-business-studio.js','application/javascript'],['/stripe-business-studio-private.html','text/html']])
+  assert.equal((await request(path,type)).headers.get('X-Frame-Options'),'DENY',path);
+});
 test('unrelated HTML and ShopLC scripts keep their upstream frame restriction',async()=>{assert.equal((await request('/learn/')).headers.get('X-Frame-Options'),'DENY');assert.equal((await request('/shoplc/player.js','application/javascript')).headers.get('X-Frame-Options'),'DENY');});
 
 test('every registered public chat card can embed on this origin',async()=>{

@@ -16,7 +16,10 @@ test('Android home softly settles at section boundaries without scroll trapping'
  assert.match(css,/#phiChannelCards/);
  assert.match(css,/#infiniteBook/);
  assert.match(css,/\.oracle-card-deck-nav\{\s*scroll-snap-align:start/);
- assert.doesNotMatch(css,/scroll-snap-type:\s*y mandatory/);
+ const mandatory=[...css.matchAll(/([^{}]+)\{[^{}]*scroll-snap-type:\s*y mandatory/g)];
+ assert.deepEqual(mandatory.map(m=>m[1].trim()),['html:has(body.oracle-quanta.oracle-shelf-open)']);
+ assert.match(css,/@media [^{]*pointer:coarse[^{}]*prefers-reduced-motion:no-preference[^{}]*\{\s*html:has\(body\.oracle-quanta\.oracle-shelf-open\)/);
+ assert.match(css,/\[contenteditable\]\):focus[^{}]*\{\s*scroll-snap-type:none/);
 });
 
 test('Card arrows update the main viewer without moving the Android page',()=>{
@@ -37,7 +40,10 @@ test('Card arrows update the main viewer without moving the Android page',()=>{
 });
 
 test('Scroll repair does not take ownership of wallet, sign-in, media, or card focus',()=>{
- assert.doesNotMatch(css,/scroll-snap-stop:\s*always/);
+ const stops=[...css.matchAll(/([^{}]+)\{[^{}]*scroll-snap-stop:\s*always/g)];
+ assert.deepEqual(stops.map(m=>m[1].trim()),[
+  'body.oracle-quanta.oracle-shelf-open main.app>section:is(.card,#phiStoryWriter,#phiMediaBuilder,#infiniteBook,#radioClubhouse):not([hidden]):not(:empty):not(.qwalletPanel)'
+ ]);
  assert.match(html,/id="oracleCardStage"/);
  assert.match(deck,/stage\.append\(entry\.node\)/);
  assert.match(deck,/scrollIntoView\?\.\(\{block:'start',behavior:/);

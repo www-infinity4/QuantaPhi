@@ -45,3 +45,8 @@ next_action: "Obtain independent PR #1990 review at exact head before protected 
 - Signed Robot Brain runner lease/fence is **none observed**. GitHub connector commits are not signed Bubbles runner receipts.
 
 Next action: obtain independent review of PR #1990 at latest head, then recheck exact-head CI and guard the merge. Keep issue #1907 open for broader Brain work and physical Android voice-route acceptance.
+
+
+### Codex reconciliation · PR #1990 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with b671dbb17f and ran 3 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.

@@ -1,0 +1,51 @@
+name: Unified wallet bundle validation
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'workers/unified-wallet/**'
+      - '.github/workflows/wallet-bundle-validation.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Wallet privacy regression tests
+        run: |
+          node --test \
+            workers/unified-wallet/value-privacy.test.mjs \
+            workers/unified-wallet/value-privacy-security.test.mjs \
+            workers/unified-wallet/value-privacy-asset.test.mjs \
+            test/unified-wallet-account-isolation.test.cjs
+
+      - name: Validate Cloudflare worker bundle
+        run: |
+          set -euo pipefail
+
+          npx --yes wrangler@4 deploy \
+            workers/unified-wallet/worker.js \
+            --name unified-wallet \
+            --compatibility-date 2026-11-01 \
+            --dry-run \
+            --outdir /tmp/wallet-bundle
+
+          test -s /tmp/wallet-bundle/worker.js
+
+          sha256sum /tmp/wallet-bundle/worker.js
+
+          echo "WALLET BUNDLE VALIDATED"
+          echo "NO PRODUCTION DEPLOYMENT"
