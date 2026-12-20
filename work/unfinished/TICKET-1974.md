@@ -4,14 +4,14 @@ state: live_verified
 dot: "🟡"
 progress_percent: 90
 progress_basis: "Source/review/tests/CI 75%, merge/deployment 10%, canonical live-browser acceptance 5%; physical Android acceptance is the remaining 10%."
-sessions_spent: 1
+sessions_spent: 3
 sessions_remaining_estimate: "unknown; physical Android observation required"
 agent: "GPT Brain coordinator with independent hypestat_review"
 lease_id: null
 fence: null
 lease_expires_at: null
 task_session_id: null
-next_action: "Verify the canonical HypeStat page on the owner physical Android device."
+next_action: "Obtain independent review of PR #1984; latest source tests passed but merge/deploy/physical Android remain separate gates."
 merged: true
 deployed: true
 live_verified: true
@@ -93,3 +93,33 @@ Verify the canonical page on the owner's physical Android device, including sear
 - Reviewer gate: no independent GitHub approval verified; PR remains draft. Concurrent PRs #1979/#1984 modify `hypestat-infinity.html` and ticket/index, so protected reconciliation is required before merge.
 - **Status:** new extension source implemented, tests/review/release incomplete. The prior 90% estimate above applies to the earlier released HypeStat feature, not this extension. No runner lease was claimed; lease ID, fence, task ID and expiry are null.
 - **Next smallest action:** verify new Android-viewport Chromium run at exact PR head, fix any failures, then request independent source/security review and protected merge; check actual Pages publication and physical Android separately.
+
+## Session 2 — Public reference trace (November 19, 2026)
+
+- Owner requested tools that help identify how a website and its contents were published. The bounded implementation compares **existing public evidence records**; it does not crawl onion sites, deanonymize private users, retrieve media, or imply that a public mention identifies a site's uploader/maintainer/operator.
+- Reused existing issue **#1974**, page `hypestat-infinity.html`, unit tests and browser checks; previous merged/deployed/live verified release **#1975** remains unchanged.
+- Branch: `feat/hypestat-public-source-trace-1974`; draft PR: https://github.com/www-infinity4/QuantaPhi/pull/1984 .
+- First test-only (RED-intent) commit: `23f2dd649dd4c51638b72d3889dfc7e07340e935`. Tests were authored before the feature, but a standalone failing run at that commit was **not** observed; do not claim a RED execution receipt.
+- Feature source commit: `20f5db172698ff0d7a211f67935ee57b713aa1e2`; browser test update: `7e3566b20b42df0a0e3bfea7f0c992bbf64311f7`.
+- At source/test head `7e3566b20b42df0a0e3bfea7f0c992bbf64311f7`, HypeStat Infinity GitHub Actions run https://github.com/www-infinity4/QuantaPhi/actions/runs/44601586578 completed **success** at 2026-11-19T19:45:39Z. This is a CI receipt, not an independent source review or a release.
+- UI: locally filters saved notes by public case phrase, sorts by observation time, displays source citations and counts distinct public source links; it explicitly warns that note timestamps are not original publication times and matches do not prove authorship, uploading, operation, or server location.
+- Not merged or deployed to the canonical page. Independent review and exact-head CI remain required before moving the draft PR forward; physical Android verification of the original release remains pending. No public identity of the XPlay uploader or operator has been established.
+- Lease ID, fencing token, expiry and signed runner receipt: **none claimed or observed**. Changes used the authenticated GitHub connector.
+- Next executable action: independent source review of draft PR #1984 at its updated exact head. After a passing review and current CI, consider a guarded merge and separate deployment/live/Android acceptance receipts.
+
+## Session 3 — Trace refresh regression (November 19, 2026)
+
+- Continuing owner command `*` on existing issue #1974 and PR #1984.
+- Found a real UI bug: a source trace did not update after matching evidence was added or imported, leaving stale results. The query input also retained stale visual results after editing.
+- RED: browser test-only commit `58366e0be17b26d54368130e4cf6c443cf4e917e`. GitHub HypeStat run https://github.com/www-infinity4/QuantaPhi/actions/runs/44629878701 failed at browser test line 53, `assert page.locator('#trace-results article').count() == 2`, while the 10 Node tests passed. This is a verified regression failure, not infrastructure.
+- GREEN: source patch `3777192207f31142a8bb25baee398d9e2b1ee871` uses `traceActive`; evidence changes refresh an active trace and a changed query clears previously built trace output.
+- Exact source-head CI: https://github.com/www-infinity4/QuantaPhi/actions/runs/44630083213 completed successfully, including **10/10 Node tests and 8/8 Playwright browser groups**. Other observed workflows for that head succeeded.
+- No independent PR review recorded, and the attempted Copilot review request was not confirmed by GitHub review records; do **not** count it as an approval or infer that any paid review credit was consumed.
+- PR #1984 remains unmerged and the canonical https://quantaphi.org/hypestat-infinity.html remains on the earlier deployed version. Physical Android acceptance is still unverified. No uploader or operator has been identified.
+- No runner lease or fencing receipt was claimed. Signed-engine, CI, merge and production evidence must remain distinct.
+- Next action: independent review of PR #1984 and exact-head CI after these ledger changes; guarded merge only if the review gate is satisfied, then separate deployment and live browser/Android verification.
+
+
+### Codex reconciliation · PR #1984 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with 2b21c4262a and ran 1 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.

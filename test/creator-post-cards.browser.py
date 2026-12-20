@@ -288,7 +288,27 @@ def run():
                 more.get_by_role('button',name='Load more videos').click()
                 assert more.locator('.qcx-mix-entry').count()>=11, 'View More must page actual owner links'
                 expect(more).to_contain_text('oxVpgLW2k2c')
+                owner_search=more.get_by_role('searchbox',name='Search loaded creator videos')
+                owner_search.fill('O5wUpS5z4SI')
                 expect(more).to_contain_text('O5wUpS5z4SI')
+                owner_search.fill('Argo Mill')
+                expect(more.locator('.qcx-mix-entry')).to_have_count(1)
+                expect(more).to_contain_text('Argo Mill Tour · Idaho Springs')
+                expect(more.get_by_role('link',name='Original video')).to_have_attribute(
+                    'href','https://www.youtube.com/watch?v=bzvtKRteavs')
+                owner_search.fill('#goldmill')
+                expect(more.locator('.qcx-mix-entry')).to_have_count(1)
+                expect(more).to_contain_text('Argo Mill Tour · Idaho Springs')
+                owner_search.fill('')
+                for _ in range(20):
+                    if more.locator('.qcx-mix-entry').filter(has_text='VUTX5wMMFcI').count():
+                        break
+                    load_more=more.get_by_role('button',name='Load more videos')
+                    assert load_more.is_visible(), 'Owner video must be reachable through View More'
+                    before=more.locator('.qcx-mix-entry').count()
+                    load_more.click()
+                    assert more.locator('.qcx-mix-entry').count()>before, 'Load More must advance past 24 videos'
+                expect(more.locator('.qcx-mix-entry').filter(has_text='VUTX5wMMFcI')).to_have_count(1)
                 more.get_by_role('button',name='Play in card').first.click()
                 expect(more.locator('iframe')).to_have_count(1)
                 reviewed.locator('form.qcx-search-form').get_by_role('button',name='Play in card').click()
