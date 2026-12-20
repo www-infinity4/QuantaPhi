@@ -36,6 +36,11 @@ const reviewedLinks=[{
  sourceUrl:'https://www.youtube.com/watch?v=_A5x0pVktw8',
  observedAt:'2026-11-21',publishedAt:null,publisherVerified:false,
  contentBoundary:'general-media'
+},{
+ videoId:'QR_c5m1RLtk',title:'YouTube video QR_c5m1RLtk (title unverified)',
+ sourceUrl:'https://www.youtube.com/watch?v=QR_c5m1RLtk',
+ observedAt:'2026-11-21',publishedAt:null,publisherVerified:false,
+ titleVerified:false,sourceMetadataVerified:false,contentBoundary:'general-media'
 },
 {
  videoId:'93YR_yN2dSY',title:'YouTube video 93YR_yN2dSY (title unverified)',
@@ -311,6 +316,7 @@ export function validateOwnerYouTubeLink(row){
  if(row.publishedAt!==null||row.publisherVerified!==false||row.contentBoundary!=='general-media')return false;
  if(row.shortsRoute!==undefined&&row.shortsRoute!==true)return false;
  if(row.displayTitle!==undefined&&(typeof row.displayTitle!=='string'||row.displayTitle.trim()!==row.displayTitle||row.displayTitle.length>120||/[<>\u0000-\u001f]/.test(row.displayTitle)))return false;
+ if(row.sourceMetadataVerified!==undefined&&row.sourceMetadataVerified!==false)return false;
  if(row.titleVerified!==undefined&&row.titleVerified!==false)return false;
  return /^\d{4}-\d\d-\d\d$/.test(row.observedAt||'')&&
   Number.isFinite(Date.parse(row.observedAt+'T00:00:00Z'));
@@ -328,7 +334,7 @@ export const REVIEWED_OWNER_VIDEO_CARDS=Object.freeze(REVIEWED_OWNER_VIDEO_LINKS
  observedAt:v.observedAt,publishedAt:null,publisherVerified:false,
  ...(v.shortsRoute?{secondUrl:'https://www.youtube.com/shorts/'+v.videoId,secondLabel:'Open Shorts link'}:{}),
  focus:'Original YouTube link and optional provider-hosted playback only. The publisher and upload date have not been independently verified; do not present this as licensed, current/trending, family education, 21+ or an advertisement.',
- details:v.titleVerified===false
+ details:v.titleVerified===false||v.sourceMetadataVerified===false
   ? 'Owner-supplied YouTube watch URL and syntactically valid video ID; title, channel, playback availability and rights not independently verified. No full-channel import, licensed download or paid placement.'
   : v.shortsRoute
   ? 'Owner-supplied Argo Mill tour video. Public YouTube title and source checked on '+v.observedAt+'. Its Shorts URL may redirect to the normal watch page. Publisher identity, account ownership, other Shorts and publication date are not verified; this is not a complete channel archive.'
