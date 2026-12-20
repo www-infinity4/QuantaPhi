@@ -3,7 +3,14 @@
  * channel contents, embedding availability, 21+ classification or rights.
  * This catalog is independent of Family & Parenting TV and adult feeds. */
 const inspectedOn='2026-11-20';
+// The owner explicitly featured this clip as "Love Rose". This is an owner
+// display label, NOT independently verified YouTube title or publisher metadata.
 const reviewedLinks=[{
+ videoId:'d_nGb3NXIKA',title:'Love Rose · owner label (YouTube title unverified)',
+ sourceUrl:'https://www.youtube.com/watch?v=d_nGb3NXIKA',
+ observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
+ titleVerified:false,contentBoundary:'general-media'
+},{
  videoId:'PyUwXoTabPA',title:'REFRESHING! 6-2-2014',
  sourceUrl:'https://www.youtube.com/watch?v=PyUwXoTabPA',
  observedAt:inspectedOn,publishedAt:null,publisherVerified:false,
@@ -29,6 +36,11 @@ const reviewedLinks=[{
  sourceUrl:'https://www.youtube.com/watch?v=_A5x0pVktw8',
  observedAt:'2026-11-21',publishedAt:null,publisherVerified:false,
  contentBoundary:'general-media'
+},{
+ videoId:'QR_c5m1RLtk',title:'YouTube video QR_c5m1RLtk (title unverified)',
+ sourceUrl:'https://www.youtube.com/watch?v=QR_c5m1RLtk',
+ observedAt:'2026-11-21',publishedAt:null,publisherVerified:false,
+ titleVerified:false,sourceMetadataVerified:false,contentBoundary:'general-media'
 },
 {
  videoId:'93YR_yN2dSY',title:'YouTube video 93YR_yN2dSY (title unverified)',
@@ -160,6 +172,12 @@ const reviewedLinks=[{
  sourceUrl:'https://www.youtube.com/watch?v=XNXSduqwZ54',
  observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
  contentBoundary:'general-media'
+}
+,{
+ videoId:'bomGzT7_j4A',title:'YouTube video bomGzT7_j4A (title unverified)',
+ sourceUrl:'https://www.youtube.com/watch?v=bomGzT7_j4A',
+ observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
+ titleVerified:false,contentBoundary:'general-media'
 },
 {
  videoId:'LQXArAgVeqw',title:'YouTube video LQXArAgVeqw (title unverified)',
@@ -208,6 +226,13 @@ const reviewedLinks=[{
  observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
  contentBoundary:'general-media'
 }
+,
+{
+ videoId:'VUTX5wMMFcI',title:'YouTube video VUTX5wMMFcI (title unverified)',
+ sourceUrl:'https://www.youtube.com/watch?v=VUTX5wMMFcI',
+ observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
+ titleVerified:false,contentBoundary:'general-media'
+}
 ,{
  videoId:'pXBv8GgDNg0',title:'YouTube video pXBv8GgDNg0 (title unverified)',
  sourceUrl:'https://www.youtube.com/watch?v=pXBv8GgDNg0',
@@ -227,6 +252,12 @@ const reviewedLinks=[{
  titleVerified:false,contentBoundary:'general-media'
 }
 ,{
+ videoId:'tjIEETH5Wqg',title:'YouTube video tjIEETH5Wqg (title unverified)',
+ sourceUrl:'https://www.youtube.com/watch?v=tjIEETH5Wqg',
+ observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
+ titleVerified:false,contentBoundary:'general-media'
+}
+,{
  videoId:'uvqqCjk_aXs',title:'YouTube video uvqqCjk_aXs (title unverified)',
  sourceUrl:'https://www.youtube.com/watch?v=uvqqCjk_aXs',
  observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
@@ -237,6 +268,13 @@ const reviewedLinks=[{
  sourceUrl:'https://www.youtube.com/watch?v=9gIP_e-wM6E',
  observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
  titleVerified:false,contentBoundary:'general-media'
+}
+,
+{
+ videoId:'WKIVlHQRXF4',title:'11 de julho de 2019',
+ sourceUrl:'https://www.youtube.com/watch?v=WKIVlHQRXF4',
+ observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
+ contentBoundary:'general-media'
 }
 ,{
  videoId:'GPN7ZPXHR4g',title:'YouTube video GPN7ZPXHR4g (title unverified)',
@@ -263,6 +301,12 @@ const reviewedLinks=[{
  titleVerified:false,contentBoundary:'general-media'
 }
 ,{
+ videoId:'NY6p4G9zjd8',title:'YouTube video NY6p4G9zjd8 (title unverified)',
+ sourceUrl:'https://www.youtube.com/watch?v=NY6p4G9zjd8',
+ observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
+ titleVerified:false,contentBoundary:'general-media'
+}
+,{
  videoId:'-264Pp4Q5tM',title:'YouTube video -264Pp4Q5tM (title unverified)',
  sourceUrl:'https://www.youtube.com/watch?v=-264Pp4Q5tM',
  observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
@@ -279,6 +323,7 @@ export function validateOwnerYouTubeLink(row){
  if(row.publishedAt!==null||row.publisherVerified!==false||row.contentBoundary!=='general-media')return false;
  if(row.shortsRoute!==undefined&&row.shortsRoute!==true)return false;
  if(row.displayTitle!==undefined&&(typeof row.displayTitle!=='string'||row.displayTitle.trim()!==row.displayTitle||row.displayTitle.length>120||/[<>\u0000-\u001f]/.test(row.displayTitle)))return false;
+ if(row.sourceMetadataVerified!==undefined&&row.sourceMetadataVerified!==false)return false;
  if(row.titleVerified!==undefined&&row.titleVerified!==false)return false;
  return /^\d{4}-\d\d-\d\d$/.test(row.observedAt||'')&&
   Number.isFinite(Date.parse(row.observedAt+'T00:00:00Z'));
@@ -296,7 +341,7 @@ export const REVIEWED_OWNER_VIDEO_CARDS=Object.freeze(REVIEWED_OWNER_VIDEO_LINKS
  observedAt:v.observedAt,publishedAt:null,publisherVerified:false,
  ...(v.shortsRoute?{secondUrl:'https://www.youtube.com/shorts/'+v.videoId,secondLabel:'Open Shorts link'}:{}),
  focus:'Original YouTube link and optional provider-hosted playback only. The publisher and upload date have not been independently verified; do not present this as licensed, current/trending, family education, 21+ or an advertisement.',
- details:v.titleVerified===false
+ details:v.titleVerified===false||v.sourceMetadataVerified===false
   ? 'Owner-supplied YouTube watch URL and syntactically valid video ID; title, channel, playback availability and rights not independently verified. No full-channel import, licensed download or paid placement.'
   : v.shortsRoute
   ? 'Owner-supplied Argo Mill tour video. Public YouTube title and source checked on '+v.observedAt+'. Its Shorts URL may redirect to the normal watch page. Publisher identity, account ownership, other Shorts and publication date are not verified; this is not a complete channel archive.'
