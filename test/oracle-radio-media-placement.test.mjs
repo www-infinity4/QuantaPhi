@@ -52,10 +52,19 @@ test('post-merge Oracle carousel keeps Avatar AI and private Nuance Discovery on
  assert.match(html,/avatar-ai-card\.css/,'public Avatar prompt card remains styled');
 });
 
-test('entrance song uses the official visible YouTube player with audible autoplay requested',()=>{
+test('entrance playlist alternates the two owner-selected videos in one visible YouTube player',()=>{
  const html=read('index.html');
  assert.match(html,/id="quantaEntranceVideo"/);
- assert.match(html,/https:\/\/www\.youtube\.com\/embed\/vabnZ9-ex7o\?autoplay=1&amp;controls=1&amp;playsinline=1/);
+ const player=html.match(/<iframe id="quantaEntranceVideo"[^>]*>/g)||[];
+ assert.equal(player.length,1);
+ const src=player[0].match(/src="([^"]+)"/)[1];
+ const url=new URL(src.replace(/&amp;/g,'&'));
+ assert.equal(url.origin,'https://www.youtube.com');
+ assert.equal(url.pathname,'/embed/g7jey7YKYp0');
+ assert.equal(url.searchParams.get('playlist'),'vabnZ9-ex7o');
+ for(const key of ['autoplay','controls','playsinline','loop'])assert.equal(url.searchParams.get(key),'1');
+ assert.match(html,/https:\/\/www\.youtube\.com\/watch\?v=g7jey7YKYp0/);
+ assert.match(html,/https:\/\/www\.youtube\.com\/watch\?v=vabnZ9-ex7o/);
  assert.match(html,/allow="autoplay; encrypted-media; fullscreen; picture-in-picture"/);
  assert.doesNotMatch(html.match(/<iframe id="quantaEntranceVideo"[^>]*>/)?.[0]||'',/mute=1|loading="lazy"/);
 });
