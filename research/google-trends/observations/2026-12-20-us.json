@@ -3,39 +3,284 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-20T11:30:42.604725Z",
+  "checked_at": "2026-12-20T12:01:16.789078Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "donald trump cuba",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T11:40:00Z",
+      "related_news_urls": [
+        "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise",
+        "https://www.miamiherald.com/news/nation-world/world/americas/cuba/article318632043.html",
+        "https://www.wsj.com/politics/national-security/trump-cuba-marines-guantanamo-948ffdcd"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOAkf5sSTOd2BTQuAQOhrINIRkMIexXGZRVqR4O9sPI6lvYBamAdfdzedu5yU",
+      "image_credit": "Al Jazeera",
+      "news": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise",
+          "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOAkf5sSTOd2BTQuAQOhrINIRkMIexXGZRVqR4O9sPI6lvYBamAdfdzedu5yU"
+        },
+        {
+          "url": "https://www.miamiherald.com/news/nation-world/world/americas/cuba/article318632043.html",
+          "title": "Is Cuba miscalculating the threat from the U.S.? Inside Havana’s response",
+          "publisher": "Miami Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQglNhSKnDyHn4muFy_4c0AQtVYBcJr89qFcXAOgLqZwqp_2JOycHac7wq83m0"
+        },
+        {
+          "url": "https://www.wsj.com/politics/national-security/trump-cuba-marines-guantanamo-948ffdcd",
+          "title": "U.S. Sending Marines to Guantanamo Bay as Trump Hangs Military Threat Over Havana",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSitFT45AwRwahiFJtvU4n3lcJBJqakd0KHHQpwx-vrlvHv_H3aCWhJGLQbgsY"
+        }
+      ]
+    },
+    {
+      "query": "ncis",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T11:40:00Z",
+      "related_news_urls": [
+        "https://collider.com/ncis-franchise-2027-cbs-comeback/",
+        "https://www.yahoo.com/entertainment/tv/articles/ncis-just-made-most-frustrating-191505600.html",
+        "https://www.tvinsider.com/gallery/ncis-season-24-episode-9-knight-undercover-prison-photos/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwirPQNiDnHPL4MENoDegqc0ury-sxpTK2h8IKe0uoK8FDxL944v81vnurGuE",
+      "image_credit": "Collider",
+      "news": [
+        {
+          "url": "https://collider.com/ncis-franchise-2027-cbs-comeback/",
+          "title": "‘NCIS’ Is Officially Returning in 2027 With a Very Big Twist",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwirPQNiDnHPL4MENoDegqc0ury-sxpTK2h8IKe0uoK8FDxL944v81vnurGuE"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/ncis-just-made-most-frustrating-191505600.html",
+          "title": "‘NCIS’ Just Made Its Most Frustrating Choice With Season 24",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjexFB9DukP6j0ggCjlyVtLfOORJ8sLbq3ru8GTRZt4tRSbxt4APmLAioajYw"
+        },
+        {
+          "url": "https://www.tvinsider.com/gallery/ncis-season-24-episode-9-knight-undercover-prison-photos/",
+          "title": "‘NCIS’ Photos: Knight Goes Undercover in a Women’s Prison",
+          "publisher": "TV Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrXgTY1_mf83cY6L6dE0nMp529we0tvYIh7WGh8jWftSY8JyuI565Wd2AbYlA"
+        }
+      ]
+    },
+    {
+      "query": "philadelphia phillies",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T11:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/mlb/articles/area-could-surprising-strength-phillies-220002374.html",
+        "https://www.prospectslive.com/2027-dynasty-outlooks-philadelphia-phillies/",
+        "https://www.si.com/mlb/phillies/onsi/one-major-reason-phillies-will-be-better-in-2027-than-2026"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAQ8-iG6-QnFRAL_789wcYt4FJfz9EeMdh3-bxwITwUNhvBwed5xH5OBKmAqs",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/mlb/articles/area-could-surprising-strength-phillies-220002374.html",
+          "title": "This Area Could Be a Surprising Strength for Phillies Next Year",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAQ8-iG6-QnFRAL_789wcYt4FJfz9EeMdh3-bxwITwUNhvBwed5xH5OBKmAqs"
+        },
+        {
+          "url": "https://www.prospectslive.com/2027-dynasty-outlooks-philadelphia-phillies/",
+          "title": "2027 Dynasty Outlooks: Philadelphia Phillies",
+          "publisher": "Prospects Live",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzUe5l9guJOkyyr6Lhw0boG0Fg9uiFCs5u_Gj-qGe-yEXKZHpmK4fNu05JY4Y"
+        },
+        {
+          "url": "https://www.si.com/mlb/phillies/onsi/one-major-reason-phillies-will-be-better-in-2027-than-2026",
+          "title": "One Major Reason Phillies Will Be Better in 2027 Than 2026",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqsVjfgxDhb5xg70KOgaTj0zg2BFCcUavDhLIpf73bCW3h34R7cd7aZf_ajMw"
+        }
+      ]
+    },
+    {
+      "query": "antti niemi died",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T11:30:00Z",
+      "related_news_urls": [
+        "https://chicago.suntimes.com/blackhawks/2026/12/20/antti-niemi-death-blackhawks-goaltender-2010-stanley-cup",
+        "https://nypost.com/2026/12/20/sports/antti-niemi-blackhawks-stanley-cup-champion-and-nhl-goalie-dead-at-43/",
+        "https://sanjosehockeynow.com/san-jose-sharks-antti-niemi-death/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLjpHgq8UI6wxACd6FaNnJ6BccDWWnAnFb2FAYPB4YBwIMKgKXlBfS7LMztAE",
+      "image_credit": "Chicago Sun-Times",
+      "news": [
+        {
+          "url": "https://chicago.suntimes.com/blackhawks/2026/12/20/antti-niemi-death-blackhawks-goaltender-2010-stanley-cup",
+          "title": "Antti Niemi, Blackhawks' goaltender during 2010 Stanley Cup run, dies at 43",
+          "publisher": "Chicago Sun-Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLjpHgq8UI6wxACd6FaNnJ6BccDWWnAnFb2FAYPB4YBwIMKgKXlBfS7LMztAE"
+        },
+        {
+          "url": "https://nypost.com/2026/12/20/sports/antti-niemi-blackhawks-stanley-cup-champion-and-nhl-goalie-dead-at-43/",
+          "title": "Stanley Cup champion Antti Niemi dead at 43",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSu_GAHq68LbeIBYAd9p1CbsI6oD_KiHE6J56F0_PR6TcWmlussGaTIqQu-Lls"
+        },
+        {
+          "url": "https://sanjosehockeynow.com/san-jose-sharks-antti-niemi-death/",
+          "title": "Niemi, Long-Time Sharks Goalie, Dies at 43",
+          "publisher": "San Jose Hockey Now",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvlbZACkI6tG5VcBDJ6mXRpg2x_shprQuh39s4b8YZ8SIzCM2Nn4SHABqnejM"
+        }
+      ]
+    },
+    {
+      "query": "solstice 2026",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T11:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/19/briefing/short-story.html",
+        "https://phys.org/news/2026-12-peak-darkness-winter-solstice-monday.html",
+        "https://www.pressherald.com/2026/12/16/11-winter-solstice-celebrations-in-maine/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIWmwLrL31NSjJCJVAL7imlgqIdEeQWQHvOQ_xiQk4WNyMXq0RwqDebrBFle4",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/19/briefing/short-story.html",
+          "title": "Short Story",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIWmwLrL31NSjJCJVAL7imlgqIdEeQWQHvOQ_xiQk4WNyMXq0RwqDebrBFle4"
+        },
+        {
+          "url": "https://phys.org/news/2026-12-peak-darkness-winter-solstice-monday.html",
+          "title": "Peak darkness arrives with the winter solstice on Monday, but it only gets brighter from there",
+          "publisher": "Phys.org",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDpd6Sdan3IwlAQSKFwqNmChr6cLk5uT2MoXo4acHub2onWBI7iH8JgInF-So"
+        },
+        {
+          "url": "https://www.pressherald.com/2026/12/16/11-winter-solstice-celebrations-in-maine/",
+          "title": "11 winter solstice celebrations in Maine",
+          "publisher": "The Portland Press Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8iToNcJDKdrxIuCPxE-22ApIhaYkN6Su7-_rHiLer19L4JthEAu6VGB_slec"
+        }
+      ]
+    },
+    {
+      "query": "weather miami",
+      "approx_searches": "100+",
+      "published_at": "2026-12-20T11:30:00Z",
+      "related_news_urls": [
+        "https://www.clickorlando.com/weather/2026/12/18/another-shot-of-cold-air-arrives-saturday/",
+        "https://www.wesh.com/article/chilly-dry-weekend-before-a-major-warm-up-forecast-1219/74749120",
+        "https://www.tallahassee.com/story/news/2026/12/18/north-florida-forecast-raises-christmas-severe-weather-threat/93293821007/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFoIJgIkApstf-HY3rfxp3naA13hFk_zv9VFmWiCAnLwdDu9jiMTWIqmovtYo",
+      "image_credit": "WKMG",
+      "news": [
+        {
+          "url": "https://www.clickorlando.com/weather/2026/12/18/another-shot-of-cold-air-arrives-saturday/",
+          "title": "Another shot of cold air arrives Saturday",
+          "publisher": "WKMG",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFoIJgIkApstf-HY3rfxp3naA13hFk_zv9VFmWiCAnLwdDu9jiMTWIqmovtYo"
+        },
+        {
+          "url": "https://www.wesh.com/article/chilly-dry-weekend-before-a-major-warm-up-forecast-1219/74749120",
+          "title": "Chilly & dry weekend before a major warm-up | Forecast 12/19",
+          "publisher": "WESH",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSS0ZGEvUAPk5ljhb4rbsEa4klmyY1W_NVUf6B6YoXOS5hwwlqGhZ3N7tFNN6c"
+        },
+        {
+          "url": "https://www.tallahassee.com/story/news/2026/12/18/north-florida-forecast-raises-christmas-severe-weather-threat/93293821007/",
+          "title": "Will weather outside be frightful in Tallahassee just before Christmas?",
+          "publisher": "Tallahassee Democrat",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0OnvSPQEgtfv9QNdaGpIN2hNOIlH05HiDLreRaj-1v3X-1R3I-3hJ9EnXPME"
+        }
+      ]
+    },
+    {
+      "query": "fiorentina vs bologna",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-20T11:20:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cwvg2d1qvq2mt",
+        "https://www.sportsmole.co.uk/football/fiorentina/preview/fiorentina-vs-bologna-prediction-team-news-lineups_611461.html",
+        "https://onefootball.com/en/news/palladino-dazn-i-left-fond-memories-in-florence-i-left-43996070"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cwvg2d1qvq2mt",
+          "title": "Fiorentina vs Bologna: Italian Serie A stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
+        },
+        {
+          "url": "https://www.sportsmole.co.uk/football/fiorentina/preview/fiorentina-vs-bologna-prediction-team-news-lineups_611461.html",
+          "title": "Preview: Fiorentina vs Bologna - prediction, team news, lineups",
+          "publisher": "Sports Mole",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwUtOFoILoDFFfSWv9paDsrTGTuRueHQc_EUqPuASWuH0m-xfYsPzX6LbpPo8"
+        },
+        {
+          "url": "https://onefootball.com/en/news/palladino-dazn-i-left-fond-memories-in-florence-i-left-43996070",
+          "title": "Palladino (DAZN): I left fond memories in Florence, I left…\"",
+          "publisher": "OneFootball",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSh11aTX0TdI5wxmk7io7-KPr3BLCfgqDnqiZvopxbp-TK3OcS-kRxUEObql2Q"
+        }
+      ]
+    },
     {
       "query": "retirement",
       "approx_searches": "200+",
       "published_at": "2026-12-20T11:10:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
-        "https://www.kiplinger.com/retirement/retirement-planning/forced-to-retire-how-to-navigate-a-sudden-exit-in-your-50s-or-60s",
-        "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html"
+        "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+        "https://demokratis.co.id/en/congress-retirement-savings-reforms-secure",
+        "https://www.lsbr.uk/news/congress-could-take-another-crack-at-improving-the-u-s-retirement-savings-system-via-secure-3-0-here-s-what-may-be-on-the-table"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY-m6ZYnnLPSL1HnjThEiaXNh8mvg_hPAEC0cVicDEpLBEk33srasYDPQnN2o",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfJaQWm_1cNjQ3uuzsKvAS7724DNERWaCSfFpu7UsvF4-HNE4RI8PpKtydiBM",
+      "image_credit": "CNBC",
       "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
-          "title": "Forced to Retire Early? The Tough Math for Older Workers.",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY-m6ZYnnLPSL1HnjThEiaXNh8mvg_hPAEC0cVicDEpLBEk33srasYDPQnN2o"
-        },
-        {
-          "url": "https://www.kiplinger.com/retirement/retirement-planning/forced-to-retire-how-to-navigate-a-sudden-exit-in-your-50s-or-60s",
-          "title": "Forced to Retire: How to Navigate a Sudden Exit in Your 50s or 60s",
-          "publisher": "Kiplinger",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS46j7dWtPO1NEGOkQMnUqzFoKQ2PN94GEO23EjD0xeS5iptfm4vdsPMuW6U_0"
-        },
         {
           "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
           "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
           "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfJaQWm_1cNjQ3uuzsKvAS7724DNERWaCSfFpu7UsvF4-HNE4RI8PpKtydiBM"
+        },
+        {
+          "url": "https://demokratis.co.id/en/congress-retirement-savings-reforms-secure",
+          "title": "Congress Weighs New Retirement Savings Reforms Under Secure 3.0",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTP_Kg8lmTAgCKQA03_3ITGHGGb8k_t1uFstHV4bwWzp8KMdrhM7tFIw59Y6xU"
+        },
+        {
+          "url": "https://www.lsbr.uk/news/congress-could-take-another-crack-at-improving-the-u-s-retirement-savings-system-via-secure-3-0-here-s-what-may-be-on-the-table",
+          "title": "Congress could take another crack at improving the U.S. r...",
+          "publisher": "London School of Business and Research (LSBR)",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfJaQWm_1cNjQ3uuzsKvAS7724DNERWaCSfFpu7UsvF4-HNE4RI8PpKtydiBM"
         }
@@ -77,282 +322,37 @@
       ]
     },
     {
-      "query": "epstein files released",
-      "approx_searches": "500+",
+      "query": "singapore",
+      "approx_searches": "100+",
       "published_at": "2026-12-20T11:10:00Z",
       "related_news_urls": [
-        "https://www.cnn.com/2026/12/19/politics/epstein-bill-veto-trump-fallout",
-        "https://www.washingtonpost.com/politics/2026/12/19/oklahoma-becomes-first-state-sue-doj-records-under-new-epstein-files-law/",
-        "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto"
+        "https://www.ewtnnews.com/world/asia-pacific/sunday-is-their-only-day-off-how-singapore-s-migrant-catholics-keep-the-faith",
+        "https://www.ucanews.com/news/foreign-catholics-in-singapores-church-guests-or-members/116727",
+        "https://saltandlight.sg/news/international-migrant-day-where-migrants-worship-and-fellowship-in-singapore/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9mtHmFMQ3kzPXcGLEH1Nb0NOcp37bmyxhNQK7GXijVTOCCaoh0tOzHsKPWjk",
-      "image_credit": "CNN",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6CXd8zkrp0vhJ5mXsv_O_8AKeXSwacjQW0TD_XDuP3abjzU4qBaZpLv2RMI8",
+      "image_credit": "EWTN News",
       "news": [
         {
-          "url": "https://www.cnn.com/2026/12/19/politics/epstein-bill-veto-trump-fallout",
-          "title": "Epstein veto splits White House officials, as some worry Trump wasn’t prepared for political fallout",
-          "publisher": "CNN",
+          "url": "https://www.ewtnnews.com/world/asia-pacific/sunday-is-their-only-day-off-how-singapore-s-migrant-catholics-keep-the-faith",
+          "title": "Sunday is their only day off: How Singapore’s migrant Catholics keep the faith",
+          "publisher": "EWTN News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9mtHmFMQ3kzPXcGLEH1Nb0NOcp37bmyxhNQK7GXijVTOCCaoh0tOzHsKPWjk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6CXd8zkrp0vhJ5mXsv_O_8AKeXSwacjQW0TD_XDuP3abjzU4qBaZpLv2RMI8"
         },
         {
-          "url": "https://www.washingtonpost.com/politics/2026/12/19/oklahoma-becomes-first-state-sue-doj-records-under-new-epstein-files-law/",
-          "title": "Oklahoma becomes first state to sue DOJ for records under new Epstein files law",
-          "publisher": "The Washington Post",
+          "url": "https://www.ucanews.com/news/foreign-catholics-in-singapores-church-guests-or-members/116727",
+          "title": "Foreign Catholics in Singapore's Church: Guests or members?",
+          "publisher": "ucanews.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1U7GD5PUhDDBRuEaWZXW5dCAoJ2kiMzAFid3DAyZbvgygoX8BcAzieHG8lxc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEEEqQlZq14l3r3IyRtw89H5qHBIRkVLtgf3ztRdnj9SKeAmLijDDazqHNbrk"
         },
         {
-          "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto",
-          "title": "Brooks and Capehart the political consequences of Trump's Epstein files veto",
-          "publisher": "PBS",
+          "url": "https://saltandlight.sg/news/international-migrant-day-where-migrants-worship-and-fellowship-in-singapore/",
+          "title": "International Migrants Day: Where migrants worship and fellowship in Singapore",
+          "publisher": "Salt&Light",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6ob7Oe-Ucke-NgnGxuPkQMPrQA9pPQFih9CeZoKbaBwby860oYtiB21dfcb0"
-        }
-      ]
-    },
-    {
-      "query": "eng vs sa",
-      "approx_searches": "100+",
-      "published_at": "2026-12-20T11:00:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/cricket/live/cn07n527gn8t",
-        "https://www.cricinfo.com/story/joe-root-channels-sachin-tendulkar-and-memories-of-grandad-in-century-1567727",
-        "https://www.thetimes.com/sport/cricket/article/marques-ackerman-south-africa-england-kc9hr2ntj"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTssLWN_Q427YOdIrQ0dAhY7Ke4-PinS6ara5pNgehV6DxuQAzC6yLFF8CCDUU",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/cricket/live/cn07n527gn8t",
-          "title": "South Africa vs England LIVE: First Test, day four, Johannesburg - cricket score & updates",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTssLWN_Q427YOdIrQ0dAhY7Ke4-PinS6ara5pNgehV6DxuQAzC6yLFF8CCDUU"
-        },
-        {
-          "url": "https://www.cricinfo.com/story/joe-root-channels-sachin-tendulkar-and-memories-of-grandad-in-century-1567727",
-          "title": "Joe Root channels Sachin Tendulkar and memories of grandad in emotional century",
-          "publisher": "Cricinfo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8FN2uN9_HL2uNsz__VVbfLNDo0mayOZbGF71JrRGPRsErgs0EOEcKlhYpYxI"
-        },
-        {
-          "url": "https://www.thetimes.com/sport/cricket/article/marques-ackerman-south-africa-england-kc9hr2ntj",
-          "title": "Six fours in an over — where has Marques Ackerman been all this time?",
-          "publisher": "The Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpsq1CJobpYvyDRCKbOtfMcSY0q5Mwp2psXk0JmXXK778_HgnLY6U8KKvFIvs"
-        }
-      ]
-    },
-    {
-      "query": "israel iran war",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T10:40:00Z",
-      "related_news_urls": [
-        "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war",
-        "https://aa.com.tr/en/middle-east/iran-demands-compensation-from-5-arab-countries-over-alleged-role-in-attacks/4162080",
-        "https://timesofindia.indiatimes.com/videos/international/iran-wants-5-arab-nations-to-pay-for-helping-trump-netanyahu-wage-war-against-it/videoshow/136836302.cms"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZnaVcTAtzKL5gmbeEONpuNlOQxuW48uMrm1TPOMdGYAW_7hPkKV7qVuf4-O4",
-      "image_credit": "Al Jazeera",
-      "news": [
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war",
-          "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
-          "publisher": "Al Jazeera",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZnaVcTAtzKL5gmbeEONpuNlOQxuW48uMrm1TPOMdGYAW_7hPkKV7qVuf4-O4"
-        },
-        {
-          "url": "https://aa.com.tr/en/middle-east/iran-demands-compensation-from-5-arab-countries-over-alleged-role-in-attacks/4162080",
-          "title": "Iran demands compensation from 5 Arab countries over alleged role in attacks",
-          "publisher": "Anadolu Ajansı",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR66Be_BiLe-AYFaI5MfbFIH8gcR2FMAlLv8qgz-AhXtytpZ4_HHZ416PKgyf8"
-        },
-        {
-          "url": "https://timesofindia.indiatimes.com/videos/international/iran-wants-5-arab-nations-to-pay-for-helping-trump-netanyahu-wage-war-against-it/videoshow/136836302.cms",
-          "title": "Iran Wants 5 Arab Nations To Pay For Helping Trump & Netanyahu Wage War Against It",
-          "publisher": "The Times of India",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPAfOrgSuWDK4UnvdYbFHD_LpxhhB0MnnhORCGmmJENoRZ9_g3gcUQYgyqOW0"
-        }
-      ]
-    },
-    {
-      "query": "anna kournikova",
-      "approx_searches": "100+",
-      "published_at": "2026-12-20T10:00:00Z",
-      "related_news_urls": [
-        "https://www.miamiherald.com/miami-com/miami-com-news/article318563780.html",
-        "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/enrique-iglesias-met-anna-kournikova-on-his-escape-video-set-in-2001-it-was-love-at-first-sight-25-years-and-four-children-later-they-remain-unmarried-as-he-admits-he-never-expected-it-to-last-so-long/articleshow/136880529.cms",
-        "https://www.newsbreak.com/complex-312611388/5078803771704-enrique-iglesias-says-he-fell-in-love-with-anna-kournikova-immediately-on-escape-set"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy7Iu6YTWvMxFmRG5ou8SGuNQq7qCIWNvm1q0lKKUxHxaqlo0F8xM99El8C_w",
-      "image_credit": "Miami Herald",
-      "news": [
-        {
-          "url": "https://www.miamiherald.com/miami-com/miami-com-news/article318563780.html",
-          "title": "Enrique Iglesias opens up about meeting Anna Kournikova: ‘There was a spark’",
-          "publisher": "Miami Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy7Iu6YTWvMxFmRG5ou8SGuNQq7qCIWNvm1q0lKKUxHxaqlo0F8xM99El8C_w"
-        },
-        {
-          "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/enrique-iglesias-met-anna-kournikova-on-his-escape-video-set-in-2001-it-was-love-at-first-sight-25-years-and-four-children-later-they-remain-unmarried-as-he-admits-he-never-expected-it-to-last-so-long/articleshow/136880529.cms",
-          "title": "Enrique Iglesias met Anna Kournikova on his 'Escape' video set in 2001; it was love at first sight; 25 ye",
-          "publisher": "The Times of India",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbdoT3N5b5v0npU3cDfMWHM7TD-Ym7Ot4PDIUFQfa0z3E5BNQ-BNMo547cdbk"
-        },
-        {
-          "url": "https://www.newsbreak.com/complex-312611388/5078803771704-enrique-iglesias-says-he-fell-in-love-with-anna-kournikova-immediately-on-escape-set",
-          "title": "Enrique Iglesias Says He Fell in Love With Anna Kournikova ‘Immediately' on ‘Escape' Set",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUo_vWE0zdUyshqsHFYTzX7Bd8_4z2pJqTnhGRuoiclxX5jylavh0g1A7UNaw"
-        }
-      ]
-    },
-    {
-      "query": "heather locklear",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-20T09:50:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/entertainment/heather-locklear-says-she-hid-closet-avoid-being-caught-lying-tom-cruise",
-        "https://people.com/heather-locklear-says-she-hid-in-closet-to-avoid-being-caught-lying-by-tom-cruise-12398061",
-        "https://www.aninews.in/news/entertainment/hollywood/you-just-kind-of-stand-there-and-don8217t-know-what-to-do-heather-locklear-recalls-awkward-encounter-with-tom-cruise20261220125524/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSXxJLrauX8kIAWiCYZ2vJq0fLw4wS0TXps1y7vJT1JsMdQA9Nhvf1159xPek",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/entertainment/heather-locklear-says-she-hid-closet-avoid-being-caught-lying-tom-cruise",
-          "title": "Heather Locklear says she hid in a closet to avoid being caught lying to Tom Cruise",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSXxJLrauX8kIAWiCYZ2vJq0fLw4wS0TXps1y7vJT1JsMdQA9Nhvf1159xPek"
-        },
-        {
-          "url": "https://people.com/heather-locklear-says-she-hid-in-closet-to-avoid-being-caught-lying-by-tom-cruise-12398061",
-          "title": "Heather Locklear Says She Once Hid in a Closet to Avoid Tom Cruise After Lying to Him About Being Sick",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbZBxFn2FGBFKWqhcA2VOuh0Zr1oxkdxRNox2PBTqutZnIgcj9rCSrnHp0Tmk"
-        },
-        {
-          "url": "https://www.aninews.in/news/entertainment/hollywood/you-just-kind-of-stand-there-and-don8217t-know-what-to-do-heather-locklear-recalls-awkward-encounter-with-tom-cruise20261220125524/",
-          "title": "\"You just kind of stand there and don’t know what to do...\": Heather Locklear recalls awkward encounter with Tom Cruise",
-          "publisher": "ANI News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0w3CkQW-o0uFN6CapB5O4lmk3NU7MqJEIWgdaamH-PtdjUTwNCnbyV1nlp7o"
-        }
-      ]
-    },
-    {
-      "query": "bigg boss 20 winner",
-      "approx_searches": "100+",
-      "published_at": "2026-12-20T09:40:00Z",
-      "related_news_urls": [
-        "https://indianexpress.com/article/entertainment/television/bigg-boss-20-finale-winner-live-updates-vote-results-salman-khan-11011677/",
-        "https://www.ndtvprofit.com/entertainment/bigg-boss-20-grand-finale-date-time-finalists-voting-details-where-to-watch-online-streaming-jiohotstar-colors-tv-reality-show-12486803",
-        "https://m.economictimes.com/entertainment/ott/bigg-boss-20-grand-finale-prediction-big-trouble-for-yung-dsa-and-arishfa-khan-netizens-voting-trends-reveal-qazi-touqeer-scout-op-likely-to-lift-trophy/articleshow/136879527.cms"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbWd5WxhE57WI5z4b5yk7fi6w7ym2f6QTOhOkEYqAYTVr5lyXipXGadptYRpw",
-      "image_credit": "The Indian Express",
-      "news": [
-        {
-          "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-finale-winner-live-updates-vote-results-salman-khan-11011677/",
-          "title": "Bigg Boss 20 Winner LIVE Updates: Qazi Touqeer, Scout OP, Yung DSA, Gullu, Arishfa fight for trophy; Salman Khan to announce winner tonight",
-          "publisher": "The Indian Express",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbWd5WxhE57WI5z4b5yk7fi6w7ym2f6QTOhOkEYqAYTVr5lyXipXGadptYRpw"
-        },
-        {
-          "url": "https://www.ndtvprofit.com/entertainment/bigg-boss-20-grand-finale-date-time-finalists-voting-details-where-to-watch-online-streaming-jiohotstar-colors-tv-reality-show-12486803",
-          "title": "Bigg Boss 20 Grand Finale: Finalists, Voting Details, When, Where To Watch — All You Need To Know",
-          "publisher": "NDTV Profit",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRemkPWbEafbpocUceKN2MGHUinLYQmkLhP-ALGiSVPKQf53UnG-6hqFsV8-3M"
-        },
-        {
-          "url": "https://m.economictimes.com/entertainment/ott/bigg-boss-20-grand-finale-prediction-big-trouble-for-yung-dsa-and-arishfa-khan-netizens-voting-trends-reveal-qazi-touqeer-scout-op-likely-to-lift-trophy/articleshow/136879527.cms",
-          "title": "Bigg Boss 20 grand finale prediction: Big trouble for Yung DSA and Arishfa Khan? Netizens' voting trends r",
-          "publisher": "The Economic Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2pk_42R1SAN1tlIpeMbNViRjURyyLk-lrhZyZmpp-rAnbDtYkbjEFEXzKCqc"
-        }
-      ]
-    },
-    {
-      "query": "guardians of the galaxy",
-      "approx_searches": "100+",
-      "published_at": "2026-12-20T09:40:00Z",
-      "related_news_urls": [
-        "https://thedirect.com/article/guardians-of-the-galaxy-star-wars-move",
-        "https://www.yahoo.com/entertainment/movies/articles/marvel-fans-aren-t-happy-222515618.html",
-        "https://www.superherohype.com/movies/718677-avengers-doomsday-fans-kevin-feige-lied-mcu-character-return"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcD1lk_DqrTRmmkcrJvFgiwudinoFfu45bFw0R1vj-OKzqdTL05BZWUJgA4Vs",
-      "image_credit": "The Direct",
-      "news": [
-        {
-          "url": "https://thedirect.com/article/guardians-of-the-galaxy-star-wars-move",
-          "title": "'Guardians of the Galaxy' Star Makes Historic Jump To Star Wars",
-          "publisher": "The Direct",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcD1lk_DqrTRmmkcrJvFgiwudinoFfu45bFw0R1vj-OKzqdTL05BZWUJgA4Vs"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/marvel-fans-aren-t-happy-222515618.html",
-          "title": "Marvel Fans Aren’t Happy About One Major Avengers: Doomsday Omission",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmCBeWPE-2yim9rCvwn739h7TpH1Ov-jub4dFgoZTVXOIsfhChi_w3F0sEi44"
-        },
-        {
-          "url": "https://www.superherohype.com/movies/718677-avengers-doomsday-fans-kevin-feige-lied-mcu-character-return",
-          "title": "Avengers: Doomsday Fans Believe Kevin Feige Lied to Them About This MCU Character’s Return",
-          "publisher": "SuperHeroHype",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxSpPaIS13w8W6z5gtv8uMGeL9s6HPREAYF_RJkR_HPpJjCvSyrTFYNUf5QJI"
-        }
-      ]
-    },
-    {
-      "query": "to",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T09:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy",
-        "https://www.nytimes.com/athletic/7873957/2026/12/18/mlb-uniform-changes-ban-sf-giants-pride-night/",
-        "https://www.foxnews.com/outkick-sports/mlb-ditching-pride-themed-uniforms-caps-nothing-homophobic-matt-calkins"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrEJzvpF0Jfb3L7fFogXgeNHRMtqEofeP5HiUbOCIO-G3I8bECcka6_usiMjo",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy",
-          "title": "MLB, in memo to teams, says Pride Night uniforms no longer allowed",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrEJzvpF0Jfb3L7fFogXgeNHRMtqEofeP5HiUbOCIO-G3I8bECcka6_usiMjo"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7873957/2026/12/18/mlb-uniform-changes-ban-sf-giants-pride-night/",
-          "title": "MLB tightens ban on uniform changes in response to Giants’ Pride Night controversy - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPWXRdWrDYn-UcSgMnPIacXVDOkjC22A_AZANKd9gmO8okwwycTetSCyd2Tz8"
-        },
-        {
-          "url": "https://www.foxnews.com/outkick-sports/mlb-ditching-pride-themed-uniforms-caps-nothing-homophobic-matt-calkins",
-          "title": "MLB is ditching Pride-themed uniforms and caps — and there's nothing homophobic about it: Matt Calkins",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbJ8YfWsmkZhxfaDvpfT5NMGNnJo9b25SUEIR0ALr6VNDKtopPHSRaSuqfQCA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUnIcNv2arx5aeHAffm4QRz7ZVmueDWKz-3KoXF6hdp62z3qbshcBBt50ygkc"
         }
       ]
     }
