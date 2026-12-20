@@ -54,3 +54,8 @@ source_files:
 
 ## Next action
 Verify refreshed exact-head CI after this checkpoint, then obtain privacy/security source review. Confirm deployed document and worker CSP response headers, an independently trusted egress audit and physical Android acceptance before graduating Gap 1. A separate origin remains planned, not implemented.
+
+
+### Codex reconciliation · PR #2009 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with b9f83cf80b and ran 4 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.
