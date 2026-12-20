@@ -29,6 +29,14 @@ test('home keeps the working Bubbles orb while APK and Chrome download controls 
  assert.match(page,/<section id="bubblesAICard"/);
 });
 
+test('homepage Color Purpose follows the owner routing contract',()=>{
+ const html=source('index.html');
+ const section=html.match(/<section id="colorPurpose"[^>]*>([\s\S]*?)<\/section>/);
+ assert.ok(section);
+ const entries=[...section[1].matchAll(/<li><strong>([^<]+)<\/strong>\s*–\s*([^<]+)<\/li>/g)].map(([,color,purpose])=>[color,purpose]);
+ assert.deepEqual(entries,[['Red','Research'],['Orange','Decide'],['Blue','Import'],['Green','Build'],['Pink','Test'],['Purple','Review and arbitrate'],['Black','Verify']]);
+});
+
 test('image-to-story flow inspects real picture bytes; no filename-based story guessing',()=>{
  const writer=source('phi-story-writer.js'),adapter=source('phi-visual-render.js'),css=source('phi-story-writer.css');
  assert.doesNotThrow(()=>new vm.Script(writer));
@@ -180,8 +188,8 @@ test('embedded Bubbles programming persists user-chosen role instead of overwrit
     replaceChildren(...items){this.children=items},removeAttribute(){},select(){}};
    nodes.push(e);return e;
   };
-  const host=make('host'),body=make('body'),parentMessages=[];
-  const document={getElementById:id=>id==='bubblesAICard'?host:null,createElement:make,body,head:make('head')};
+  const host=make('host'),body=make('body'),head=make('head'),parentMessages=[];
+  const document={getElementById:id=>id==='bubblesAICard'?host:null,createElement:make,body,head};
   const window={parent:{postMessage:msg=>parentMessages.push(msg)},addEventListener(){},innerHeight:780};
   const localStorage={getItem:key=>map.get(key)||null,setItem:(key,value)=>map.set(key,value),removeItem:key=>map.delete(key)};
   const context={document,window,localStorage,location:{search:'?embed=1&id=alice&role=singer&name=Songbird',origin:'https://quantaphi.org',pathname:'/bubbles.html'},URLSearchParams,crypto:{randomUUID:()=> 'test-note-id'},navigator:{},setTimeout:fn=>fn()};

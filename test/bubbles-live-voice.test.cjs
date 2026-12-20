@@ -18,8 +18,8 @@ function harness(owner=false,speech=false){
    focus(){},select(){},removeAttribute(){}};
   nodes.push(n);return n;
  };
- const host=node('div'),body=node('body');
- const document={body,head:node('head'),createTreeWalker:()=>({nextNode:()=>null}),visibilityState:'visible',handlers:{},createElement:node,addEventListener(name,fn){this.handlers[name]=fn},getElementById:id=>id==='bubblesAICard'?host:null};
+ const host=node('div'),body=node('body'),head=node('head');
+ const document={body,head,createTreeWalker:()=>({nextNode:()=>null}),visibilityState:'visible',handlers:{},createElement:node,addEventListener(name,fn){this.handlers[name]=fn},getElementById:id=>id==='bubblesAICard'?host:null};
  class Recognition{
   constructor(){recognized.push(this)}
   start(){this.started=true}
@@ -60,6 +60,7 @@ function harness(owner=false,speech=false){
  vm.runInNewContext(gateSource,context);
  vm.runInNewContext(brainSource,context);
  vm.runInNewContext(appSource,context);
+ assert.ok(head.children.some(n=>n.tag==='style'));
  const orb=nodes.find(n=>n.className==='ba-launcher');
  return {window,document,nodes,orb,requests,recognized,track,utterances,memoryRequests,catalogCalls,intentRequests,advance:ms=>{clock.now+=ms},setVoiceOwned:value=>{ownsVoice=value}};
 }
