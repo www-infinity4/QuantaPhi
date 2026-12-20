@@ -24,7 +24,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: brain-clock-verified-staging
+  group: unified-wallet-production
   cancel-in-progress: false
 
 jobs:
@@ -56,11 +56,13 @@ jobs:
             test/brain-clock-binding-parity.test.mjs
           node --test \
             test/brain-ticket-selector.test.mjs \
+            test/brain-runner-candidate-page.test.mjs \
             test/brain-deferred-recovery.test.mjs \
             test/brain-cloudflare-token-broker.test.mjs \
             test/brain-queue-order.test.mjs \
             test/brain-assigned-job-scope.test.mjs \
             test/brain-color-core.test.mjs \
+            test/brain-role-handoffs.test.mjs \
             test/brain-clock.test.mjs \
             test/bubbles-runner-dispatch.test.mjs \
             workers/infinity-brain-clock/arbitration-evidence.test.mjs
@@ -89,7 +91,7 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID || secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           npx --yes wrangler@4 versions upload \
-            --config workers/infinity-brain-clock/wrangler.toml \
+            --config workers/infinity-brain-clock/wrangler.stage.toml \
             --message "Verified deferred recovery and owner priority, commit $GITHUB_SHA"
       - name: Prove staged version has the same bindings and live traffic is unchanged
         if: ${{ steps.stage_gate.outputs.stage_ready == 'true' }}
