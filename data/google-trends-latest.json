@@ -3,41 +3,216 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-20T03:30:57.596173Z",
+  "checked_at": "2026-12-20T04:01:22.217196Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "cooper flagg",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-20T03:10:00Z",
+      "query": "ty johnson",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T03:40:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nba/article/nba-all-star-2027-cooper-flagg-and-9-other-players-who-could-become-first-time-all-stars-205733534.html",
-        "https://bvmsports.com/2026/12/18/nba-all-star-2027-10-first-time-candidates-led-by-cooper-flagg/",
-        "https://readhoops.substack.com/p/8-players-who-could-be-first-time"
+        "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-jabari-small-khalil-herbert",
+        "https://www.bradenton.com/sports/article318639370.html",
+        "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-jabari-small-kimani-vidal"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOD6Ox1Zqimj6CH4n8wkfBE7CkRkIIlOxyJms_8ChPemkNQrAVNOaoR5hQCSc",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTx09FF5qM7jds5dMG1KLa41nlgQMbtj8WnDM87khXOEKy_X1EXo0bO1yNRVQ",
+      "image_credit": "RotoBaller",
+      "news": [
+        {
+          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-jabari-small-khalil-herbert",
+          "title": "Jabari Small or Khalil Herbert: Who Should I Start in Week 15? Fantasy Football",
+          "publisher": "RotoBaller",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTx09FF5qM7jds5dMG1KLa41nlgQMbtj8WnDM87khXOEKy_X1EXo0bO1yNRVQ"
+        },
+        {
+          "url": "https://www.bradenton.com/sports/article318639370.html",
+          "title": "Should you start Baker Mayfield in Week 15 of fantasy football?",
+          "publisher": "Bradenton Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrWsWtWOol5eSL8HnT6oL6hPEsIewR0srQ194wdDsOUAbn-GcoACSjqtb_tDw"
+        },
+        {
+          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-jabari-small-kimani-vidal",
+          "title": "Jabari Small or Kimani Vidal: Who Should I Start in Week 15? Fantasy Football",
+          "publisher": "RotoBaller",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDXeG64VdsBvN0iH2ByyT9vnyctc9L-siVgpsfcxF9WLUHEIQrKA4MWpsJEZk"
+        }
+      ]
+    },
+    {
+      "query": "dune cast",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-20T03:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/16/movies/dune-part-three-review.html",
+        "https://mashable.com/entertainment/dune-part-three-chani",
+        "https://thedispatch.com/article/dune-space-holy-war-timothee-chalamet/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0zdCeiztpIeONlVEHMMF3KuCccy8SOyWtVMoRIwcXiqX1AEwm429wtzEMbOs",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/16/movies/dune-part-three-review.html",
+          "title": "‘Dune: Part Three’ Review: From Hero to Despot, Across Stars and Sand",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0zdCeiztpIeONlVEHMMF3KuCccy8SOyWtVMoRIwcXiqX1AEwm429wtzEMbOs"
+        },
+        {
+          "url": "https://mashable.com/entertainment/dune-part-three-chani",
+          "title": "Chani wouldn't do this",
+          "publisher": "Mashable",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnF-3-wR63BT-Li18oFrT1plEksYG64C8F8h9Nls5mR3ghSa6Jbbzf7svrE3U"
+        },
+        {
+          "url": "https://thedispatch.com/article/dune-space-holy-war-timothee-chalamet/",
+          "title": "All I Want For Christmas Is Space Jihad",
+          "publisher": "The Dispatch",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTG-soN-I0mfymfj4lKp4rak3IpxJDakjceQ0vV7Vm2AsXUan71L8PNOMc00Jk"
+        }
+      ]
+    },
+    {
+      "query": "baylor vs washington",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-20T03:20:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/washington/article/washnigton-huskies-uw-mens-basketball-head-coach-danny-sprinkle-baylor-bears-climate-pledge-arena--294520148/",
+        "https://sicem365.com/s/22631/game-thread-baylor-basketball-travels-west-to-face-washington",
+        "https://pickdawgz.com/college-basketball-picks/baylor-vs-washington-prediction-12-19-2026-todays-college-basketball-picks/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF87eCOQsFA_gxwp9WBp9-wtnbc0c-E1_ifJ-zl0fAExOevTxcSUVzjETYSQw",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/washington/article/washnigton-huskies-uw-mens-basketball-head-coach-danny-sprinkle-baylor-bears-climate-pledge-arena--294520148/",
+          "title": "Danny Sprinkle previews Baylor and how they've changed from last season",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF87eCOQsFA_gxwp9WBp9-wtnbc0c-E1_ifJ-zl0fAExOevTxcSUVzjETYSQw"
+        },
+        {
+          "url": "https://sicem365.com/s/22631/game-thread-baylor-basketball-travels-west-to-face-washington",
+          "title": "Game Thread: Baylor Basketball Travels West to Face Washington",
+          "publisher": "SicEm365",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQoxHpqToiUmq9iYiWUtBJ_6ZugOR3dhjcokKbv6Cg4VI9xjzncJiUVHPFCE8g"
+        },
+        {
+          "url": "https://pickdawgz.com/college-basketball-picks/baylor-vs-washington-prediction-12-19-2026-todays-college-basketball-picks/",
+          "title": "Baylor vs Washington Prediction 12/19/2026 Today’s College Basketball Picks",
+          "publisher": "PickDawgz",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9altvXh18o4x_X8BQj_EoxAY_9a9rM8EuK-lIuuuYdt6w3Ae-Swti_bvv-Wg"
+        }
+      ]
+    },
+    {
+      "query": "sean o'malley",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T03:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/general/videos/raf-16-highlight-sean-omalley-032501547.html",
+        "https://www.mcgoo.com.au/sean-omalley-next-fight-is-not-what-ufc-fans-expected-and-his-december-19-twist-comes-before-any-ufc-return-is-booked/",
+        "https://mmasucka.com/news/merab-dvalishvili-sean-o'malley-wrestling-challenge/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVfcV1ppFZAaU8ZsfqzP0CDH01yCEGee-tR3ia-mycq0784ltJP0pu7-yEG34",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nba/article/nba-all-star-2027-cooper-flagg-and-9-other-players-who-could-become-first-time-all-stars-205733534.html",
-          "title": "NBA All-Star 2027: Cooper Flagg and 9 other players who could become first-time All-Stars",
+          "url": "https://sports.yahoo.com/general/videos/raf-16-highlight-sean-omalley-032501547.html",
+          "title": "RAF 16 highlight: Sean O'Malley rallies vs. Marlon Moraes",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOD6Ox1Zqimj6CH4n8wkfBE7CkRkIIlOxyJms_8ChPemkNQrAVNOaoR5hQCSc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVfcV1ppFZAaU8ZsfqzP0CDH01yCEGee-tR3ia-mycq0784ltJP0pu7-yEG34"
         },
         {
-          "url": "https://bvmsports.com/2026/12/18/nba-all-star-2027-10-first-time-candidates-led-by-cooper-flagg/",
-          "title": "NBA All-Star 2027: 10 First-Time Candidates Led by Cooper Flagg",
-          "publisher": "BVM Sports",
+          "url": "https://www.mcgoo.com.au/sean-omalley-next-fight-is-not-what-ufc-fans-expected-and-his-december-19-twist-comes-before-any-ufc-return-is-booked/",
+          "title": "Sean O'Malley Next Fight Is Not What UFC Fans Expected, and His December 19 Twist Comes Before Any UFC Return Is Booked",
+          "publisher": "www.mcgoo.com.au",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-9KYYI7oJQ_uZhlLg88k_0lcvq1UhGsxWhFOCoseTZ1qvxaxYe-0p5-8bVb4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMsKoDHD0RkSCKDr1eqFzOJF-I_Jbxcv4jLGQh5ipJP9xvLifU4BovB701TG4"
         },
         {
-          "url": "https://readhoops.substack.com/p/8-players-who-could-be-first-time",
-          "title": "8 Players Who Could Be First Time All-Stars",
-          "publisher": "Substack",
+          "url": "https://mmasucka.com/news/merab-dvalishvili-sean-o'malley-wrestling-challenge/",
+          "title": "Merab Dvalishvili shares Three-Word Reaction to Sean O'Malley's Wrestling Challenge",
+          "publisher": "MMA Sucka",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPFCVBPnV2udnDMYBJko3psOcue3KQFoMFu6Zz8rWckL6zntvkES5PZMrJAyo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb6fE1Agt32q6WtJMzT7S-MjorUHvV6uvfgs_UfWieQ9FxRUy8e8sLzswYkLM"
+        }
+      ]
+    },
+    {
+      "query": "cooper flagg",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-20T03:10:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/breaking-news/article/cooper-flagg-posts-first-career-triple-double-at-age-19-but-mavericks-fall-to-sixers-in-jaylen-browns-return-022916691.html",
+        "https://www.nytimes.com/athletic/7872117/2026/12/18/lebron-james-cooper-flagg-sixers-mavs-nba/",
+        "https://sixers.com/news/inside-the-shot-clock-the-moments-that-made-tyrese-maxeys-buzzer-beating-logo-3-pointer-possible"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1Jv6ebI-xUzcDjFfQwUo3ylUf9vva58EcoCugdNCU9A_YDB7yBAXLWhY8E2k",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/cooper-flagg-posts-first-career-triple-double-at-age-19-but-mavericks-fall-to-sixers-in-jaylen-browns-return-022916691.html",
+          "title": "Cooper Flagg posts first career triple-double at age 19, but Mavericks fall to Sixers in Jaylen Brown's return",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1Jv6ebI-xUzcDjFfQwUo3ylUf9vva58EcoCugdNCU9A_YDB7yBAXLWhY8E2k"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7872117/2026/12/18/lebron-james-cooper-flagg-sixers-mavs-nba/",
+          "title": "LeBron James says he’s a ‘big fan’ of Cooper Flagg after Mavs star’s first triple-double - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT04bBtN0H9Jq3VXge1dURErYyEgpXCIDbgXiUI6LIgMFYt51j9gZAN7gkFZ3o"
+        },
+        {
+          "url": "https://sixers.com/news/inside-the-shot-clock-the-moments-that-made-tyrese-maxeys-buzzer-beating-logo-3-pointer-possible",
+          "title": "Tyrese Maxey's Buzzer-Beating Logo 3-Pointer Lifts 76ers Over Mavericks",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyllQUyDkZBPHmczVLd9_iLgIXbA2EvDPleVQ_q94egNU94e0WyUFQ5vHcNFs"
+        }
+      ]
+    },
+    {
+      "query": "mavericks",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-20T03:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/recap/_/gameId/401910147",
+        "https://sportsbook.fanduel.com/basketball/nba/chicago-bulls-@-dallas-mavericks-36446938",
+        "https://www.usatoday.com/sports/nba/event/2026/3018377/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=1"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH_ygkg689dDboG1gUhATIZeTfarBOxVjIpvhUBPbKxBqqQmagM-hdz7KWLIM",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910147",
+          "title": "Mavericks 128-107 Bulls (Dec 19, 2026) Game Recap",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH_ygkg689dDboG1gUhATIZeTfarBOxVjIpvhUBPbKxBqqQmagM-hdz7KWLIM"
+        },
+        {
+          "url": "https://sportsbook.fanduel.com/basketball/nba/chicago-bulls-@-dallas-mavericks-36446938",
+          "title": "Chicago Bulls @ Dallas Mavericks Odds",
+          "publisher": "FanDuel Sportsbook",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKpB37eVtJ35GtEJ9HMZb-r-V089BFg_zwuuzJSZB6qWwQelizt5DrOCkL9lM"
+        },
+        {
+          "url": "https://www.usatoday.com/sports/nba/event/2026/3018377/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=1",
+          "title": "Chicago Bulls at Dallas Mavericks - NBA Game Summary - Dec 19, 2026",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDog4DM9koJWGzBVOw71hGBz3s8ZBga4c9waRsLuW1j6l2t_Kev6_8FtTkCBk"
         }
       ]
     },
@@ -77,58 +252,23 @@
       ]
     },
     {
-      "query": "mavs",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-20T03:10:00Z",
-      "related_news_urls": [
-        "https://sportsbook.fanduel.com/basketball/nba/chicago-bulls-@-dallas-mavericks-36446938",
-        "https://www.usatoday.com/sports/nba/event/2026/3018377/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=1",
-        "https://sports.yahoo.com/nba/articles/mavericks-vs-bulls-preview-injury-000000077.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKpB37eVtJ35GtEJ9HMZb-r-V089BFg_zwuuzJSZB6qWwQelizt5DrOCkL9lM",
-      "image_credit": "FanDuel Sportsbook",
-      "news": [
-        {
-          "url": "https://sportsbook.fanduel.com/basketball/nba/chicago-bulls-@-dallas-mavericks-36446938",
-          "title": "Chicago Bulls @ Dallas Mavericks Odds",
-          "publisher": "FanDuel Sportsbook",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKpB37eVtJ35GtEJ9HMZb-r-V089BFg_zwuuzJSZB6qWwQelizt5DrOCkL9lM"
-        },
-        {
-          "url": "https://www.usatoday.com/sports/nba/event/2026/3018377/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=1",
-          "title": "Chicago Bulls at Dallas Mavericks - NBA Game Summary - Dec 19, 2026",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDog4DM9koJWGzBVOw71hGBz3s8ZBga4c9waRsLuW1j6l2t_Kev6_8FtTkCBk"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/mavericks-vs-bulls-preview-injury-000000077.html",
-          "title": "Mavericks vs Bulls Preview and Injury Update: Bounce back against Chicago?",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1XhQlHF273vWTHl9pz19T7eqR5lbQBy6dkpoQsMid-m6ZNV6tGK7VQQMjGlY"
-        }
-      ]
-    },
-    {
       "query": "cooper flagg stats",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-20T03:10:00Z",
       "related_news_urls": [
-        "https://www.newsbreak.com/dallas-sports-journal-325793972/5080599066398-mavericks-cooper-flagg-hands-out-47-assists-in-staggering-stretch",
+        "https://www.mavsmoneyball.com/mavericks-analysis/64666/how-has-the-mavericks-offense-changed-since-cooper-flagg-took-over",
         "https://dallassportsjournal.com/cooper-flagg-passing-film-breakdown-dallas-mavericks/",
-        "https://www.espn.com/nba/recap/_/gameId/401910122"
+        "https://demokratis.co.id/en/cooper-flagg-mavericks-assist-surge"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSr5S3lNik9k7FDEmqVRQ89N9N4u0rXWgcHrSljWyi3Y0UekrElS5t2r9qpc1s",
-      "image_credit": "NewsBreak: Local News & Alerts",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNwcZ3Dv9UzRe0PTQkx1HBMriPddAJcirO9ABMldgXb0nptP8Bo2PqqSoK-r4",
+      "image_credit": "Mavs Moneyball",
       "news": [
         {
-          "url": "https://www.newsbreak.com/dallas-sports-journal-325793972/5080599066398-mavericks-cooper-flagg-hands-out-47-assists-in-staggering-stretch",
-          "title": "Mavericks' Cooper Flagg Hands Out 47 Assists In Staggering Stretch",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://www.mavsmoneyball.com/mavericks-analysis/64666/how-has-the-mavericks-offense-changed-since-cooper-flagg-took-over",
+          "title": "How has the Mavericks’ offense changed since Cooper Flagg took over?",
+          "publisher": "Mavs Moneyball",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSr5S3lNik9k7FDEmqVRQ89N9N4u0rXWgcHrSljWyi3Y0UekrElS5t2r9qpc1s"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNwcZ3Dv9UzRe0PTQkx1HBMriPddAJcirO9ABMldgXb0nptP8Bo2PqqSoK-r4"
         },
         {
           "url": "https://dallassportsjournal.com/cooper-flagg-passing-film-breakdown-dallas-mavericks/",
@@ -138,87 +278,44 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1HnCfsbyQslI02jfiSVI-cXRBLO8AQTMZfmjEjvKKHtPxXLJa1tUcWB4OUUA"
         },
         {
-          "url": "https://www.espn.com/nba/recap/_/gameId/401910122",
-          "title": "Mavericks 124-118 Nets (Dec 16, 2026) Game Recap",
-          "publisher": "ESPN",
+          "url": "https://demokratis.co.id/en/cooper-flagg-mavericks-assist-surge",
+          "title": "Cooper Flagg Records 47 Assists in Four Mavericks Games",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvyVkYjFhdeBnneqa8H4EuN-AY2ljpKfyfuyNQhY5f-VauxBpNqaUgQZbUa8s"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR70iF7036uJ46_sQ5Wc9s96dBqQ4qelldhvz3nTKTZnb--IXjdama_juairFo"
         }
       ]
     },
     {
-      "query": "baylor basketball",
-      "approx_searches": "200+",
+      "query": "elijah hicks",
+      "approx_searches": "500+",
       "published_at": "2026-12-20T03:10:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/washington/article/washnigton-huskies-uw-mens-basketball-head-coach-danny-sprinkle-baylor-bears-climate-pledge-arena--294520148/",
-        "https://pickdawgz.com/college-basketball-picks/baylor-vs-washington-prediction-12-19-2026-todays-college-basketball-picks/",
-        "https://sicem365.com/s/22631/game-thread-baylor-basketball-travels-west-to-face-washington"
+        "https://www.si.com/nfl/bears/onsi/elijah-hicks-injury-update-news-bears-status-week-15-game",
+        "https://sports.yahoo.com/nfl/articles/bears-db-elijah-hicks-exits-033017252.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF87eCOQsFA_gxwp9WBp9-wtnbc0c-E1_ifJ-zl0fAExOevTxcSUVzjETYSQw",
-      "image_credit": "247Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqV2DE9BPE6psoNwBJZm5G6xiIqTHCAVYDwzewdfqmdwdwpjRJeHm9-7nnJ_A",
+      "image_credit": "Sports Illustrated",
       "news": [
         {
-          "url": "https://247sports.com/college/washington/article/washnigton-huskies-uw-mens-basketball-head-coach-danny-sprinkle-baylor-bears-climate-pledge-arena--294520148/",
-          "title": "Danny Sprinkle previews Baylor and how they've changed from last season",
-          "publisher": "247Sports",
+          "url": "https://www.si.com/nfl/bears/onsi/elijah-hicks-injury-update-news-bears-status-week-15-game",
+          "title": "Elijah Hicks Injury Update: Latest news on Bears DB's Status in Week 15 Game",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF87eCOQsFA_gxwp9WBp9-wtnbc0c-E1_ifJ-zl0fAExOevTxcSUVzjETYSQw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqV2DE9BPE6psoNwBJZm5G6xiIqTHCAVYDwzewdfqmdwdwpjRJeHm9-7nnJ_A"
         },
         {
-          "url": "https://pickdawgz.com/college-basketball-picks/baylor-vs-washington-prediction-12-19-2026-todays-college-basketball-picks/",
-          "title": "Baylor vs Washington Prediction 12/19/2026 Today’s College Basketball Picks",
-          "publisher": "PickDawgz",
+          "url": "https://sports.yahoo.com/nfl/articles/bears-db-elijah-hicks-exits-033017252.html",
+          "title": "Bears DB Elijah Hicks exits game with apparent injury",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9altvXh18o4x_X8BQj_EoxAY_9a9rM8EuK-lIuuuYdt6w3Ae-Swti_bvv-Wg"
-        },
-        {
-          "url": "https://sicem365.com/s/22631/game-thread-baylor-basketball-travels-west-to-face-washington",
-          "title": "Game Thread: Baylor Basketball Travels West to Face Washington",
-          "publisher": "SicEm365",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQoxHpqToiUmq9iYiWUtBJ_6ZugOR3dhjcokKbv6Cg4VI9xjzncJiUVHPFCE8g"
-        }
-      ]
-    },
-    {
-      "query": "mavs game",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T03:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/mens-college-basketball/game/_/gameId/401909757/ozarks-mo-baylor",
-        "https://sportsbook.fanduel.com/basketball/nba/chicago-bulls-@-dallas-mavericks-36446938",
-        "https://www.usatoday.com/sports/nba/event/2026/3018377/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=1"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBHUTIRaxlJ_DeH-uBHyleRns_nhJ219XoYv6ZcWNodwW2xI-QqHV068ojZjw",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909757/ozarks-mo-baylor",
-          "title": "Ozarks (MO) vs. Baylor (Dec 21, 2026) Live Score",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBHUTIRaxlJ_DeH-uBHyleRns_nhJ219XoYv6ZcWNodwW2xI-QqHV068ojZjw"
-        },
-        {
-          "url": "https://sportsbook.fanduel.com/basketball/nba/chicago-bulls-@-dallas-mavericks-36446938",
-          "title": "Chicago Bulls @ Dallas Mavericks Odds",
-          "publisher": "FanDuel Sportsbook",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKpB37eVtJ35GtEJ9HMZb-r-V089BFg_zwuuzJSZB6qWwQelizt5DrOCkL9lM"
-        },
-        {
-          "url": "https://www.usatoday.com/sports/nba/event/2026/3018377/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=1",
-          "title": "Chicago Bulls at Dallas Mavericks - NBA Game Summary - Dec 19, 2026",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDog4DM9koJWGzBVOw71hGBz3s8ZBga4c9waRsLuW1j6l2t_Kev6_8FtTkCBk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqLMt4uuAdl_s2kctcpbq27CWSrA4djf_UCk6ZBEE-KBEfbTazE8NzP5dPgiA"
         }
       ]
     },
     {
       "query": "byu vs san diego st",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-20T03:00:00Z",
       "related_news_urls": [
         "https://www.sandiegouniontribune.com/2026/12/19/scouting-report-after-layoff-aztecs-face-no-22-byu-in-palm-desert/",
@@ -248,111 +345,6 @@
           "publisher": "Sportsgambler",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZ43QCaN1OjhEgE4vBmQpyiyxcy8vRH3Bf7Whjb1kKUSSjmfuRv2SfIFG_ehc"
-        }
-      ]
-    },
-    {
-      "query": "fred warner",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-20T03:00:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/news/ni66158330/?ref_=nwc_art_perm",
-        "https://www.yahoo.com/entertainment/celebrity/articles/fred-warner-marriage-bachelor-alum-171435702.html",
-        "https://cwibc.co.id/en/fred-warner-sydney-family"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWc-mCpDU3W_Wm3KRnEdz-284R_zmquBbnwQ4M4FX_Q2ZQERtxKDgIdGhqEpk",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66158330/?ref_=nwc_art_perm",
-          "title": "Fred Warner’s Wife: All About 49ers Linebacker’s Marriage to a ‘Bachelor’ Alum",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWc-mCpDU3W_Wm3KRnEdz-284R_zmquBbnwQ4M4FX_Q2ZQERtxKDgIdGhqEpk"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/fred-warner-marriage-bachelor-alum-171435702.html",
-          "title": "All About Fred Warner’s Marriage to a ‘Bachelor’ Alum",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScZQFXWakZ_Yf3MtLG4w9JpS1OU9D_Q3wBavCgy4PAvKiohJD9iDDkxAL1Ds4"
-        },
-        {
-          "url": "https://cwibc.co.id/en/fred-warner-sydney-family",
-          "title": "Fred Warner Builds Family Life With Bachelor Alum Sydney",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT67uLZDedJtrMYc7UAjzxPvCQNjU3S0Sh6M_Nr3wWD7UUUhZonUnIw1_t8dJs"
-        }
-      ]
-    },
-    {
-      "query": "st john's basketball",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-20T02:50:00Z",
-      "related_news_urls": [
-        "https://www.actionnetwork.com/ncaab/depaul-blue-demons-vs-st-johns-red-storm-prediction-pick-odds-college-basketball-saturday-december-19",
-        "https://sports.yahoo.com/mens-college-basketball/articles/game-thread-st-john-men-191238851.html",
-        "https://247sports.com/college/depaul/article/depaul-vs-st-johns-preview-inside-the-big-east-opener-at-madison-square-garden-blue-demon-banter-podcast-12-17-26-depaul-blue-demons-basketball-294539006/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTZf5YpYVI-GRiQt6i0j9LcWjqsqYxOADs9vzSLy0i8968HNzZtvQmYlINOjg",
-      "image_credit": "Action Network",
-      "news": [
-        {
-          "url": "https://www.actionnetwork.com/ncaab/depaul-blue-demons-vs-st-johns-red-storm-prediction-pick-odds-college-basketball-saturday-december-19",
-          "title": "DePaul vs St. John’s Predictions, Start Time, Odds: NCAAB Picks for Saturday",
-          "publisher": "Action Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTZf5YpYVI-GRiQt6i0j9LcWjqsqYxOADs9vzSLy0i8968HNzZtvQmYlINOjg"
-        },
-        {
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/game-thread-st-john-men-191238851.html",
-          "title": "Game thread: St. John’s men’s basketball vs. DePaul",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3Q_ibb5hhr507Zhi4nrrd6ri5GSnTcYp7DgI3kO7J0AGjTrNm4BBJsd0BYWc"
-        },
-        {
-          "url": "https://247sports.com/college/depaul/article/depaul-vs-st-johns-preview-inside-the-big-east-opener-at-madison-square-garden-blue-demon-banter-podcast-12-17-26-depaul-blue-demons-basketball-294539006/",
-          "title": "DePaul vs. St. John's Preview: Inside the Big East Opener at Madison Square Garden",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPd-HeNxyqw0mFaIBkj3rXjn02fc4SyLKFQ_uoNL01ifJv4KYn9y4V2nuyIYU"
-        }
-      ]
-    },
-    {
-      "query": "harry potter tv series",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-20T02:50:00Z",
-      "related_news_urls": [
-        "https://www.wsj.com/arts-culture/television/harry-potter-jk-rowling-tv-series-hbo-max-1580a377",
-        "https://variety.com/2026/tv/features/harry-potter-series-hbo-10-year-plan-jk-rowling-controversy-1236974336/",
-        "https://www.houseandgarden.co.uk/article/step-inside-the-magical-sets-of-the-new-harry-potter-tv-series"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIItPUzYXYC4zCL0qqjq0Bi5W0qfSfd1j40Hkqp_fNkgm1lN7AllNNqV4nr6s",
-      "image_credit": "WSJ",
-      "news": [
-        {
-          "url": "https://www.wsj.com/arts-culture/television/harry-potter-jk-rowling-tv-series-hbo-max-1580a377",
-          "title": "Hollywood’s Hardest Magic Trick: The $2 Billion TV Remake of ‘Harry Potter’",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIItPUzYXYC4zCL0qqjq0Bi5W0qfSfd1j40Hkqp_fNkgm1lN7AllNNqV4nr6s"
-        },
-        {
-          "url": "https://variety.com/2026/tv/features/harry-potter-series-hbo-10-year-plan-jk-rowling-controversy-1236974336/",
-          "title": "‘Harry Potter’ Flies Again: Inside HBO’s Biggest Gamble Yet on a 10-Year Series Starring J.K. Rowling’s Boy Wizard as Controversy Swirls",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSTGqw6BTVR6Qj6gbecUz0SU8dRcJ-qy7ATDhvfsKM_oZ4hpuK9L3W8dW5Ar4"
-        },
-        {
-          "url": "https://www.houseandgarden.co.uk/article/step-inside-the-magical-sets-of-the-new-harry-potter-tv-series",
-          "title": "Step inside the magical sets of the new Harry Potter TV series, from Privet Drive to Diagon Alley",
-          "publisher": "House & Garden",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTELcLpGv8g8buDyCt1pehDdj0bPvi8nTKZKhI1EumfCUNniOSjn5T9vjAEWjI"
         }
       ]
     }
