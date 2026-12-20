@@ -3,17 +3,332 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-20T12:01:16.789078Z",
+  "checked_at": "2026-12-20T12:31:50.171811Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "donald trump cuba",
+      "query": "senators vs blackhawks",
       "approx_searches": "200+",
+      "published_at": "2026-12-20T12:10:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/news/ottawa-senators-chicago-blackhawks-game-preview-december-20-2026",
+        "https://www.nytimes.com/athletic/7873942/2026/12/18/blackhawks-artyom-levshunov-senators-germany/",
+        "https://www.espn.com/nhl/recap/_/gameId/401891810"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/news/ottawa-senators-chicago-blackhawks-game-preview-december-20-2026",
+          "title": "Senators at Blackhawks projected lineups",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7873942/2026/12/18/blackhawks-artyom-levshunov-senators-germany/",
+          "title": "Artyom Levshunov, Blackhawks find their best game of the year in Düsseldorf - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToQU-8cyTb5SJNsmIGPuyuCX1UJPfq_Xt0UjhkXaPTKAp5-NUAhBv38YAglgI"
+        },
+        {
+          "url": "https://www.espn.com/nhl/recap/_/gameId/401891810",
+          "title": "Blackhawks 5-1 Senators (Dec 18, 2026) Game Recap",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8ztOhxMBMdMQieWQqcyv4X5XEQqY2PqBpwOOxKe_41WsOih3lpv2_8wq8J78"
+        }
+      ]
+    },
+    {
+      "query": "aberdeen vs celtic",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T12:10:00Z",
+      "related_news_urls": [
+        "https://www.sportsmole.co.uk/football/aberdeen/preview/aberdeen-vs-celtic-prediction-team-news-lineups_611443.html",
+        "https://sports.yahoo.com/soccer/articles/team-no-mcgregor-celtic-trip-104800118.html",
+        "https://www.bbc.com/sport/articles/ck9d7d1d79v3o"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg-ChuAsE8MovB18vye-FZ5DVyV6XCEodciIWcqNrfCnM495M7EAYmNDR7M8E",
+      "image_credit": "Sports Mole",
+      "news": [
+        {
+          "url": "https://www.sportsmole.co.uk/football/aberdeen/preview/aberdeen-vs-celtic-prediction-team-news-lineups_611443.html",
+          "title": "Preview: Aberdeen vs Celtic - prediction, team news, lineups",
+          "publisher": "Sports Mole",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg-ChuAsE8MovB18vye-FZ5DVyV6XCEodciIWcqNrfCnM495M7EAYmNDR7M8E"
+        },
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/team-no-mcgregor-celtic-trip-104800118.html",
+          "title": "Team’s Up – No McGregor for Celtic’s trip to Pittodrie",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKX4jHy65hMTuZyRsc9jdsw4vdCccT4y1BY7A5cacWUce8oZel9NCI514OZyk"
+        },
+        {
+          "url": "https://www.bbc.com/sport/articles/ck9d7d1d79v3o",
+          "title": "Frick seeks statement Celtic win to transform Dons season",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqlBGw-kWDLQCbwm_wm9TndBUsIKdAb_6cIKjxm24QwdHZnDSi9dwShzMxe1A"
+        }
+      ]
+    },
+    {
+      "query": "jeremiah smith return chances ohio",
+      "approx_searches": "100+",
+      "published_at": "2026-12-20T12:10:00Z",
+      "related_news_urls": [
+        "https://www.cleveland.com/osu/2026/12/could-jeremiah-smith-return-to-ohio-state-for-the-2027-season.html",
+        "https://www.dispatch.com/story/sports/college/football/2026/12/18/jeremiah-smith-nfl-draft-ohio-state-football/93294506007/",
+        "https://roundtable.io/sports/ncaa/ohio-state/football/buckeyes-insider-reveals-pursuit-of-jeremiah-smith-return-is-heating-up"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1r7KH7vHVYk9KlxKtVyzlCVxJxdCiGJl_mgULV9zhe4FgwFg0QDUAkzdaSeU",
+      "image_credit": "Cleveland.com",
+      "news": [
+        {
+          "url": "https://www.cleveland.com/osu/2026/12/could-jeremiah-smith-return-to-ohio-state-for-the-2027-season.html",
+          "title": "Why hasn't Jeremiah Smith officially declared for the NFL Draft yet",
+          "publisher": "Cleveland.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1r7KH7vHVYk9KlxKtVyzlCVxJxdCiGJl_mgULV9zhe4FgwFg0QDUAkzdaSeU"
+        },
+        {
+          "url": "https://www.dispatch.com/story/sports/college/football/2026/12/18/jeremiah-smith-nfl-draft-ohio-state-football/93294506007/",
+          "title": "Is Jeremiah Smith returning to Ohio State? What we know",
+          "publisher": "The Columbus Dispatch",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0HnXEX_zkZbtOQgeQHiicd8T0DEBSrJoo6QhzrGGrMgTp5Onr4yJHkH-gwg8"
+        },
+        {
+          "url": "https://roundtable.io/sports/ncaa/ohio-state/football/buckeyes-insider-reveals-pursuit-of-jeremiah-smith-return-is-heating-up",
+          "title": "Buckeyes Insider Reveals Pursuit of Jeremiah Smith Return is Heating Up",
+          "publisher": "roundtable.io",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQywQi4FCmi1a4anQ7VYosZk8BOAcBdTaSkk33BSHZuPwQHVltq3oDBezJoJnA"
+        }
+      ]
+    },
+    {
+      "query": "atlanta braves",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T12:10:00Z",
+      "related_news_urls": [
+        "https://www.batterypower.com/atlanta-braves-analysis/142158/2026-atlanta-braves-player-review-drake-baldwin",
+        "https://sports.yahoo.com/mlb/articles/braves-news-elieser-hernandez-drake-050100895.html",
+        "https://www.chosun.com/english/sports-en/2026/12/20/VMS4IOFCIVHSDEGCI2Y4IDO45Q/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTV4BVR1u9fo7V5zkJ7H2iq0xjUiQyN_1oZv-Pa1uRPZL2UEmNoaZZezo9OsOk",
+      "image_credit": "Battery Power",
+      "news": [
+        {
+          "url": "https://www.batterypower.com/atlanta-braves-analysis/142158/2026-atlanta-braves-player-review-drake-baldwin",
+          "title": "2026 Atlanta Braves Player Review: Drake Baldwin",
+          "publisher": "Battery Power",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTV4BVR1u9fo7V5zkJ7H2iq0xjUiQyN_1oZv-Pa1uRPZL2UEmNoaZZezo9OsOk"
+        },
+        {
+          "url": "https://sports.yahoo.com/mlb/articles/braves-news-elieser-hernandez-drake-050100895.html",
+          "title": "Braves News: Elieser Hernandez, Drake Baldwin, more",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVZsXel_dTLc_CsYwWN-H7Bb9F0Cfrt2ydTE96kMRsJzQ6FtABM4iX4UHtpNk"
+        },
+        {
+          "url": "https://www.chosun.com/english/sports-en/2026/12/20/VMS4IOFCIVHSDEGCI2Y4IDO45Q/",
+          "title": "Eliezer Hernandez Re-Signs With Atlanta Braves on Minor League Deal",
+          "publisher": "조선일보",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrUTZQ859RK0C3zDvJJR_45JM0JL6ZNuNG6BRCX67cqI37qEQYjopkup3Tcvw"
+        }
+      ]
+    },
+    {
+      "query": "clippers",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T12:00:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/game/_/gameId/401910150/rockets-raptors",
+        "https://www.espn.com/nba/game/_/gameId/401910156/pistons-celtics",
+        "https://www.espn.com/nba/game/_/gameId/401910151/suns-grizzlies"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsxIggdULN1X6XF2qTbs4m1PakWW1ktTR60WCs-kYfBVY7czSvW-vdxPQvs2Q",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/game/_/gameId/401910150/rockets-raptors",
+          "title": "Rockets vs. Raptors (Dec 20, 2026) Live Score",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsxIggdULN1X6XF2qTbs4m1PakWW1ktTR60WCs-kYfBVY7czSvW-vdxPQvs2Q"
+        },
+        {
+          "url": "https://www.espn.com/nba/game/_/gameId/401910156/pistons-celtics",
+          "title": "Pistons vs. Celtics (Dec 20, 2026) Live Score",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPmgrFmH6rOjFEk_ns-fZBA5DgXlS7ye9TsMUxMQHLBkhDzuul4-FbxpCSQXc"
+        },
+        {
+          "url": "https://www.espn.com/nba/game/_/gameId/401910151/suns-grizzlies",
+          "title": "Suns vs. Grizzlies (Dec 20, 2026) Live Score",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7UElO26dtgNE-yN-5tCrAxafbA0yvXtR-E85c3gUzoX-9RvGw3KQGbFlR8mE"
+        }
+      ]
+    },
+    {
+      "query": "new york state police",
+      "approx_searches": "100+",
+      "published_at": "2026-12-20T11:50:00Z",
+      "related_news_urls": [
+        "https://www.localsyr.com/news/local-news/state-trooper-criminal-contempt/",
+        "https://oswegocountytoday.com/news/state-police-arrest-trooper-for-criminal-contempt/",
+        "https://www.wwnytv.com/2026/12/18/state-trooper-arrested-allegedly-violated-order-protection/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa3CRO9Jd-rYkCcmuT94mpzagYuUpEV0SoTtbG0iL3Hdt66J7AN6HeCnYjJ1A",
+      "image_credit": "WSYR",
+      "news": [
+        {
+          "url": "https://www.localsyr.com/news/local-news/state-trooper-criminal-contempt/",
+          "title": "State trooper accused of violating court order, charged with criminal contempt",
+          "publisher": "WSYR",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa3CRO9Jd-rYkCcmuT94mpzagYuUpEV0SoTtbG0iL3Hdt66J7AN6HeCnYjJ1A"
+        },
+        {
+          "url": "https://oswegocountytoday.com/news/state-police-arrest-trooper-for-criminal-contempt/",
+          "title": "State Police arrest Trooper for Criminal Contempt",
+          "publisher": "Oswego County Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeBODSCf6bEL85BXY5ZLNYeGdT6cEmNzpYmVbkr5I-tf5RVEkPOTJl3D6j4wY"
+        },
+        {
+          "url": "https://www.wwnytv.com/2026/12/18/state-trooper-arrested-allegedly-violated-order-protection/",
+          "title": "State trooper arrested, allegedly violated order of protection",
+          "publisher": "WWNY",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRk3iIjRyNeAhKts_3G6_shCQ9vgiTWa-CTttevZcQ9LMFFIRQHki-hadcOPoY"
+        }
+      ]
+    },
+    {
+      "query": "iran war news",
+      "approx_searches": "100+",
+      "published_at": "2026-12-20T11:50:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/",
+        "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations",
+        "https://www.arabnews.com/saudi-arabia/houthi-drone-attacks-jeddah-lpg-firm-3017137"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSO9HlvfbqZeKCUVecoZioZQbdY4GbBOG-xVnqhiNVVu7TUXmdcart0e7lgKDs",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/",
+          "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSO9HlvfbqZeKCUVecoZioZQbdY4GbBOG-xVnqhiNVVu7TUXmdcart0e7lgKDs"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations",
+          "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2J53a-wMTqH_98HcDKQLGJehEkXBWEcLwywOB9sbXkiOiiElx6HjOlWh_Jfc"
+        },
+        {
+          "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-attacks-jeddah-lpg-firm-3017137",
+          "title": "Houthi drone attacks Jeddah LPG firm",
+          "publisher": "Arab News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzgk-Gms-po1nHiXw6NX2HprVSPXaRGpcPWE7I_tBVVKeRg4tfVquuFbdK944"
+        }
+      ]
+    },
+    {
+      "query": "cnn news",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T11:50:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/20/politics/democrats-congress-majority-2028-election",
+        "https://www.dailykos.com/stories/2026/12/17/800143399/community/for-the-good-of-the-party/",
+        "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjizu7Jtrfd8FHDBc9adtfdVAU_shG-ejhZluP7zcPmrT2ZEwKME0dpXL0aYs",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/20/politics/democrats-congress-majority-2028-election",
+          "title": "Trump Country Democrats will change the House — and the party",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjizu7Jtrfd8FHDBc9adtfdVAU_shG-ejhZluP7zcPmrT2ZEwKME0dpXL0aYs"
+        },
+        {
+          "url": "https://www.dailykos.com/stories/2026/12/17/800143399/community/for-the-good-of-the-party/",
+          "title": "For the good of the Party",
+          "publisher": "Daily Kos",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTw3q_dEDYWDmz0E_KvUtQHaucC67e7tox0Tph2YYsaRfv6HRuObfsWuc1t_1I"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtw2LiSWXLPk1RRayOjJg3h3mJmFTFipuQjPq-NR2j5n6YFoPW--Ri1IJZgpw"
+        }
+      ]
+    },
+    {
+      "query": "nj lottery",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T11:50:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/news/articles/nj-lottery-pick-3-pick-050035397.html",
+        "https://www.mcgoo.com.au/check-your-ticket-now-new-jersey-lottery-winning-numbers-for-december-18-2026-pick-3-5-1-2-jersey-cash-5-5-7-38-39-41-did-you-win/",
+        "https://www.theunionstar.com/pick-6-rolls-higher-new-jersey-lottery-winning-numbers-for-december-17-2026-pick-3-6-8-4-jersey-cash-5-2-11-17-19-36-did-your-ticket-win/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zLlOeDOhiNyTcmmv1zMYFy8OtrwesHrl2qpSYdd_UFGPQrKtCgyuauU5Hlw",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/news/articles/nj-lottery-pick-3-pick-050035397.html",
+          "title": "NJ Lottery Pick-3, Pick-4, Cash 5, Pick 6 Lotto winning numbers for Saturday, Dec. 19",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zLlOeDOhiNyTcmmv1zMYFy8OtrwesHrl2qpSYdd_UFGPQrKtCgyuauU5Hlw"
+        },
+        {
+          "url": "https://www.mcgoo.com.au/check-your-ticket-now-new-jersey-lottery-winning-numbers-for-december-18-2026-pick-3-5-1-2-jersey-cash-5-5-7-38-39-41-did-you-win/",
+          "title": "Check Your Ticket Now — New Jersey Lottery Winning Numbers for December 18, 2026: Pick-3 5-1-2, Jersey Cash 5 5-7-38-39-41 — Did You Win?",
+          "publisher": "www.mcgoo.com.au",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQc1VVvdyXoObap_GYMSaMPIxUdcF-himFAGcy2l4nmfJY0BwbUja3TpRcI4ws"
+        },
+        {
+          "url": "https://www.theunionstar.com/pick-6-rolls-higher-new-jersey-lottery-winning-numbers-for-december-17-2026-pick-3-6-8-4-jersey-cash-5-2-11-17-19-36-did-your-ticket-win/",
+          "title": "Pick-6 Rolls Higher — New Jersey Lottery Winning Numbers for December 17, 2026: Pick-3 6-8-4, Jersey Cash 5 2-11-17-19-36 — Did Your Ticket Win?",
+          "publisher": "The Union Star",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpKYIrRwebxQRJo8c7eYMCel1q8iUHFPz4szVGTVX3qrrIQVB7F9H8tiuhXv8"
+        }
+      ]
+    },
+    {
+      "query": "donald trump cuba",
+      "approx_searches": "500+",
       "published_at": "2026-12-20T11:40:00Z",
       "related_news_urls": [
         "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise",
-        "https://www.miamiherald.com/news/nation-world/world/americas/cuba/article318632043.html",
-        "https://www.wsj.com/politics/national-security/trump-cuba-marines-guantanamo-948ffdcd"
+        "https://www.wsj.com/politics/national-security/trump-cuba-marines-guantanamo-948ffdcd",
+        "https://www.cnn.com/2026/12/18/politics/trump-cuba-operation-venezuela"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOAkf5sSTOd2BTQuAQOhrINIRkMIexXGZRVqR4O9sPI6lvYBamAdfdzedu5yU",
       "image_credit": "Al Jazeera",
@@ -26,333 +341,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOAkf5sSTOd2BTQuAQOhrINIRkMIexXGZRVqR4O9sPI6lvYBamAdfdzedu5yU"
         },
         {
-          "url": "https://www.miamiherald.com/news/nation-world/world/americas/cuba/article318632043.html",
-          "title": "Is Cuba miscalculating the threat from the U.S.? Inside Havana’s response",
-          "publisher": "Miami Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQglNhSKnDyHn4muFy_4c0AQtVYBcJr89qFcXAOgLqZwqp_2JOycHac7wq83m0"
-        },
-        {
           "url": "https://www.wsj.com/politics/national-security/trump-cuba-marines-guantanamo-948ffdcd",
           "title": "U.S. Sending Marines to Guantanamo Bay as Trump Hangs Military Threat Over Havana",
           "publisher": "WSJ",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSitFT45AwRwahiFJtvU4n3lcJBJqakd0KHHQpwx-vrlvHv_H3aCWhJGLQbgsY"
-        }
-      ]
-    },
-    {
-      "query": "ncis",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T11:40:00Z",
-      "related_news_urls": [
-        "https://collider.com/ncis-franchise-2027-cbs-comeback/",
-        "https://www.yahoo.com/entertainment/tv/articles/ncis-just-made-most-frustrating-191505600.html",
-        "https://www.tvinsider.com/gallery/ncis-season-24-episode-9-knight-undercover-prison-photos/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwirPQNiDnHPL4MENoDegqc0ury-sxpTK2h8IKe0uoK8FDxL944v81vnurGuE",
-      "image_credit": "Collider",
-      "news": [
-        {
-          "url": "https://collider.com/ncis-franchise-2027-cbs-comeback/",
-          "title": "‘NCIS’ Is Officially Returning in 2027 With a Very Big Twist",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwirPQNiDnHPL4MENoDegqc0ury-sxpTK2h8IKe0uoK8FDxL944v81vnurGuE"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/ncis-just-made-most-frustrating-191505600.html",
-          "title": "‘NCIS’ Just Made Its Most Frustrating Choice With Season 24",
-          "publisher": "Yahoo",
+          "url": "https://www.cnn.com/2026/12/18/politics/trump-cuba-operation-venezuela",
+          "title": "Why a Cuba operation may not be as clean as the Venezuela raid",
+          "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjexFB9DukP6j0ggCjlyVtLfOORJ8sLbq3ru8GTRZt4tRSbxt4APmLAioajYw"
-        },
-        {
-          "url": "https://www.tvinsider.com/gallery/ncis-season-24-episode-9-knight-undercover-prison-photos/",
-          "title": "‘NCIS’ Photos: Knight Goes Undercover in a Women’s Prison",
-          "publisher": "TV Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrXgTY1_mf83cY6L6dE0nMp529we0tvYIh7WGh8jWftSY8JyuI565Wd2AbYlA"
-        }
-      ]
-    },
-    {
-      "query": "philadelphia phillies",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T11:40:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/mlb/articles/area-could-surprising-strength-phillies-220002374.html",
-        "https://www.prospectslive.com/2027-dynasty-outlooks-philadelphia-phillies/",
-        "https://www.si.com/mlb/phillies/onsi/one-major-reason-phillies-will-be-better-in-2027-than-2026"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAQ8-iG6-QnFRAL_789wcYt4FJfz9EeMdh3-bxwITwUNhvBwed5xH5OBKmAqs",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/mlb/articles/area-could-surprising-strength-phillies-220002374.html",
-          "title": "This Area Could Be a Surprising Strength for Phillies Next Year",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAQ8-iG6-QnFRAL_789wcYt4FJfz9EeMdh3-bxwITwUNhvBwed5xH5OBKmAqs"
-        },
-        {
-          "url": "https://www.prospectslive.com/2027-dynasty-outlooks-philadelphia-phillies/",
-          "title": "2027 Dynasty Outlooks: Philadelphia Phillies",
-          "publisher": "Prospects Live",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzUe5l9guJOkyyr6Lhw0boG0Fg9uiFCs5u_Gj-qGe-yEXKZHpmK4fNu05JY4Y"
-        },
-        {
-          "url": "https://www.si.com/mlb/phillies/onsi/one-major-reason-phillies-will-be-better-in-2027-than-2026",
-          "title": "One Major Reason Phillies Will Be Better in 2027 Than 2026",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqsVjfgxDhb5xg70KOgaTj0zg2BFCcUavDhLIpf73bCW3h34R7cd7aZf_ajMw"
-        }
-      ]
-    },
-    {
-      "query": "antti niemi died",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T11:30:00Z",
-      "related_news_urls": [
-        "https://chicago.suntimes.com/blackhawks/2026/12/20/antti-niemi-death-blackhawks-goaltender-2010-stanley-cup",
-        "https://nypost.com/2026/12/20/sports/antti-niemi-blackhawks-stanley-cup-champion-and-nhl-goalie-dead-at-43/",
-        "https://sanjosehockeynow.com/san-jose-sharks-antti-niemi-death/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLjpHgq8UI6wxACd6FaNnJ6BccDWWnAnFb2FAYPB4YBwIMKgKXlBfS7LMztAE",
-      "image_credit": "Chicago Sun-Times",
-      "news": [
-        {
-          "url": "https://chicago.suntimes.com/blackhawks/2026/12/20/antti-niemi-death-blackhawks-goaltender-2010-stanley-cup",
-          "title": "Antti Niemi, Blackhawks' goaltender during 2010 Stanley Cup run, dies at 43",
-          "publisher": "Chicago Sun-Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLjpHgq8UI6wxACd6FaNnJ6BccDWWnAnFb2FAYPB4YBwIMKgKXlBfS7LMztAE"
-        },
-        {
-          "url": "https://nypost.com/2026/12/20/sports/antti-niemi-blackhawks-stanley-cup-champion-and-nhl-goalie-dead-at-43/",
-          "title": "Stanley Cup champion Antti Niemi dead at 43",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSu_GAHq68LbeIBYAd9p1CbsI6oD_KiHE6J56F0_PR6TcWmlussGaTIqQu-Lls"
-        },
-        {
-          "url": "https://sanjosehockeynow.com/san-jose-sharks-antti-niemi-death/",
-          "title": "Niemi, Long-Time Sharks Goalie, Dies at 43",
-          "publisher": "San Jose Hockey Now",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvlbZACkI6tG5VcBDJ6mXRpg2x_shprQuh39s4b8YZ8SIzCM2Nn4SHABqnejM"
-        }
-      ]
-    },
-    {
-      "query": "solstice 2026",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T11:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/19/briefing/short-story.html",
-        "https://phys.org/news/2026-12-peak-darkness-winter-solstice-monday.html",
-        "https://www.pressherald.com/2026/12/16/11-winter-solstice-celebrations-in-maine/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIWmwLrL31NSjJCJVAL7imlgqIdEeQWQHvOQ_xiQk4WNyMXq0RwqDebrBFle4",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/19/briefing/short-story.html",
-          "title": "Short Story",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIWmwLrL31NSjJCJVAL7imlgqIdEeQWQHvOQ_xiQk4WNyMXq0RwqDebrBFle4"
-        },
-        {
-          "url": "https://phys.org/news/2026-12-peak-darkness-winter-solstice-monday.html",
-          "title": "Peak darkness arrives with the winter solstice on Monday, but it only gets brighter from there",
-          "publisher": "Phys.org",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDpd6Sdan3IwlAQSKFwqNmChr6cLk5uT2MoXo4acHub2onWBI7iH8JgInF-So"
-        },
-        {
-          "url": "https://www.pressherald.com/2026/12/16/11-winter-solstice-celebrations-in-maine/",
-          "title": "11 winter solstice celebrations in Maine",
-          "publisher": "The Portland Press Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8iToNcJDKdrxIuCPxE-22ApIhaYkN6Su7-_rHiLer19L4JthEAu6VGB_slec"
-        }
-      ]
-    },
-    {
-      "query": "weather miami",
-      "approx_searches": "100+",
-      "published_at": "2026-12-20T11:30:00Z",
-      "related_news_urls": [
-        "https://www.clickorlando.com/weather/2026/12/18/another-shot-of-cold-air-arrives-saturday/",
-        "https://www.wesh.com/article/chilly-dry-weekend-before-a-major-warm-up-forecast-1219/74749120",
-        "https://www.tallahassee.com/story/news/2026/12/18/north-florida-forecast-raises-christmas-severe-weather-threat/93293821007/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFoIJgIkApstf-HY3rfxp3naA13hFk_zv9VFmWiCAnLwdDu9jiMTWIqmovtYo",
-      "image_credit": "WKMG",
-      "news": [
-        {
-          "url": "https://www.clickorlando.com/weather/2026/12/18/another-shot-of-cold-air-arrives-saturday/",
-          "title": "Another shot of cold air arrives Saturday",
-          "publisher": "WKMG",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFoIJgIkApstf-HY3rfxp3naA13hFk_zv9VFmWiCAnLwdDu9jiMTWIqmovtYo"
-        },
-        {
-          "url": "https://www.wesh.com/article/chilly-dry-weekend-before-a-major-warm-up-forecast-1219/74749120",
-          "title": "Chilly & dry weekend before a major warm-up | Forecast 12/19",
-          "publisher": "WESH",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSS0ZGEvUAPk5ljhb4rbsEa4klmyY1W_NVUf6B6YoXOS5hwwlqGhZ3N7tFNN6c"
-        },
-        {
-          "url": "https://www.tallahassee.com/story/news/2026/12/18/north-florida-forecast-raises-christmas-severe-weather-threat/93293821007/",
-          "title": "Will weather outside be frightful in Tallahassee just before Christmas?",
-          "publisher": "Tallahassee Democrat",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0OnvSPQEgtfv9QNdaGpIN2hNOIlH05HiDLreRaj-1v3X-1R3I-3hJ9EnXPME"
-        }
-      ]
-    },
-    {
-      "query": "fiorentina vs bologna",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-20T11:20:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cwvg2d1qvq2mt",
-        "https://www.sportsmole.co.uk/football/fiorentina/preview/fiorentina-vs-bologna-prediction-team-news-lineups_611461.html",
-        "https://onefootball.com/en/news/palladino-dazn-i-left-fond-memories-in-florence-i-left-43996070"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cwvg2d1qvq2mt",
-          "title": "Fiorentina vs Bologna: Italian Serie A stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
-        },
-        {
-          "url": "https://www.sportsmole.co.uk/football/fiorentina/preview/fiorentina-vs-bologna-prediction-team-news-lineups_611461.html",
-          "title": "Preview: Fiorentina vs Bologna - prediction, team news, lineups",
-          "publisher": "Sports Mole",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwUtOFoILoDFFfSWv9paDsrTGTuRueHQc_EUqPuASWuH0m-xfYsPzX6LbpPo8"
-        },
-        {
-          "url": "https://onefootball.com/en/news/palladino-dazn-i-left-fond-memories-in-florence-i-left-43996070",
-          "title": "Palladino (DAZN): I left fond memories in Florence, I left…\"",
-          "publisher": "OneFootball",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSh11aTX0TdI5wxmk7io7-KPr3BLCfgqDnqiZvopxbp-TK3OcS-kRxUEObql2Q"
-        }
-      ]
-    },
-    {
-      "query": "retirement",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T11:10:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
-        "https://demokratis.co.id/en/congress-retirement-savings-reforms-secure",
-        "https://www.lsbr.uk/news/congress-could-take-another-crack-at-improving-the-u-s-retirement-savings-system-via-secure-3-0-here-s-what-may-be-on-the-table"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfJaQWm_1cNjQ3uuzsKvAS7724DNERWaCSfFpu7UsvF4-HNE4RI8PpKtydiBM",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
-          "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfJaQWm_1cNjQ3uuzsKvAS7724DNERWaCSfFpu7UsvF4-HNE4RI8PpKtydiBM"
-        },
-        {
-          "url": "https://demokratis.co.id/en/congress-retirement-savings-reforms-secure",
-          "title": "Congress Weighs New Retirement Savings Reforms Under Secure 3.0",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTP_Kg8lmTAgCKQA03_3ITGHGGb8k_t1uFstHV4bwWzp8KMdrhM7tFIw59Y6xU"
-        },
-        {
-          "url": "https://www.lsbr.uk/news/congress-could-take-another-crack-at-improving-the-u-s-retirement-savings-system-via-secure-3-0-here-s-what-may-be-on-the-table",
-          "title": "Congress could take another crack at improving the U.S. r...",
-          "publisher": "London School of Business and Research (LSBR)",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfJaQWm_1cNjQ3uuzsKvAS7724DNERWaCSfFpu7UsvF4-HNE4RI8PpKtydiBM"
-        }
-      ]
-    },
-    {
-      "query": "apple iphone settlement",
-      "approx_searches": "100+",
-      "published_at": "2026-12-20T11:10:00Z",
-      "related_news_urls": [
-        "https://www.livenowfox.com/news/apple-iphone-settlement-deadline-monday-claim-up-95-now",
-        "https://www.usatoday.com/story/money/personal-finance/income/2026/12/20/apple-settlement-for-iphone-owners/93309785007/",
-        "https://www.cleveland.com/news/2026/12/apple-customers-could-get-95-but-should-act-fast.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwMDYYlbqOoVHnVnnRcSdhyaYe4ZXfVJblE6dwe0vnMBkBxhHO-fPwteiHLLw",
-      "image_credit": "LiveNOW from FOX",
-      "news": [
-        {
-          "url": "https://www.livenowfox.com/news/apple-iphone-settlement-deadline-monday-claim-up-95-now",
-          "title": "Apple iPhone settlement deadline Monday: Claim up to $95 now",
-          "publisher": "LiveNOW from FOX",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwMDYYlbqOoVHnVnnRcSdhyaYe4ZXfVJblE6dwe0vnMBkBxhHO-fPwteiHLLw"
-        },
-        {
-          "url": "https://www.usatoday.com/story/money/personal-finance/income/2026/12/20/apple-settlement-for-iphone-owners/93309785007/",
-          "title": "Own one of these iPhones? Claim your share of Apple's $250M",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi056vKDOONN70G4T6WgomumLm_j8Fr7ahenUXrb_7EkzYCDmeLahXsaVD9tM"
-        },
-        {
-          "url": "https://www.cleveland.com/news/2026/12/apple-customers-could-get-95-but-should-act-fast.html",
-          "title": "Apple customers could get $95, but should act fast",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXMhCj1LTLeU0BzCtAaZujHXo6Neirf3zdDggm0KZ_aHLE-ac75_yyRdQDunI"
-        }
-      ]
-    },
-    {
-      "query": "singapore",
-      "approx_searches": "100+",
-      "published_at": "2026-12-20T11:10:00Z",
-      "related_news_urls": [
-        "https://www.ewtnnews.com/world/asia-pacific/sunday-is-their-only-day-off-how-singapore-s-migrant-catholics-keep-the-faith",
-        "https://www.ucanews.com/news/foreign-catholics-in-singapores-church-guests-or-members/116727",
-        "https://saltandlight.sg/news/international-migrant-day-where-migrants-worship-and-fellowship-in-singapore/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6CXd8zkrp0vhJ5mXsv_O_8AKeXSwacjQW0TD_XDuP3abjzU4qBaZpLv2RMI8",
-      "image_credit": "EWTN News",
-      "news": [
-        {
-          "url": "https://www.ewtnnews.com/world/asia-pacific/sunday-is-their-only-day-off-how-singapore-s-migrant-catholics-keep-the-faith",
-          "title": "Sunday is their only day off: How Singapore’s migrant Catholics keep the faith",
-          "publisher": "EWTN News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6CXd8zkrp0vhJ5mXsv_O_8AKeXSwacjQW0TD_XDuP3abjzU4qBaZpLv2RMI8"
-        },
-        {
-          "url": "https://www.ucanews.com/news/foreign-catholics-in-singapores-church-guests-or-members/116727",
-          "title": "Foreign Catholics in Singapore's Church: Guests or members?",
-          "publisher": "ucanews.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEEEqQlZq14l3r3IyRtw89H5qHBIRkVLtgf3ztRdnj9SKeAmLijDDazqHNbrk"
-        },
-        {
-          "url": "https://saltandlight.sg/news/international-migrant-day-where-migrants-worship-and-fellowship-in-singapore/",
-          "title": "International Migrants Day: Where migrants worship and fellowship in Singapore",
-          "publisher": "Salt&Light",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUnIcNv2arx5aeHAffm4QRz7ZVmueDWKz-3KoXF6hdp62z3qbshcBBt50ygkc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyskMLPq6JD5s7_3VNcMUuqEEJcpz5RBW2fgi0XtlM5rh8tn7dj8xve61m7-c"
         }
       ]
     }
