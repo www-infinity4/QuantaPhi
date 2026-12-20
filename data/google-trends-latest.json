@@ -3,7 +3,7 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-20T06:34:44.469916Z",
+  "checked_at": "2026-12-20T07:00:56.800387Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
@@ -11,20 +11,13 @@
       "approx_searches": "5000+",
       "published_at": "2026-12-20T06:20:00Z",
       "related_news_urls": [
-        "https://deadline.com/2026/12/avengers-doomsday-post-credit-scene-explained-savage-land-1237252656/",
         "https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/",
-        "https://mashable.com/entertainment/avengers-doomsday-ending-explainer-tony-stark"
+        "https://mashable.com/entertainment/avengers-doomsday-ending-explainer-tony-stark",
+        "https://www.slashfilm.com/2349723/why-avengers-doomsday-final-scene-tony-stark-marvel-worst-ending/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjiwzZZV4c54wf8p7dY-i03sJ0PPyWuyc9A3cPY5a6EhMja4uce4AcGzr8mzU",
-      "image_credit": "Deadline",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyLtGDMxMl86N8I5xtsXVgN97Ps3_-9sKbu1aY_lzL1O6lH6icnn8F6Gjqtf0",
+      "image_credit": "Engadget",
       "news": [
-        {
-          "url": "https://deadline.com/2026/12/avengers-doomsday-post-credit-scene-explained-savage-land-1237252656/",
-          "title": "'Avengers: Doomsday' Post-Credit Scene Explained: What Is The Savage Land?",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjiwzZZV4c54wf8p7dY-i03sJ0PPyWuyc9A3cPY5a6EhMja4uce4AcGzr8mzU"
-        },
         {
           "url": "https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/",
           "title": "Disney's Infinity Vision Is The Only Good Thing To Come Out Of Avengers: Doomsday",
@@ -38,6 +31,13 @@
           "publisher": "Mashable",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEwiBIYzCmlD99U_kF3VhZbOYp3_gm5OGfkH9Mpfrn-lNmWuCWNUEUO12etsk"
+        },
+        {
+          "url": "https://www.slashfilm.com/2349723/why-avengers-doomsday-final-scene-tony-stark-marvel-worst-ending/",
+          "title": "Avengers: Doomsday's Final Scene Is Marvel's Most Divisive Ending Yet (And Its Worst)",
+          "publisher": "SlashFilm",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQe7E55Ge9roVMQYMI-1WvludeJpeQV8PjDflHvn0AEYUTOOcVPCo0OSF4qjxI"
         }
       ]
     },
@@ -47,8 +47,8 @@
       "published_at": "2026-12-20T06:20:00Z",
       "related_news_urls": [
         "https://www.imdb.com/news/ni66160810/?ref_=nwc_art_perm",
-        "https://www.tvline.com/2346365/hugh-jackman-the-simpsons-role-explained/",
-        "https://www.imdb.com/news/ni66161282/?ref_=nmnw_art_perm"
+        "https://demokratis.co.id/en/hugh-jackman-simpsons-guest-role",
+        "https://www.tvline.com/2346365/hugh-jackman-the-simpsons-role-explained/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjzOGyU_zLwLBI4nczqXHanoD6NPHd_4DlZew52dpV715fMQp_TNJjzsR7Exo",
       "image_credit": "IMDb",
@@ -61,24 +61,24 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjzOGyU_zLwLBI4nczqXHanoD6NPHd_4DlZew52dpV715fMQp_TNJjzsR7Exo"
         },
         {
+          "url": "https://demokratis.co.id/en/hugh-jackman-simpsons-guest-role",
+          "title": "Hugh Jackman Joins The Simpsons After Earlier Rejection",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlSPUyep49tKMqcppVM6o98xmVITEINFp9H0KhmxMaA1zfRIfHbFnrT_lTVk4"
+        },
+        {
           "url": "https://www.tvline.com/2346365/hugh-jackman-the-simpsons-role-explained/",
           "title": "Hugh Jackman's The Simpsons Role Explained",
           "publisher": "TVLine",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwaBcHNxVSlyjR9oSqvOzrPPvV8Pieivs5nxfglkLUzxoAFM9HAgaBlgQaNe4"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66161282/?ref_=nmnw_art_perm",
-          "title": "Hugh Jackman & Ridley Scott's Adaptation of 143-Year-Old Classic Adds 3 TV Stars",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiwjJqey9J3Og5XV7gC02Irfof5kPMqoQklcUCqkjtYg11-XwfOrdw1O12PQs"
         }
       ]
     },
     {
       "query": "is doom a tony stark variant",
-      "approx_searches": "1000+",
+      "approx_searches": "500+",
       "published_at": "2026-12-20T06:10:00Z",
       "related_news_urls": [
         "https://www.yahoo.com/entertainment/movies/articles/avengers-secret-wars-fans-think-172223764.html",
@@ -147,41 +147,6 @@
       ]
     },
     {
-      "query": "olivia rodrigo tour",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T06:10:00Z",
-      "related_news_urls": [
-        "https://www.latimes.com/entertainment-arts/music/story/2026-12-18/olivia-rodrigo-unraveled-tour-all-woman-band",
-        "https://www.kcra.com/article/olivia-rodrigo-concerts-fans-business-downtown-sacramento/74727810",
-        "https://www.sacbee.com/news/local/article318567025.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDjlhipkbAFk1HKX2ahDiV3olQNrvGbDppznQ5FKw3Kx6LgKvUtrNSfV7nv4o",
-      "image_credit": "Los Angeles Times",
-      "news": [
-        {
-          "url": "https://www.latimes.com/entertainment-arts/music/story/2026-12-18/olivia-rodrigo-unraveled-tour-all-woman-band",
-          "title": "Meet the all-woman road band powering Olivia Rodrigo’s world tour",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDjlhipkbAFk1HKX2ahDiV3olQNrvGbDppznQ5FKw3Kx6LgKvUtrNSfV7nv4o"
-        },
-        {
-          "url": "https://www.kcra.com/article/olivia-rodrigo-concerts-fans-business-downtown-sacramento/74727810",
-          "title": "Olivia Rodrigo concerts bring fans, drive business in downtown Sacramento",
-          "publisher": "KCRA",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToljVW1aPItTo8568EHYqvFIO6_u8Gur6vbUX_5tZvOH5joruYkFfHEmOE5hI"
-        },
-        {
-          "url": "https://www.sacbee.com/news/local/article318567025.html",
-          "title": "Olivia Rodrigo fans wrap up and line up with high ‘expectations’ for Sacramento concerts",
-          "publisher": "Sacramento Bee",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSAiQQd_wYognxeyBgMd3WycDD5U_42iw680ppCVdiok6mdtdgodK_jGOrh1us"
-        }
-      ]
-    },
-    {
       "query": "sicario",
       "approx_searches": "200+",
       "published_at": "2026-12-20T06:10:00Z",
@@ -217,37 +182,72 @@
       ]
     },
     {
-      "query": "danny ramirez",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-20T06:00:00Z",
+      "query": "olivia rodrigo tour",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T06:10:00Z",
       "related_news_urls": [
-        "https://editorial.rottentomatoes.com/article/avengers-doomsday-audience-reviews/",
-        "https://www.theringer.com/2026/12/17/movies/avengers-doomsday-review-doctor-doom-robert-downey-jr-chris-evans",
-        "https://www.morningbrew.com/stories/is-doomsday-so-bad-that-it-will-hurt-disneys-stock"
+        "https://www.latimes.com/entertainment-arts/music/story/2026-12-18/olivia-rodrigo-unraveled-tour-all-woman-band",
+        "https://peradaban.id/en/rodrigo-all-women-tour-business",
+        "https://demokratis.co.id/en/rodrigo-all-women-unraveled-band"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXzLL6GA8opCTjV7T4B084rVkrvvpr_7uIq5QV79cHLKd_e6hf2DaRrjYdnjE",
-      "image_credit": "Rotten Tomatoes",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDjlhipkbAFk1HKX2ahDiV3olQNrvGbDppznQ5FKw3Kx6LgKvUtrNSfV7nv4o",
+      "image_credit": "Los Angeles Times",
       "news": [
         {
-          "url": "https://editorial.rottentomatoes.com/article/avengers-doomsday-audience-reviews/",
-          "title": "Avengers: Doomsday Audience Reviews: The Avengers Shine In A Movie As Chaotic As The Multiverse",
-          "publisher": "Rotten Tomatoes",
+          "url": "https://www.latimes.com/entertainment-arts/music/story/2026-12-18/olivia-rodrigo-unraveled-tour-all-woman-band",
+          "title": "Meet the all-woman road band powering Olivia Rodrigo’s world tour",
+          "publisher": "Los Angeles Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXzLL6GA8opCTjV7T4B084rVkrvvpr_7uIq5QV79cHLKd_e6hf2DaRrjYdnjE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDjlhipkbAFk1HKX2ahDiV3olQNrvGbDppznQ5FKw3Kx6LgKvUtrNSfV7nv4o"
         },
         {
-          "url": "https://www.theringer.com/2026/12/17/movies/avengers-doomsday-review-doctor-doom-robert-downey-jr-chris-evans",
-          "title": "‘Avengers: Doomsday’ Is Apocalyptic—Just Not the Way Marvel Intended",
-          "publisher": "The Ringer",
+          "url": "https://peradaban.id/en/rodrigo-all-women-tour-business",
+          "title": "Olivia Rodrigo Leads All-Women Band as Tour Boosts Business",
+          "publisher": "Peradaban.id",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUEJ7RrbKaIPhakR1vFEgk-8OdtTuG6TRKRPODaGk7OHOGpie9ydtSxBpIjTA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2j-0nccLj-bja1tqy-R8knkAizN7IncLg7MyOK4Xdn0mhtmq5Dqxx6a1y6FM"
         },
         {
-          "url": "https://www.morningbrew.com/stories/is-doomsday-so-bad-that-it-will-hurt-disneys-stock",
-          "title": "Is ‘Doomsday’ so bad that it will hurt Disney’s stock?",
-          "publisher": "Morning Brew",
+          "url": "https://demokratis.co.id/en/rodrigo-all-women-unraveled-band",
+          "title": "Olivia Rodrigo Leads All-Women Band on Unraveled Tour",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJdvLJOHQA4siVUgsxBv8hJZRWksMpNzqRh8zIM0QBFcxBNRSoKPX2w3nwgYI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMZRu-IgiwHcVmRk3sq2_Fnube9PNSSHwc0quN4G-5_QcpMHL2G2o1CQQQfPU"
+        }
+      ]
+    },
+    {
+      "query": "timothee chalamet snl",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T06:00:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/timothee-chalamet-snl-curtain-guardrails-ai-1237255132/",
+        "https://www.thewrap.com/creative-content/tv-shows/timothee-chalamet-f-bomb-snl-impassioned-plea-guardrails-ai/",
+        "https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-guardrails-ai-snl-1236780876/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqbd5i3Pw9SlTrTS5jPViknjs06n7d7GOUYXU2mJakpOL27ERMx6HQ0cURn_4",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/timothee-chalamet-snl-curtain-guardrails-ai-1237255132/",
+          "title": "Timothée Chalamet Uses ‘SNL’ Curtain To Urge Govt To “Put Some Guardrails” On AI “Because We Don’t All Wanna F*cking Die”",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqbd5i3Pw9SlTrTS5jPViknjs06n7d7GOUYXU2mJakpOL27ERMx6HQ0cURn_4"
+        },
+        {
+          "url": "https://www.thewrap.com/creative-content/tv-shows/timothee-chalamet-f-bomb-snl-impassioned-plea-guardrails-ai/",
+          "title": "Timothée Chalamet Drops F-Bomb on 'SNL' With Impassioned Plea for Guardrails on AI: 'We Don't All Want To F–king Die'",
+          "publisher": "TheWrap",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSx1MN-24CAA7NFM9Ev0SiEFQ7rr8jQ_vjsrxpSpBycK01b7QhgAvFo4XoOrQk"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-guardrails-ai-snl-1236780876/",
+          "title": "Timothée Chalamet Calls for “Guardrails” on AI During ‘SNL’ Goodnights",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIBOKb0unV9STLwrd4mJ9E4YPDUMqtkkcfAgy_bGBsiEHpA6kyEoXwpm_eNaY"
         }
       ]
     },
@@ -287,72 +287,72 @@
       ]
     },
     {
-      "query": "lindsay lohan",
+      "query": "danny ramirez",
       "approx_searches": "200+",
       "published_at": "2026-12-20T06:00:00Z",
       "related_news_urls": [
-        "https://people.com/lindsay-lohan-shares-throwback-photo-says-only-she-knew-lessons-shed-learn-12390888",
-        "https://entertainmentnow.com/celebrity/lindsay-lohan-throwback-childhood-lessons/",
-        "https://minutemirror.com.pk/lindsay-lohan-gets-emotional-looking-back-at-childhood-675787/"
+        "https://www.yahoo.com/entertainment/celebrity/articles/simu-liu-addresses-anthony-mackie-172842979.html",
+        "https://www.ctvnews.ca/entertainment/article/simu-lius-co-star-claimed-they-bonded-over-their-shared-hatred-of-another-actor-heres-what-he-says-actually-happened/",
+        "https://people.com/simu-liu-anthony-mackie-comment-bonding-over-hating-actor-12390349"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRzPKsT8udcLsad1_Cy29U38r6bEprZ4uC26-SoREqlKBObMjY9BpuGV_Gj1o",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTMuvmR0rzJk-XVyEShcHEicYlF4mkzBJJ_N5BErxscG32fbIIGHW_tF2f7Hk",
+      "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://people.com/lindsay-lohan-shares-throwback-photo-says-only-she-knew-lessons-shed-learn-12390888",
-          "title": "Lindsay Lohan Shares Throwback Photo of Herself, Says ‘If Only She Knew’ the ‘Lessons She’d Learn’",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/simu-liu-addresses-anthony-mackie-172842979.html",
+          "title": "Simu Liu addresses Anthony Mackie’s comment about hating an “Avengers: Doomsday ”costar",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTMuvmR0rzJk-XVyEShcHEicYlF4mkzBJJ_N5BErxscG32fbIIGHW_tF2f7Hk"
+        },
+        {
+          "url": "https://www.ctvnews.ca/entertainment/article/simu-lius-co-star-claimed-they-bonded-over-their-shared-hatred-of-another-actor-heres-what-he-says-actually-happened/",
+          "title": "'Avengers: Doomsday': Simu Liu on bonding with Anthony Mackie",
+          "publisher": "CTV News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLSwS8pyFxox70lmUEpLlrP-Fymba4N767ay1dstpjRzu65q_TwHoJwrFYJcQ"
+        },
+        {
+          "url": "https://people.com/simu-liu-anthony-mackie-comment-bonding-over-hating-actor-12390349",
+          "title": "Simu Liu Addresses Anthony Mackie’s Comment About Bonding Over Hating an Actor",
           "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRzPKsT8udcLsad1_Cy29U38r6bEprZ4uC26-SoREqlKBObMjY9BpuGV_Gj1o"
-        },
-        {
-          "url": "https://entertainmentnow.com/celebrity/lindsay-lohan-throwback-childhood-lessons/",
-          "title": "Lindsay Lohan Shares Throwback From Her Childhood as She Reflects on the Lessons She’s Learned",
-          "publisher": "EntertainmentNow",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNg2L0LJ1PvtcuPOmJ2k5trSKpbaodrfWnaQ_HDHUKJNIO__skw75Ms4-Ujlw"
-        },
-        {
-          "url": "https://minutemirror.com.pk/lindsay-lohan-gets-emotional-looking-back-at-childhood-675787/",
-          "title": "Lindsay Lohan gets emotional looking back at childhood",
-          "publisher": "Minute Mirror",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT685gbRu8PwfQADttQlS_y-kJnck6sPHsRHLWfn2Rc8K_uyPwjjA-mbOSfMo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTpMTgFDAdKRIRscwunCLPXT4bR0gh7DOTnEat0WrBZIdZPO-3YIxYcbguWf0"
         }
       ]
     },
     {
-      "query": "anya taylor joy",
-      "approx_searches": "200+",
+      "query": "did tobey maguire survive in doomsday",
+      "approx_searches": "1000+",
       "published_at": "2026-12-20T06:00:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/anya-taylor-joy-says-zendaya-150200562.html",
-        "https://www.essence.com/entertainment/dune-part-three/",
-        "https://www.usatoday.com/videos/entertainment/movies/2026/12/15/zendaya-and-anya-taylor-joy-talk-dune-part-three-red-carpet-fashionzendaya-and-anya-taylor-joy-love/93241286007/"
+        "https://www.forbes.com/sites/paultassi/2026/12/19/why-ant-man-and-possibly-thor-dont-really-die-in-avengers-doomsday/",
+        "https://time.com/article/2026/12/18/everyone-who-dies-in-avengers-doomsday/",
+        "https://www.yahoo.com/entertainment/movies/article/who-dies-in-avengers-doomsday-all-the-major-character-deaths-explained-083559403.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLVmbdvZHpdk0R8VbW8joKcLUp8fNTA6BP-vN154nfjnnF1Wk7wh8HAkpyp1o",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRy3ACVZCFsbeVH7Q775l0B3bIXx-ncg5EnfpGOUeravAi0xzzwLhAaxsfotzw",
+      "image_credit": "Forbes",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/anya-taylor-joy-says-zendaya-150200562.html",
-          "title": "Anya Taylor-Joy Says Zendaya Has an ‘Insane Amount’ of ‘Really Scary Facts’: ‘You Keep Us Healthy and Safe’ (Exclusive)",
+          "url": "https://www.forbes.com/sites/paultassi/2026/12/19/why-ant-man-and-possibly-thor-dont-really-die-in-avengers-doomsday/",
+          "title": "Why Ant-Man And Possibly Thor Don’t Really Die In ‘Avengers: Doomsday’",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRy3ACVZCFsbeVH7Q775l0B3bIXx-ncg5EnfpGOUeravAi0xzzwLhAaxsfotzw"
+        },
+        {
+          "url": "https://time.com/article/2026/12/18/everyone-who-dies-in-avengers-doomsday/",
+          "title": "'Avengers: Doomsday': A Complete Accounting of Everyone Who Dies",
+          "publisher": "Time Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-ab3AfMv3Xi8nMVoW7q6l1nlCljjjdcbckWpMauW0aoy3YmLPjLmAHGTdEOs"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/article/who-dies-in-avengers-doomsday-all-the-major-character-deaths-explained-083559403.html",
+          "title": "Who dies in 'Avengers: Doomsday'? All the major character deaths explained.",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLVmbdvZHpdk0R8VbW8joKcLUp8fNTA6BP-vN154nfjnnF1Wk7wh8HAkpyp1o"
-        },
-        {
-          "url": "https://www.essence.com/entertainment/dune-part-three/",
-          "title": "Zendaya And Anya Taylor-Joy Examine The Price Of Loyalty In ‘Dune: Part Three’",
-          "publisher": "Essence",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFzXdncgJu7ZJYrySrPLaUqlP09KWdkJh4BajBT6UAhfUwVyioCMUwUJP0QXY"
-        },
-        {
-          "url": "https://www.usatoday.com/videos/entertainment/movies/2026/12/15/zendaya-and-anya-taylor-joy-talk-dune-part-three-red-carpet-fashionzendaya-and-anya-taylor-joy-love/93241286007/",
-          "title": "Why Zendaya and Anya Taylor-Joy don't coordinate their premiere looks",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQo8hI6c4WP64MqsiWOcJBqcI8U44YKSTmrYR9EJoHo2CyJnXhHEoy49iThX1Y"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI6JnMOTiZNPd4_d_Wrcrd_CJC7ZrvdLwsAuMBXbMW8kXtfkFUYt4X3rZs3gc"
         }
       ]
     }
