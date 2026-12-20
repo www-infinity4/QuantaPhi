@@ -48,11 +48,6 @@ function saveChoice(kind,id=''){
  state=saved.state;return true;
 }
 const shareChange=()=>window.dispatchEvent(new CustomEvent('quantaphi:feed-updated',{detail:{origin:'public-feed'}}));
-function choose(card){
- if(!card)return;
- if(current&&current!==card.id)state=markViewed(state,current);
- current=card.id;persist();
-}
 function open(card){
  state=markOpened(safeRead(),card.id);persist();shareChange();
  const target=card.route;
