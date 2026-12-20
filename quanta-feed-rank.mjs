@@ -6,6 +6,12 @@ export const FEED_STORAGE_KEY='quanta:discovery:anonymous:v1';
 export const FEED_TABS=Object.freeze(['public','for-you','following']);
 const validId=id=>typeof id==='string'&&/^[a-z0-9-]{1,70}$/.test(id);
 const bounded=n=>Number.isFinite(n)&&n>0?Math.min(5000,Math.floor(n)):0;
+const followIds=value=>[...new Set((Array.isArray(value)?value:[]).filter(validId))];
+function cleanPowerChain(raw,following){
+ const direct=new Set(following);
+ return {seeds:followIds(raw?.seeds).filter(id=>direct.has(id)),
+  excluded:followIds(raw?.excluded).filter(id=>!direct.has(id))};
+}
 export const cleanFeedState=raw=>{
  const r=raw&&typeof raw==='object'&&!Array.isArray(raw)?raw:{};
  const following=[...new Set((Array.isArray(r.following)?r.following:[]).filter(validId).slice(0,800))];
@@ -21,7 +27,7 @@ export const cleanFeedState=raw=>{
   for(const [to,n] of Object.entries(row).slice(0,80))if(validId(to)&&to!==from&&bounded(n))edges[to]=bounded(n);
   if(Object.keys(edges).length)transitions[from]=edges;
  }
- return {version:3,following,hidden,interests,counts,viewed,transitions,
+ return {version:3,following,powerChain:cleanPowerChain(r.powerChain,following),hidden,interests,counts,viewed,transitions,
   lastUsed:validId(r.lastUsed)?r.lastUsed:'',
   advance:Math.max(0,Math.min(100000,Number(r.advance)||0))};
 };
@@ -55,11 +61,19 @@ export function directionScore(from,to,state){
   nextAction?'A useful next step after '+from.name:'';
  return {score,reason};
 }
-export function feedScore(card,state){
+function rankingInputs(state){
+ const categories=new Map((state.catalog||[]).map(card=>[card.id,card.category]));
+ const categoryCounts=new Map();
+ for(const [id,count] of Object.entries(state.counts||{})){
+  const category=categories.get(id);
+  categoryCounts.set(category,(categoryCounts.get(category)||0)+count);
+ }
+ return {categoryCounts,following:new Set(state.following||[])};
+}
+export function feedScore(card,state,inputs=rankingInputs(state)){
  const clicks=state.counts?.[card.id]||0;
- const category=Object.entries(state.counts||{}).reduce((n,[id,v])=>n+
-  (card.category===state.catalog?.find(x=>x.id===id)?.category?v:0),0);
- const saved=(state.following||[]).includes(card.id);
+ const category=inputs.categoryCounts.get(card.category)||0;
+ const saved=inputs.following.has(card.id);
  const seen=state.viewed?.[card.id]||0;
  return clicks*8+category*2+(saved?12:0)+
   Math.min(70,Math.max(0,Number(state.quantScores?.[card.id])||0))-
@@ -87,9 +101,10 @@ export function feedCandidates(cards,tab,state,query=''){
   (!q||[c.name,c.category,c.feature,c.study].join(' ').toLowerCase().includes(q)));
  const priority=(a,b)=>Number(isInfinityAccepted(b))-Number(isInfinityAccepted(a));
  if(tab==='following')return filtered.sort((a,b)=>priority(a,b)||(state.counts?.[b.id]||0)-(state.counts?.[a.id]||0)||a.name.localeCompare(b.name));
+ const inputs=rankingInputs(state);
  if(tab==='for-you')return filtered.sort((a,b)=>
   Number(following.has(b.id))-Number(following.has(a.id))||priority(a,b)||
-  feedScore(b,state)-feedScore(a,state)||a.id.localeCompare(b.id));
+  feedScore(b,state,inputs)-feedScore(a,state,inputs)||a.id.localeCompare(b.id));
  // Public contains all safe discovery, including context-relevant reviewed campaigns.
  // Explicit follows/interests inform rank but DO NOT filter or disclose private data.
  const score=c=>Number(isInfinityAccepted(c))*40+(following.has(c.id)?12:0)+
@@ -112,9 +127,10 @@ export function nextFeedDirection(cards,tab,state,currentId='',query=''){
  const accepted=leastExposed.filter(isInfinityAccepted);
  const pool=accepted.length?accepted:leastExposed;
  if(!current&&tab==='public')return {card:pool[(state.advance||0)%pool.length],reason:accepted.length?'Infinity accepted · priority discovery':'Discover another interactive card'};
+ const inputs=tab==='public'?null:rankingInputs(state);
  const scored=pool.map(card=>{
   const relation=directionScore(current,card,state);
-  const personal=tab==='public'?0:Math.min(95,feedScore(card,state));
+  const personal=inputs?Math.min(95,feedScore(card,state,inputs)):0;
   const interest=tab==='for-you'?Math.min(70,Math.max(0,Number(state.quantScores?.[card.id])||0)):0;
   // The candidate must be useful after the current card, not simply the
   // repeatedly opened favorite. Penalize exposure to avoid endless loops.
@@ -158,14 +174,31 @@ export const markOpened=(state,id,fromId=state.lastUsed)=>({
   ...state.transitions,[fromId]:{...(state.transitions?.[fromId]||{}),
    [id]:Math.min(5000,(state.transitions?.[fromId]?.[id]||0)+1)}}:state.transitions||{}
 });
+export function toggleFollowing(state,id){
+ const direct=state.following||[],removing=direct.includes(id);
+ const following=removing?direct.filter(value=>value!==id):[...direct,id];
+ const powerChain=cleanPowerChain(state.powerChain,following);
+ if(removing&&!powerChain.excluded.includes(id))powerChain.excluded.push(id);
+ return {...state,following,powerChain};
+}
+export function togglePowerChainFollowing(state,id){
+ if(!validId(id))return state;
+ const next=state.following.includes(id)?state:toggleFollowing(state,id);
+ const powerChain=cleanPowerChain(next.powerChain,next.following);
+ powerChain.seeds=powerChain.seeds.includes(id)?powerChain.seeds.filter(seed=>seed!==id):[...powerChain.seeds,id];
+ return {...next,powerChain};
+}
+export function unfollowPowerChainCard(state,id){
+ if(!validId(id)||state.following.includes(id))return state;
+ const powerChain=cleanPowerChain(state.powerChain,state.following);
+ if(!powerChain.excluded.includes(id))powerChain.excluded.push(id);
+ return {...state,powerChain};
+}
 export const hideFeedCard=(state,id)=>({...state,hidden:validId(id)?[...new Set([...(state.hidden||[]),id])].slice(-800):state.hidden||[]});
 export const toggleInterest=(state,department)=>({
  ...state,interests:!DEPARTMENTS.some(x=>x.id===department&&!['all','healthcare','adult'].includes(department))?(state.interests||[]):
  (state.interests||[]).includes(department)?(state.interests||[]).filter(x=>x!==department):[...(state.interests||[]),department]
 });
-export const toggleFollowing=(state,id)=>({...state,following:(state.following||[]).includes(id)?
- state.following.filter(x=>x!==id):[...state.following,id]});
-
 /* Separate verified visitor choices from monotonically merged navigation.
  * Prevent a stale impression or rerender from silently erasing Follow/Hide. */
 function stored(storage){
@@ -180,12 +213,14 @@ function confirmed(storage,next){
  }catch{return {ok:false,state:cleanFeedState({})}}
 }
 export function commitFeedPreference(storage,kind,id=''){
- if(!storage||!['follow','hide','interest','restore'].includes(kind)||
-  (['follow','hide'].includes(kind)&&!validId(id))||
+ if(!storage||!['follow','chain','unfollow-chain','hide','interest','restore'].includes(kind)||
+  (['follow','chain','unfollow-chain','hide'].includes(kind)&&!validId(id))||
   (kind==='interest'&&!DEPARTMENTS.some(d=>d.id===id&&!['all','healthcare','adult'].includes(id))))
   return {ok:false,state:cleanFeedState({}),followed:false};
  const old=stored(storage);if(!old.ok)return {...old,followed:false};
  const next=kind==='follow'?toggleFollowing(old.state,id):
+  kind==='chain'?togglePowerChainFollowing(old.state,id):
+  kind==='unfollow-chain'?unfollowPowerChainCard(old.state,id):
   kind==='hide'?hideFeedCard(old.state,id):
   kind==='interest'?toggleInterest(old.state,id):
   {...old.state,hidden:[]};

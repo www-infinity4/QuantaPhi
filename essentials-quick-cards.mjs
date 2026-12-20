@@ -9,7 +9,7 @@ export function createEssentialQuickCard(card){
  article.dataset.sourceId=card.id;article.dataset.sourceName=card.brand+' · '+card.name;
  article.dataset.sourceReady='true';article.dataset.sourceCategory=card.category;
  article.dataset.sourceQuery=card.brand+' '+card.name;article.dataset.official=card.productUrl;
- article.dataset.personalization='disabled';
+ article.dataset.personalization='disabled';article.dataset.powerChainExplicit='true';
  article.append(el('p','qec-kicker','INFINITY® · HARD-TO-FIND ESSENTIALS'));
  const picture=href('',card.productUrl,'qec-photo-link');picture.setAttribute('aria-label','View '+card.brand+' '+card.name+' at '+card.sourceName);
  const img=el('img','qec-photo');img.src=card.imageUrl;img.alt=card.brand+' '+card.name+' · '+card.size;
@@ -35,7 +35,7 @@ async function reviewedCatalog(){
  try{
   const response=await fetch('/data/essentials-reviewed.json',{cache:'no-store',credentials:'same-origin'});
   if(response.ok){const items=await response.json();if(Array.isArray(items)&&items.length)return items;}
- }catch{} // Fallback only to the four independently curated seeds.
+ }catch{} // Fallback to the independently curated seeds.
  return ESSENTIALS_SEED;
 }
 export async function mountEssentialsQuickCards(){
@@ -43,7 +43,7 @@ export async function mountEssentialsQuickCards(){
  const {cards,held}=prepareEssentialsBatch(await reviewedCatalog());
  const header=el('div','qec-heading');
  header.append(el('h2','','Hard-to-find medicine cabinet essentials'),
-  el('p','','Individual original product cards with real source images and retailer links. Use + Follow to add a chosen item to Following. No health-interest profiling or invented stock.'));
+  el('p','','Individual original product cards with retailer links. Follow a card or choose Power Chain follow in the Oracle viewer to bring closely related essentials into Following. No health-interest profiling or invented stock.'));
  const grid=el('div','qec-grid');for(const item of cards)grid.append(createEssentialQuickCard(item));
  host.replaceChildren(header,grid);
  if(held.length)host.append(el('p','qec-review',held.length+' products held for review or a refreshed listing.'));
