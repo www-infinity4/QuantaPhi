@@ -22,6 +22,9 @@ final class VoiceCaptureCommands {
     static Command parse(String text) {
         if (text == null) return null;
         String q = text.toLowerCase(Locale.ROOT).replaceAll("[,.!?]+", " ").replaceAll("\\s+", " ").trim();
+        // The owner may say "record Bubbles" as well as "Bubbles, record".
+        if (q.matches("^(?:record|start recording|stop recording|stop|save) bubbles$"))
+            q = q.substring(0, q.length() - " bubbles".length());
         // Strip natural conversational introductions before inspecting an action.
         // Voice commands must be handled locally, not forwarded to a text AI
         // which cannot grant Android screen capture permissions.
@@ -29,6 +32,19 @@ final class VoiceCaptureCommands {
         q = q.replaceFirst("^(?:please\\s+)?", "");
         q = q.replaceFirst("^(?:(?:can|could|would|will) you\\s+(?:please\\s+)?|i (?:want|need|would like) (?:you )?to\\s+|i (?:want|need) (?:a |the )?|you (?:need|have) to\\s+)", "");
         q = q.replaceFirst("^(?:please\\s+)?", "");
+        // "Press the screen-record button" means invoke Bubbles' own recorder.
+        // This cannot press Android's protected MediaProjection permission dialog.
+        q = q.replaceAll("[-‐‑–—]", " ");
+        q = q.replaceAll("\\s+", " ").trim();
+        // Common voice recognition / touchscreen misspellings should not turn
+        // an explicit record instruction into ordinary AI chat.
+        q = q.replaceFirst("^(?:recird|recrod|reccord)(?=\\s|$)", "record");
+        if (q.matches("^(?:press|tap|hit|click|push|select|use)\\s+(?:(?:the|my)\\s+)?(?:screen\\s+(?:record|recorder|recording)|record\\s+(?:screen|video))(?:(?:\\s+button|\\s+control|\\s+icon))?(?:\\s+now)?$"))
+            return new Command("screen_video", 0, 0);
+        if (q.matches("^(?:pause|hold)(?: (?:the |my )?(?:screen |video )?recording)?(?: now)?$"))
+            return new Command("screen_pause", 0, 0);
+        if (q.matches("^(?:resume|unpause|continue)(?: (?:the |my )?(?:screen |video )?recording)?(?: now)?$"))
+            return new Command("screen_resume", 0, 0);
         // Pure status requests read actual service state; they never start a
         // capture or pretend that an Android consent button was pressed.
         if (q.matches("^(?:is (?:the |my )?(?:screen |sound |audio |microphone )?(?:recorder |recording )(?:on|active|running)|is it recording|are you recording|did (?:it|that) record|did (?:the )?recording save|(?:check|show|tell me) (?:the |my )?(?:recording|recorder|capture) status|(?:recording|recorder|capture) status)$"))
@@ -41,9 +57,8 @@ final class VoiceCaptureCommands {
                 && q.contains("screen")) return new Command("screen_stop", 0, 0);
         if (q.matches("^(?:(?:stop|end|finish|cancel|turn off|switch off)\\s+(?:(?:the|my)\\s+)?(?:screen\\s+recorder|screen\\s+recording|recording\\s+(?:of\\s+)?(?:the|my)\\s+screen))(?:\\s+now)?$"))
             return new Command("screen_stop", 0, 0);
-        // Owner default: saying only "record" means SCREEN + MICROPHONE,
-        // one MP4 in Movies/Bubbles, after required Android projection consent.
-        // Microphone-only capture remains explicit ("record sound/audio").
+        // Bare "record" uses Bubbles native screen capture and Android consent.
+        // Sound-only capture remains separate.
         if (q.matches("^(?:record|start recording|begin recording|record a video|record video)$")
                 || q.matches("^(?:(?:turn|switch)\\s+on|open|launch|enable|activate|use|run|start|begin)\\s+(?:(?:the|my|a)\\s+)?(?:screen\\s+recorder|screen\\s+recording)(?:\\s+now)?$")
                 || q.matches("^(?:screen\\s+record|record\\s+(?:what(?:'s| is)\\s+on\\s+)?(?:my|the|this)\\s+(?:phone\\s+)?(?:screen|display)|start\\s+recording\\s+(?:what(?:'s| is)\\s+)?(?:on\\s+)?(?:my|the)\\s+(?:phone\\s+)?(?:screen|display))(?:\\b.*)?$")
@@ -54,6 +69,11 @@ final class VoiceCaptureCommands {
             return new Command("sound_stop", 0, 0);
         if (q.matches("^(?:record sound|record audio|start audio recording|start sound recording|start microphone recording|record microphone|record my voice|start recording sound|record this conversation)$"))
             return new Command("sound_start", 0, 0);
+        if (q.matches("^(?:open|edit|trim|cut)\\s+(?:(?:a|the|my|this|last)\\s+)?(?:(?:recorded|saved)\\s+)?(?:video|clip|recording)(?:\\s+(?:in|with|using)\\s+cap\\s*cut)?$")
+                || q.matches("^(?:open|start|launch)\\s+cap\\s*cut$"))
+            return new Command("capcut_edit", 0, 0);
+        if (q.matches("^(?:extract|separate|remove|save|get)\\s+(?:(?:the|just)\\s+)?(?:audio|sound|music|voice)\\s+(?:from|out of)\\s+(?:(?:the|my|this|last)\\s+)?(?:video|clip|recording)(?:\\s+(?:with|using|in)\\s+cap\\s*cut)?$"))
+            return new Command("capcut_extract", 0, 0);
         if (q.matches("^(?:record|start|take|capture|make|shoot)\\s+(?:a\\s+)?(?:camera|selfie)\\s*(?:video|recording)?(?:\\s+.*)?$")
                 || q.matches("^(?:turn on|start|record|shoot|make|capture)\\s+(?:the |my |a )?(?:camera|video|video camera)(?: recording| recorder)?$")
                 || q.matches("^(?:film|videotape)\\s+(?:me|this|that|with my camera)$"))

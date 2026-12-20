@@ -9,6 +9,16 @@ const start=$("liveStart"),stop=$("liveStop"),cancel=$("liveInterrupt"),
 let pc=null,channel=null,mic=null,ready=false,endTimer=null;
 let lastAppend="";
 let attempt=0, requestController=null;
+const liveTools=window.BubblesLiveTools?.create({
+ send:event=>{if(channel?.readyState==="open")channel.send(JSON.stringify(event));},
+ report:text=>{if($("liveToolStatus"))$("liveToolStatus").textContent=text;line("Tools",text)}
+});
+$("liveBrainStatus")?.addEventListener("click",async()=>{
+ const button=$("liveBrainStatus");button.disabled=true;
+ if($("liveToolStatus"))$("liveToolStatus").textContent="Checking your verified owner session and Brain receipts…";
+ try{if(liveTools)await liveTools.report();else if($("liveToolStatus"))$("liveToolStatus").textContent="Tools did not load. Reload this page and retry.";}
+ finally{button.disabled=false;}
+});
 const mute=document.createElement("button");
 mute.textContent="Mute microphone";mute.disabled=true;
 mute.setAttribute("aria-pressed","false");stop.after(mute);
@@ -35,6 +45,7 @@ function line(role,message) {
  transcript.append(p);transcript.scrollTop=transcript.scrollHeight;
 }
 function cleanup(){
+ liveTools?.reset();
  ++attempt;requestController?.abort();requestController=null;
  clearTimeout(endTimer);
  mic?.getTracks().forEach(track=>track.stop());
@@ -45,6 +56,9 @@ function cleanup(){
  start.disabled=false;stop.disabled=true;cancel.disabled=true;
 }
 function update(event) {
+ void liveTools?.receive(event)?.catch(()=>show("Live tool result could not be delivered. Check Brain status or retry."));
+ if(event.type==="session.input_transcript.delta")line("You",event.delta);
+ else if(event.type==="session.output_transcript.delta")line("Bubbles",event.delta);
  if(event.type==="session.started"){
    ready=true;connected();
    stop.disabled=false;cancel.disabled=false;
@@ -72,14 +86,38 @@ function iceReady(peer){
  });
 }
 start.addEventListener("click",async()=>{
- if(pc)return;
- const credential=secret.value.trim();
- if(credential.length<32){show("Owner authorization must be configured on the gateway.");return;}
+ if(pc||requestController)return;
  const generation=++attempt;
  requestController=new AbortController();
  const signal=requestController.signal;
- start.disabled=true;stop.disabled=false;cancel.disabled=false;show("Requesting microphone permission…");
+ start.disabled=true;stop.disabled=false;cancel.disabled=false;show("Checking live voice connection…");
  try{
+ // The StarQuest wallet is converted to a short-lived owner session by the
+ // existing Brain bridge. Never send the raw sq_ wallet device credential.
+ const manual=secret.value.trim();
+ let authorization=manual.length>=32&&!manual.startsWith("sq_")?"Bearer "+manual:"";
+ if(!authorization&&window.QuantaBrainOwner?.ready){
+   let timeout;
+   try{
+     const verified=await Promise.race([window.QuantaBrainOwner.ready,
+       new Promise(resolve=>{timeout=setTimeout(()=>resolve(null),8000);})]);
+     const candidate=verified?.Authorization||"";
+     if(/^Bearer r[bd]_[a-f0-9]{64}$/.test(candidate))authorization=candidate;
+   }finally{clearTimeout(timeout)}
+ }
+ if(generation!==attempt)return;
+ if(!authorization)throw Error("Verify your StarQuest wallet in Robot Brain first, or use a separate owner authorization. No paid call started.");
+   const health=await fetch(new URL('/health',gateway),{
+     signal:AbortSignal.any([signal,AbortSignal.timeout(10000)]),cache:'no-store'
+   });
+   if(generation!==attempt)return;
+   if(!health.ok)throw Error('Live voice gateway is unavailable. Microphone remains off.');
+   let availability;
+   try{availability=await health.json()}catch{throw Error('Live voice gateway returned an invalid readiness response. Microphone remains off.')}
+   if(generation!==attempt)return;
+   if(availability.ok!==true||availability.configured!==true)
+     throw Error('Live voice is not configured on the gateway. Microphone remains off.');
+   show("Requesting microphone permission…");
    pc=new RTCPeerConnection();
    const peer=pc;
    peer.addEventListener("connectionstatechange",()=>{
@@ -111,7 +149,7 @@ start.addEventListener("click",async()=>{
    if(generation!==attempt)return;
    show("Establishing genuine GPT-Live session…");
    const response=await fetch(gateway,{
-     signal,method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+credential},
+     signal:AbortSignal.any([signal,AbortSignal.timeout(25000)]),method:"POST",headers:{"Content-Type":"application/json","Authorization":authorization},
      body:JSON.stringify({sdp:pc.localDescription.sdp})
    });
    // Never store or log the secret, not even in localStorage.
@@ -144,3 +182,10 @@ window.addEventListener("pagehide",()=>{
  }
  cleanup();
 });
+
+// Read-only lifecycle observation plus explicit Stop for the trusted native host.
+// No owner credential or provider key is exposed through this object.
+window.BubblesLiveVoice={inCall:()=>pc!==null,stop:()=>{
+ if(ready&&channel?.readyState==="open")try{channel.send(JSON.stringify({type:"session.close"}))}catch{}
+ cleanup();show("Live audio disconnected. Tap Bubbles to resume ordinary listening.");
+}};

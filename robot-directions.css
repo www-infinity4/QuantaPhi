@@ -19,3 +19,38 @@
 #robotDirections .robot-work-prose p{font-size:18px;line-height:1.7}
 #robotDirections .robot-work-report small,#robotDirections [role=status]{font-size:16px}
 #robotDirections>details,#robotDirections [data-refresh],#robotDirections [data-gemini],#qai-more,#qai-dashboard,.qai-brain{display:none!important}
+
+
+/* Readable owner job explanations: one task per card, not raw log dumps. */
+#robotDirections .robot-work-ticket{
+ margin:12px 0;padding:15px 16px;border:1px solid #dcd2e4;
+ border-left:4px solid #6f42ad;border-radius:14px;background:#fff;
+ overflow-wrap:anywhere;
+}
+#robotDirections .robot-work-ticket h4{
+ margin:0 0 8px;color:#342348;font-size:18px;line-height:1.4;
+}
+#robotDirections .robot-work-prose .robot-work-ticket p{
+ margin:6px 0;background:transparent;border:0;border-radius:0;padding:0;
+ font-size:15px;line-height:1.6;color:#332a37;
+}
+#robotDirections .robot-work-ticket details{
+ margin:10px 0 7px;padding:8px 10px;background:#f8f5fb;
+ border:1px solid #ddd1e8;border-radius:10px;
+}
+#robotDirections .robot-work-ticket summary{display:list-item;cursor:pointer;font-size:14px;font-weight:800;color:#49286b}
+#robotDirections .robot-work-ticket a{display:inline-block;margin:8px 0;color:#452780;font-weight:800}
+#robotDirections .robot-work-ticket small{display:block;font-size:12px;color:#685e70;margin-top:8px}
+#robotDirections .robot-work-actions button{flex:1 1 155px;white-space:normal}
+@media(max-width:420px){#robotDirections .robot-work-ticket{padding:12px}}
+
+/* Live ChatGPT repair handoff stays separate from the active Bubbles composer. */
+#robotDirections .robot-work-handoff{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:10px 0}
+#robotDirections .robot-work-handoff button{background:#174d77;color:#fff;border:1px solid #174d77;flex:1 1 175px;font-weight:750}
+#robotDirections .robot-work-handoff a{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;
+ min-height:44px;padding:10px 15px;border-radius:24px;border:1px solid #174d77;color:#174d77;background:#fff;
+ text-decoration:none;font-weight:750;flex:1 1 140px}
+#robotDirections .robot-work-handoff small{width:100%}
+#robotDirections .robot-work-history{margin:10px 0 2px}
+#robotDirections .robot-work-history>summary{font-weight:800;color:#174d77}
+#robotDirections .robot-work-handoff :focus-visible,#robotDirections .robot-work-history>summary:focus-visible{outline:3px solid #b88b22;outline-offset:2px}

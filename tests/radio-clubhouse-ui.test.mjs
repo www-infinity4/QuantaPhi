@@ -50,12 +50,14 @@ test('Radio Clubhouse browser refresh, archive labels, pending rewards and BFCac
   assert.equal(find(mount,'rc-new').length,0);
   await find(mount,'rc-refresh')[0].listeners.click();
   await flush();
-  // Preserve the currently selected card when newer topics arrive.
-  assert.deepEqual(find(mount,'rc-topic').map(x=>x.dataset.topicId),['8']);
-  // The next control exposes the newly discovered discussion.
-  find(mount,'rc-button').find(x=>x.textContent==='Next discussion').listeners.click();
+  // Newest verified discussion moves to the front on every successful refresh.
   assert.deepEqual(find(mount,'rc-topic').map(x=>x.dataset.topicId),['9']);
   assert.equal(find(mount,'rc-new').length,1);
+  // Older entries remain reachable without losing the latest story.
+  find(mount,'rc-button').find(x=>x.textContent==='Next discussion').listeners.click();
+  assert.deepEqual(find(mount,'rc-topic').map(x=>x.dataset.topicId),['8']);
+  find(mount,'rc-button').find(x=>x.textContent==='Next discussion').listeners.click();
+  assert.deepEqual(find(mount,'rc-topic').map(x=>x.dataset.topicId),['9']);
   find(mount,'rc-secondary')[0].listeners.click();
   assert.equal(credits.length,2); // successful Share and Star each submit one receipt
   assert.deepEqual(credits.map(x=>x[0]),['share','star']);
@@ -66,6 +68,29 @@ test('Radio Clubhouse browser refresh, archive labels, pending rewards and BFCac
   await flush();
   assert.deepEqual(find(mount,'rc-topic').map(x=>x.dataset.topicId),['9']);
   assert.match(find(mount,'rc-status')[0].textContent,/previously retrieved/);
+  const cachedArchiveChoice=find(mount,'rc-archive-toggle')[0];
+  cachedArchiveChoice.listeners.click();
+  assert.deepEqual(find(mount,'rc-topic').map(x=>x.dataset.topicId),['448450']);
+  assert.match(find(mount,'rc-status')[0].textContent,/historical.*not.*current/i);
+  cachedArchiveChoice.listeners.click();
+  assert.deepEqual(find(mount,'rc-topic').map(x=>x.dataset.topicId),['9'],
+   'hiding archive restores the cached live snapshot');
+  assert.match(find(mount,'rc-status')[0].textContent,/previously retrieved/);
+  // No verified live feed and no cached snapshot must not make a 2025
+  // discussion look like the first/current Radio Clubhouse post.
+  cache.delete('quantaphi:radio-clubhouse:latest:v1');
+  await find(mount,'rc-refresh')[0].listeners.click();
+  await flush();
+  assert.equal(find(mount,'rc-topic').length,0,'archived topics hidden until explicitly requested');
+  const archiveChoice=find(mount,'rc-archive-toggle')[0];
+  assert.ok(archiveChoice,'separate archive action');
+  assert.equal(archiveChoice.hidden,false);
+  archiveChoice.listeners.click();
+  assert.deepEqual(find(mount,'rc-topic').map(x=>x.dataset.topicId),['448450']);
+  assert.match(find(mount,'rc-status')[0].textContent,/historical.*not.*current/i);
+  archiveChoice.listeners.click();
+  assert.equal(find(mount,'rc-topic').length,0);
+  assert.match(find(mount,'rc-status')[0].textContent,/hidden/i);
  }finally{
   for(const key of Object.keys(prior))Object.defineProperty(globalThis,key,{configurable:true,writable:true,value:prior[key]});
  }

@@ -15,11 +15,22 @@ public final class VoiceCaptureCommandsCheck {
     public static void main(String[] args) {
         expect("record", "screen_video");
         expect("start recording", "screen_video");
+        expect("press the screen-record button", "screen_video");
+        expect("Bubbles press the screen record button", "screen_video");
+        expect("can you tap the screen recording icon", "screen_video");
+        expect("hit record video button", "screen_video");
+        expect("please select the screen recorder", "screen_video");
         expect("please record my voice", "sound_start");
         expect("record audio", "sound_start");
         expect("stop", "capture_stop");
         expect("stop it", "capture_stop");
         expect("stop recording", "capture_stop");
+        expect("pause", "screen_pause");
+        expect("pause recording", "screen_pause");
+        expect("pause screen recording", "screen_pause");
+        expect("resume", "screen_resume");
+        expect("resume screen recording", "screen_resume");
+        expect("continue recording", "screen_resume");
         expect("is the recorder on", "capture_status");
         expect("are you recording", "capture_status");
         expect("did the recording save", "capture_status");
