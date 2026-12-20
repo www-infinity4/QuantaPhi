@@ -5,22 +5,25 @@
 <title>Shopping Mall · QuantaPhi</title>
 <link rel="canonical" href="https://quantaphi.org/shopping-mall/">
 <link rel="stylesheet" href="/front-tools.css"><link rel="stylesheet" href="/tools-workspace.css">
-<script type="module" src="/shopping-mall/app.js"></script>
+<link rel="stylesheet" href="/shopping-mall/store.css">
+<script type="module" src="/shopping-mall/app.js?v=993-storage"></script>
 </head><body class="qp-tools"><main class="qp-guide shopping-mall">
 <header><a href="/">← QuantaPhi</a><a href="/front-sitemap.html">Front sitemap</a></header>
-<h1>Shopping Mall</h1>
-<p>Independent picks from merchant catalogs. Confirm prices, sizes and availability with each store.</p>
-<div class="row"><label>Store <select id="store"><option value="">All stores</option></select></label>
-<a href="#review" id="count">Review list (0)</a></div>
-<input id="query" type="search" placeholder="Search products" aria-label="Search products">
+<div class="row"><h1>Shopping Mall</h1><a href="#review" id="count">Review list (0)</a></div>
+<strong>Quantum activity</strong>
+<div id="activities" role="group" aria-label="Choose an activity to see matching hardware"></div>
+<div id="filters"><label>Store<select id="store"><option value="">All stores</option></select></label>
+<label>Search<input id="query" type="search" placeholder="Product or SKU" aria-label="Search products"></label></div>
 <p id="status" role="status"></p>
 <section id="product">
 <div class="row"><img id="logo" alt=""><strong id="brand"></strong></div>
 <img id="photo" alt="" draggable="false">
 <p id="unavailable" hidden>Photo unavailable. Use the merchant link for the original listing.</p>
-<h2 id="name"></h2><p id="description"></p>
+<h2 id="name"></h2><p id="variant"></p><p id="description"></p>
 <div class="row"><button id="prev">← Previous</button><button id="next">Next →</button></div>
-<div class="row"><button class="go" id="add">Add to list</button><a id="merchant" rel="noopener noreferrer" target="_blank">View at store ↗</a></div>
+<div class="row"><button class="go" id="add">Add to list</button><a id="merchant" rel="noopener noreferrer" target="_blank">Check price ↗</a></div>
+<small>Independent picks · Confirm the exact model, price and availability at the store. Merchant links open a new tab.</small>
+<div id="actions"></div>
 </section>
 <h2>More stores</h2><nav class="tiles" id="more" aria-label="Merchant directories"></nav>
 <section id="review"><h2>Checkout review</h2>

@@ -280,6 +280,8 @@ body.oracle-quanta .qcp-builder-shortcut{display:none!important}
 
 <link rel="stylesheet" href="/live-tv-cards.css?v=20261102-player1">
 <link rel="stylesheet" href="/front-tools.css">
+<link rel="stylesheet" href="/shopping-mall/window.css">
+<script defer src="/shopping-mall/window.js"></script>
 </head>
 <body class="oracle-surface oracle-quanta oracle-octaves-home"><script>document.body.classList.add('oracle-card-deck-active');</script><main class="app">
 <div class="qtop"><button class="qmenuBtn" id="qmenuBtn" type="button" aria-label="Open menu" aria-controls="qmenu" aria-expanded="false">☰</button><h1>Quantaφ</h1><button class="qnewSearch" id="qNewSearch" type="button" aria-label="Start a new search">＋ New Search</button>
@@ -310,15 +312,15 @@ body.oracle-quanta .qcp-builder-shortcut{display:none!important}
 <nav class="qp-guide" id="frontGuide" aria-label="Front sitemap">
 <header><strong>Quick tools</strong><a href="/front-sitemap.html">Front sitemap →</a></header>
 <div class="tiles">
+<a class="mallLead" href="/shopping-mall/"><img src="https://www.sandisk.com/content/dam/store/en-us/assets/products/usb-flash-drives/ultra-dual-drive-go-usb-3-1-type-c/gallery/ultra-dual-drive-go-usb-3-1-type-c-hero-v2.png.wdthumb.319.319.webp" alt="" referrerpolicy="no-referrer" onerror="this.hidden=true">Shopping Mall · SanDisk<small>Featured · Ultra Dual Drive Go · 128 GB Black<br>USB-C and USB-A · Shop here →</small></a>
 <a href="/view-master.html">View Master<small>Browse tools and local photos</small></a>
 <a href="/avatarai/">Avatar AI<small>Prepare a project brief</small></a>
 <a href="/bubbles.html">Bubbles<small>Get help with a project</small></a>
-<a href="/shopping-mall/">Shopping Mall<small>Compare products and review your shopping list.</small></a>
 <a href="/mine-sweeper/">Mine-Sweeper<small>Review photos, remove metadata and save notes.</small></a>
 <a href="/cloud-record/">Cloud Record<small>Index recordings and find a moment by date or time.</small></a>
 </div></nav>
 <div hidden data-oracle-widget-bank="true">
-<article id="mallQuick" class="qp-guide"><h2>Shopping Mall</h2><p>Compare merchant products and review your list.</p><a class="go" href="/shopping-mall/">Open Shopping Mall</a></article>
+<article id="mallQuick" class="qp-guide"><h2>Shopping Mall</h2><img class="mallDrive" loading="lazy" src="https://www.sandisk.com/content/dam/store/en-us/assets/products/usb-flash-drives/ultra-dual-drive-go-usb-3-1-type-c/gallery/ultra-dual-drive-go-usb-3-1-type-c-hero-v2.png.wdthumb.319.319.webp" alt="" referrerpolicy="no-referrer" onerror="this.hidden=true"><p>SanDisk Ultra Dual Drive Go · 128 GB Black</p><small>Independent feature · USB-C and USB-A</small><a class="go" href="/shopping-mall/">Open Shopping Mall</a></article>
 <article id="photoReviewQuick" class="qp-guide"><h2>Mine-Sweeper</h2><p>Review a photo before choosing whether to send it.</p><a class="go" href="/mine-sweeper/">Open Mine-Sweeper</a></article>
 <article id="recordTimelineQuick" class="qp-guide"><h2>Cloud Record</h2><p>Find recordings and make encrypted backups.</p><a class="go" href="/cloud-record/">Open Cloud Record</a></article>
 <article id="viewMasterQuick" class="qp-guide"><h2>View Master</h2><p>Swipe through featured tools or browse your photos privately on this device.</p><a class="go" href="/view-master.html">Open View Master</a></article>
@@ -2202,7 +2204,7 @@ window.addEventListener('storage',e=>{if(['c13b0_infinity_token_ledger_v3','infi
     }catch(_){}
   });
   document.addEventListener('visibilitychange',function(){
-    if(!document.hidden&&started){ var f=frame();
+    if(!document.hidden&&started&&!document.querySelector("#mallPause[data-paused]")){ var f=frame();
       if(f) f.contentWindow.postMessage(JSON.stringify({event:'command',func:'playVideo',args:[]}),'*'); }
   });
   document.addEventListener('click',function once(){

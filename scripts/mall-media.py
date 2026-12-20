@@ -34,7 +34,7 @@ with sync_playwright() as pw:
             p.goto('https://fixture.test/'+slug+'/')
             assert p.evaluate('document.documentElement.scrollWidth <= innerWidth')
         visit('shopping-mall')
-        assert '11 items' in p.inner_text('#status'),errors
+        assert '14 items' in p.inner_text('#status'),errors
         p.click('#next')
         p.click('#prev')
         p.select_option('#store',label='Walmart')
