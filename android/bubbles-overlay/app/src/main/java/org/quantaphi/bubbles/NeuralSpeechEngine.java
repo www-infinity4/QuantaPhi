@@ -50,6 +50,7 @@ final class NeuralSpeechEngine {
         if (!available(context, engine)) return false;
         return context.getSharedPreferences(BubblesVoicePicker.PREFS, Context.MODE_PRIVATE)
                 .edit().putString(BubblesVoicePicker.ENGINE, engine)
+                .putBoolean("short_voice", HAYAI_PACKAGE.equals(engine))
                 .remove(BubblesVoicePicker.VOICE_NAME).commit();
     }
 

@@ -53,8 +53,8 @@ test('native overlay follows XRecorder-like edge dock and persists only after gr
  assert.match(activity,/getBoolean\("orb_auto_resume", true\)/);
  assert.match(activity,/if \(canTalk\(\) && !BubblesService.isSessionRunning\(\)/);
  assert.match(service,/putBoolean\("orb_auto_resume", false\)/);
- assert.match(panel,/Button bottomClose = button\("✕", false\)/);
- assert.match(panel,/bottomClose.setOnClickListener\(v -> hide\(\)\)/);
+ assert.doesNotMatch(panel,/page\.addView\(bottomClose/);
+ assert.match(panel,/close.setOnClickListener\(v -> hide\(\)\)/);
  assert.match(panel,/void hide\(\) \{[\s\S]*?root\.setVisibility\(View\.GONE\)/);
  assert.match(manifest,/SYSTEM_ALERT_WINDOW/);
  assert.match(manifest,/RECORD_AUDIO/);

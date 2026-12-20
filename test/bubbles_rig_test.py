@@ -69,7 +69,19 @@ class RigTests(unittest.TestCase):
                 return None, "403 Forbidden"
             with patch.object(bubbles_rig, "fetch", side_effect=fake_fetch):
                 result = bubbles_rig.run(args)
-            self.assertEqual(result["result"], "CI_HEAD_UNVERIFIED_END_TO_END_UNVERIFIED")
+            self.assertEqual(result["result"], "PR_READ_FAILED_END_TO_END_UNVERIFIED")
+            self.assertFalse(result["release_gates"]["456"]["eligible_for_merge"])
+
+    def test_failed_ci_read_cannot_be_treated_as_success(self):
+        with tempfile.TemporaryDirectory() as directory:
+            args = Args()
+            args.run = [123]
+            args.output = str(Path(directory) / "report.json")
+            with patch.object(bubbles_rig, "fetch", return_value=(None, "403 Forbidden")):
+                result = bubbles_rig.run(args)
+            self.assertEqual(result["result"], "CI_READ_FAILED_END_TO_END_UNVERIFIED")
+            self.assertEqual(result["runs"][0]["error"], "403 Forbidden")
+            self.assertTrue(all(v["status"] == "UNVERIFIED" for v in result["execution"].values()))
 
     def test_matching_pr_and_ci_head_is_still_only_ci_success(self):
         with tempfile.TemporaryDirectory() as directory:
