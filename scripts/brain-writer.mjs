@@ -6,7 +6,8 @@ import crypto from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {allowedFiles,applyEdits,clearButtonPatch} from './brain-patch.mjs';
 import {capturePair} from './brain-preview.mjs';
-const API='https://infinity-brain-clock.marvaseater.workers.dev';
+import {brainRunnerOrigin} from './brain-runner-origin.mjs';
+const API=brainRunnerOrigin();
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8',stdio:['ignore','pipe','pipe']}).trim();
 let lease,commitSha,testsPassed=false,reviewApproved=false;
 const report={when:new Date().toISOString(),events:[],status:'starting'};
@@ -40,16 +41,15 @@ async function browserCheck(){
 }
 try{
  await fs.mkdir('brain-receipts',{recursive:true});
- lease=(await call('claim',{})).lease;
+ const claimed=await call('claim',{});
+ lease=claimed.lease;
+ if(claimed.claimObservations)report.claimObservations=claimed.claimObservations;
  if(!lease){
   report.status='idle';console.log('No eligible brain-interface job.');
-  const last=git('log','-1','--author=infinity-brain','--grep=^Repair .* after GPT review and tests$','--format=%H');
-  if(/^[a-f0-9]{40}$/.test(last)){
-   const baseSha=git('rev-parse',last+'^'),paths=git('diff-tree','--no-commit-id','--name-only','-r',last).split('\n').filter(Boolean);
-   const pair=await capturePair({baseSha,commitSha:last,paths,summary:git('show','-s','--format=%s',last)});
-   await fs.writeFile('brain-receipts/work-preview.json',JSON.stringify(pair));
-   await call('preview',{preview:pair,verificationToken:process.env.GITHUB_TOKEN});report.previewCommit=last;
-  }
+  // An idle claim authorizes no new repair or historical preview publication.
+  // Preserve prior evidence; reconciliation belongs to its existing agent.
+  if(['owner_queue_empty','admission_deferred','no_matching_runner_adapter','eligible_but_not_claimed','runner_attempt_already_claimed'].includes(claimed.idle?.code))
+   report.idleCode=claimed.idle.code;
  }
  else{
   report.jobId=lease.ticketId+'/'+lease.jobId;report.baseSha=git('rev-parse','HEAD');
@@ -135,7 +135,10 @@ try{
 }catch(e){
  if(e.reviewPending){report.status='committed_unverified';}else{
  report.status=commitSha?'committed_unverified':'blocked';report.error=e.message;
- console.error(report.status,e.message);
+ if(e.runnerFailure){
+  report.runnerFailure=e.runnerFailure;
+  console.error(report.status,e.runnerFailure.operation,'HTTP',e.runnerFailure.httpStatus,e.message);
+ }else console.error(report.status,e.message);
  if(lease)try{await call('result',{status:report.status,commitSha,testsPassed,reviewApproved,message:report.error});}catch(resultError){report.receiptError=resultError.message;}
  process.exitCode=1;}
 }finally{if(lease&&/^[a-f0-9]{40}$/.test(commitSha||report.baseSha||''))try{report.visualEvidence=await archiveScreenshots('brain-receipts',{repository:lease.job.repository||lease.repository,commitSha:commitSha||report.baseSha},call)}catch(e){report.evidenceArchiveError=String(e.message).slice(0,300)}

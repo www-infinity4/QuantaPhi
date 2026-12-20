@@ -3,6 +3,7 @@ const fs=require('node:fs'),vm=require('node:vm'),crypto=require('node:crypto').
 
 async function fixture(){
  const {readBubbleBits}=await import('../workers/unified-wallet/bubble-bit-credit.mjs');
+ const {readProductionGits}=await import('../workers/unified-wallet/production-credit.mjs');
  const {globalUserIdentity}=await import('../workers/unified-wallet/device-number-core.mjs');
  const accounts=[
   {id:'account-a',username:'alice',star_coins:7,pending_share_credits:0,share_count:0,quant:11,infinity:13,music:17},
@@ -33,7 +34,7 @@ async function fixture(){
  }}}}};
  const source=fs.readFileSync('workers/unified-wallet/worker.js','utf8').replace(/^import .*\n/gm,'').replace('export default','globalThis.worker =');
  let keyFetches=0;
- const worker=vm.runInNewContext(source+';worker',{readBubbleBits,globalUserIdentity,crypto,TextEncoder,TextDecoder,Request,Response,URL,Uint8Array,btoa,atob,AbortSignal,console,fetch:async()=>{keyFetches++;throw Error('Ordinary wallet routes must not request Access keys');}});
+ const worker=vm.runInNewContext(source+';worker',{readBubbleBits,readProductionGits,globalUserIdentity,crypto,TextEncoder,TextDecoder,Request,Response,URL,Uint8Array,btoa,atob,AbortSignal,console,fetch:async()=>{keyFetches++;throw Error('Ordinary wallet routes must not request Access keys');}});
  const env={DB:db,IDENTITY_DB:db};
  const request=(path,token)=>new Request('https://wallet.example.test'+path,{headers:{Origin:'https://quantaphi.org',...(token?{Authorization:'Bearer '+token}:{})}});
  return{accounts,tokens,reads,env,request,worker,keyFetches:()=>keyFetches};
