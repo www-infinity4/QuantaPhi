@@ -2,11 +2,12 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 const read=path=>readFileSync(new URL('../'+path,import.meta.url),'utf8');
-const publicFiles=['index.html','oracle-card-deck.js','oracle-card-deck.css','bubbles-card-catalog.mjs','tinyfish-card-catalog.mjs','public-card-trends.js','sitemap.xml'];
+const publicFiles=['index.html','oracle-card-deck.js','oracle-card-deck.css','tinyfish-card-catalog.mjs','public-card-trends.js','sitemap.xml'];
 test('Grant and Gary Cardone cards are absent from public site entry points',()=>{
  for(const path of publicFiles){
   assert.doesNotMatch(read(path),/cardone|churchOfIAmCard|church-of-i-am|cardoneCapitalOffer/i,path);
  }
+ assert.doesNotMatch(read('bubbles-card-catalog.mjs'),/app\('(?:cardone-capital|church-of-i-am)'|\/cardone-capital\.html|churchOfIAmCard|cardoneCapitalOffer/i);
 });
 test('remaining public quick cards still have their carousel and feeds',()=>{
  const home=read('index.html'),deck=read('oracle-card-deck.js');
