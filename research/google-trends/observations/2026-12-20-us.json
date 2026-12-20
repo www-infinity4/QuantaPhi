@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-20T01:31:21.031496Z",
+  "checked_at": "2026-12-20T02:47:21.574916Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "jj watt",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-20T01:10:00Z",
+      "query": "clay matthews",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T02:30:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/very-clearly-made-point-jj-220944902.html",
-        "https://awfulannouncing.com/cbs/jj-watt-obligation-speak-up-officiating-pat-mcafee.html",
-        "https://www.post-gazette.com/sports/steelers/alex-highsmith-roughing-the-passer-2MNH2MMQJFFD3BEOIG5PEPIUTA/"
+        "https://www.packers.com/news/inbox-win-and-find-out-dec-17-2026",
+        "https://www.acmepackingcompany.com/green-bay-packers-nfl-playoffs/91240/packers-playoff-picture-nfc-wild-card-standings-seahawks-week-15",
+        "https://sports.yahoo.com/nfl/articles/where-packers-nfc-wild-card-010306557.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpZ-bupwCeYJlZJT4FVfJHAckRI5QwQCz6Gz3GJVvZdqDbLOQPqQcAmWi0vig",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKPYvA75knR68aGpKXA4Jtqsg6fidKJheBXn6enOV-yz5ZquuPucdjlN6EwXw",
+      "image_credit": "Green Bay Packers – packers.com",
+      "news": [
+        {
+          "url": "https://www.packers.com/news/inbox-win-and-find-out-dec-17-2026",
+          "title": "Inbox: Win and find out",
+          "publisher": "Green Bay Packers – packers.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKPYvA75knR68aGpKXA4Jtqsg6fidKJheBXn6enOV-yz5ZquuPucdjlN6EwXw"
+        },
+        {
+          "url": "https://www.acmepackingcompany.com/green-bay-packers-nfl-playoffs/91240/packers-playoff-picture-nfc-wild-card-standings-seahawks-week-15",
+          "title": "Where are the Packers in the NFC Wild Card race after Saturday’s Seahawks game?",
+          "publisher": "Acme Packing Company",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsh_M3gGxEmPftBGfJy0t7zBgoPudFlJZtujWu2qFSZVtyC9z43Mwx8qoSuL4"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/where-packers-nfc-wild-card-010306557.html",
+          "title": "Where are the Packers in the NFC Wild Card race after Saturday’s Seahawks game?",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTy7vvN1_T7Za_5u4-OROYCcXW2ildPJA-CvVPwksj4cDP3R5NJ6Glvu98bnU4"
+        }
+      ]
+    },
+    {
+      "query": "channing tatum",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-20T02:30:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/news/ni66159078/?ref_=nwc_art_perm",
+        "https://www.bustle.com/entertainment/channing-tatum-gambit-cajun-accent-avengers-doomsday",
+        "https://peradaban.id/en/tatum-explains-gambit-missing-eyes"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsYpnbtPtafstAiA5g0q1VdnquvUY76Az6faS7XeIjhlM8emSrhOC54QDrQLw",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/news/ni66159078/?ref_=nwc_art_perm",
+          "title": "Channing Tatum Explains Gambit Accent in ‘Avengers: Doomsday’ & Why It’s Hard to Understand Him",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsYpnbtPtafstAiA5g0q1VdnquvUY76Az6faS7XeIjhlM8emSrhOC54QDrQLw"
+        },
+        {
+          "url": "https://www.bustle.com/entertainment/channing-tatum-gambit-cajun-accent-avengers-doomsday",
+          "title": "Channing Tatum Addresses Gambit’s Cajun Dialect Ahead Of Avengers: Doomsday",
+          "publisher": "Bustle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdAh6k7sPuqgo2njJGh3U74mP-nbnS3nxHh_5uXjRmvDEV-gJPkahhLA5aToU"
+        },
+        {
+          "url": "https://peradaban.id/en/tatum-explains-gambit-missing-eyes",
+          "title": "Channing Tatum Explains Gambits Missing Comic Book Eyes",
+          "publisher": "Peradaban.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtZuMvV1FoYRFr2XJBgr5zZnSafnrLnE3rJqadjiVpTGzRkOcOigFKqLaR1vs"
+        }
+      ]
+    },
+    {
+      "query": "deone walker",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T02:30:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/news/uk-and-ireland-week-15-broadcast-games",
+        "https://www.espn.com/espn/betting/story/_/id/50672064/nfl-week-14-odds-bills-packers-betting-preview-props",
+        "https://www.buffalorumblings.com/buffalo-bills-analysis/147426/5-buffalo-bills-to-watch-at-the-green-bay-packers"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxodV-uszTOHizIN31i5aU1krIFgOg7WWX9n-OqDfMk3PoH6_HZmnbBi59Axk",
+      "image_credit": "NFL.com",
+      "news": [
+        {
+          "url": "https://www.nfl.com/news/uk-and-ireland-week-15-broadcast-games",
+          "title": "UK and Ireland Week 15 Broadcast Games",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxodV-uszTOHizIN31i5aU1krIFgOg7WWX9n-OqDfMk3PoH6_HZmnbBi59Axk"
+        },
+        {
+          "url": "https://www.espn.com/espn/betting/story/_/id/50672064/nfl-week-14-odds-bills-packers-betting-preview-props",
+          "title": "Bills-Packers betting preview: Tips, analysis and our top prop plays",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlXtwuaPAHlP04G0nO53aGCdZOPfwlX4OOckGqMZ8H4wTYHuXA9C5pYIn3mgc"
+        },
+        {
+          "url": "https://www.buffalorumblings.com/buffalo-bills-analysis/147426/5-buffalo-bills-to-watch-at-the-green-bay-packers",
+          "title": "5 Bills to watch at Packers",
+          "publisher": "Buffalo Rumblings",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvV6cko8sMnV8n9xfHk4PtfPpCImX7_g3WkxcBUTFnvUo1VFyVecvjKPV-RFo"
+        }
+      ]
+    },
+    {
+      "query": "ff7 remake series director interview",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T02:30:00Z",
+      "related_news_urls": [
+        "https://nintendoeverything.com/final-fantasy-7-remake-director-on-his-one-regret-with-the-game/",
+        "https://www.limapagi.id/en/hamaguchi-midgar-freedom-final-fantasy-finale",
+        "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-remake-trilogy-was-so-risky-that-it-sends-shivers-down-my-spine-lead-says-but-he-wouldnt-change-the-jrpgs-3-part-split-we-would-have-had-to-cut-too-much/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMOO9p0wgvLXUtvE-vv4wYbjyyE2x6aXdgil5EaOROc6qzepo6NOtHt5-6Hsw",
+      "image_credit": "Nintendo Everything",
+      "news": [
+        {
+          "url": "https://nintendoeverything.com/final-fantasy-7-remake-director-on-his-one-regret-with-the-game/",
+          "title": "Final Fantasy 7 Remake director shares his one regret about the game",
+          "publisher": "Nintendo Everything",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMOO9p0wgvLXUtvE-vv4wYbjyyE2x6aXdgil5EaOROc6qzepo6NOtHt5-6Hsw"
+        },
+        {
+          "url": "https://www.limapagi.id/en/hamaguchi-midgar-freedom-final-fantasy-finale",
+          "title": "Hamaguchi Reflects on Midgar Freedom Ahead of Final Fantasy 7 Finale",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRliaw8XB61-PwbkXW0u2wylyd94HFbWU7mmjNLG2dCmUjDvvT89oE_6JPDRCs"
+        },
+        {
+          "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-remake-trilogy-was-so-risky-that-it-sends-shivers-down-my-spine-lead-says-but-he-wouldnt-change-the-jrpgs-3-part-split-we-would-have-had-to-cut-too-much/",
+          "title": "FF7 Remake trilogy was so risky that it \"sends shivers down my spine,\" lead says, but has no regrets",
+          "publisher": "GamesRadar+",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQB4OMdRZMdetn0F6mH3qEfKxew0stSM7FqGYnfMQ5vLiA_zxVALuzjpSPtXSA"
+        }
+      ]
+    },
+    {
+      "query": "darian mensah",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-20T02:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/college-football/articles/darian-mensah-twin-sister-rocks-020001422.html",
+        "https://www.nytimes.com/athletic/live-blogs/texas-tech-vs-miami-live-updates-college-football-playoff-score-result/dIsbCceLgSEI/",
+        "https://sports.yahoo.com/college-football/live/college-football-playoff-live-updates-score-follow-miami-vs-texas-tech-as-first-round-comes-to-a-close-002956302.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-motOKgVqUQblp8JKqGmMbPMW7JUP9Q0El58EQzh5_tH4egLbNIMrh-_1qAE",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nfl/articles/very-clearly-made-point-jj-220944902.html",
-          "title": "“Very Clearly Made My Point”: JJ Watt Stands His Ground After Public Spat With Terry McAulay Over NFL Rules",
+          "url": "https://sports.yahoo.com/college-football/articles/darian-mensah-twin-sister-rocks-020001422.html",
+          "title": "Darian Mensah’s twin sister rocks red dress before Texas Tech-Miami CFP game",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpZ-bupwCeYJlZJT4FVfJHAckRI5QwQCz6Gz3GJVvZdqDbLOQPqQcAmWi0vig"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-motOKgVqUQblp8JKqGmMbPMW7JUP9Q0El58EQzh5_tH4egLbNIMrh-_1qAE"
         },
         {
-          "url": "https://awfulannouncing.com/cbs/jj-watt-obligation-speak-up-officiating-pat-mcafee.html",
-          "title": "J.J. Watt says he feels obligated to speak up on officiating as CBS’s lead analyst",
-          "publisher": "Awful Announcing",
+          "url": "https://www.nytimes.com/athletic/live-blogs/texas-tech-vs-miami-live-updates-college-football-playoff-score-result/dIsbCceLgSEI/",
+          "title": "Texas Tech vs. Miami score, live updates: CFP game predictions, odds and latest - The Athletic",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNA-5b9XlH4_9EXJoPcZG65v4Coh-tPvbgk2sVqTIuuJBfcobTD7NgSmndpfk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9EuTw37GIszfp5BK6y_TChN-6BrWQAN1EFjL1Q8-YMKWcf6EaqoE5xqxi3Nk"
         },
         {
-          "url": "https://www.post-gazette.com/sports/steelers/alex-highsmith-roughing-the-passer-2MNH2MMQJFFD3BEOIG5PEPIUTA/",
-          "title": "Alex Highsmith and the Steelers are still miffed about those roughing the passer calls in the Texans game",
-          "publisher": "Pittsburgh Post-Gazette",
+          "url": "https://sports.yahoo.com/college-football/live/college-football-playoff-live-updates-score-follow-miami-vs-texas-tech-as-first-round-comes-to-a-close-002956302.html",
+          "title": "College Football Playoff live updates, score: Follow Miami vs. Texas Tech as first round comes to a close",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTes65RDfIKBBXfQbAk3HDWNQHX6nN7VGdB4uXUAogfyGKJImqaZeGEFMbSrQk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRAk2QWvhUUlhxz33FRIetH54Vw7U7nSRCVGkRXNbU_mJgboasIl5W8x9A900"
         }
       ]
     },
     {
-      "query": "baker mayfield",
+      "query": "jumanji open world",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-20T02:20:00Z",
+      "related_news_urls": [
+        "https://variety.com/2026/film/columns/jumanji-dwayne-johnson-kevin-hart-open-world-last-film-1236977893/",
+        "https://people.com/dwayne-johnson-steps-out-with-whole-family-at-jumanji-open-world-premiere-12388982",
+        "https://editorial.rottentomatoes.com/article/jumanji-open-world-big-ticket/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3lx6EGntcSN49GI2EJT_LHOybjXhTBjP2OLCfSvWm27bGpNHLK5dfZdtA4tQ",
+      "image_credit": "Variety",
+      "news": [
+        {
+          "url": "https://variety.com/2026/film/columns/jumanji-dwayne-johnson-kevin-hart-open-world-last-film-1236977893/",
+          "title": "‘Jumanji’ Stars Dwayne Johnson and Kevin Hart Insist ‘Open World’ Is Franchise’s Last Film: ‘Nobody Believes Us’",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3lx6EGntcSN49GI2EJT_LHOybjXhTBjP2OLCfSvWm27bGpNHLK5dfZdtA4tQ"
+        },
+        {
+          "url": "https://people.com/dwayne-johnson-steps-out-with-whole-family-at-jumanji-open-world-premiere-12388982",
+          "title": "Dwayne Johnson Steps Out with His Whole Family for ‘Jumanji: Open World’ L.A. Premiere",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCp3jzFVV9tfCgPrqiQ2ZBKULIIoUm48iFKl77dQeNvDLcixyCTI3kVx1DMgw"
+        },
+        {
+          "url": "https://editorial.rottentomatoes.com/article/jumanji-open-world-big-ticket/",
+          "title": "The Cast Of Jumanji: Open World On A Decade Of Jumanji Movies",
+          "publisher": "Rotten Tomatoes",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnfzXmGedQXV4wvqQGzsDNK20r5meYn5U668H0gNJeRZGz32COVjqYsmLGa2E"
+        }
+      ]
+    },
+    {
+      "query": "marvel avengers doomsday post credits",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-20T02:20:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/avengers-doomsday-post-credit-scene-explained-savage-land-1237252656/",
+        "https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/",
+        "https://www.slashfilm.com/2349723/why-avengers-doomsday-final-scene-tony-stark-marvel-worst-ending/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjiwzZZV4c54wf8p7dY-i03sJ0PPyWuyc9A3cPY5a6EhMja4uce4AcGzr8mzU",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/avengers-doomsday-post-credit-scene-explained-savage-land-1237252656/",
+          "title": "'Avengers: Doomsday' Post-Credit Scene Explained: What Is The Savage Land?",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjiwzZZV4c54wf8p7dY-i03sJ0PPyWuyc9A3cPY5a6EhMja4uce4AcGzr8mzU"
+        },
+        {
+          "url": "https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/",
+          "title": "Disney's Infinity Vision Is The Only Good Thing To Come Out Of Avengers: Doomsday",
+          "publisher": "Engadget",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyLtGDMxMl86N8I5xtsXVgN97Ps3_-9sKbu1aY_lzL1O6lH6icnn8F6Gjqtf0"
+        },
+        {
+          "url": "https://www.slashfilm.com/2349723/why-avengers-doomsday-final-scene-tony-stark-marvel-worst-ending/",
+          "title": "Avengers: Doomsday's Final Scene Is Marvel's Most Divisive Ending Yet (And Its Worst)",
+          "publisher": "SlashFilm",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQe7E55Ge9roVMQYMI-1WvludeJpeQV8PjDflHvn0AEYUTOOcVPCo0OSF4qjxI"
+        }
+      ]
+    },
+    {
+      "query": "clemson vs cincinnati",
       "approx_searches": "500+",
-      "published_at": "2026-12-20T01:10:00Z",
+      "published_at": "2026-12-20T02:20:00Z",
       "related_news_urls": [
-        "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-jabari-small-khalil-herbert",
-        "https://www.miamiherald.com/sports/article318639370.html",
-        "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-evan-hull-jabari-small"
+        "https://www.tigernet.com/clemson-basketball/news/clemson-at-cincinnati-tv-info-vegas-odds-espn-game-projection-50389",
+        "https://www.sportsgambler.com/betting-tips/basketball/clemson-tigers-vs-cincinnati-bearcats-prediction-odds-2026-12-19/",
+        "https://247sports.com/college/cincinnati/article/cincinnati-vs-clemson-preview-scouting-report-key-players-and-kenpom-breakdown-for-the-tigers-294519842/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTx09FF5qM7jds5dMG1KLa41nlgQMbtj8WnDM87khXOEKy_X1EXo0bO1yNRVQ",
-      "image_credit": "RotoBaller",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFBwb0xZPYBNpCULdfmpw8n7cwHTEAimGnvObgZD3ym-sfnmZb53VCJ2wP3io",
+      "image_credit": "TigerNet",
       "news": [
         {
-          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-jabari-small-khalil-herbert",
-          "title": "Jabari Small or Khalil Herbert: Who Should I Start in Week 15? Fantasy Football",
-          "publisher": "RotoBaller",
+          "url": "https://www.tigernet.com/clemson-basketball/news/clemson-at-cincinnati-tv-info-vegas-odds-espn-game-projection-50389",
+          "title": "Clemson at Cincinnati: TV info, Vegas odds, ESPN game projection",
+          "publisher": "TigerNet",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTx09FF5qM7jds5dMG1KLa41nlgQMbtj8WnDM87khXOEKy_X1EXo0bO1yNRVQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFBwb0xZPYBNpCULdfmpw8n7cwHTEAimGnvObgZD3ym-sfnmZb53VCJ2wP3io"
         },
         {
-          "url": "https://www.miamiherald.com/sports/article318639370.html",
-          "title": "Should you start Baker Mayfield in Week 15 of fantasy football?",
-          "publisher": "Miami Herald",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/clemson-tigers-vs-cincinnati-bearcats-prediction-odds-2026-12-19/",
+          "title": "Clemson vs Cincinnati Prediction, Picks & Odds | 19 Dec 2026",
+          "publisher": "Sportsgambler",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrWsWtWOol5eSL8HnT6oL6hPEsIewR0srQ194wdDsOUAbn-GcoACSjqtb_tDw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIT7AgNd7IOxYYMUTV4MrJMuez__s593uU0Llonwxc_HpS0mDDWdq5-CTYo5w"
         },
         {
-          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-evan-hull-jabari-small",
-          "title": "Evan Hull or Jabari Small: Who Should I Start in Week 15? Fantasy Football",
-          "publisher": "RotoBaller",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDXeG64VdsBvN0iH2ByyT9vnyctc9L-siVgpsfcxF9WLUHEIQrKA4MWpsJEZk"
-        }
-      ]
-    },
-    {
-      "query": "south carolina gamecocks women's basketball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T01:10:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/ucla/article/ucla-womens-basketball-south-carolina-preview-294565322/",
-        "https://www.thestate.com/sports/college/university-of-south-carolina/usc-womens-basketball/article318603367.html",
-        "https://www.postandcourier.com/sports/carolina/gamecocks-ucla-bruins-players-era-vegas/article_2412168e-9546-427b-b4dd-0d206080df27.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8emgL5K3UnDL8AoaF5DEFJJlRQr3vbzcy965qazC8dF8APnotADQW0gpbwTA",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/ucla/article/ucla-womens-basketball-south-carolina-preview-294565322/",
-          "title": "UCLA Women’s Basketball: Players Era Preview vs. South Carolina",
+          "url": "https://247sports.com/college/cincinnati/article/cincinnati-vs-clemson-preview-scouting-report-key-players-and-kenpom-breakdown-for-the-tigers-294519842/",
+          "title": "Cincinnati vs. Clemson preview: Scouting report, key players and KenPom breakdown for the Tigers",
           "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8emgL5K3UnDL8AoaF5DEFJJlRQr3vbzcy965qazC8dF8APnotADQW0gpbwTA"
-        },
-        {
-          "url": "https://www.thestate.com/sports/college/university-of-south-carolina/usc-womens-basketball/article318603367.html",
-          "title": "Is revenge a factor in South Carolina’s title game rematch vs UCLA? What Staley says",
-          "publisher": "The State",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQiE3YhwlNfI4bmaXiX2evykAKPvla9pcsVCgAzwNvw2ikHnmW8KzvfwZLo6H0"
-        },
-        {
-          "url": "https://www.postandcourier.com/sports/carolina/gamecocks-ucla-bruins-players-era-vegas/article_2412168e-9546-427b-b4dd-0d206080df27.html",
-          "title": "No. 1 Gamecocks take on UCLA in rematch of last national title game",
-          "publisher": "Post and Courier",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQHw78D318BVgqqN_L7owaFKH1AX0GVxXW0HExt2KSM9ccaP-FjHFo6JL0xkA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXdoQOJyaZQh_Lztt0SlR2B8wBv21DPi_SnGyFoQwcjfzxL0BoZA2aSBL9Djg"
         }
       ]
     },
     {
-      "query": "jeffery simmons",
+      "query": "dillon thieneman",
       "approx_searches": "200+",
-      "published_at": "2026-12-20T01:10:00Z",
+      "published_at": "2026-12-20T02:20:00Z",
       "related_news_urls": [
-        "https://dawindycity.com/jeffery-simmons-latest-honor-shows-why-he-s-so-easy-for-bears-fans-to-root-for",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nflpa-names-jeffery-simmons-their-community-mvp-for-week-15",
-        "https://www.yardbarker.com/nfl/articles/jeffery_simmons_is_giving_chicago_a_reason_on_and_off_the_field/s1_16931_44734536"
+        "https://chicago.suntimes.com/bears/2026/12/16/coby-bryants-return-exactly-what-bears-need-as-they-shoot-for-the-super-bowl",
+        "https://www.chicagobears.com/news/bears-open-21-day-practice-window-for-safety-coby-bryant",
+        "https://www.cbssports.com/fantasy/football/news/bears-coby-bryant-remaining-on-injured-reserve/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7xg6Zpa9GcmJXCboOLN5vX2nQzmJWy_cflWHuun3izC_32Tjd08ad9asnvWg",
-      "image_credit": "Da Windy City",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQhWcpbPKg-cd-6ACZtAWXt_nSXnbsKplP9L6JyylTRXj80XiWA44B45zLP3Y",
+      "image_credit": "Chicago Sun-Times",
       "news": [
         {
-          "url": "https://dawindycity.com/jeffery-simmons-latest-honor-shows-why-he-s-so-easy-for-bears-fans-to-root-for",
-          "title": "Jeffery Simmons' latest honor shows why he's so easy for Bears fans to root for",
-          "publisher": "Da Windy City",
+          "url": "https://chicago.suntimes.com/bears/2026/12/16/coby-bryants-return-exactly-what-bears-need-as-they-shoot-for-the-super-bowl",
+          "title": "Coby Bryant's return exactly what Bears need as they shoot for the Super Bowl",
+          "publisher": "Chicago Sun-Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7xg6Zpa9GcmJXCboOLN5vX2nQzmJWy_cflWHuun3izC_32Tjd08ad9asnvWg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQhWcpbPKg-cd-6ACZtAWXt_nSXnbsKplP9L6JyylTRXj80XiWA44B45zLP3Y"
         },
         {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nflpa-names-jeffery-simmons-their-community-mvp-for-week-15",
-          "title": "NFLPA names Jeffery Simmons their Community MVP for Week 15",
-          "publisher": "NBC Sports",
+          "url": "https://www.chicagobears.com/news/bears-open-21-day-practice-window-for-safety-coby-bryant",
+          "title": "Roster Moves: Bears open 21-day practice window for safety Coby Bryant",
+          "publisher": "Chicago Bears",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpS8qJnBkZ5nkgWIaugFfSZIWnQ7jSihXkHXxx6Na8dfzBNFVXZnQFUxKIQRk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8d3dbpG7gZkbdknv2-qbhYi-XXmyrPOfoNZJHTwObVlTu4hW4q5tkOBNIECc"
         },
         {
-          "url": "https://www.yardbarker.com/nfl/articles/jeffery_simmons_is_giving_chicago_a_reason_on_and_off_the_field/s1_16931_44734536",
-          "title": "Jeffery Simmons Is Giving Chicago a Reason, On and Off the Field",
-          "publisher": "Yardbarker",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN97xrV0O4mzG51mbCYNrzbxq4sgLFQfnY0dTsMZJdik8j17guIANTLlFBJXI"
-        }
-      ]
-    },
-    {
-      "query": "bears record",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T01:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50811996/next-gen-bears-bills-chiefs-patriots-browns-giants",
-        "https://www.pff.com/news/the-10-best-nfl-player-matchups-to-watch-in-week-15-2",
-        "https://sports.yahoo.com/fantasy/articles/outlook-w15-cle-nyg-bal-092648380.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRCAWNanmsKfjRP2cJML-W_udJjyEKHS_rIS4DCQUZlrek2gSYU8bZu2Px3L8",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50811996/next-gen-bears-bills-chiefs-patriots-browns-giants",
-          "title": "A look at Week 15's biggest games through the Next Gen lens",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRCAWNanmsKfjRP2cJML-W_udJjyEKHS_rIS4DCQUZlrek2gSYU8bZu2Px3L8"
-        },
-        {
-          "url": "https://www.pff.com/news/the-10-best-nfl-player-matchups-to-watch-in-week-15-2",
-          "title": "The 10 best NFL player matchups to watch in Week 15",
-          "publisher": "PFF",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ90GMICBbZN_Ah1NaK6KPi75bLWdx-XpHhnx20ko7C-Y2Bac8lm3-ZuWDB4Nk"
-        },
-        {
-          "url": "https://sports.yahoo.com/fantasy/articles/outlook-w15-cle-nyg-bal-092648380.html",
-          "title": "The Outlook-W15 (CLE-NYG, BAL-PIT, NO-TB, ATL-WAS, CIN-CAR, JAC-HOU)",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTEbftDFo50UjGReDX8xpLug3Rs50DV3A7B9OWyGgiK8uvEoenOkm8JYhmNN8"
-        }
-      ]
-    },
-    {
-      "query": "paramount+",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T01:10:00Z",
-      "related_news_urls": [
-        "https://cordcuttersnews.com/what-the-hbo-max-and-paramount-merger-means-for-current-subscribers-ask-luke/",
-        "https://cordcuttersnews.com/paramount-just-added-some-hbo-max-shows/",
-        "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsnay1YjTOxivVEYWTxGU67JI_DxqpEeM9CC-ySKAajFs8Bzyb67PMZxUSnHw",
-      "image_credit": "| Cord Cutters News",
-      "news": [
-        {
-          "url": "https://cordcuttersnews.com/what-the-hbo-max-and-paramount-merger-means-for-current-subscribers-ask-luke/",
-          "title": "What the HBO Max and Paramount+ Merger Means for Current Subscribers – Ask Luke",
-          "publisher": "| Cord Cutters News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsnay1YjTOxivVEYWTxGU67JI_DxqpEeM9CC-ySKAajFs8Bzyb67PMZxUSnHw"
-        },
-        {
-          "url": "https://cordcuttersnews.com/paramount-just-added-some-hbo-max-shows/",
-          "title": "Paramount+ Just Added Some HBO Max Shows",
-          "publisher": "| Cord Cutters News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVzsZiYdeu4rLumuglCkKBD5ab2Whqc_10Lkt4Q8ipyAlYA8ChLIUyTxw2Oc0"
-        },
-        {
-          "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/",
-          "title": "Expanding the Worlds of Halo and Warcraft with Skydance",
-          "publisher": "XBOX Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrsYnLVpZtZZoiamz_kDDZSmvJ0fTz-5AclAClSB2YiXUgER3yAqvAQgpKmm8"
-        }
-      ]
-    },
-    {
-      "query": "lakers vs nuggets",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-20T01:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers",
-        "https://sports.yahoo.com/nba/articles/derrick-jones-jr-rui-hachimura-180458455.html",
-        "https://www.silverscreenandroll.com/lakers-game-previews/130381/lakers-vs-nuggets-discussion-injury-report-how-to-watch-tv-stream-start-time-luka-doncic-nikola-jokic"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUQu701oKxylrjTC8u-kPtpnsNHGe_VYXVqnOE9DBdBewwG8Dp65tlqopYSNk",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers",
-          "title": "Nuggets' newcomers to make team debut vs. Lakers; Doncic ruled out",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUQu701oKxylrjTC8u-kPtpnsNHGe_VYXVqnOE9DBdBewwG8Dp65tlqopYSNk"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/derrick-jones-jr-rui-hachimura-180458455.html",
-          "title": "Are Derrick Jones Jr., Rui Hachimura playing tonight after trade? Nuggets vs. Lakers injury report",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxFD_OPij1yyweTFl7kKbc5wPPUiR49abIEjHLwn_PB8AUnDEmDQDe2gi-d4E"
-        },
-        {
-          "url": "https://www.silverscreenandroll.com/lakers-game-previews/130381/lakers-vs-nuggets-discussion-injury-report-how-to-watch-tv-stream-start-time-luka-doncic-nikola-jokic",
-          "title": "Lakers vs. Nuggets Preview: A new look foe",
-          "publisher": "Silver Screen and Roll",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZHqomxSHxaexgYOVDTdyKRupid0kSn8lW4GTA5Edz0syw19JXLW5Ks8zB6MU"
-        }
-      ]
-    },
-    {
-      "query": "russell wilson",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-20T01:00:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/already-got-replaced-russell-wilson-113000075.html",
-        "https://www.aol.com/articles/forgiven-made-tv-personality-nfl-113019000.html",
-        "https://sports.ndtv.com/us/nfl/russell-wilson-jokes-about-losing-his-nfl-record-to-denver-broncos-star-bo-nix-12467503"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvwmGjjSUTtEZWXthHSs7fZpVFwGiBGpVTlzuhHBEu7vbB_mO5vah2wuBNOz0",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/already-got-replaced-russell-wilson-113000075.html",
-          "title": "‘Already got replaced…’ – Russell Wilson jokes about wanting Bo Nix to stop before losing an NFL record",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvwmGjjSUTtEZWXthHSs7fZpVFwGiBGpVTlzuhHBEu7vbB_mO5vah2wuBNOz0"
-        },
-        {
-          "url": "https://www.aol.com/articles/forgiven-made-tv-personality-nfl-113019000.html",
-          "title": "‘All Is Forgiven,’ ‘Made To Be a TV Personality’ — NFL Fans Love How Russell Wilson Is Secure Enough to Joke About $85 Million Broncos Exit",
-          "publisher": "AOL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-dhS5MYfTk40sc6fk1R0ja2N6w6FI2pEu-ZZ6ex9s7yXxPWzojvjaFVNrC-4"
-        },
-        {
-          "url": "https://sports.ndtv.com/us/nfl/russell-wilson-jokes-about-losing-his-nfl-record-to-denver-broncos-star-bo-nix-12467503",
-          "title": "Russell Wilson Jokes About Losing His NFL Record to Denver Broncos Star Bo Nix",
-          "publisher": "NDTV Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFyQpuQcXcc178ScSRWmfMCvLJ-RfK0GUvpfRJvA44AsUVLDEN6SHs_Gj2IGQ"
-        }
-      ]
-    },
-    {
-      "query": "creighton basketball",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-20T01:00:00Z",
-      "related_news_urls": [
-        "https://omaha.com/sports/college/creighton/article_c7c7196f-1c20-4fb3-8aa4-bfc90c504d3c.html",
-        "https://www.vuhoops.com/villanova-basketball/36026/villanova-basketball-history-vs-creighton",
-        "https://sports.yahoo.com/mens-college-basketball/articles/3-keys-villanova-big-east-234511390.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSYDczjIGXXCiMb_20iGu59S1f4_FDKrosIBvTelRgUuA5MHByeJQWd33cFqc",
-      "image_credit": "Omaha World-Herald",
-      "news": [
-        {
-          "url": "https://omaha.com/sports/college/creighton/article_c7c7196f-1c20-4fb3-8aa4-bfc90c504d3c.html",
-          "title": "Creighton survived a brutal schedule. Now comes 'gauntlet after gauntlet' in the Big East",
-          "publisher": "Omaha World-Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSYDczjIGXXCiMb_20iGu59S1f4_FDKrosIBvTelRgUuA5MHByeJQWd33cFqc"
-        },
-        {
-          "url": "https://www.vuhoops.com/villanova-basketball/36026/villanova-basketball-history-vs-creighton",
-          "title": "Villanova Basketball History vs. Creighton",
-          "publisher": "VU Hoops",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEXTp1kRQ0jrgiOpzBmF3nQfDm-bQ8U_LQCeYat9wwfuGM54XAAg33F570IJ0"
-        },
-        {
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/3-keys-villanova-big-east-234511390.html",
-          "title": "3 Keys For Villanova In Big East Opener vs. Creighton",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR34mJqm9U4KG2vSjVN2DI_4BaPc8eYHf5_b1Dxw6bPObjFNTUHqWxXCC-SyE8"
-        }
-      ]
-    },
-    {
-      "query": "nfl tonight",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-20T01:00:00Z",
-      "related_news_urls": [
-        "https://www.cbssports.com/prediction/news/kalshi-promo-code-cbssports55-claim-55-bonus-for-miami-texas-tech-bills-bears-nfl-saturday/",
-        "https://www.oregonlive.com/betting/2026/12/kalshi-promo-code-oregonlive55-upgrades-55-bonus-for-nfl-saturday-night.html",
-        "https://www.al.com/prediction-markets/2026/12/kalshi-promo-code-al55-claim-55-in-bonuses-for-bears-vs-bills-saturday-night-football.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF6h8g1_9OlOfDsKVm2kwXjmj1Xc1MZ7t-DLuC0rLZ3NCgRS0LMUcNgVqM430",
-      "image_credit": "CBS Sports",
-      "news": [
-        {
-          "url": "https://www.cbssports.com/prediction/news/kalshi-promo-code-cbssports55-claim-55-bonus-for-miami-texas-tech-bills-bears-nfl-saturday/",
-          "title": "Kalshi promo code CBSSPORTS55: Claim $55 bonus for Miami-Texas Tech, Bills-Bears, NFL on Saturday",
+          "url": "https://www.cbssports.com/fantasy/football/news/bears-coby-bryant-remaining-on-injured-reserve/",
+          "title": "Bears' Coby Bryant: Remaining on injured reserve",
           "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF6h8g1_9OlOfDsKVm2kwXjmj1Xc1MZ7t-DLuC0rLZ3NCgRS0LMUcNgVqM430"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQexRa8Hx2pyBcRXQyiO9IuI3sXxcQNc-vdCL5C--eX5-DsojU8VR8G9OHo9oo"
+        }
+      ]
+    },
+    {
+      "query": "super bowl 2027",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-20T02:10:00Z",
+      "related_news_urls": [
+        "https://www.polygon.com/star-wars-super-bowl-2027-disney-plus/",
+        "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi",
+        "https://www.cbssports.com/nfl/news/beyonce-join-jay-z-2027-halftime-show-performance-report/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScRDCMzVxT1E6zVanjXOlpU5i6aHKdzsYzoOQSxjTKrIaCGOjCJSsQAhg3U38",
+      "image_credit": "Polygon.com",
+      "news": [
+        {
+          "url": "https://www.polygon.com/star-wars-super-bowl-2027-disney-plus/",
+          "title": "Star Wars Officially Has Big Super Bowl Plans for 2027",
+          "publisher": "Polygon.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScRDCMzVxT1E6zVanjXOlpU5i6aHKdzsYzoOQSxjTKrIaCGOjCJSsQAhg3U38"
         },
         {
-          "url": "https://www.oregonlive.com/betting/2026/12/kalshi-promo-code-oregonlive55-upgrades-55-bonus-for-nfl-saturday-night.html",
-          "title": "Kalshi Promo Code “OREGONLIVE55” upgrades $55 bonus for NFL Saturday night",
-          "publisher": "OregonLive.com",
+          "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi",
+          "title": "Jay-Z's Super Bowl halftime debut could be a family affair",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSwFfJci8_FslH4SpMgV4g3QgOcIcgwOcpdvQhMCYdiLLmzlBazI7PKbnRiGw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxPiH8fMlEheveY9wqtNCEswAZOJrhMtUz2YZxhiopDzTzE5ZQl7xB094AQKw"
         },
         {
-          "url": "https://www.al.com/prediction-markets/2026/12/kalshi-promo-code-al55-claim-55-in-bonuses-for-bears-vs-bills-saturday-night-football.html",
-          "title": "Kalshi Promo Code AL55: Claim $55 in bonuses for Bears vs. Bills Saturday Night Football",
-          "publisher": "AL.com",
+          "url": "https://www.cbssports.com/nfl/news/beyonce-join-jay-z-2027-halftime-show-performance-report/",
+          "title": "Beyonce will reportedly join Jay-Z for the 2027 halftime show performance",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2k4MEYZwJJEkcw5_SkjkfMTUeREj5K4E0emeOSZ5JVQfUXq9b4eI2QRpR4Ow"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQexRa8Hx2pyBcRXQyiO9IuI3sXxcQNc-vdCL5C--eX5-DsojU8VR8G9OHo9oo"
         }
       ]
     }
