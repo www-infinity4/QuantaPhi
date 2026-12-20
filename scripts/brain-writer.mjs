@@ -6,7 +6,8 @@ import crypto from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {allowedFiles,applyEdits,clearButtonPatch} from './brain-patch.mjs';
 import {capturePair} from './brain-preview.mjs';
-const API='https://infinity-brain-clock.marvaseater.workers.dev';
+import {brainRunnerOrigin} from './brain-runner-origin.mjs';
+const API=brainRunnerOrigin();
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8',stdio:['ignore','pipe','pipe']}).trim();
 let lease,commitSha,testsPassed=false,reviewApproved=false;
 const report={when:new Date().toISOString(),events:[],status:'starting'};
@@ -134,7 +135,10 @@ try{
 }catch(e){
  if(e.reviewPending){report.status='committed_unverified';}else{
  report.status=commitSha?'committed_unverified':'blocked';report.error=e.message;
- console.error(report.status,e.message);
+ if(e.runnerFailure){
+  report.runnerFailure=e.runnerFailure;
+  console.error(report.status,e.runnerFailure.operation,'HTTP',e.runnerFailure.httpStatus,e.message);
+ }else console.error(report.status,e.message);
  if(lease)try{await call('result',{status:report.status,commitSha,testsPassed,reviewApproved,message:report.error});}catch(resultError){report.receiptError=resultError.message;}
  process.exitCode=1;}
 }finally{if(lease&&/^[a-f0-9]{40}$/.test(commitSha||report.baseSha||''))try{report.visualEvidence=await archiveScreenshots('brain-receipts',{repository:lease.job.repository||lease.repository,commitSha:commitSha||report.baseSha},call)}catch(e){report.evidenceArchiveError=String(e.message).slice(0,300)}
