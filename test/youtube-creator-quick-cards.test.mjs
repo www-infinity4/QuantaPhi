@@ -1,3 +1,4 @@
+import './youtube-owner-NY6p4G9zjd8.test.mjs';
 import './youtube-owner-GPN7ZPXHR4g.test.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -68,7 +69,7 @@ test('video cards use only approved click-to-play YouTube embeds and retain dire
 test('owner-linked YouTube video becomes a separate source-backed public Oracle carousel card, not a family or 21+ placement',async()=>{
  const {REVIEWED_OWNER_VIDEO_LINKS,REVIEWED_OWNER_VIDEO_CARDS,validateOwnerYouTubeLink}=await import('../youtube-owner-video-links.mjs');
  assert.ok(REVIEWED_OWNER_VIDEO_LINKS.length>=2,'Owner catalog includes the original two and may grow with new verified source links');
- const v=REVIEWED_OWNER_VIDEO_LINKS[0];
+ const v=REVIEWED_OWNER_VIDEO_LINKS.find(item=>item.videoId==='PyUwXoTabPA');
  assert.equal(v.videoId,'PyUwXoTabPA');
  assert.equal(v.title,'REFRESHING! 6-2-2014');
  assert.equal(v.sourceUrl,'https://www.youtube.com/watch?v=PyUwXoTabPA');
@@ -80,7 +81,7 @@ test('owner-linked YouTube video becomes a separate source-backed public Oracle 
  assert.equal(validateOwnerYouTubeLink({...v,contentBoundary:'adult'}),false);
  assert.equal(validateOwnerYouTubeLink({...v,contentBoundary:'family-education'}),false);
  assert.equal(validateOwnerYouTubeLink({...v,publisherVerified:true}),false);
- const c=REVIEWED_OWNER_VIDEO_CARDS[0];
+ const c=REVIEWED_OWNER_VIDEO_CARDS.find(item=>item.reviewedYouTubeVideoId===v.videoId);
  assert.ok(c);
  assert.equal(c.reviewedYouTubeVideoId,v.videoId);
  assert.ok(isPublicSourceCard(c));
@@ -145,6 +146,31 @@ test('owner batch View More loads actual additional videos from the saved catalo
  assert.match(mixed,/Load more videos/);
  assert.match(mixed,/\/api\/creator-uploads/,'Must continue fetching recent uploads from known channels');
  assert.match(mixed,/Owner-submitted videos/,'Do not mislabel owner links as a verified channel');
+});
+
+test('owner supplied November 22 video is review-pending, source-linked, and never credited automatically',async()=>{
+ const {REVIEWED_OWNER_VIDEO_LINKS,REVIEWED_OWNER_VIDEO_CARDS,validateOwnerYouTubeLink}=await import('../youtube-owner-video-links.mjs');
+ const source='https://www.youtube.com/watch?v=bomGzT7_j4A';
+ const rows=REVIEWED_OWNER_VIDEO_LINKS.filter(item=>item.videoId==='bomGzT7_j4A');
+ assert.equal(rows.length,1,'owner video should be ingested exactly once');
+ const row=rows[0];
+ assert.equal(row.sourceUrl,source);
+ assert.equal(row.title,'YouTube video bomGzT7_j4A (title unverified)');
+ assert.equal(row.titleVerified,false);
+ assert.equal(row.publisherVerified,false);
+ assert.equal(row.publishedAt,null);
+ assert.equal(row.observedAt,'2026-11-22');
+ assert.equal(row.contentBoundary,'general-media');
+ assert.equal(validateOwnerYouTubeLink(row),true);
+ const cards=REVIEWED_OWNER_VIDEO_CARDS.filter(item=>item.reviewedYouTubeVideoId===row.videoId);
+ assert.equal(cards.length,1);
+ const card=cards[0];
+ assert.equal(card.featureUrl,source);
+ assert.equal(card.publisherVerified,false);
+ assert.match(card.details,/No full-channel import/);
+ assert.ok(isPublicSourceCard(card)&&validSourceCard(card));
+ assert.equal(ALL_FEED_CARDS.filter(item=>item.id===card.id).length,1);
+ assert.equal(departmentFor(card),'media');
 });
 
 test('owner LQXArAgVeqw YouTube link produces one honest Public/Media Quick Card',async()=>{
@@ -244,6 +270,26 @@ test('owner 4EUkH6CzTUA has exactly one source-only Oracle Public/Media Quick Ca
  const mixed=readFileSync(new URL('../youtube-creator-mixed-card.mjs',import.meta.url),'utf8');
  assert.match(mixed,/REVIEWED_OWNER_VIDEO_LINKS/);
  assert.match(mixed,/Load more videos/);
+});
+
+test('owner klFqPeYPJ-Y After shower routine creates one source-identified Public/Media Oracle Quick Card',async()=>{
+ const {REVIEWED_OWNER_VIDEO_LINKS,REVIEWED_OWNER_VIDEO_CARDS,validateOwnerYouTubeLink}=await import('../youtube-owner-video-links.mjs');
+ const id='klFqPeYPJ-Y',rows=REVIEWED_OWNER_VIDEO_LINKS.filter(v=>v.videoId===id);
+ assert.equal(rows.length,1,'Duplicate or missing owner watch URL');
+ const v=rows[0];
+ assert.equal(v.sourceUrl,'https://www.youtube.com/watch?v='+id);
+ assert.equal(v.title,'After shower routine');
+ assert.equal(v.observedAt,'2026-11-22');
+ assert.equal(v.publisherVerified,false);
+ assert.equal(v.publishedAt,null);
+ assert.equal(v.contentBoundary,'general-media');
+ assert.ok(validateOwnerYouTubeLink(v));
+ const card=REVIEWED_OWNER_VIDEO_CARDS.find(c=>c.reviewedYouTubeVideoId===id);
+ assert.ok(card&&isPublicSourceCard(card)&&validSourceCard(card));
+ assert.equal(card.featureUrl,v.sourceUrl);
+ assert.equal(card.image,'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg');
+ assert.ok(ALL_FEED_CARDS.some(c=>c.id===card.id));
+ assert.equal(departmentFor(card),'media');
 });
 
 test('owner screenshot The Shires Daddy\'s Little Girl has one source-backed public media Quick Card',async()=>{
@@ -376,6 +422,34 @@ test('owner yMLadAyHNFo is exactly one source-only Public/Media Quick Card in Vi
  assert.match(mixed,/Load more videos/);
 });
 
+test('owner tjIEETH5Wqg URL yields exactly one honest Oracle Public/Media Quick Card and View More source',async()=>{
+ const {REVIEWED_OWNER_VIDEO_LINKS,REVIEWED_OWNER_VIDEO_CARDS,validateOwnerYouTubeLink}=await import('../youtube-owner-video-links.mjs');
+ const id='tjIEETH5Wqg',watch='https://www.youtube.com/watch?v='+id;
+ const rows=REVIEWED_OWNER_VIDEO_LINKS.filter(v=>v.videoId===id);
+ assert.equal(rows.length,1,'Deduplicated owner source must exist');
+ const v=rows[0];
+ assert.equal(v.sourceUrl,watch);
+ assert.equal(v.observedAt,'2026-11-22');
+ assert.equal(v.title,'YouTube video tjIEETH5Wqg (title unverified)');
+ assert.equal(v.titleVerified,false);
+ assert.equal(v.publisherVerified,false);
+ assert.equal(v.publishedAt,null);
+ assert.equal(v.contentBoundary,'general-media');
+ assert.ok(validateOwnerYouTubeLink(v));
+ const cards=REVIEWED_OWNER_VIDEO_CARDS.filter(c=>c.reviewedYouTubeVideoId===id);
+ assert.equal(cards.length,1,'One existing Oracle video card per video');
+ const c=cards[0];
+ assert.equal(c.sourceUrl,watch);
+ assert.equal(c.image,'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg');
+ assert.ok(isPublicSourceCard(c)&&validSourceCard(c));
+ assert.equal(findSourceCard(c.id)?.id,c.id);
+ assert.ok(ACTIVE_SOURCE_CARDS.some(x=>x.id===c.id));
+ assert.ok(ALL_FEED_CARDS.some(x=>x.id===c.id));
+ assert.equal(departmentFor(c),'media');
+ const mixed=readFileSync(new URL('../youtube-creator-mixed-card.mjs',import.meta.url),'utf8');
+ assert.match(mixed,/REVIEWED_OWNER_VIDEO_LINKS/,'Use existing owner View More feed');
+});
+
 test('owner-submitted uvqqCjk_aXs has exactly one public media Quick Card with unverified metadata',async()=>{
  const {REVIEWED_OWNER_VIDEO_LINKS,REVIEWED_OWNER_VIDEO_CARDS,validateOwnerYouTubeLink}=await import('../youtube-owner-video-links.mjs');
  const id='uvqqCjk_aXs';
@@ -399,6 +473,8 @@ test('owner-submitted uvqqCjk_aXs has exactly one public media Quick Card with u
  assert.equal(departmentFor(card),'media');
 });
 
+// Keep the owner-specific source and review-ledger regression in the Creator workflow.
+import './youtube-owner-WKIVlHQRXF4.test.mjs';
 
 test('owner _0T9WJ3ekWU original link has one source-only Oracle Public/Media Quick Card',async()=>{
  const {REVIEWED_OWNER_VIDEO_LINKS,REVIEWED_OWNER_VIDEO_CARDS,validateOwnerYouTubeLink}=await import('../youtube-owner-video-links.mjs');
@@ -478,4 +554,30 @@ test('additional owner-linked wrestling videos remain separate Oracle media card
  }
  const unique=new Set(REVIEWED_OWNER_VIDEO_LINKS.map(row=>row.videoId));
  assert.equal(unique.size,REVIEWED_OWNER_VIDEO_LINKS.length,'Do not duplicate owner video records');
+});
+
+
+test('owner-featured Love Rose source is first among owner-submitted videos with truthful unverified metadata',async()=>{
+ const {REVIEWED_OWNER_VIDEO_LINKS,REVIEWED_OWNER_VIDEO_CARDS,validateOwnerYouTubeLink}=await import('../youtube-owner-video-links.mjs');
+ const id='d_nGb3NXIKA';
+ const hits=REVIEWED_OWNER_VIDEO_LINKS.filter(v=>v.videoId===id);
+ assert.equal(hits.length,1,'One deduplicated owner-requested link');
+ const video=hits[0];
+ assert.equal(REVIEWED_OWNER_VIDEO_LINKS[0].videoId,id,'Owner requested top position in owner video feed');
+ assert.equal(video.title,'Love Rose · owner label (YouTube title unverified)');
+ assert.equal(video.titleVerified,false);
+ assert.equal(video.publisherVerified,false);
+ assert.equal(video.publishedAt,null);
+ assert.equal(video.sourceUrl,'https://www.youtube.com/watch?v='+id);
+ assert.equal(video.contentBoundary,'general-media');
+ assert.equal(validateOwnerYouTubeLink(video),true);
+ const card=REVIEWED_OWNER_VIDEO_CARDS.find(c=>c.reviewedYouTubeVideoId===id);
+ assert.ok(card,'The original shared Quick Card must be generated');
+ assert.equal(REVIEWED_OWNER_VIDEO_CARDS[0].reviewedYouTubeVideoId,id);
+ assert.equal(card.image,'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg');
+ assert.ok(isPublicSourceCard(card));
+ assert.ok(validSourceCard(card));
+ assert.ok(ACTIVE_SOURCE_CARDS.some(c=>c.id===card.id));
+ assert.ok(ALL_FEED_CARDS.some(c=>c.id===card.id));
+ assert.equal(departmentFor(card),'media');
 });
