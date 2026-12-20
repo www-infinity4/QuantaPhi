@@ -50,24 +50,42 @@ final class FloatingOracleWindow {
     private TextView status;
     private Button retryButton;
     private Button liveBack;
+    private Button recordToggle;
     private boolean livePage;
     private PermissionRequest livePermission;
     private AlertDialog livePermissionDialog;
     private WebView website;
     private boolean websiteReady = false;
     private boolean robotOwnerConnected = false;
+    private long ownerVoiceConfirmedAt;
     private long lastRobotStatusAt = 0L;
     private String lastCaptureSnapshot = "";
     private long lastPhonePollAt;
+    // The website is the only composer; this journal backs up its recent chat
+    // in Android app-private storage after trusted HTTPS origin verification.
+    private final NativeChatJournal historyJournal;
+    private final java.util.concurrent.ExecutorService historyWriter = java.util.concurrent.Executors.newSingleThreadExecutor();
+    private boolean historyRestored = false, historyPollRunning = false;
+    private boolean historyRecoveryBlocked = false;
+    private long lastHistoryPollAt = 0L;
+    private String lastHistorySnapshot = "";
+    private long lastSiteRevisionCheckAt = 0L;
+    private long lastChatGPTConsumerWakeAt = 0L;
     private boolean phoneCommandRunning;
     // Keep follow-ups in order while the web assistant is loading or busy.
     // One slot silently replaced the first instruction with the second.
     private static final class QueuedMessage {
         final String text;
         final String evidence;
+        final boolean screenEvidence;
+        final long consentGeneration;
         final String id = java.util.UUID.randomUUID().toString();
         QueuedMessage(String text) { this(text, ""); }
-        QueuedMessage(String text, String evidence) { this.text = text; this.evidence = evidence; }
+        QueuedMessage(String text, String evidence) { this(text, evidence, false); }
+        QueuedMessage(String text, String evidence, boolean screenEvidence) {
+            this.text = text; this.evidence = evidence; this.screenEvidence = screenEvidence;
+            this.consentGeneration = BrainLearningService.consentGeneration();
+        }
     }
     private int loadGeneration = 0;
     // Bound automatic recovery if Android kills the WebView renderer.
@@ -83,6 +101,16 @@ final class FloatingOracleWindow {
     private final Runnable update = new Runnable() {
         @Override public void run() {
             if (root == null) return;
+            // Reflect only real service state, not stale "Saving" messages.
+            if (recordToggle != null) {
+                boolean recording = ScreenCaptureService.isRunning()
+                    && BrainNotes.prefs(service).getBoolean("capture_recording", false);
+                String label = recording ? "■" : "●";
+                if (!label.contentEquals(recordToggle.getText())) recordToggle.setText(label);
+                recordToggle.setContentDescription(recording
+                    ? "Stop and save the screen recording"
+                    : "Start screen recording; requires Android screen sharing approval");
+            }
             if (livePage && trustedLive(website)) {
                 final int generation = loadGeneration;
                 website.evaluateJavascript("Boolean(window.BubblesLiveVoice && window.BubblesLiveVoice.inCall())", result -> {
@@ -98,6 +126,17 @@ final class FloatingOracleWindow {
                 deliverQueuedSpeech();
                 deliverQueuedText();
                 pollWebsiteReply();
+                backupRecentHistory(now);
+                checkSiteRevision();
+                // The floating voice service stays foregrounded after Hide.
+                // Android can throttle window timers in a hidden WebView, so
+                // wake only this existing, first-party, authenticated page.
+                // The website itself verifies owner identity and both unexpired
+                // five-day grants; the native app receives no queue credentials.
+                if (trustedChat(website) && now - lastChatGPTConsumerWakeAt >= 8000L) {
+                    lastChatGPTConsumerWakeAt = now;
+                    website.evaluateJavascript("window.dispatchEvent(new Event('bubbles:foreground-poll'))", null);
+                }
             }
             ui.postDelayed(this, 400);
         }
@@ -106,6 +145,7 @@ final class FloatingOracleWindow {
     FloatingOracleWindow(BubblesService service, WindowManager manager) {
         this.service = service;
         this.manager = manager;
+        this.historyJournal = new NativeChatJournal(service);
     }
     private int dp(float value) {
         return Math.round(value * service.getResources().getDisplayMetrics().density);
@@ -129,6 +169,8 @@ final class FloatingOracleWindow {
         b.setText(value);
         b.setAllCaps(false);
         b.setTextSize(13);
+        b.setMinWidth(0);
+        b.setMinimumWidth(0);
         b.setMinHeight(0);
         b.setMinimumHeight(0);
         b.setPadding(dp(9), dp(8), dp(9), dp(8));
@@ -139,35 +181,133 @@ final class FloatingOracleWindow {
     }
     boolean show() {
         if (root != null) {
+            final boolean reopened = root.getVisibility() != View.VISIBLE;
             root.setVisibility(View.VISIBLE);
+            // Hiding via the Android X does not destroy the first-party WebView.
+            // On genuine reopen, begin a new visible conversation without
+            // clearing the owner archive or NativeChatJournal crash backup.
+            // Do not reset while the web bridge has an unfinished voice/typed turn.
+            if (reopened && websiteReady && trustedChat(website)
+                    && !dispatchInFlight && !typedDispatchInFlight
+                    && pendingSpeech.isEmpty() && pendingTyped.isEmpty()) {
+                website.evaluateJavascript(
+                    "Boolean(window.QuantaBubbles && window.QuantaBubbles.startFreshOnReopen && window.QuantaBubbles.startFreshOnReopen())",
+                    null);
+            }
+            checkSiteRevision();
             return true;
         }
         LinearLayout page = new LinearLayout(service);
         page.setOrientation(LinearLayout.VERTICAL);
-        page.setPadding(dp(16), dp(14), dp(16), dp(14));
-        page.setBackground(shape(BACKGROUND, 22, LINE));
+        page.setPadding(dp(6), dp(5), dp(6), dp(6));
+        // The retained overlay has its own window, independent of MainActivity.
+        // Insets are relative to this window, so a resized window gets no extra gap.
+        if (android.os.Build.VERSION.SDK_INT >= 30) {
+            page.setOnApplyWindowInsetsListener((view, insets) -> {
+                int ime = android.view.WindowInsets.Type.ime();
+                int overlap = insets.getInsets(ime).bottom;
+                view.setPadding(dp(6), dp(5), dp(6), dp(6) + overlap);
+                // The WebView must not apply the same keyboard inset twice.
+                return new android.view.WindowInsets.Builder(insets)
+                        .setInsets(ime, android.graphics.Insets.NONE).build();
+            });
+        }
+        page.setBackground(shape(LIGHT, 22, LINE));
 
         LinearLayout header = new LinearLayout(service);
         header.setGravity(Gravity.CENTER_VERTICAL);
-        TextView title = text("Bubbles", 21, INK);
+        TextView title = text("Bubbles", 16, INK);
         title.setSingleLine(true);
+        title.setGravity(Gravity.START | Gravity.CENTER_VERTICAL);
+        title.setPadding(dp(7), 0, 0, 0);
+        title.setAutoSizeTextTypeUniformWithConfiguration(11, 21, 1, android.util.TypedValue.COMPLEX_UNIT_SP);
         title.setTypeface(null, Typeface.BOLD);
         header.addView(title, new LinearLayout.LayoutParams(0, -2, 1));
-        liveBack = button("Live voice", false);
-        liveBack.setMinHeight(dp(44));
+        Button menu = button("☰", false);
+        menu.setContentDescription("Chats, sign-in and options. Hold for chat history.");
+        menu.setBackgroundColor(Color.TRANSPARENT);
+        menu.setElevation(0);
+        menu.setTextSize(18);
+        menu.setOnClickListener(v -> {
+            if (websiteReady && trustedChat(website)) {
+                website.evaluateJavascript("window.QuantaBubbles?.toggleNativeMenu?.()", null);
+            }
+        });
+        menu.setOnLongClickListener(v -> {
+            if (!websiteReady || !trustedChat(website)) return false;
+            website.evaluateJavascript("window.QuantaBubbles?.openHistory?.()", null);
+            return true;
+        });
+        header.addView(menu, new LinearLayout.LayoutParams(dp(48), dp(48)));
+        liveBack = button("Live", false);
+        liveBack.setMinHeight(dp(48));
+        liveBack.setMinWidth(dp(48));
+        liveBack.setPadding(dp(4), 0, dp(4), 0);
         liveBack.setContentDescription("Open GPT-Live owner setup");
         liveBack.setOnClickListener(v -> {
             if (website == null) return;
+            if ("/wallet-recovery.html".equals(Uri.parse(String.valueOf(website.getUrl())).getPath())) {
+                website.loadUrl(SITE_URL);
+                return;
+            }
             if (livePage) {
                 stopLiveCall();
-                website.loadUrl(SITE_URL + "&v=" + BuildConfig.VERSION_NAME);
+                website.loadUrl(SITE_URL);
             } else website.loadUrl("https://quantaphi.org/bubbles-gpt-live.html?v=" + BuildConfig.VERSION_NAME);
         });
+        // Keep a single visible Live button in the chat header. Do not gate it
+        // behind Options/Less; microphone consent remains in the live page.
         header.addView(liveBack);
+        // This native button directly invokes Android's recording path.
+        // No model instruction, synthetic screen tap or hidden Options menu.
+        recordToggle = button("●", false);
+        recordToggle.setTextSize(21);
+        recordToggle.setMinWidth(dp(48));
+        recordToggle.setPadding(dp(4), 0, dp(4), 0);
+        recordToggle.setTextColor(Color.rgb(204, 31, 47));
+        recordToggle.setBackgroundColor(Color.TRANSPARENT);
+        recordToggle.setElevation(0);
+        recordToggle.setMinHeight(dp(48));
+        recordToggle.setContentDescription("Start screen recording; requires Android screen sharing approval");
+        recordToggle.setOnClickListener(v -> {
+            boolean active = ScreenCaptureService.isRunning()
+                && BrainNotes.prefs(service).getBoolean("capture_active", false);
+            if (active) {
+                try {
+                    service.startService(new Intent(service, ScreenCaptureService.class)
+                        .setAction(ScreenCaptureService.STOP));
+                    if (status != null) status.setText("Stopping and saving screen recording…");
+                } catch (RuntimeException error) {
+                    if (status != null) status.setText("Could not stop screen recording.");
+                }
+                return;
+            }
+            if (ScreenCaptureService.isRunning()) {
+                if (status != null) status.setText("Screen capture is starting or saving. Check its status.");
+                return;
+            }
+            // The existing MainActivity consumes this only once and opens the
+            // real MediaProjection permission sheet before service startup.
+            Intent intent = new Intent(service, MainActivity.class)
+                .putExtra("voice_capture", "screen_video")
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+            try {
+                service.startActivity(intent);
+                if (status != null) status.setText("Approve Android screen sharing to begin recording.");
+            } catch (RuntimeException error) {
+                if (status != null) status.setText("Android could not open screen recording approval.");
+            }
+        });
+        header.addView(recordToggle);
         Button close = button("✕", false);
-        close.setContentDescription("Close floating Oracle conversation");
+        close.setBackgroundColor(Color.TRANSPARENT);
+        close.setElevation(0);
+        close.setTextSize(18);
+        close.setMinWidth(dp(46));
+        close.setMinHeight(dp(48));
+        close.setContentDescription("Hide Bubbles chat and keep voice listening");
         close.setOnClickListener(v -> hide());
-        header.addView(close);
+
         page.addView(header);
 
         status = text("● Listening", 13, Color.rgb(51, 112, 85));
@@ -182,16 +322,18 @@ final class FloatingOracleWindow {
             } else {
                 showWebsite(false);
                 status.setText("Connecting to QuantaPhi Bubbles… Your queued messages are retained.");
-                website.loadUrl(SITE_URL + "&v=" + BuildConfig.VERSION_NAME);
+                website.loadUrl(SITE_URL);
             }
         });
         page.addView(retryButton);
+        page.addView(close, new LinearLayout.LayoutParams(-1, dp(48)));
         // The website owns the only composer and conversation. Never substitute
         // a second local chat when loading, offline, or owner sync is unavailable.
         createWebsite(page);
 
-        int width = Math.min(service.getResources().getDisplayMetrics().widthPixels - dp(24), dp(550));
-        int height = Math.min((int)(service.getResources().getDisplayMetrics().heightPixels * .74f), dp(680));
+        // The shared Chats menu opens history. Hide stays below the website.
+        int width = Math.min(service.getResources().getDisplayMetrics().widthPixels - dp(12), dp(550));
+        int height = Math.min((int)(service.getResources().getDisplayMetrics().heightPixels * .86f), dp(780));
         WindowManager.LayoutParams params = new WindowManager.LayoutParams(
                 width, height, WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY,
                 WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN
@@ -212,11 +354,25 @@ final class FloatingOracleWindow {
     /** The website remains the only chat UI. Reuse this setup after a
      * renderer crash without resetting queued speech, typed messages or IDs.
      * A remote page update does not confer new native Android permissions. */
+    boolean isChatVisible() {
+        return root != null && root.isShown();
+    }
+
+    boolean ownerReadyForVoice() {
+        return websiteReady && trustedChat(website) && robotOwnerConnected
+            && android.os.SystemClock.elapsedRealtime() - ownerVoiceConfirmedAt < 5000L;
+    }
+
     private void createWebsite(LinearLayout page) {
         try {
             website = new WebView(service);
             website.setVisibility(View.GONE);
             website.setBackgroundColor(BACKGROUND);
+            // WebView owns a persistent first-party session (cookies and DOM storage).
+            // Chrome's separate wallet secrets are never copied or bundled in the APK.
+            android.webkit.CookieManager cookies = android.webkit.CookieManager.getInstance();
+            cookies.setAcceptCookie(true);
+            cookies.setAcceptThirdPartyCookies(website, false);
             WebSettings settings = website.getSettings();
             settings.setJavaScriptEnabled(true);
             settings.setDomStorageEnabled(true);
@@ -284,6 +440,27 @@ final class FloatingOracleWindow {
                 @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
                     if (!request.isForMainFrame()) return false;
                     Uri target = request.getUrl();
+                    // A real, user-tapped phone link on the first-party phone
+                    // page may open Android's dialer. Never use ACTION_CALL:
+                    // the owner must still confirm the number and tap Call.
+                    if ("tel".equals(target.getScheme())) {
+                        Uri current = Uri.parse(view.getUrl() == null ? "" : view.getUrl());
+                        String number = target.getSchemeSpecificPart();
+                        boolean trustedPage = "https".equals(current.getScheme())
+                            && SITE_HOST.equals(current.getHost())
+                            && ("/phone/".equals(current.getPath())
+                                || current.getPath().startsWith("/phone/"));
+                        if (trustedPage && request.hasGesture() && number != null
+                                && number.matches("\\+[1-9][0-9]{7,14}")) {
+                            try {
+                                service.startActivity(new Intent(Intent.ACTION_DIAL, target)
+                                    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
+                            } catch (RuntimeException ignored) {
+                                // A missing dialer cannot be reported as a call.
+                            }
+                        }
+                        return true;
+                    }
                     if ("https".equals(target.getScheme()) && SITE_HOST.equals(target.getHost()))
                         return false;
                     // No intent:, file:, content: or javascript: navigation inside the overlay.
@@ -298,8 +475,12 @@ final class FloatingOracleWindow {
                     denyLivePermission();
                     service.releaseLiveMicrophone();
                     livePage = false;
-                    if (liveBack != null) { liveBack.setText("Live voice"); liveBack.setContentDescription("Open GPT-Live owner setup"); }
+                    if (liveBack != null) { liveBack.setText("Live"); liveBack.setContentDescription("Open GPT-Live owner setup"); }
                     loadGeneration++;
+                    historyRestored = false;
+                    historyRecoveryBlocked = false;
+                    historyPollRunning = false;
+                    lastHistorySnapshot = "";
                     dispatchInFlight = false;
                     typedDispatchInFlight = false;
                     showWebsite(false);
@@ -307,6 +488,7 @@ final class FloatingOracleWindow {
                 @Override public void onPageFinished(WebView view, String url) {
                     Uri location = Uri.parse(url);
                     if (trustedLive(view)) {
+                        protectLogin(false);
                         livePage = true;
                         websiteReady = false;
                         view.setVisibility(View.VISIBLE);
@@ -316,11 +498,45 @@ final class FloatingOracleWindow {
                         liveBack.setContentDescription("End live call and return to Bubbles chat");
                         return;
                     }
+                    if (view != website || root == null || !url.equals(view.getUrl())) return;
+                    // The login form can render, but cannot receive speech, history or native commands.
+                    if ("https".equals(location.getScheme()) && SITE_HOST.equals(location.getHost())
+                            && location.getPort() == -1 && location.getUserInfo() == null
+                            && "/wallet-recovery.html".equals(location.getEncodedPath())
+                            && "starquest".equals(location.getQueryParameter("signin"))
+                            && "/bubbles.html".equals(location.getQueryParameter("returnTo"))) {
+                        websiteReady = false;
+                        if (!protectLogin(true)) return;
+                        view.setVisibility(View.VISIBLE);
+                        status.setVisibility(View.GONE);
+                        retryButton.setVisibility(View.GONE);
+                        liveBack.setText("Chat");
+                        liveBack.setContentDescription("Return to Bubbles chat");
+                        return;
+                    }
                     if (!"https".equals(location.getScheme()) || !SITE_HOST.equals(location.getHost())
                             || !"/bubbles.html".equals(location.getPath())) {
                         showWebsite(false);
                         return;
                     }
+                    // The recovery form returns to the standard chat path. Restore the
+                    // overlay before polling its bridge. Never forward URL parameters.
+                    if (view == website && url.equals(view.getUrl()) && location.getPort() == -1
+                            && location.getUserInfo() == null && location.getQuery() == null
+                            && location.getFragment() == null) {
+                        view.loadUrl(SITE_URL);
+                        return;
+                    }
+                    protectLogin(false);
+                    // Persist only the site's own Set-Cookie updates; do not clear
+                    // the authenticated WebView profile when collapsing or reopening.
+                    android.webkit.CookieManager.getInstance().flush();
+                    // The installed APK, not Chrome or the SIM, securely remembers
+                    // the last server-verified wallet in AndroidKeyStore. When the
+                    // WebView's own storage has been cleared it can restore that
+                    // same account without copying a browser cookie or minting a
+                    // replacement identity. Other selected accounts are untouched.
+                    NativeWalletVault.synchronize(service, view);
                     // Old live deployments are not treated as capable. Never send a
                     // work command to a guessed JS endpoint.
                     pollBridgeReady(view, loadGeneration, 0);
@@ -363,8 +579,8 @@ final class FloatingOracleWindow {
                     return true;
                 }
             });
-            page.addView(website, new LinearLayout.LayoutParams(-1, 0, 1));
-            website.loadUrl(SITE_URL + "&v=" + BuildConfig.VERSION_NAME);
+            page.addView(website, page.getChildCount() - 1, new LinearLayout.LayoutParams(-1, 0, 1));
+            website.loadUrl(SITE_URL);
         } catch (RuntimeException error) {
             // Keep the failure visible; never open a different assistant.
             website = null;
@@ -400,14 +616,28 @@ final class FloatingOracleWindow {
                 view.evaluateJavascript("Boolean(window.BubblesLiveVoice && (window.BubblesLiveVoice.stop(), true))", result -> {
                     if (view != website || generation != loadGeneration) return;
                     if ("true".equals(result)) service.releaseLiveMicrophone();
-                    else view.loadUrl(SITE_URL + "&v=" + BuildConfig.VERSION_NAME);
+                    else view.loadUrl(SITE_URL);
                 });
             } catch (RuntimeException error) {
                 // Navigation/destruction releases WebView media even when an
                 // older page has no lifecycle helper. Never resume Vosk here.
-                view.loadUrl(SITE_URL + "&v=" + BuildConfig.VERSION_NAME);
+                view.loadUrl(SITE_URL);
             }
         } else service.releaseLiveMicrophone();
+    }
+    /** The APK uses the website's actual Bubbles script revision, never its
+     * own Android versionName. The website performs a no-store read and only
+     * reloads after its current turn has finished. */
+    private void checkSiteRevision() {
+        if (!websiteReady || !trustedChat(website) || !pendingSpeech.isEmpty()
+                || !pendingTyped.isEmpty() || dispatchInFlight || typedDispatchInFlight)
+            return;
+        long now = android.os.SystemClock.elapsedRealtime();
+        if (now - lastSiteRevisionCheckAt < 90000L) return;
+        lastSiteRevisionCheckAt = now;
+        website.evaluateJavascript("Boolean(window.QuantaBubbles"
+            + " && typeof window.QuantaBubbles.checkForSiteUpdate==='function'"
+            + " && (window.QuantaBubbles.checkForSiteUpdate(), true))", null);
     }
     private boolean trustedChat(WebView view) {
         if (view == null || view != website || root == null) return false;
@@ -421,7 +651,10 @@ final class FloatingOracleWindow {
             + " && typeof window.QuantaBubbles.sendNativeSpeech==='function'"
             + " && typeof window.QuantaBubbles.sendNativeText==='function')", result -> {
                 if (generation != loadGeneration || !trustedChat(view)) return;
-                if ("true".equals(result)) showWebsite(true);
+                if ("true".equals(result)) {
+                    view.evaluateJavascript("window.QuantaBubbles?.useNativeMenu?.()", null);
+                    showWebsite(true);
+                }
                 else if (attempt < 20) ui.postDelayed(() -> pollBridgeReady(view, generation, attempt + 1), 250);
                 else {
                     showWebsite(false);
@@ -447,6 +680,24 @@ final class FloatingOracleWindow {
         return true;
     }
 
+    /** The website reply may exist even when the phone has no usable TTS voice. */
+    void showSpeechFailure(String explanation) {
+        if (root == null || status == null) return;
+        status.setText("Voice unavailable · " + explanation);
+        status.setVisibility(View.VISIBLE);
+    }
+
+    private boolean protectLogin(boolean enabled) {
+        if (root == null || !(root.getLayoutParams() instanceof WindowManager.LayoutParams)) return false;
+        WindowManager.LayoutParams layout = (WindowManager.LayoutParams) root.getLayoutParams();
+        int mask = WindowManager.LayoutParams.FLAG_SECURE;
+        int old = layout.flags;
+        if (enabled) layout.flags |= mask; else layout.flags &= ~mask;
+        if (old == layout.flags) return true;
+        try { manager.updateViewLayout(root, layout); return true; }
+        catch (RuntimeException unavailable) { layout.flags = old; return false; }
+    }
+
     private void showWebsite(boolean ready) {
         websiteReady = ready && root != null && website != null;
         if (!websiteReady) { robotOwnerConnected = false; lastCaptureSnapshot = ""; phoneCommandRunning = false; }
@@ -457,6 +708,7 @@ final class FloatingOracleWindow {
             if (!websiteReady) status.setText("Connecting to QuantaPhi Bubbles… If it does not load, tap Retry.");
         }
         if (websiteReady) {
+            restoreRecentHistory();
             status.setText("● QuantaPhi Bubbles · full website brain, notes & chat");
             if (!pendingSpeech.isEmpty()) deliverQueuedSpeech();
             if (!pendingTyped.isEmpty()) deliverQueuedText();
@@ -466,7 +718,72 @@ final class FloatingOracleWindow {
         }
     }
 
+    /** Only the trusted first-party Bubbles page can supply or receive the
+     * recovery copy. No WebView JavascriptInterface or arbitrary iframe access. */
+    private void restoreRecentHistory() {
+        historyRestored = false;
+        historyRecoveryBlocked = false;
+        if (!trustedChat(website)) return;
+        final WebView view = website;
+        final int generation = loadGeneration;
+        final String old = historyJournal.read();
+        if (old.isEmpty()) { historyRestored = true; return; }
+        view.evaluateJavascript("Boolean(window.QuantaBubbles && window.QuantaBubbles.restoreNativeHistory("
+                + JSONObject.quote(old) + "))", result -> {
+            if (generation != loadGeneration || !trustedChat(view)) return;
+            historyRestored = true;
+            historyRecoveryBlocked = !"true".equals(result);
+            if (historyRecoveryBlocked) {
+                // Never overwrite a still-readable local backup after a web
+                // interface revision or transient DOM-storage error.
+                BrainNotes.prefs(service).edit().putString("history_recovery_state",
+                    "Native history retained; web conversation restore unavailable").apply();
+            } else {
+                BrainNotes.prefs(service).edit().putString("history_recovery_state",
+                    "Recent Android Bubbles conversation restored").apply();
+            }
+        });
+    }
+    private void backupRecentHistory(long now) {
+        if (!historyRestored || historyPollRunning || !trustedChat(website)
+                || now - lastHistoryPollAt < 5000L) return;
+        final WebView view = website;
+        final int generation = loadGeneration;
+        lastHistoryPollAt = now;
+        historyPollRunning = true;
+        view.evaluateJavascript("window.QuantaBubbles && window.QuantaBubbles.nativeHistorySnapshot()",
+            raw -> {
+                historyPollRunning = false;
+                if (generation != loadGeneration || !trustedChat(view) || raw == null) return;
+                try {
+                    Object value = new JSONTokener(raw).nextValue();
+                    if (!(value instanceof String)) return;
+                    String snapshot = (String)value;
+                    if ("history-disabled".equals(snapshot)) {
+                        lastHistorySnapshot = "";
+                        historyRecoveryBlocked = false;
+                        historyWriter.execute(historyJournal::clear);
+                    } else if (historyRecoveryBlocked) {
+                        // Never replace the last good backup with an empty
+                        // or incomplete page after restoration has failed.
+                        return;
+                    } else if (!snapshot.equals(lastHistorySnapshot)
+                            && NativeChatJournal.valid(snapshot)) {
+                        lastHistorySnapshot = snapshot;
+                        historyWriter.execute(() -> {
+                            try { historyJournal.write(snapshot); }
+                            catch (Exception error) {
+                                BrainNotes.prefs(service).edit().putString("history_recovery_state",
+                                    "Android conversation backup failed: " + error.getClass().getSimpleName()).apply();
+                            }
+                        });
+                    }
+                } catch (Exception ignored) { /* Preserve last good history. */ }
+            });
+    }
+
     private void deliverQueuedSpeech() {
+        discardRevokedScreenEvidence(pendingSpeech);
         if (!websiteReady || website == null || pendingSpeech.isEmpty() || dispatchInFlight) return;
         final QueuedMessage item = pendingSpeech.peekFirst();
         final String spoken = item.text;
@@ -496,18 +813,23 @@ final class FloatingOracleWindow {
         return true;
     }
     boolean sendScreenEvidence(String question, String observation, boolean typed) {
-        if (root == null || question == null || question.trim().isEmpty()) return false;
+        if (root == null || question == null || question.trim().isEmpty() || !BrainLearningService.isConnected()) return false;
         java.util.ArrayDeque<QueuedMessage> queue = typed ? pendingTyped : pendingSpeech;
         if (queue.size() >= 24) return false;
         String evidence = observation == null || observation.trim().isEmpty()
             ? "Android returned no readable screen text." : observation;
         queue.addLast(new QueuedMessage(question.substring(0, Math.min(1800, question.length())),
-            evidence.substring(0, Math.min(ScreenAwareness.MAX_OBSERVATION, evidence.length()))));
+            evidence.substring(0, Math.min(ScreenAwareness.MAX_OBSERVATION, evidence.length())), true));
         if (typed) deliverQueuedText(); else deliverQueuedSpeech();
         return true;
     }
 
+    private void discardRevokedScreenEvidence(java.util.ArrayDeque<QueuedMessage> queue) {
+        queue.removeIf(item -> item.screenEvidence && !BrainLearningService.consentStillValid(item.consentGeneration));
+    }
+
     private void deliverQueuedText() {
+        discardRevokedScreenEvidence(pendingTyped);
         if (!websiteReady || website == null || pendingTyped.isEmpty() || typedDispatchInFlight) return;
         final QueuedMessage item = pendingTyped.peekFirst();
         final String message = item.text;
@@ -566,7 +888,11 @@ final class FloatingOracleWindow {
         try {
             captureState.put("screenActive", prefs.getBoolean("capture_active", false));
             captureState.put("screenRecording", prefs.getBoolean("capture_recording", false));
+            captureState.put("screenPaused", prefs.getBoolean("capture_paused", false));
+            // Current Android service status, never inferred from saved labels.
+            captureState.put("screenCaptureServiceRunning", ScreenCaptureService.isRunning());
             captureState.put("soundActive", prefs.getBoolean("audio_active", false));
+            captureState.put("nativeRecorder", true);
             String readState = prefs.getString("screen_state", "");
             captureState.put("simInspection", true);
             captureState.put("screenSharing", service.isScreenSharing());
@@ -585,8 +911,14 @@ final class FloatingOracleWindow {
         long now = android.os.SystemClock.elapsedRealtime();
         if (now - lastRobotStatusAt > 2000L) {
             lastRobotStatusAt = now;
+            final int ownerGeneration = loadGeneration;
             website.evaluateJavascript("Boolean(window.QuantaBubbles && window.QuantaBubbles.ownerToolConnected())",
-                value -> robotOwnerConnected = "true".equals(value));
+                value -> {
+                    if (ownerGeneration != loadGeneration || lastRobotStatusAt != now
+                            || !websiteReady || !trustedChat(website)) return;
+                    robotOwnerConnected = "true".equals(value);
+                    ownerVoiceConfirmedAt = now;
+                });
         }
         website.evaluateJavascript("window.QuantaBubbles && window.QuantaBubbles.setNativeGPTAvailable("
                 + (ChatGPTSignIn.hasPlan(service) ? "true" : "false") + ")", null);
@@ -598,6 +930,33 @@ final class FloatingOracleWindow {
                 status.setText("Could not open ChatGPT sign-in settings.");
             }
         });
+        // Only a verified first-party WebView can request the fixed local test.
+        // Android still presents an owner confirmation; a web command is not consent.
+        if (trustedChat(website)) {
+            website.evaluateJavascript(
+                "window.QuantaBubbles && window.QuantaBubbles.drainNativeTermuxProbe()", payload -> {
+                    if (!websiteReady || !trustedChat(website) || payload == null || "null".equals(payload)) return;
+                    try {
+                        Object decoded = new JSONTokener(payload).nextValue();
+                        if (!(decoded instanceof String) || ((String) decoded).isEmpty()) return;
+                        JSONObject request = new JSONObject((String) decoded);
+                        if (!"probe".equals(request.optString("action"))) return;
+                        String kind = request.optString("kind", "");
+                        if (!"shell".equals(kind) && !"python".equals(kind)) return;
+                        Intent ownerDialog = new Intent(service, MainActivity.class)
+                            .putExtra("termux_probe_kind", kind)
+                            .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+                        service.startActivity(ownerDialog);
+                    } catch (RuntimeException error) {
+                        status.setText("Could not show Android's Termux approval; no check ran.");
+                    } catch (Exception error) {
+                        status.setText("Android rejected the Termux check request.");
+                    }
+                });
+            website.evaluateJavascript(
+                "window.QuantaBubbles && window.QuantaBubbles.syncNativeTermuxProbe("
+                    + TermuxProbe.receipt(service).toString() + ")", null);
+        }
         // First-party website composer does not possess Android MediaProjection.
         // Drain only declared local capture intents and run the SAME native command
         // parser used by microphone speech; Android consent is never bypassed.
@@ -706,6 +1065,7 @@ final class FloatingOracleWindow {
         loadGeneration++;
         ui.removeCallbacks(update);
         gptWork.shutdownNow();
+        historyWriter.shutdown();
         websiteReady = false;
         pendingSpeech.clear();
         pendingTyped.clear();
@@ -716,6 +1076,7 @@ final class FloatingOracleWindow {
             root = null;
         }
         if (website != null) {
+            android.webkit.CookieManager.getInstance().flush();
             website.stopLoading();
             website.loadUrl("about:blank");
             website.destroy();

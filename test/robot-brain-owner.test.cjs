@@ -83,3 +83,24 @@ test('one-time code redemption works without AbortSignal.timeout on older Androi
  assert.equal(result.pairedToken,token);
  assert.equal(calls.length,2);
 });
+
+test('expired browser identity offers existing-wallet recovery instead of a new owner claim',()=>{
+ assert.ok(!gate.includes("node('button','Recognize this device')"));
+ assert.ok(gate.includes('checked automatically when the page opens'));
+ assert.ok(gate.includes('Recover existing account'));
+ assert.ok(gate.includes('/wallet-recovery.html?return=robot-brain'));
+ const recovery=fs.readFileSync('wallet-recovery.html','utf8');
+ assert.ok(recovery.includes('/v1/verify-existing'));
+ assert.ok(recovery.includes('importedLocalState!==false'));
+ assert.ok(recovery.includes('finishBrainRecovery(deviceToken)'));
+ assert.ok(recovery.includes("location.assign('/#robotDirections')"));
+ assert.ok(recovery.indexOf("'/v1/verify-existing'")<recovery.indexOf("'/v1/bootstrap'"),'verify the saved account before enrolling a new device');
+});
+
+test('wallet renewal loss never forces an account-reset reload loop and owner tools must lock',()=>{
+ const renewal=gate.slice(gate.indexOf('async function renewWallet()'),gate.indexOf('function unlocked('));
+ assert.ok(renewal.length>100);
+ assert.doesNotMatch(renewal,/location\.reload\(\)/,'a transient wallet mismatch must not reload Bubbles');
+ assert.match(renewal,/verifiedHeaders=null/,'invalidate cached owner headers before retrying');
+ assert.match(renewal,/bubbles:owner-lost/,'tell open Bubbles chat to stop using the old owner session');
+});

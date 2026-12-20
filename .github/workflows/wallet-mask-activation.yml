@@ -1,0 +1,103 @@
+name: Activate unified wallet masking
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: unified-wallet-production
+  cancel-in-progress: false
+
+jobs:
+  activate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Install missing masking secret
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          WALLET_MASK_SECRET: ${{ secrets.WALLET_MASK_SECRET }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import json
+          import urllib.request
+
+          token = os.environ["CLOUDFLARE_API_TOKEN"]
+          account = os.environ["CLOUDFLARE_ACCOUNT_ID"]
+          secret = os.environ["WALLET_MASK_SECRET"]
+
+          assert token and account
+          assert len(secret.encode()) >= 32
+
+          base = (
+              "https://api.cloudflare.com/client/v4/accounts/"
+              + account
+              + "/workers/scripts/unified-wallet"
+          )
+
+          def api(path, method="GET", body=None):
+              req = urllib.request.Request(
+                  base + path,
+                  data=json.dumps(body).encode()
+                      if body is not None else None,
+                  headers={
+                      "Authorization": "Bearer " + token,
+                      "Content-Type": "application/json"
+                  },
+                  method=method
+              )
+              with urllib.request.urlopen(req, timeout=30) as response:
+                  data = json.load(response)
+              assert data.get("success") is True
+              return data.get("result")
+
+          before = api("/settings")
+          bindings = {
+              b["name"]: b for b in before["bindings"]
+          }
+
+          required = {
+              "DB": "d1",
+              "IDENTITY_DB": "d1",
+              "BOT_WORK_SECRET": "secret_text",
+              "RECOVERY_ACCESS_AUD": "plain_text",
+              "RECOVERY_ACCESS_ISSUER": "plain_text",
+              "RECOVERY_OWNER_ACCOUNT_ID": "plain_text",
+              "RECOVERY_OWNER_EMAIL": "plain_text"
+          }
+
+          for name, kind in required.items():
+              assert bindings.get(name, {}).get("type") == kind
+
+          if "WALLET_MASK_SECRET" in bindings:
+              assert bindings["WALLET_MASK_SECRET"]["type"] == "secret_text"
+              print("Existing masking secret preserved.")
+          else:
+              api("/secrets", "PUT", {
+                  "name": "WALLET_MASK_SECRET",
+                  "text": secret,
+                  "type": "secret_text"
+              })
+              print("Masking secret installed.")
+
+          after = {
+              b["name"]: b
+              for b in api("/settings")["bindings"]
+          }
+
+          for name, binding in bindings.items():
+              assert after.get(name) == binding, (
+                  "Binding changed: " + name
+              )
+
+          assert after["WALLET_MASK_SECRET"]["type"] == "secret_text"
+
+          print("Original production bindings preserved.")
+          print("MASK SECRET VERIFIED")
+          PY

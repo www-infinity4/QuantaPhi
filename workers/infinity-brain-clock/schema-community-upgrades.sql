@@ -19,3 +19,10 @@ CREATE INDEX IF NOT EXISTS community_upgrade_client_time
  ON community_upgrade_proposals(client_hash, submitted_at DESC);
 CREATE INDEX IF NOT EXISTS community_upgrade_latest
  ON community_upgrade_proposals(submitted_at DESC);
+CREATE TABLE IF NOT EXISTS community_submission_attempts (
+ id TEXT PRIMARY KEY,
+ client_hash TEXT NOT NULL,
+ attempted_at INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS community_submission_attempt_client_time
+ ON community_submission_attempts(client_hash, attempted_at DESC);

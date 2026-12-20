@@ -263,8 +263,18 @@
     const metadata=root.querySelector('.ib-story-meta');metadata.textContent=meta;metadata.hidden=!meta;
     root.querySelector('.ib-story').dataset.storyId = story.id;
     root.querySelector('.ib-title').textContent = story.title;
-    root.querySelector('.ib-summary').textContent = story.summary;
-    root.querySelector('.ib-full').textContent = story.full;
+    const fallback=story.discoveryMethod==='encyclopedia-backup';
+    const full=root.querySelector('.ib-full');
+    let excerpt=root.querySelector('.ib-wiki-excerpt');
+    if(!excerpt){
+      excerpt=E('aside','ib-wiki-excerpt');
+      full.after(excerpt);
+    }
+    root.querySelector('.ib-summary').textContent=fallback?'Rewrite incomplete. See the Wikipedia source below.':story.summary;
+    root.querySelector('.ib-details summary').textContent=fallback?'Source excerpt · Wikipedia':'Expand to read the full story';
+    full.textContent=fallback?'':story.full;
+    excerpt.hidden=!fallback;
+    excerpt.textContent=fallback?story.full:'';
     void researchSuggestions(story,activeStoryTicket);
     const source = root.querySelector('.ib-source');
     source.href = story.sourceUrl;
@@ -459,7 +469,7 @@
     // Readers get a real sourced story immediately whenever an unused verified
     // item exists. The Cloudflare writer can replace it with a new original.
     // Search-specific Asteroids do not substitute an unrelated catalog article.
-    const ready = searchMode ? null : pickUnique(roll, seenIds());
+    const ready = searchMode || requireFresh ? null : pickUnique(roll, seenIds());
     if(requireFresh){
       current=null;interactedWithStory=false;
       const card=root.querySelector('.ib-story');card.hidden=false;card.dataset.ready='false';delete card.dataset.storyId;
@@ -636,7 +646,7 @@
     if(!catalog)return;
     placeHomeStory();
     // The opener uses the same live writer as search stories, without an asteroid.
-    void nextStory('',{requireFresh:false});
+    void nextStory('',{requireFresh:true});
   }
   window.addEventListener('quantaphi:new-search',()=>{
     ++activeStoryTicket;
