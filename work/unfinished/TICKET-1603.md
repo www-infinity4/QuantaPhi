@@ -164,6 +164,33 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 - **State:** source_staged / YELLOW. Estimated four of seven scoped acceptance tracks (source identification, public video seed catalog, UI integration, authored tests). Remaining: exact-head passing CI and review; guarded merge; deployed browser and Android acceptance. One documented session, remaining sessions unknown. No deployment or complete channel import claimed.
 - **Next action:** inspect exact-head CI for PR #2051, repair failures on same branch, then reviewer/guarded merge if permitted; verify production and Android separately.
 
+
+## 2026-11-21 · Argo Mill owner Short / verified-video Quick Card
+
+- **Canonical issue:** #1603 (reuse; no duplicate ticket). **Owner source:** https://youtu.be/bzvtKRteavs?is=GY8bGTah8KtQkllU.
+- **Verified 2026-11-21:** public YouTube canonical video ID `bzvtKRteavs`, watch-page title `#idahosprings #goldmill #goldmine $goldmining #gold`, canonical thumbnail metadata, and a YouTube `/shorts/bzvtKRteavs` route that currently resolves to the watch page. This supports one source link/thumbnail, **not** a verified publisher name, channel ownership, full uploaded Shorts list, upload date, embed permission or video backup right.
+- **Scope and source:** keep under existing Oracle Public/Media creator/player module, not child-care, adult lane, advertising or a new player. `youtube-owner-video-links.mjs` adds one reviewed record and optional Shorts link; `test/argo-mill-owner-quick-card.test.mjs` and existing `test/youtube-creator-quick-cards.test.mjs` cover source/boundary/Oracle integration.
+- **Branch:** `feat/argo-mill-owner-short-1603-20261121`. **Draft PR:** https://github.com/www-infinity4/QuantaPhi/pull/2054. Source commit `73796be2ba9336d1ab0868ccfbb8e4c97e13a5cd`; existing CI contract test commit `91e3a549440b79a4698c3a4c3eda701b8931e93f`. Exact-head workflow pass, merge, Cloudflare deployment and physical Android acceptance **not yet verified**.
+- **Dot / estimate for Argo subtask:** 🔴 source staged; 3 of 7 checks provisionally met (video link/metadata, catalog integration, regression authored); remaining actual test results, review, guarded release, production/Android verification. `~43%` *source-work estimate only*, not #1603 parent completion. One recorded working session; further sessions unknown.
+- **Lease:** no signed Moltnook coordinator lease observed/claimed here; independent GitHub connector branch write only. No secrets, customer sessions or provider account permission used.
+- **Next executable action:** inspect PR #2054 exact-head Creator post Quick Cards workflow and repair failures. Then verify uploader/channel ID via an official owner-provided channel/profile or permitted read; only then add actual other Shorts and full-channel provider-hosted feed. Continue to independent review, guarded merge, deploy and browser/Android receipts.
+
+## 2026-11-21 · Two additional owner-submitted YouTube videos (same #1603 / PR #2054)
+
+- **Owner URLs:** https://youtu.be/XBZA2NJU2UQ?is=wsS26z7NgOsvMT1P and https://youtu.be/_A5x0pVktw8?is=TC3P2RbkbN77q6dv.
+- **Read-only YouTube watch page verification:** canonical IDs `XBZA2NJU2UQ` and `_A5x0pVktw8`; public titles *Mom vs daughter wrestling match* and *Wrestling: Mother vs Daughter*, respectively; YouTube thumbnail metadata present. **Uploader handles, ownership, publication dates and their relation to the Argo Mill Tour channel remain unverified.** Do not group them in a fabricated single publisher feed.
+- **Scoped implementation:** two additional reviewed owner-source records in `youtube-owner-video-links.mjs`, distinct Oracle Public/Media Quick Cards with existing consented YouTube player/original links, no Shorts route inferred for these videos. Existing card IDs use canonical per-video ID to deduplicate. Test-first `test/youtube-creator-quick-cards.test.mjs` adds per-video assertions and updates owner video total to 5, without altering category/provider behavior.
+- **Branch/PR:** `feat/argo-mill-owner-short-1603-20261121`, https://github.com/www-infinity4/QuantaPhi/pull/2054. Test commit `3c344c2fa3e59e29a8a7d5f0e654d0be0b361b01`, source commit `7bc129fbf4e9d8e4e40f8f9c6b2413beb95c686b`.
+- **Status:** source staged, tests authored. Latest exact-head CI, independent review, guarded merge, Cloudflare/live, and real Android acceptance remain separate and must not be inferred. No account login, raw video copy or encrypted archive verified.
+- **Next:** review exact-head Creator post Quick Cards and interactive-card CI; repair failures; confirm real channel identity through owner channel URL or authorized YouTube metadata before extending account-level Shorts feed. Preserve parent #1603.
+
+## 2026-12-03 · PR #2054 current-main reconciliation
+
+- **Scope:** owner-requested repair on #1603 and draft PR #2054; source head `c265e00ee2c1dcce62d8a9e5d99ce0063a1ba20a`, integrated main `f52d6422ad69dd24e9a1f82572d5362ca13c96a6`. Preserved both sets of catalog records, unverified-title safeguards, the Argo-only Shorts link, regression coverage, and prior ticket handoffs. No signed coordinator lease claimed.
+- **Evidence:** integrated source tests passed locally (40 targeted owner/Argo, 135 Creator workflow and 183 interactive-card regressions); merge commit `05d1b06b9772831fe63a53653942ce99eabc7fa8`. Independent review and local Chromium exposed a View More display-name mismatch and an order-dependent pagination assertion; the follow-up preserves search by the source title and display name. The existing Creator Chromium suite then passed 20 checks at 360px and 1280px, not physical Android. Historical Creator CI at `c265e00` is not integrated-head evidence. Creator and interactive CI on merge head reported `action_required`, not a pass. Exact-head CI, guarded PR merge, authorized deployment and real Android acceptance remain separate gates; no account, credentials, wallet or deployment action was performed.
+- **State:** 🔵 source reconciliation tested locally, exact-head CI and acceptance evidence pending. Estimated 4/7 scoped milestones (source identification, catalog integration, regression coverage, local targeted tests), not parent issue completion. Two documented work sessions for this scoped PR; remaining sessions unknown.
+- **Next action:** inspect exact-head Creator post Quick Cards and interactive-card CI for PR #2054 and repair any failures on the same ticket.
+
 ## Session 10 — five additional owner YouTube source Quick Cards · 2026-11-21
 
 - **Owner links:** https://youtu.be/93YR_yN2dSY ; https://youtu.be/cfGcMiv3pkw ; https://youtu.be/21tiB8QgHoM ; https://youtu.be/BM41NL-KoDc ; https://youtu.be/kd1PLywtQzI .
@@ -320,16 +347,6 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 - **Next:** exact-head follow-up CI, guarded merge, reload live card and verify 16 loaded videos, Load More/search/Stop. State `source_tested`; one continuing documented session, no signed runner lease. Parent #1603 stays open; production RSS availability and physical Android playback remain separate unverified items.
 
 
-## 2026-11-22 · Owner ДЕКРЕТ complete visible-channel Quick Card · PR #2079
-
-- **Owner link:** https://youtu.be/BNMCCyjAb74?is=XmjG3CHxXKKourAh ; exact watch ID `BNMCCyjAb74`, title `Кормить грудью легко`.
-- **Publisher verification:** Live read-only YouTube watch/channel browser identified `ДЕКРЕТ`, canonical `UC_z0l4Wm8yai_rDlZ2iPjrg` and https://www.youtube.com/channel/UC_z0l4Wm8yai_rDlZ2iPjrg/videos. Separate browser source scan captured 18 distinct public upload titles and exact watch URLs from 18 listed uploads. This is an observed Videos-tab snapshot, not a permanent archive or reproduction license. Browser source receipts: https://agent.tinyfish.ai/runs/c4181d56-3aea-4a61-a1b0-e3c172221589 and https://agent.tinyfish.ai/runs/cabe2408-1f50-4736-a2c9-888f051ab010 .
-- **Existing modules reused:** `youtube-creator-mixed-core.mjs` owns the 18 idempotent channel seeds and `DEKRET_SOURCE`. `source-quick-cards.mjs` publishes a standalone Public/Media Oracle card. `youtube-creator-mixed-card.mjs` supplies existing source-backed search/filter, six-at-a-time Load More, opt-in one-player YouTube iframe with Stop, keyless recent-uploads fetch, and original-publisher link. The requested video remains first even if RSS refresh succeeds.
-- **Branch/PR:** `feat/dekret-youtube-full-channel-1603-20261122`, https://github.com/www-infinity4/QuantaPhi/pull/2079 ; pinned source base `d672c0bf2444925f2b6f189aabecd9bed4c93681`. Test-first commit `f3fdda0c9c035160a30c7a7c7adfc0d10169d6a4` failed Creator workflow run https://github.com/www-infinity4/QuantaPhi/actions/runs/45011558799 at test `Verified ДЕКРЕТ publisher must be in the existing creator catalog` — confirmed RED, not a syntax error. Source/registry and prior-source-regression updates committed afterward.
-- **Status:** source staged / CI and browser checks pending exact-head confirmation; unmerged, undeployed and physical Android playback unverified. Do not imply medical review, affiliation, content monetization, new Star Coins, third-party rehosting, paid YouTube API access, subscription or whole history beyond the observed 18 items.
-- **Acceptance:** exact-head Creator and interactive-card workflows pass, independent source review, protected merge if eligible, Cloudflare public readback with source card appearing, and genuine Android tap-to-play/search/paging. Each needs its own receipt.
-- **Next executable step:** inspect all PR #2079 exact-head CI conclusions and failing job logs, return any faults to the same branch, then review guarded merge eligibility.
-
 ## Session · 2026-11-22 · owner video LQXArAgVeqw
 
 - **Source/authorization:** owner supplied https://youtu.be/LQXArAgVeqw?is=W5wBIZBTGFYd2bgV, requesting one Quick Card; reuse issue #1603 and existing Oracle Public/Media owner-video source/player, not a new provider/archive.
@@ -382,6 +399,15 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 - **Lease:** no signed Moltnook runner/owner lease was claimed by this GitHub connector; no other active lease was overwritten.
 - **Next executable action:** inspect PR #2086 exact-head Creator workflow and other CI, correct any failures, independently check URL/card boundaries, then merge only if allowed and verify actual deployment plus Android playback separately. Parent #1603 remains open.
 
+## Owner-submitted YouTube Quick Card · 2026-11-22 · klFqPeYPJ-Y
+
+- Source: https://youtu.be/klFqPeYPJ-Y?is=tz0VyqMgszGB3tKZ; canonical watch https://www.youtube.com/watch?v=klFqPeYPJ-Y.
+- Observed public page title: **After shower routine** (2026-11-22). Uploader identity, channel ID, upload date, embedding, media rights, complete channel archive and 21+ classification are **not independently verified**.
+- Scope: Add one unique owner-linked source to the existing Public/Media Oracle YouTube card and owner-video View More feed. Keep optional YouTube-hosted click-to-play, stop, thumbnail, original fallback, no rehost, no Star Coin/payout/mint write, no 21+ or Family TV misclassification.
+- Work branch: `feat/owner-youtube-klfqpeypjy-1603-20261122` pinned from main `b8a4702561b57667f9ca2981e2f120014e453a60`; no coordinator lease claimed; this is a bounded repository edit, not a persistent autonomous agent execution.
+- Verification plan: one idempotent source record and focused Node regression; inspect exact-head CI, independently review, verify PR mergeability before permitted merge, then Cloudflare and Android acceptance. Source edits are **not** deployment receipts.
+- State at source checkpoint: code proposed; CI, merge, deployment and physical Android verification pending. Next action: inspect exact-head PR workflow after submission.
+
 ## Session — 2026-11-22 · screenshot Shires rMNS9oNCL3s
 - **Owner source:** Android YouTube screenshot in ChatGPT, showing The Shires – Daddy's Little Girl (3:11) and Ella Bella – Bella Gets Story & Renny Ready for Church! (6:19). Exact verified first video URL: https://www.youtube.com/watch?v=rMNS9oNCL3s; second video's canonical ID unavailable, so not imported.
 - **Existing tracking:** issue #1603; draft PR #2089; isolated branch `feat/youtube-shires-daddys-little-girl-1603-20261122`; existing Oracle public-media source catalog/renderer and View More player reused, no new provider/card code. The video title and canonical original were checked by public YouTube search on 2026-11-22; publisher identity, timestamp, embedding, media rights and full archive are not asserted by the data record.
@@ -398,6 +424,24 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 - **Status:** source implemented, focused exact-head tests and independent review pending as of checkpoint. Scoped estimate 3/7 gates complete (source link/title, code placement, assertion), remaining: focused CI, independent review/guarded merge, Cloudflare readback, physical Android player/Stop verification. One documented session; additional sessions unknown. No signed Moltnook job lease was issued from this connector session.
 - **Next safe action:** read PR #2088 exact-head Creator post Quick Cards and other required GitHub Actions. Fix actual failures on its branch. Verify current base/mergeability, review, then eligible policy-compliant merge; confirm Cloudflare and real Android separately.
 
+## Session · owner video pXBv8GgDNg0 · 2026-11-22
+
+- **Owner source:** https://youtu.be/pXBv8GgDNg0?is=AudX3f0ZcpQcb3YO → canonical https://www.youtube.com/watch?v=pXBv8GgDNg0. No independent public title/channel/upload date, embedding or rights verification; display a plainly unverified title and do not imply full-channel import.
+- **Canonical tracking:** existing issue #1603, draft PR #2091, branch `feat/youtube-owner-pXBv8GgDNg0-1603-20261122`; existing Oracle owner-media source, single opt-in YouTube player, source thumbnail and View More feed. No new card viewer, wallet/Star Coin/payout mutation or video download.
+- **Verified TDD RED:** test-first commit `36515f6636916a23a60caf16b345e41a035210b0`; [Creator post Quick Cards run 45024979932](https://github.com/www-infinity4/QuantaPhi/actions/runs/45024979932) failed exactly the missing source record: `owner pXBv8GgDNg0...`, `0 !== 1`, 127 passed / 1 failed.
+- **Source patch:** commit `4767f3d358a21fed2d8aa87751950b72a234e64a` adds exactly one validated owner URL with null publish date, false publisher verification and general-media boundary.
+- **Progress:** source intake, regression RED and catalog patch verified (3/7 scoped gates). Current exact-head Creator workflow, source review, GitHub guarded merge, Cloudflare/browser and physical Android acceptance remain pending; percent estimate ~43%. One documented session; remaining sessions unknown.
+- **Lease:** no signed Moltnook lease claimed from this GitHub connector session; no existing lease overwritten.
+- **Next single executable action:** inspect #2091 exact-head Creator post Quick Cards and required CI results, repair any source failures on this branch; then independent review and allowed merge, with separate live Cloudflare/Android verification.
+
+## Session · PR #2091 main integration · 2026-12-03
+
+- **Scope:** reconcile PR #2091 with main `f52d6422ad69dd24e9a1f82572d5362ca13c96a6`, preserving the owner video, newer catalog entries, tests and checkpoints. Existing issue #1603 remains open.
+- **Evidence:** earlier Creator run [45025050667](https://github.com/www-infinity4/QuantaPhi/actions/runs/45025050667) passed on pre-integration head `fbb342f3093355867f78c2b59d17965865dd1786`; it does not validate the integrated tree.
+- **Integrated source:** merge commit `ebc545b5116a31a07b910c3d8afdb2bd0f763dc4` has the previous PR head and current main as parents. Existing Creator workflow Node suite passed 134/134 tests locally; its module syntax checks passed. CodeQL reported zero Actions/Python alerts but timed out before all languages finished.
+- **State:** 🔴 source-tested, estimated 3/7 scoped gates from the preceding source session; exact-head CI, review/merge, live browser and physical Android acceptance remain unverified. Two documented sessions for this video; remaining sessions unknown.
+- **Lease:** no signed Moltnook lease claimed for this session; no runner lease or grant extension inferred.
+- **Next single executable action:** inspect exact-head CI for PR #2091 after publishing the integrated tree.
 
 ## Owner video intake · bDZam9unNYk · 2026-11-22
 
@@ -479,11 +523,38 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 - Test-first commit a4fd56503c14ce5159495ac7d7cd2d145f939197; source commit a07a9ca306630dcafa27a60d64f73980be5a1018. RED execution not observed; exact-head CI, review, merge, production and Android acceptance remain unverified.
 - State: implementing, 2/6 scoped gates estimated; one session, remaining unknown. Next: verify exact-head required CI and source review, then eligible guarded merge and public/Android acceptance.
 
-## 2026-12-03 · ДЕКРЕТ PR #2079 main reconciliation
+### 2026-12-17 10:52 UTC · Story Writer recovery · Codex
+🟡 Review pending, estimated 65% of this slice, one session spent and 1–2 remaining.
+QuantaPhi fix/story-draft-1603 from 39bed1ac, no coordinator lease issued.
+Offline Chromium editor fixture passed 320/360/393 with mocked Wikipedia and 502.
+Next verify the separate Infinite Book fallback and retry on Android against staging.
+Live worker, CI, independent review, owner approval and release outstanding.
 
-- **Scope:** Continue issue #1603 and PR #2079 from `8a8effba87787abc02d4a3a4f0637dcd2d55558b`, merging main `f52d6422ad69dd24e9a1f82572d5362ca13c96a6`. Preserve both ledger histories, newer source records and the existing account, consent, media and wallet boundaries. No coordinator lease was claimed.
-- **Local verification on integrated tree:** Creator workflow Node command passed 134 tests; existing Creator Chromium browser script passed 20 checks at 360px and 1280px using system Chromium. Neither establishes exact-head CI, live playback or physical Android acceptance.
-- **Independent review:** The existing Load More renderer stops at 24 entries although more can be loaded. This also affects the 18-link ДЕКРЕТ card after sufficient recent uploads; a focused follow-up and regression are needed on this branch.
-- **State:** 🔴 implementing; approximately 3/6 scoped gates (source provenance, integration, local checks) estimated; review repair and exact-head CI, guarded merge, and live/Android acceptance remain. Two documented ДЕКРЕТ sessions; remaining unknown. Next: add a browser regression for more than 24 loaded videos and fix pagination without weakening source boundaries.
-- **Follow-up:** Merge commit `77d89980cf24eade54e4e480082d126e99386bf3` has parents `8a8effba87787abc02d4a3a4f0637dcd2d55558b` and `f52d6422ad69dd24e9a1f82572d5362ca13c96a6`. A synthetic 15-upload RSS fixture plus 18 reviewed links reproduced 24 instead of 30 visible videos; the renderer now displays each requested batch. Local Creator Node suite passed 134 tests and browser script passed 22 checks, including paging all 33 at 360px and 1280px. Exact-head GitHub CI, guarded PR merge, deployment, actual provider playback and physical Android remain separate, unverified gates. Next: inspect the latest PR head's Creator and required CI results.
-- **CI blocker:** At code head `c5d39afc4e613bb58d7fb56050f125a06166a0ea`, [Creator workflow 47221899292](https://github.com/www-infinity4/QuantaPhi/actions/runs/47221899292), [interactive-card workflow 47221899125](https://github.com/www-infinity4/QuantaPhi/actions/runs/47221899125), and [ledger workflow 47221899074](https://github.com/www-infinity4/QuantaPhi/actions/runs/47221899074) reported `action_required`; the Creator run had no jobs or failed-job logs. The cause was not established. CI has not passed and must be inspected again for the latest head. CodeQL returned no alerts for completed Actions/Python analysis but timed out before every language finished.
+### 2026-12-17 · Historical astronomy preview · Codex
+🟡 Pending review, 70% of this slice, one session spent, 1–2 remaining.
+QuantaPhi fix/astronomy-review-1603 from 9ed6d52 after #2299 merged. No coordinator lease issued.
+Synthetic Chromium scripts/astronomy-review.py passed guidance, failed grades, approval and modern control. No model call.
+Next inspect a real graded preview when authorized. External publication paths and Android remain unverified.
+
+### 2026-12-18 05:44 UTC · Codex · public tool discovery
+🟡 Review pending, estimated 80% of this slice, one session spent and one remaining.
+QuantaPhi feat/view-master-sitemap from fa7c150, no coordinator lease issued.
+Added a visible front guide, two Quick Cards, local image gallery and a searchable
+sitemap with direct Avatar AI, Bubbles and creator links. Four homepage regressions
+passed. Offline Chromium scripts/front-tools.py passed 320/360/393/1024 widths
+with production markup and selected scripts. Next verify both public links after merge.
+Owner reported keyboard repair complete separately. No new device test claimed.
+
+## Reconciliation session · 2026-12-03 · PR #2087
+
+- **Canonical work:** existing issue #1603 and PR #2087; branch `feat/owner-youtube-klfqpeypjy-1603-20261122`. Reconciled the existing branch head `0c98eef26ec4ee1c5929bd73e9b1588a61dbabeb` with current `main` `f52d6422ad69dd24e9a1f82572d5362ca13c96a6` (merge base `8f66a0eb682a26c2476494d460dfe50d4abad9db`). True two-parent merge commit: `b301ebea8160dc851dac94dbc2b22975f9baf938` (parents: original PR head and current main).
+- **Conflict handling:** retained the owner-supplied `klFqPeYPJ-Y` source and dedicated Public/Media card/feed regression, all main-side owner video IDs and their separate regressions, and the newer main ledger/index additions. Kept the main-side Brain Clock import and Nov 24 source test. No source title, upload date, uploader, rights, embed availability, wallet or consent claim was added.
+- **Local verification:** Creator workflow Node checks passed (134 tests); Creator card browser checks passed (20 checks at 360px and 1280px). Consent/account-isolation and feed boundary checks passed (78 tests). These are local integrated-tree results, not GitHub exact-head CI.
+- **CI/release evidence:** publication produced exact-head Creator workflow run [47221920350](https://github.com/www-infinity4/QuantaPhi/actions/runs/47221920350) for `e287456cdd0e1b1a12fb0dc0558b2c8f53d8fd3e`, but GitHub returned `action_required`, zero jobs and no logs. This is not a CI pass; cause is not exposed. The Copilot reviewer run [47221935532](https://github.com/www-infinity4/QuantaPhi/actions/runs/47221935532) was still in progress at that head. PR mergeability was `unstable`. Historical green checks belong to the previous head. No merge to `main`, deployment, YouTube playback or physical Android acceptance is claimed.
+- **Estimate for this PR continuation:** 4/9 scoped gates estimated (source + regression, current-main reconciliation, local workflow Node tests, local browser checks); pending exact-head GitHub CI, independent source review, permitted merge, production readback and Android playback. One reconciliation session recorded; remaining sessions unknown. Parent issue #1603 remains open.
+- **Blocker / next action:** determine and clear the GitHub `action_required` state through the repository’s normal controls, then inspect completed exact-head required Actions and reviewer feedback before the permitted review/merge path. Do not infer the cause or treat a no-job run as a pass. Keep production and device receipts separate.
+
+
+### Codex reconciliation · PR #2087 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with 0e227ae297 and ran 14 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.

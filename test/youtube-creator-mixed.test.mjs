@@ -242,6 +242,18 @@ test('XNXSduqwZ54 has a single original-video media card without unsupported arc
  assert.ok(ALL_FEED_CARDS.some(row=>row.id===c.id));
 });
 
+test('GANA outages use a labeled snapshot without substituting another channel',async()=>{
+ const get=channel=>creatorUploadsApi(new Request('https://quantaphi.org/api/creator-uploads?channel='+channel),async()=>new Response('',{status:503}));
+ const channel='UC6ySmwN_K8fGGD2EKLQdEGA';
+ const data=await (await get(channel)).json();
+ assert.equal(data.stale,true);
+ assert.equal(data.source,'YouTube public uploads RSS');
+ assert.equal(data.delivery,'saved');
+ assert.equal(data.videos.length,15);
+ assert.ok(data.videos.every(v=>v.channelId===channel&&v.origin==='snapshot'));
+ assert.equal((await get('UC6ySMwN_K8fGGD2EKLQdEGA')).status,502);
+});
+
 test('ДЕКРЕТ channel has all 18 observed uploads and a source-linked standalone Public/Media Quick Card',()=>{
  const channel=CREATOR_CHANNELS.find(c=>c.key==='dekret');
  assert.ok(channel,'Verified ДЕКРЕТ publisher must be in the existing creator catalog');

@@ -112,7 +112,8 @@ export async function selectMcpTool(env,question,invoke,context={}){
   tools:functions,tool_choice:'auto',reasoning_effort:'medium',max_tokens:350
  };
  try{result=await env.AI.run('@cf/openai/gpt-oss-120b',options)}
- catch{
+ catch(error){
+  if(error?.status===429||Number(error?.code)===4006||/\b4006\b/.test(error?.message||''))return null;
   try{result=await env.AI.run('@cf/openai/gpt-oss-20b',{...options,reasoning_effort:'low',max_tokens:260})}
   catch{return null}
  }
