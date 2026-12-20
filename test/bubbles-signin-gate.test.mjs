@@ -369,7 +369,7 @@ test('Bubbles chat and Account Connections share the current Google and Cloudfla
  for(const content of [source,html])
   assert.match(content,/bubbles-signin-gate\.mjs\?v=20261203-stage3-merge1/);
  assert.match(gate,/bubbles-connections-gate\.mjs\?v=20261106-google-multi-cloudflare-full8/);
- assert.match(html,/bubbles-ai\.js\?v=20261203-stage3-merge1/);
+ assert.match(html,/bubbles-ai\.js\?v=20261220-pr741/);
 });
 
 test('backup status remains outside the sign-in gates when they are hidden',()=>{
