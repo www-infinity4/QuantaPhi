@@ -3,17 +3,157 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-20T13:32:07.687962Z",
+  "checked_at": "2026-12-20T14:01:00.501759Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "powerball numbers last night",
+      "approx_searches": "100+",
+      "published_at": "2026-12-20T13:40:00Z",
+      "related_news_urls": [
+        "https://www.northjersey.com/story/news/nation/2026/12/19/powerball-winning-numbers-drawing-for-saturday-dec-19-2026-anyone-win-jackpot/93315752007/",
+        "https://www.yahoo.com/news/us/articles/powerball-jackpot-climbs-60m-saturdays-020041829.html",
+        "https://www.tcpalm.com/story/news/2026/12/19/powerball-winner-florida-saturday-numbers-results-december/93305850007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRosUnbGJ0XrdFnVdSmq0Ts1tpSz5L1uxKSOOtvR-UIahzIzCFb6XWNe0N6FUo",
+      "image_credit": "Bergen Record",
+      "news": [
+        {
+          "url": "https://www.northjersey.com/story/news/nation/2026/12/19/powerball-winning-numbers-drawing-for-saturday-dec-19-2026-anyone-win-jackpot/93315752007/",
+          "title": "Powerball winning numbers for Saturday, Dec. 19. Check your tickets",
+          "publisher": "Bergen Record",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRosUnbGJ0XrdFnVdSmq0Ts1tpSz5L1uxKSOOtvR-UIahzIzCFb6XWNe0N6FUo"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/powerball-jackpot-climbs-60m-saturdays-020041829.html",
+          "title": "Powerball results: Did anyone win the $60M jackpot?",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJZ24ppepCwwWhKgmqVzgOHEOYocy_r_vK7EzW1kKMVS4zHc2GQp2ajYQ6Od8"
+        },
+        {
+          "url": "https://www.tcpalm.com/story/news/2026/12/19/powerball-winner-florida-saturday-numbers-results-december/93305850007/",
+          "title": "Powerball numbers for Saturday, Dec. 19, month after Florida winner",
+          "publisher": "Treasure Coast News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEbBfJNYG-qqY4B5wpO3-QVmSC-GWZem0XI1l5lwvf53dWna1F-SRj5vNsbvg"
+        }
+      ]
+    },
+    {
+      "query": "epstein files transparency act",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T13:30:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/19/politics/epstein-bill-veto-trump-fallout",
+        "https://www.usatoday.com/story/news/politics/2026/12/18/trump-iron-grip-congressional-republicans-slipping/93294283007/",
+        "https://www.rollingstone.com/politics/politics-features/nancy-mace-livid-trump-epstein-files-veto-1235678639/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9mtHmFMQ3kzPXcGLEH1Nb0NOcp37bmyxhNQK7GXijVTOCCaoh0tOzHsKPWjk",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/19/politics/epstein-bill-veto-trump-fallout",
+          "title": "Epstein veto splits White House officials, as some worry Trump wasn’t prepared for political fallout",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9mtHmFMQ3kzPXcGLEH1Nb0NOcp37bmyxhNQK7GXijVTOCCaoh0tOzHsKPWjk"
+        },
+        {
+          "url": "https://www.usatoday.com/story/news/politics/2026/12/18/trump-iron-grip-congressional-republicans-slipping/93294283007/",
+          "title": "Trump's 'iron grip' on Republicans in Congress just got much weaker",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBFws12W8_Uk8ZaJR2I3qr3xKkO0-K2iRLZ4jAY7YoFz7bYTo1ARKCrjvoums"
+        },
+        {
+          "url": "https://www.rollingstone.com/politics/politics-features/nancy-mace-livid-trump-epstein-files-veto-1235678639/",
+          "title": "Nancy Mace Is Burning It Down On Her Way Out: ‘F–k You, People Need to Go to Jail’",
+          "publisher": "Rolling Stone",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNvVAEij4H3aGErJ9D_DgZM3mRiV5eUAqaNznQTZNdYntm0P33zGTrObJzVrU"
+        }
+      ]
+    },
+    {
+      "query": "nottingham forest - everton",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T13:30:00Z",
+      "related_news_urls": [
+        "https://www.skysports.com/football/live-blog/13610652/nottingham-forest-vs-everton-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream",
+        "https://www.bbc.com/sport/football/live/cmkg5k9r31grt",
+        "https://www.nottinghamforest.co.uk/news/2026/december/18/early-team-news--update-from-the-boss/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtvGxQx-PatdSzRpeh7gj4CeABaTJgo0jlbZOSYtkRUNRg2KtRs8TezD_7JUc",
+      "image_credit": "Sky Sports",
+      "news": [
+        {
+          "url": "https://www.skysports.com/football/live-blog/13610652/nottingham-forest-vs-everton-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream",
+          "title": "Nottingham Forest vs Everton LIVE! Premier League match updates, news, score and how to watch and stream",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtvGxQx-PatdSzRpeh7gj4CeABaTJgo0jlbZOSYtkRUNRg2KtRs8TezD_7JUc"
+        },
+        {
+          "url": "https://www.bbc.com/sport/football/live/cmkg5k9r31grt",
+          "title": "Nottingham Forest vs Everton: Premier League preview, team news, stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRs5XdY86EgUvGodQjYnS97TP9iczaIMmX_VcXL1EQ9oP5cdRsGrMjvoNPA8Sk"
+        },
+        {
+          "url": "https://www.nottinghamforest.co.uk/news/2026/december/18/early-team-news--update-from-the-boss/",
+          "title": "EARLY TEAM NEWS: UPDATE FROM THE BOSS",
+          "publisher": "Nottingham Forest FC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA0Kjk05ifcvrRYsQCSPQZlYXEV5HeLaVU3FB4LpV60hgt9-biykyl_Zs0Dhc"
+        }
+      ]
+    },
+    {
+      "query": "heather kovich",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T13:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/20/health/heather-kovich-dead.html",
+        "https://www.santafenewmexican.com/news/local_news/autopsy-report-confirms-dogs-killed-navajo-nation-doctor/article_d82c4c89-8c60-462c-bed9-045cb1b82d65.html",
+        "https://beritajejaring.co.id/en/heather-kovich-navajo-physician"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7x3rwVxp3vPLf449LXE1WwXQpXCje8VUbgD14S3BWgBqftrZhc7Qb2wfgd0w",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/20/health/heather-kovich-dead.html",
+          "title": "Heather Kovich, Family Doctor to the Navajo Nation, Has Died at 49",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7x3rwVxp3vPLf449LXE1WwXQpXCje8VUbgD14S3BWgBqftrZhc7Qb2wfgd0w"
+        },
+        {
+          "url": "https://www.santafenewmexican.com/news/local_news/autopsy-report-confirms-dogs-killed-navajo-nation-doctor/article_d82c4c89-8c60-462c-bed9-045cb1b82d65.html",
+          "title": "Autopsy report confirms dogs killed Navajo Nation doctor",
+          "publisher": "Santa Fe New Mexican",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiBYW9B2JGf4v08AW6QNFN_IDglkuN0kPIh8C_e86ldu24U01c7fUQodqTCzg"
+        },
+        {
+          "url": "https://beritajejaring.co.id/en/heather-kovich-navajo-physician",
+          "title": "Navajo Family Physician Heather Kovich Dies at 49",
+          "publisher": "BeritaJejaring.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7kCj5d8HMU6TSeNgFQDrOD5myIpi1jXs31tO1t5XA5onADDWUtmHKaEFF03Q"
+        }
+      ]
+    },
     {
       "query": "rayo vallecano",
       "approx_searches": "200+",
       "published_at": "2026-12-20T13:20:00Z",
       "related_news_urls": [
         "https://www.sportsmole.co.uk/football/rayo-vallecano/preview/rayo-vallecano-vs-malaga-prediction-team-news-lineups_611491.html",
-        "https://www.tufutbolero.com/en/news/rayo-malaga-sunday-in-laliga-malaga-arrive-after-five-2e51cc",
-        "https://www.bbc.com/sport/football/live/c6m2ld148vmlt"
+        "https://www.squawka.com/en/news/previews/rayo-vallecano-vs-malaga-predictions-today-20-12-2026/",
+        "https://cwibc.co.id/en/rayo-host-struggling-malaga"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRivm0KUq4kNrmSHzewgZOm7FsMK9CfBK6qE9w9fq2IXIPO6wWslEXkC51ybgw",
       "image_credit": "Sports Mole",
@@ -26,18 +166,53 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRivm0KUq4kNrmSHzewgZOm7FsMK9CfBK6qE9w9fq2IXIPO6wWslEXkC51ybgw"
         },
         {
-          "url": "https://www.tufutbolero.com/en/news/rayo-malaga-sunday-in-laliga-malaga-arrive-after-five-2e51cc",
-          "title": "Rayo-Málaga, Sunday in LaLiga: Málaga arrive after five straight losses",
-          "publisher": "Tu Futbolero",
+          "url": "https://www.squawka.com/en/news/previews/rayo-vallecano-vs-malaga-predictions-today-20-12-2026/",
+          "title": "Rayo Vallecano vs Malaga predictions today (1pm KO): Hosts to see off the division's bottom side",
+          "publisher": "Squawka",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoTHy5gX8JFcuuBmdpyQeI1EDgpyERQtnREzyJov_RxS1up2LrSnE3hC2dNQ8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-AijAbkWkKixqmhmFZDVasiDlu7g3_oGoKRpjaBgO-YGsiUH6CFB9NBBaCfw"
         },
         {
-          "url": "https://www.bbc.com/sport/football/live/c6m2ld148vmlt",
-          "title": "Rayo Vallecano vs Málaga: Spanish La Liga stats & head-to-head",
-          "publisher": "BBC",
+          "url": "https://cwibc.co.id/en/rayo-host-struggling-malaga",
+          "title": "Rayo Vallecano Host Struggling Málaga in LaLiga Matchday 17",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7Z_Da6_p0erPIPu3HusgF0WzxcqDqQIWdgN7v5ljeN_uKsCydBLKx_AjGFeY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsgMhz23H9dU9dWXbzvjcPuw2hxiLtEUi1Phq5LTyNAQ7CaFaFheUQ80GFxeo"
+        }
+      ]
+    },
+    {
+      "query": "sugar cookie recipe",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T13:20:00Z",
+      "related_news_urls": [
+        "https://shopping.yahoo.com/deals/article/amazons-super-sunday-sale-18-of-the-best-deals-from-apple-yeti-ugg-ninja-columbia-and-more-up-to-50-off-130905727.html",
+        "https://www.cnn.com/cnn-underscored/deals/amazon-super-sunday-sale-2026-12-20",
+        "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm9zQpJVcBndWJHzdRLZKRyDH9AO6GO-clefU0yh2rqWIXVVTbZeguzgIH3Rs",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://shopping.yahoo.com/deals/article/amazons-super-sunday-sale-18-of-the-best-deals-from-apple-yeti-ugg-ninja-columbia-and-more-up-to-50-off-130905727.html",
+          "title": "Amazon’s Super Sunday sale: 18 of the best deals from Apple, Yeti, Ugg, Ninja, Columbia and more up to 50% off",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm9zQpJVcBndWJHzdRLZKRyDH9AO6GO-clefU0yh2rqWIXVVTbZeguzgIH3Rs"
+        },
+        {
+          "url": "https://www.cnn.com/cnn-underscored/deals/amazon-super-sunday-sale-2026-12-20",
+          "title": "Amazon’s Super Sunday sale has last-minute gifts that still arrive by Christmas",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFFEJ9AR2bbcZO6JTQYylUuf4qfMtxQgmBUmwnNomOFIqoVhYDFlxPsFymKFE"
+        },
+        {
+          "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+          "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+          "publisher": "The Verge",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTRqsznUVM6ttYks2kz41EPsJ9o-eY0HO2zq49JWNv2VmFCIm9VDxBK991tVY"
         }
       ]
     },
@@ -78,77 +253,42 @@
     },
     {
       "query": "wordle hint today mashable",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T13:20:00Z",
-      "related_news_urls": [
-        "https://mashable.com/entertainment/nyt-connections-hints-meanings-december-19-2026",
-        "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-20-puzzle-1288/",
-        "https://www.forbes.com/sites/erikkain/2026/12/19/nyt-connections-hints-clues-and-answers-for-sunday-december-20/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbWTFs9otYzqS9eHZbldTpbyCOcgKyIP3yZhB7Iqfex58sxKAVg4MeUQhBwOY",
-      "image_credit": "Mashable",
-      "news": [
-        {
-          "url": "https://mashable.com/entertainment/nyt-connections-hints-meanings-december-19-2026",
-          "title": "NYT Connections hints today: Meanings for each word for Dec. 19, 2026",
-          "publisher": "Mashable",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbWTFs9otYzqS9eHZbldTpbyCOcgKyIP3yZhB7Iqfex58sxKAVg4MeUQhBwOY"
-        },
-        {
-          "url": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-20-puzzle-1288/",
-          "title": "Today’s NYT Connections Hints and Answers for Sunday, Dec. 20, #1288",
-          "publisher": "CNET",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5B2QPFmAtPFZ6dnv4KpH5_nPJZtIDzn1O1_Cv02WPuQdaV8r20pDOMUo0v-M"
-        },
-        {
-          "url": "https://www.forbes.com/sites/erikkain/2026/12/19/nyt-connections-hints-clues-and-answers-for-sunday-december-20/",
-          "title": "NYT ‘Connections’ Hints, Clues And Answers For Sunday, December 20",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5O6OnN6QsGBYVy-Jmo-30LQQJfv1psFJumdTAXV7_Bd1B6SOgGNU5FIYUErM"
-        }
-      ]
-    },
-    {
-      "query": "messi",
       "approx_searches": "100+",
       "published_at": "2026-12-20T13:20:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/soccer/articles/lionel-messi-brother-fc-barcelona-054438593.html",
-        "https://barcauniversal.com/barcelona-and-josep-maria-bartomeu-face-tax-prosecution-over-e2-7m-in-player-commissions/",
-        "https://www.goal.com/en/news/barcelona-and-bartomeu-face-serious-allegations-over-messi-s-brother/blt3d6f85ec8b228dc4"
+        "https://mashable.com/entertainment/strands-nyt-hint-december-20-2026",
+        "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-20-puzzle-1022/",
+        "https://www.pcguide.com/news/todays-nyt-strands-answers-clues-and-hints-for-december-16-puzzle-1018/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF_LQZmkyrwre3MkeeRdiXt9UMWmcKXlcXo-Bl2IGg3F0bpSzhv6AFl0xA_OQ",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGK32AE_lFv9Jr7NgeWtZcBtcoELPFjrXo8vtiuh4WXse0qcFcrctr0pabtRg",
+      "image_credit": "Mashable",
       "news": [
         {
-          "url": "https://sports.yahoo.com/soccer/articles/lionel-messi-brother-fc-barcelona-054438593.html",
-          "title": "Lionel Messi’s brother, FC Barcelona accused of tax irregularities",
-          "publisher": "Yahoo Sports",
+          "url": "https://mashable.com/entertainment/strands-nyt-hint-december-20-2026",
+          "title": "NYT Strands hints, answers for December 20, 2026",
+          "publisher": "Mashable",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF_LQZmkyrwre3MkeeRdiXt9UMWmcKXlcXo-Bl2IGg3F0bpSzhv6AFl0xA_OQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGK32AE_lFv9Jr7NgeWtZcBtcoELPFjrXo8vtiuh4WXse0qcFcrctr0pabtRg"
         },
         {
-          "url": "https://barcauniversal.com/barcelona-and-josep-maria-bartomeu-face-tax-prosecution-over-e2-7m-in-player-commissions/",
-          "title": "Barcelona and Josep Maria Bartomeu face tax prosecution over €2.7m in player commissions",
-          "publisher": "Barca Universal",
+          "url": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-20-puzzle-1022/",
+          "title": "Today’s NYT Strands Hints, Spangram and Answers for Sunday, Dec. 20, #1022",
+          "publisher": "CNET",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQayxq1-l12hQlJlgixUfDKRLRm2jc1MpXWWdDWkWad29Yc-xUh5fTZqoeaDHA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE-JCWL-geJx4ZmEuJSL2MbatsaViOuWBrYsFoL_UcSGxPWQxX7f99YbDZYeQ"
         },
         {
-          "url": "https://www.goal.com/en/news/barcelona-and-bartomeu-face-serious-allegations-over-messi-s-brother/blt3d6f85ec8b228dc4",
-          "title": "Barcelona and Bartomeu face serious allegations over Messi's brother",
-          "publisher": "Goal.com",
+          "url": "https://www.pcguide.com/news/todays-nyt-strands-answers-clues-and-hints-for-december-16-puzzle-1018/",
+          "title": "Today’s NYT Strands answers, clues, and hints for December 16 (puzzle #1018)",
+          "publisher": "PC Guide",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2FyyfJC4BHI2e0mp4Q89x6LdxttaYA2P9UXQcbGL8mFH_Mdari-Wi70I33WY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4xLR9EKGIgNwiuIJRtIJJgZdp83ZzzMePStydpu4GG5YdxPMAwUP_M68LygU"
         }
       ]
     },
     {
       "query": "sunderland vs palace",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-20T13:10:00Z",
       "related_news_urls": [
         "https://www.bbc.com/sport/football/live/cvy0exr9wpj7t",
@@ -183,11 +323,11 @@
     },
     {
       "query": "brighton vs ipswich town",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-20T13:10:00Z",
       "related_news_urls": [
         "https://www.bbc.com/sport/football/live/c6m2ld1481k7t",
-        "https://www.skysports.com/football/news/13624095/premier-league-predictions-and-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
+        "https://www.skysports.com/football/live-blog/13610656/brighton-vs-ipswich-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream",
         "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/top-four-race/preview/brighton-vs-ipswich-prediction-team-news-lineups_611498.html"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT36WlryhvgmxNnxmVv7tM32c_HUHSOOv47DAWWhtqbk8p81qBspTMNWW97G10",
@@ -201,11 +341,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT36WlryhvgmxNnxmVv7tM32c_HUHSOOv47DAWWhtqbk8p81qBspTMNWW97G10"
         },
         {
-          "url": "https://www.skysports.com/football/news/13624095/premier-league-predictions-and-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
-          "title": "Premier League predictions & Jones Knows' best bets: Liverpool vs Tottenham, Arsenal vs Manchester United and more!",
+          "url": "https://www.skysports.com/football/live-blog/13610656/brighton-vs-ipswich-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream",
+          "title": "Brighton vs Ipswich LIVE! Premier League match updates, news, score and how to watch and stream",
           "publisher": "Sky Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVZwYVcYp_mvF7T0oFtoSNqEFddePWT7OtUVQuTtBLlSBOQVGmvpjM_Cvgv9o"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOJ162RCN0NRa8EXbex7u_U3CH4BkqPse40J5JXMB_Yv6iamvNZLX-Zw9m5EA"
         },
         {
           "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/top-four-race/preview/brighton-vs-ipswich-prediction-team-news-lineups_611498.html",
@@ -213,146 +353,6 @@
           "publisher": "Sports Mole",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTj_HzDPhtmN_RvFl1Qy6WsdI5AU9Yh_0gt8KbeW9EMwKrvPtQu4B2eCBoDmt4"
-        }
-      ]
-    },
-    {
-      "query": "nottm forest vs everton",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T13:10:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cmkg5k9r31grt",
-        "https://www.nottinghamforest.co.uk/news/2026/december/18/early-team-news--update-from-the-boss/",
-        "https://www.sportsmole.co.uk/football/nottingham-forest/preview/nottm-forest-vs-everton-prediction-team-news-lineups_611466.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRs5XdY86EgUvGodQjYnS97TP9iczaIMmX_VcXL1EQ9oP5cdRsGrMjvoNPA8Sk",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cmkg5k9r31grt",
-          "title": "Nottingham Forest vs Everton: Premier League preview, team news, stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRs5XdY86EgUvGodQjYnS97TP9iczaIMmX_VcXL1EQ9oP5cdRsGrMjvoNPA8Sk"
-        },
-        {
-          "url": "https://www.nottinghamforest.co.uk/news/2026/december/18/early-team-news--update-from-the-boss/",
-          "title": "EARLY TEAM NEWS: UPDATE FROM THE BOSS",
-          "publisher": "Nottingham Forest FC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA0Kjk05ifcvrRYsQCSPQZlYXEV5HeLaVU3FB4LpV60hgt9-biykyl_Zs0Dhc"
-        },
-        {
-          "url": "https://www.sportsmole.co.uk/football/nottingham-forest/preview/nottm-forest-vs-everton-prediction-team-news-lineups_611466.html",
-          "title": "Preview: Nottingham Forest vs Everton - prediction, team news, lineups",
-          "publisher": "Sports Mole",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQY9ssdLEDBI4QhGkx3NcLi0wAKXYcrV37wnQQ9ji6RlUx0ER6reECyYWXGcuE"
-        }
-      ]
-    },
-    {
-      "query": "국적",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T13:10:00Z",
-      "related_news_urls": [
-        "https://www.koreadaily.com/article/20261219160035317",
-        "https://www.edaily.co.kr/News/Read?newsId=01252966645680488&mediaCodeNo=257",
-        "https://biz.chosun.com/topics/law_firm/2026/12/20/SK2AIRXYMRD3TH4GLAZ3L3YLSE/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKOi1IkE0L8sOycadJ9S7zPUezSLhFVXArMUNz7qc99QgVOF8a920-5dnNZu0",
-      "image_credit": "미주중앙일보",
-      "news": [
-        {
-          "url": "https://www.koreadaily.com/article/20261219160035317",
-          "title": "아버지 신청으로 취득한 미국 국적…법원 “한국 국적 상실 정당”",
-          "publisher": "미주중앙일보",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKOi1IkE0L8sOycadJ9S7zPUezSLhFVXArMUNz7qc99QgVOF8a920-5dnNZu0"
-        },
-        {
-          "url": "https://www.edaily.co.kr/News/Read?newsId=01252966645680488&mediaCodeNo=257",
-          "title": "父 신청해 미국 시민권 받은 자녀…법원 \"한국 국적 유지 못해\"",
-          "publisher": "이데일리",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeQzIdzfzgUAmHwiSkVy9yycYfu_CZW9_o6OubGqW2jnaQmC6gQ-KS_N4xMiI"
-        },
-        {
-          "url": "https://biz.chosun.com/topics/law_firm/2026/12/20/SK2AIRXYMRD3TH4GLAZ3L3YLSE/",
-          "title": "아버지가 대신 신청한 美 시민권… 법원 “한국 국적 유지 못 해”",
-          "publisher": "Chosunbiz",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWaj5k3DrVxZQQa0aU28OJYqs7-0XkrijaMXRiNBYzT46BCP6OZX3W7HzG6CE"
-        }
-      ]
-    },
-    {
-      "query": "country music",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T13:10:00Z",
-      "related_news_urls": [
-        "https://www.pennlive.com/entertainment/2026/12/prayers-pouring-in-for-country-music-singer-and-songwriter-i-had-a-stroke.html",
-        "https://www.nj.com/entertainment/2026/12/country-musics-most-unlikeable-singer-theres-actually-a-ranking-for-that.html",
-        "https://www.silive.com/entertainment/2026/12/country-musics-most-unlikeable-singer-theres-actually-a-ranking-for-that.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUUZ-ovfJxyxtJfqv87JOXKVz7ORzPNd8GOMToxqrs456wCQptKzAwNzuIoLU",
-      "image_credit": "PennLive.com",
-      "news": [
-        {
-          "url": "https://www.pennlive.com/entertainment/2026/12/prayers-pouring-in-for-country-music-singer-and-songwriter-i-had-a-stroke.html",
-          "title": "Prayers pouring in for country music singer and songwriter: ‘I had a stroke’",
-          "publisher": "PennLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUUZ-ovfJxyxtJfqv87JOXKVz7ORzPNd8GOMToxqrs456wCQptKzAwNzuIoLU"
-        },
-        {
-          "url": "https://www.nj.com/entertainment/2026/12/country-musics-most-unlikeable-singer-theres-actually-a-ranking-for-that.html",
-          "title": "Country music’s most unlikeable singer? There’s actually a ranking for that",
-          "publisher": "NJ.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnVS2PGGCuMl-Nd0IVyvrQFsX3mMdGlFmVKRevAyM-8rxhXgcWAmR6Ky2dbVU"
-        },
-        {
-          "url": "https://www.silive.com/entertainment/2026/12/country-musics-most-unlikeable-singer-theres-actually-a-ranking-for-that.html",
-          "title": "Country music’s most unlikeable singer? There’s actually a ranking for that",
-          "publisher": "SILive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcToMKLj2cR5S6oNgFpWHJUhwVlU4XWuRPIvlwNiBqoskZ1_jZJClcuFG8leyTw"
-        }
-      ]
-    },
-    {
-      "query": "marco rubio",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-20T13:10:00Z",
-      "related_news_urls": [
-        "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
-        "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm",
-        "https://www.wsj.com/politics/policy/rubio-targets-somali-refugees-for-deportation-c3495ca1"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaDUGuW4L5cYR-S6ATbeByjXC4wq-NoMHUxOBQrlmf0qOKe0-jSSGpwTLjsR0",
-      "image_credit": "NPR",
-      "news": [
-        {
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
-          "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
-          "publisher": "NPR",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaDUGuW4L5cYR-S6ATbeByjXC4wq-NoMHUxOBQrlmf0qOKe0-jSSGpwTLjsR0"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm",
-          "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
-          "publisher": "Al Jazeera",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSphcL2WWk2LsN5oeolQRUgUqxzms6ui4lOL4t8gCNnzIRR8bk0ETjw0FBn8q4"
-        },
-        {
-          "url": "https://www.wsj.com/politics/policy/rubio-targets-somali-refugees-for-deportation-c3495ca1",
-          "title": "Rubio Targets Somali Refugees for Deportation",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTS8NIhN91uKeb1hdC00E-OCz1cUf22VxIFkR2wm1sjkcOQg8k7Y2QVMsVy-q0"
         }
       ]
     }
