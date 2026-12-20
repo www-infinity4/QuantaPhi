@@ -16,7 +16,9 @@ test('chat composer stays usable while authenticated owner pairing remains in Op
 
 test('activity bubbles and per-message actions stay behind readable disclosures',()=>{
  const activity=source('bubbles-iteration-bubbles.mjs'),ui=source('bubbles-ai.js');
- assert.match(activity,/const box=create\('details','ba-iteration-bubbles'\)/);
+ assert.match(ui,/const activity=create\('details','ba-native-activity'\)/);
+ assert.match(ui,/menus\.append\(chatsPanel,tools,activity\)/);
+ assert.match(activity,/const box=nativeActivity\|\|create\('details','ba-iteration-bubbles'\)/);
  assert.match(activity,/const summary=create\('summary','ba-iteration-summary'/);
  assert.match(activity,/box\.append\(summary,title,buttons,details,bitPanel\)/);
  assert.match(ui,/const actionMenu=create\('details','ba-reply-actions'\)/);
@@ -51,7 +53,7 @@ test('personal context Bubble Bits display server-confirmed credits without brow
 });
 
 test('all Bubbles website entrypoints request the repaired scripts instead of stale cached versions',()=>{
- const revision='20261203-repo-package1';
+ const revision='20261220-pr1789';
  for(const path of ['index.html','bubbles.html','bubbles/index.html','bubbles-chrome.html']){
   assert.match(source(path),new RegExp('/bubbles-ai\\.js\\?v='+revision));
  }

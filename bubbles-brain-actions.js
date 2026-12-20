@@ -4,6 +4,8 @@
 (function(root){
 'use strict';
 const OWNER_REPOS={
+ 'memory a':'www-infinity4/Memory-A',
+ 'memory-a':'www-infinity4/Memory-A',
  'moltnook':'www-infinity4/Moltnook',
  'infinity phi':'www-infinity4/Infinity-Phi',
  'omni phi':'www-infinity4/Omni-Phi',
@@ -448,8 +450,14 @@ function speechText(value){
  // Tool-call JSON from a chat model is not evidence of a completed action.
  // Never recite its parameters or function names through Android TTS.
  const raw=String(value||'').trim();
- if(/^[\[{]\s*(?:\{\s*)?["'](?:tool|tool_name|function|action|name|tool_calls)["']\s*:/i.test(raw)||
-    /["'](?:tool_calls|function_call)["']\s*:/.test(raw)&&/\b(?:arguments|parameters|action)\b/i.test(raw))
+ // Model/tool envelopes are visible as data, never executable instructions
+ // and never natural speech. Also cover fenced JSON, function arrays and
+ // Responses-style recipient/argument objects, not just tool_calls.
+ const structured=raw.replace(/^\x60{3}(?:json|javascript)?\s*/i,'').replace(/\x60{3}\s*$/,'').trim();
+ if(/^[\[{]/.test(structured)&&
+   (/(?:["'](?:tool|tool_name|tool_calls|function_call|recipient|function)["']\s*:)/i.test(structured)
+   &&/(?:["'](?:arguments|parameters|action|name|type)["']\s*:)/i.test(structured)
+   || /^\[\s*\{\s*["']type["']\s*:\s*["']function["']/i.test(structured)))
   return 'The requested action has not been verified.';
  // Spoken narration is a different representation from the visible chat.
  // Never read formatting symbols, code fences, URLs or markdown syntax aloud.
@@ -530,7 +538,19 @@ class ProgressTracker{
   return pending===1&&started.length===1?[started[0]+' started.']:[];
  }
 }
-const api={nativeCaptureNotice,speechText,notificationPreference,ProgressTracker,ownerApprovalRequests,bulkRunPreview,requestPlan,executionMessage,classify,firstPartyRepairTarget,resolveRepairRequest,resolveFollowupRequest,repositoryFor,repositoryCreationIntent,repositoryCreationReceiptMatches,makeJobs,describeTickets,needsOmniCode,omniCodeBrief,needsSitePackage,sitePackageBrief,integrationBrief,recordBWorkBrief};
+
+// Explicit owner-defined spoken repository alias.
+// Recognition grants no execution authority.
+function normalizeMemoryACommand(input){
+ const text=String(input||'');
+ const phrase=text.trim();
+ const pattern=/^(?:(?:please|bubbles)[\s,:]+)*(?:build|create|make|start)\s+(?:(?:a|new|private)\s+)*(?:(?:repo|repository)\s+(?:(?:named|called)\s+)?memory[-\s]+a|memory[-\s]+a\s+(?:repo|repository))[.!]*$/i;
+ return pattern.test(phrase)
+  ?'create private repository named Memory-A'
+  :text;
+}
+
+const api={repositoryCreationIntent,repositoryCreationReceiptMatches,normalizeMemoryACommand,nativeCaptureNotice,speechText,notificationPreference,ProgressTracker,ownerApprovalRequests,bulkRunPreview,requestPlan,executionMessage,classify,firstPartyRepairTarget,resolveRepairRequest,resolveFollowupRequest,repositoryFor,makeJobs,describeTickets,needsOmniCode,omniCodeBrief,needsSitePackage,sitePackageBrief,integrationBrief,recordBWorkBrief};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;
 root.BubblesBrainActions=api;
 })(typeof window!=='undefined'?window:globalThis);

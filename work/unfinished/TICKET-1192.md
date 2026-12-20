@@ -160,3 +160,8 @@ Evidence: QuantaPhi PR #2145. Production verification remains pending.
 - Independent source review still identifies ambiguous repository-name truncation, loss of a pending build after thread switches or reloads, and overly broad build-negation suppression. These are not accepted as resolved. Owner review, exact-head CI and actual delivery remain pending.
 - State: `blocked` / 🟠. Repair-slice estimate 2/6 milestones (33%): main integration and focused checks done; outstanding source-review findings, browser checks, exact-head CI and acceptance remain. This is not an overall #1192 completion estimate. One documented session for this repair; total prior sessions and remaining sessions unknown.
 - Next single action: reproduce and fix ambiguous-name handling without allowing a truncated creation, then cover interrupted owner-scoped handoff without treating stored browser data as authorization.
+
+
+### Codex reconciliation · PR #1789 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 15d8d1ea3 locally with cac0627712 and ran 11 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.
