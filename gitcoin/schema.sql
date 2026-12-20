@@ -97,6 +97,7 @@ BEGIN SELECT RAISE(ABORT,'immutable_git_history'); END;
 CREATE TRIGGER IF NOT EXISTS gitcoin_history_no_delete BEFORE DELETE ON gitcoin_line_history
 BEGIN SELECT RAISE(ABORT,'immutable_git_history'); END;
 
+
 -- One globally serialized issued GIT per verified award, shared across users
 -- in this ONE authoritative GIT D1 database. Termux provisional IDs are not
 -- coin serial numbers. SQLite AUTOINCREMENT prevents reuse of deleted serials.
