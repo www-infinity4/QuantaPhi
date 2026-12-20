@@ -3,356 +3,340 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-20T07:00:56.800387Z",
+  "checked_at": "2026-12-20T07:31:08.756850Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "doomsday post credit scene how many",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-20T06:20:00Z",
-      "related_news_urls": [
-        "https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/",
-        "https://mashable.com/entertainment/avengers-doomsday-ending-explainer-tony-stark",
-        "https://www.slashfilm.com/2349723/why-avengers-doomsday-final-scene-tony-stark-marvel-worst-ending/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyLtGDMxMl86N8I5xtsXVgN97Ps3_-9sKbu1aY_lzL1O6lH6icnn8F6Gjqtf0",
-      "image_credit": "Engadget",
-      "news": [
-        {
-          "url": "https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/",
-          "title": "Disney's Infinity Vision Is The Only Good Thing To Come Out Of Avengers: Doomsday",
-          "publisher": "Engadget",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyLtGDMxMl86N8I5xtsXVgN97Ps3_-9sKbu1aY_lzL1O6lH6icnn8F6Gjqtf0"
-        },
-        {
-          "url": "https://mashable.com/entertainment/avengers-doomsday-ending-explainer-tony-stark",
-          "title": "'Avengers: Doomsday' ending explained: Yes, the MCU really just did that",
-          "publisher": "Mashable",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEwiBIYzCmlD99U_kF3VhZbOYp3_gm5OGfkH9Mpfrn-lNmWuCWNUEUO12etsk"
-        },
-        {
-          "url": "https://www.slashfilm.com/2349723/why-avengers-doomsday-final-scene-tony-stark-marvel-worst-ending/",
-          "title": "Avengers: Doomsday's Final Scene Is Marvel's Most Divisive Ending Yet (And Its Worst)",
-          "publisher": "SlashFilm",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQe7E55Ge9roVMQYMI-1WvludeJpeQV8PjDflHvn0AEYUTOOcVPCo0OSF4qjxI"
-        }
-      ]
-    },
-    {
-      "query": "hugh jackman",
+      "query": "jake gyllenhaal",
       "approx_searches": "200+",
-      "published_at": "2026-12-20T06:20:00Z",
+      "published_at": "2026-12-20T07:10:00Z",
       "related_news_urls": [
-        "https://www.imdb.com/news/ni66160810/?ref_=nwc_art_perm",
-        "https://demokratis.co.id/en/hugh-jackman-simpsons-guest-role",
-        "https://www.tvline.com/2346365/hugh-jackman-the-simpsons-role-explained/"
+        "https://deadline.com/2026/12/donnie-darko-sequel-book-three-movies-worth-material-1237255107/",
+        "https://comicbook.com/movies/news/donnie-darko-sequel-update-reveals-how-jake-gyllenhaal-can-return-exclusive/",
+        "https://www.worldofreel.com/blog/2026/12/19/richard-kelly-says-his-donnie-darko-sequel-has-three-movies-worth-of-material-hopes-to-shoot-next-year"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjzOGyU_zLwLBI4nczqXHanoD6NPHd_4DlZew52dpV715fMQp_TNJjzsR7Exo",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66160810/?ref_=nwc_art_perm",
-          "title": "Hugh Jackman's The Simpsons Role Explained",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjzOGyU_zLwLBI4nczqXHanoD6NPHd_4DlZew52dpV715fMQp_TNJjzsR7Exo"
-        },
-        {
-          "url": "https://demokratis.co.id/en/hugh-jackman-simpsons-guest-role",
-          "title": "Hugh Jackman Joins The Simpsons After Earlier Rejection",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlSPUyep49tKMqcppVM6o98xmVITEINFp9H0KhmxMaA1zfRIfHbFnrT_lTVk4"
-        },
-        {
-          "url": "https://www.tvline.com/2346365/hugh-jackman-the-simpsons-role-explained/",
-          "title": "Hugh Jackman's The Simpsons Role Explained",
-          "publisher": "TVLine",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwaBcHNxVSlyjR9oSqvOzrPPvV8Pieivs5nxfglkLUzxoAFM9HAgaBlgQaNe4"
-        }
-      ]
-    },
-    {
-      "query": "is doom a tony stark variant",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T06:10:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/movies/articles/avengers-secret-wars-fans-think-172223764.html",
-        "https://movieweb.com/avengers-doomsday-doom-tony-stark-explained/",
-        "https://www.bgr.com/2349146/doctor-doom-tony-stark-variant-avengers-doomsday-explained/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkeClb_IJcL8kvy_GOsG6ljQs-ZK8qGRVrA-7d4gRPjmTReLFFgga6Z5Ex37g",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-secret-wars-fans-think-172223764.html",
-          "title": "Avengers: Secret Wars Fans Think Movie Will Introduce an RDJ Who’s More Evil Than Doctor Doom",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkeClb_IJcL8kvy_GOsG6ljQs-ZK8qGRVrA-7d4gRPjmTReLFFgga6Z5Ex37g"
-        },
-        {
-          "url": "https://movieweb.com/avengers-doomsday-doom-tony-stark-explained/",
-          "title": "Why Doctor Doom Looks Like Iron Man In 'Avengers: Doomsday'",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAaVPeLJFuAurSrXcDmVavwATUvxEG3wvaSYv0e92JiZKDzwooH7FiS8R1TDo"
-        },
-        {
-          "url": "https://www.bgr.com/2349146/doctor-doom-tony-stark-variant-avengers-doomsday-explained/",
-          "title": "Is Doctor Doom A Tony Stark Variant? What We Learn In Avengers: Doomsday",
-          "publisher": "BGR",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOUkIbGlu4Dcrdy64ZovL2bLjF4HM9Ag9ZpJP3w_cLg6jjjvVLSTpYhr8u5PI"
-        }
-      ]
-    },
-    {
-      "query": "ethan hawke",
-      "approx_searches": "100+",
-      "published_at": "2026-12-20T06:10:00Z",
-      "related_news_urls": [
-        "https://www.hollywoodreporter.com/tv/tv-videos/ethan-hawke-betty-gilpin-sterlin-harjo-lowdown-season-2-1236776639/",
-        "https://www.oklahoman.com/videos/entertainment/television/2026/12/10/tulsa-based-the-lowdown-creator-sterlin-harjo-talks-making-tv-in-oklahoma/93185357007/",
-        "https://filmmakermagazine.com/134927-sterlin-harjo-stays-on-outskirts-of-outskirts/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQ9e-nIB86DseHzSgu2rcjmY_0Z6xirJUQDVN0Oc6ag-b-pOK0qEzrziEAAWo",
-      "image_credit": "The Hollywood Reporter",
-      "news": [
-        {
-          "url": "https://www.hollywoodreporter.com/tv/tv-videos/ethan-hawke-betty-gilpin-sterlin-harjo-lowdown-season-2-1236776639/",
-          "title": "‘The Lowdown’: Ethan Hawke, Betty Gilip, Sterlin Harjo Talk Season 2",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQ9e-nIB86DseHzSgu2rcjmY_0Z6xirJUQDVN0Oc6ag-b-pOK0qEzrziEAAWo"
-        },
-        {
-          "url": "https://www.oklahoman.com/videos/entertainment/television/2026/12/10/tulsa-based-the-lowdown-creator-sterlin-harjo-talks-making-tv-in-oklahoma/93185357007/",
-          "title": "'The Lowdown' creator Sterlin Harjo shares about telling his stories",
-          "publisher": "The Oklahoman",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_DYp3b4rt7i4loX1i_2H0HKgKbng0HaMts4GuQVW51glB0c3jLrgQfooKkE"
-        },
-        {
-          "url": "https://filmmakermagazine.com/134927-sterlin-harjo-stays-on-outskirts-of-outskirts/",
-          "title": "Sterlin Harjo Stays on the Outskirts of the Outskirts",
-          "publisher": "Filmmaker Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT32B_Sj0TduGXtlg3Wguuk7Sk1sLOFL_nZr19afl0E-eiXJouMoOPn81pMhZA"
-        }
-      ]
-    },
-    {
-      "query": "sicario",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T06:10:00Z",
-      "related_news_urls": [
-        "https://dca.gob.gt/noticias-guatemala-diario-centro-america/ataca-a-agentes-de-la-pnc-y-fallece-en-el-intercambio-de-disparos/",
-        "https://elmetropolitano.com.gt/es/agente-de-la-pnc-da-de-baja-a-sicario-con-orden-de-captura-por-asesinato-en-san-jose-pinula/",
-        "https://lahora.gt/nacionales/la-hora/2026/12/19/pnc-repele-ataque-armado-en-las-anonas-y-fallecido-tenia-orden-de-captura/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpSJwZpH0j-crWiHLOoOQo3iFc4zqL42FfR5t0KF5YbsTr8XgJimRHh8hBbec",
-      "image_credit": "Diario de Centro América",
-      "news": [
-        {
-          "url": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/ataca-a-agentes-de-la-pnc-y-fallece-en-el-intercambio-de-disparos/",
-          "title": "Ataca a agentes de la PNC y fallece en el intercambio de disparos",
-          "publisher": "Diario de Centro América",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpSJwZpH0j-crWiHLOoOQo3iFc4zqL42FfR5t0KF5YbsTr8XgJimRHh8hBbec"
-        },
-        {
-          "url": "https://elmetropolitano.com.gt/es/agente-de-la-pnc-da-de-baja-a-sicario-con-orden-de-captura-por-asesinato-en-san-jose-pinula/",
-          "title": "Agente de la PNC da de baja a sicario con orden de captura por asesinato, en San José Pinula",
-          "publisher": "elmetropolitano.com.gt",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIUwtfCKl--jYHogzAVVAcg_hNPgmNlQFFE4YdL_ylKQPGxHNX_ofj4DPTjEM"
-        },
-        {
-          "url": "https://lahora.gt/nacionales/la-hora/2026/12/19/pnc-repele-ataque-armado-en-las-anonas-y-fallecido-tenia-orden-de-captura/",
-          "title": "PNC repele ataque armado en Las Anonas y fallecido tenía orden de captura",
-          "publisher": "La Hora",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTw_GMW_nlEShng5X-Fjxk9ZRjPAEq__1S_IniidBN4fIbd_nWGJqdWPLoI1Z8"
-        }
-      ]
-    },
-    {
-      "query": "olivia rodrigo tour",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T06:10:00Z",
-      "related_news_urls": [
-        "https://www.latimes.com/entertainment-arts/music/story/2026-12-18/olivia-rodrigo-unraveled-tour-all-woman-band",
-        "https://peradaban.id/en/rodrigo-all-women-tour-business",
-        "https://demokratis.co.id/en/rodrigo-all-women-unraveled-band"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDjlhipkbAFk1HKX2ahDiV3olQNrvGbDppznQ5FKw3Kx6LgKvUtrNSfV7nv4o",
-      "image_credit": "Los Angeles Times",
-      "news": [
-        {
-          "url": "https://www.latimes.com/entertainment-arts/music/story/2026-12-18/olivia-rodrigo-unraveled-tour-all-woman-band",
-          "title": "Meet the all-woman road band powering Olivia Rodrigo’s world tour",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDjlhipkbAFk1HKX2ahDiV3olQNrvGbDppznQ5FKw3Kx6LgKvUtrNSfV7nv4o"
-        },
-        {
-          "url": "https://peradaban.id/en/rodrigo-all-women-tour-business",
-          "title": "Olivia Rodrigo Leads All-Women Band as Tour Boosts Business",
-          "publisher": "Peradaban.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2j-0nccLj-bja1tqy-R8knkAizN7IncLg7MyOK4Xdn0mhtmq5Dqxx6a1y6FM"
-        },
-        {
-          "url": "https://demokratis.co.id/en/rodrigo-all-women-unraveled-band",
-          "title": "Olivia Rodrigo Leads All-Women Band on Unraveled Tour",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMZRu-IgiwHcVmRk3sq2_Fnube9PNSSHwc0quN4G-5_QcpMHL2G2o1CQQQfPU"
-        }
-      ]
-    },
-    {
-      "query": "timothee chalamet snl",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T06:00:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/timothee-chalamet-snl-curtain-guardrails-ai-1237255132/",
-        "https://www.thewrap.com/creative-content/tv-shows/timothee-chalamet-f-bomb-snl-impassioned-plea-guardrails-ai/",
-        "https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-guardrails-ai-snl-1236780876/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqbd5i3Pw9SlTrTS5jPViknjs06n7d7GOUYXU2mJakpOL27ERMx6HQ0cURn_4",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXNT7LSNEdxCFPHEOiGX8LNrlGj2yEHyY4wSRgvYPE_4Ab0be9EwDWDVv6iFg",
       "image_credit": "Deadline",
       "news": [
         {
-          "url": "https://deadline.com/2026/12/timothee-chalamet-snl-curtain-guardrails-ai-1237255132/",
-          "title": "Timothée Chalamet Uses ‘SNL’ Curtain To Urge Govt To “Put Some Guardrails” On AI “Because We Don’t All Wanna F*cking Die”",
+          "url": "https://deadline.com/2026/12/donnie-darko-sequel-book-three-movies-worth-material-1237255107/",
+          "title": "'Donnie Darko' Sequel Book Has \"Three Movies' Worth Of Material\"",
           "publisher": "Deadline",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqbd5i3Pw9SlTrTS5jPViknjs06n7d7GOUYXU2mJakpOL27ERMx6HQ0cURn_4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXNT7LSNEdxCFPHEOiGX8LNrlGj2yEHyY4wSRgvYPE_4Ab0be9EwDWDVv6iFg"
         },
         {
-          "url": "https://www.thewrap.com/creative-content/tv-shows/timothee-chalamet-f-bomb-snl-impassioned-plea-guardrails-ai/",
-          "title": "Timothée Chalamet Drops F-Bomb on 'SNL' With Impassioned Plea for Guardrails on AI: 'We Don't All Want To F–king Die'",
-          "publisher": "TheWrap",
+          "url": "https://comicbook.com/movies/news/donnie-darko-sequel-update-reveals-how-jake-gyllenhaal-can-return-exclusive/",
+          "title": "Donnie Darko Sequel Update Reveals How Jake Gyllenhaal Can Return [EXCLUSIVE]",
+          "publisher": "ComicBook.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSx1MN-24CAA7NFM9Ev0SiEFQ7rr8jQ_vjsrxpSpBycK01b7QhgAvFo4XoOrQk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPUOr9KhudV7Oq7_UWECP-ucQeAiDFq5ufpdll4W33OpJxNoJHHV_CG8owOWI"
         },
         {
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-guardrails-ai-snl-1236780876/",
-          "title": "Timothée Chalamet Calls for “Guardrails” on AI During ‘SNL’ Goodnights",
-          "publisher": "The Hollywood Reporter",
+          "url": "https://www.worldofreel.com/blog/2026/12/19/richard-kelly-says-his-donnie-darko-sequel-has-three-movies-worth-of-material-hopes-to-shoot-next-year",
+          "title": "Richard Kelly Says His ‘Donnie Darko' Sequel Has “Three Movies' Worth of Material\" — Hopes to Shoot Next Year",
+          "publisher": "World of Reel",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIBOKb0unV9STLwrd4mJ9E4YPDUMqtkkcfAgy_bGBsiEHpA6kyEoXwpm_eNaY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQGaK40utl7nhukIBle1rvcc64WFgXNGEQ-R7pG4uy_aHDA6AVxQYgYsdcts0"
         }
       ]
     },
     {
-      "query": "batman 2 casting johansson pattinson",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-20T06:00:00Z",
+      "query": "kit connor",
+      "approx_searches": "100+",
+      "published_at": "2026-12-20T07:10:00Z",
       "related_news_urls": [
-        "https://www.imdb.com/news/ni66161288/?ref_=nwc_art_perm",
-        "https://www.thewrap.com/creative-content/movies/scarlett-johansson-joined-the-batman-part-2-cast-robert-pattinson/",
-        "https://ew.com/why-scarlett-johansson-signed-on-dc-the-batman-part-ii-12386586"
+        "https://www.imdb.com/news/ni66159793/?ref_=nwc_art_perm",
+        "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/original-x-men-star-says-172005639.html",
+        "https://people.com/avengers-doomsday-cast-share-never-before-seen-photos-12393567"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGwP9k8uJeh3thCKaMj7hfQSKcRjuNwWxjq0m-QwwMuTDfHAQyz1Rovt7reJ8",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTO8t557zrY6BHAudK08USK3e03jTnMir5fyBtFg-pzjp3D6BWlbLTygUq2vkM",
       "image_credit": "IMDb",
       "news": [
         {
-          "url": "https://www.imdb.com/news/ni66161288/?ref_=nwc_art_perm",
-          "title": "Scarlett Johansson Says She Wanted to Work With Robert Pattinson for Years Before Joining ‘The Batman Part II’: “Maybe This Is Our Moment”",
+          "url": "https://www.imdb.com/news/ni66159793/?ref_=nwc_art_perm",
+          "title": "James Marsden Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’ Movie",
           "publisher": "IMDb",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGwP9k8uJeh3thCKaMj7hfQSKcRjuNwWxjq0m-QwwMuTDfHAQyz1Rovt7reJ8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTO8t557zrY6BHAudK08USK3e03jTnMir5fyBtFg-pzjp3D6BWlbLTygUq2vkM"
         },
         {
-          "url": "https://www.thewrap.com/creative-content/movies/scarlett-johansson-joined-the-batman-part-2-cast-robert-pattinson/",
-          "title": "Scarlett Johansson Says She Joined ‘The Batman: Part II’ to Work With Robert Pattinson",
-          "publisher": "TheWrap",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6lggc-3DYZzOkG_yA8q6EiP4-NfSkZ9FLqMLAbEXxln88SX_zZo2JvI1b7IM"
-        },
-        {
-          "url": "https://ew.com/why-scarlett-johansson-signed-on-dc-the-batman-part-ii-12386586",
-          "title": "Scarlett Johansson explains why she signed on to DC’s ‘The Batman Part II’",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpk34iV8XN8rA87UpYfrcRFxld_0fkMklKcpUD3jWu1fUoyffYguRNG-pMnXk"
-        }
-      ]
-    },
-    {
-      "query": "danny ramirez",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T06:00:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/simu-liu-addresses-anthony-mackie-172842979.html",
-        "https://www.ctvnews.ca/entertainment/article/simu-lius-co-star-claimed-they-bonded-over-their-shared-hatred-of-another-actor-heres-what-he-says-actually-happened/",
-        "https://people.com/simu-liu-anthony-mackie-comment-bonding-over-hating-actor-12390349"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTMuvmR0rzJk-XVyEShcHEicYlF4mkzBJJ_N5BErxscG32fbIIGHW_tF2f7Hk",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/simu-liu-addresses-anthony-mackie-172842979.html",
-          "title": "Simu Liu addresses Anthony Mackie’s comment about hating an “Avengers: Doomsday ”costar",
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/original-x-men-star-says-172005639.html",
+          "title": "Original X-Men Star Says Goodbye to Marvel After Avengers: Doomsday",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTMuvmR0rzJk-XVyEShcHEicYlF4mkzBJJ_N5BErxscG32fbIIGHW_tF2f7Hk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTo4DTpg2cMJ0ZGX9IkCMO4dKzKbV4L5z9pTpCHXiwFcuDz48TVm3uDFsXL5sY"
         },
         {
-          "url": "https://www.ctvnews.ca/entertainment/article/simu-lius-co-star-claimed-they-bonded-over-their-shared-hatred-of-another-actor-heres-what-he-says-actually-happened/",
-          "title": "'Avengers: Doomsday': Simu Liu on bonding with Anthony Mackie",
-          "publisher": "CTV News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLSwS8pyFxox70lmUEpLlrP-Fymba4N767ay1dstpjRzu65q_TwHoJwrFYJcQ"
-        },
-        {
-          "url": "https://people.com/simu-liu-anthony-mackie-comment-bonding-over-hating-actor-12390349",
-          "title": "Simu Liu Addresses Anthony Mackie’s Comment About Bonding Over Hating an Actor",
+          "url": "https://people.com/avengers-doomsday-cast-share-never-before-seen-photos-12393567",
+          "title": "‘Avengers: Doomsday’ Cast Share Never-Before-Seen BTS Photos from the Movie’s Set",
           "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTpMTgFDAdKRIRscwunCLPXT4bR0gh7DOTnEat0WrBZIdZPO-3YIxYcbguWf0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSj8A0k3acJewFQUV7r07TbnOy5QRJ5TAEPaVkhxjocW4IkXmRZ3tXU0v4ELrI"
         }
       ]
     },
     {
-      "query": "did tobey maguire survive in doomsday",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-20T06:00:00Z",
+      "query": "ms marvel",
+      "approx_searches": "100+",
+      "published_at": "2026-12-20T07:10:00Z",
       "related_news_urls": [
-        "https://www.forbes.com/sites/paultassi/2026/12/19/why-ant-man-and-possibly-thor-dont-really-die-in-avengers-doomsday/",
-        "https://time.com/article/2026/12/18/everyone-who-dies-in-avengers-doomsday/",
-        "https://www.yahoo.com/entertainment/movies/article/who-dies-in-avengers-doomsday-all-the-major-character-deaths-explained-083559403.html"
+        "https://www.original-cin.ca/posts/2026/12/17/original-cin-qampa-iman-vellanis-super-power-is-transforming-from-ms-marvel-to-mouse",
+        "https://demokratis.co.id/en/iman-vellani-avengers-doomsday-mouse",
+        "https://cwibc.co.id/en/iman-vellani-avengers-mouse"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRy3ACVZCFsbeVH7Q775l0B3bIXx-ncg5EnfpGOUeravAi0xzzwLhAaxsfotzw",
-      "image_credit": "Forbes",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGl1It1jl-kj0s8krfns-pMkm7D_Y2lY1QYcuMgRzNTyTJjVL0Cn_lMM3T8vs",
+      "image_credit": "Original Cin",
       "news": [
         {
-          "url": "https://www.forbes.com/sites/paultassi/2026/12/19/why-ant-man-and-possibly-thor-dont-really-die-in-avengers-doomsday/",
-          "title": "Why Ant-Man And Possibly Thor Don’t Really Die In ‘Avengers: Doomsday’",
-          "publisher": "Forbes",
+          "url": "https://www.original-cin.ca/posts/2026/12/17/original-cin-qampa-iman-vellanis-super-power-is-transforming-from-ms-marvel-to-mouse",
+          "title": "Original-Cin Q&A: Iman Vellani's Super-Power is Transforming from Ms Marvel to Mouse",
+          "publisher": "Original Cin",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRy3ACVZCFsbeVH7Q775l0B3bIXx-ncg5EnfpGOUeravAi0xzzwLhAaxsfotzw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGl1It1jl-kj0s8krfns-pMkm7D_Y2lY1QYcuMgRzNTyTJjVL0Cn_lMM3T8vs"
         },
         {
-          "url": "https://time.com/article/2026/12/18/everyone-who-dies-in-avengers-doomsday/",
-          "title": "'Avengers: Doomsday': A Complete Accounting of Everyone Who Dies",
-          "publisher": "Time Magazine",
+          "url": "https://demokratis.co.id/en/iman-vellani-avengers-doomsday-mouse",
+          "title": "Iman Vellani Joins Avengers Doomsday While Starring in Mouse",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-ab3AfMv3Xi8nMVoW7q6l1nlCljjjdcbckWpMauW0aoy3YmLPjLmAHGTdEOs"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbDHAiOXX8t7cB-Nh6YlxIkFUi3c0FpYhOjQAWtJ1BLMgED95bD95f_5mmzkQ"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/movies/article/who-dies-in-avengers-doomsday-all-the-major-character-deaths-explained-083559403.html",
-          "title": "Who dies in 'Avengers: Doomsday'? All the major character deaths explained.",
-          "publisher": "Yahoo",
+          "url": "https://cwibc.co.id/en/iman-vellani-avengers-mouse",
+          "title": "Iman Vellani Balances Avengers Doomsday With Indie Drama Mouse",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI6JnMOTiZNPd4_d_Wrcrd_CJC7ZrvdLwsAuMBXbMW8kXtfkFUYt4X3rZs3gc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbDHAiOXX8t7cB-Nh6YlxIkFUi3c0FpYhOjQAWtJ1BLMgED95bD95f_5mmzkQ"
+        }
+      ]
+    },
+    {
+      "query": "protect college sports act",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-20T07:00:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
+        "https://sports.yahoo.com/college-football/breaking-news/article/us-senate-passes-modified-protect-college-sports-act-bill-in-decisive-final-vote-065059693.html",
+        "https://apnews.com/article/college-sports-act-senate-athlete-pay-rules-97d175c45cdc117b49c986e8622997bf"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBxqi5BOr1Tv-KxBjmzLeQ_Xz_rG3SwTJWSWTByw7zQtefszn2Js9_XFdRWew",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
+          "title": "Congress Gives Final Approval to Landmark College Sports Bill",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBxqi5BOr1Tv-KxBjmzLeQ_Xz_rG3SwTJWSWTByw7zQtefszn2Js9_XFdRWew"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/breaking-news/article/us-senate-passes-modified-protect-college-sports-act-bill-in-decisive-final-vote-065059693.html",
+          "title": "U.S. Senate passes modified 'Protect College Sports Act' bill in decisive final vote",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSav01cPJPjTEEMbLwirHGnukRLgzrpyJ8bcTwXcuFA1Ngb1H1m8nYVMv0elgQ"
+        },
+        {
+          "url": "https://apnews.com/article/college-sports-act-senate-athlete-pay-rules-97d175c45cdc117b49c986e8622997bf",
+          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMjNrgbJYUJbLiH0DrqeWnUpKEahCCG4KJdWZxdsh3r21MHCM1PaxplPR4-oY"
+        }
+      ]
+    },
+    {
+      "query": "san jose sharks vs canucks",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-20T07:00:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/news/san-jose-sharks-vancouver-canucks-game-recap-december-19-2026",
+        "https://www.espn.com/video/clip/_/id/50835333/game-highlights",
+        "https://sports.yahoo.com/nhl/articles/cam-lund-scores-second-period-063440296.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxNbi2eypdtufHNLQf8Djq4Ty74NhJbkGC4i7MVRUc4D2hqh1G6qEmVAr9A8g",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/news/san-jose-sharks-vancouver-canucks-game-recap-december-19-2026",
+          "title": "Celebrini, Stenberg push point streaks to 12 in Sharks win against Canucks",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxNbi2eypdtufHNLQf8Djq4Ty74NhJbkGC4i7MVRUc4D2hqh1G6qEmVAr9A8g"
+        },
+        {
+          "url": "https://www.espn.com/video/clip/_/id/50835333/game-highlights",
+          "title": "San Jose Sharks vs. Vancouver Canucks: Game Highlights",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKEN33oPRRYN3Re_4sNIic0uDv29CjWfiPnDygw5iL6Ht9r8Jsz0B3XlQYA0E"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/cam-lund-scores-second-period-063440296.html",
+          "title": "Cam Lund scores late in the second period as the Sharks beat the Canucks 2-1",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaGEcUB-WB0iir3OjeuvU3PESNqhTz_9Nkfjn02TDBRW2DyFQ5hoE4n1uvUhI"
+        }
+      ]
+    },
+    {
+      "query": "49ers playoff picture bears loss",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T07:00:00Z",
+      "related_news_urls": [
+        "https://www.ninersnation.com/san-francisco-49ers-nfl-playoffs/167170/49ers-playoff-picture-niners-get-an-early-christmas-gift-with-the-bears-loss",
+        "https://ninernoise.com/week-15-rooting-guide-49ers-josh-allen-dismantle-bears",
+        "https://heavy.com/sports/nfl/san-francisco-49ers/san-francisco-49ers-get-massive-playoff-boost-after-bears-loss-to-bills/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7Q6RRr7bGg7B34LyjWpZUzvg1I9HdDfgDI_gzMmt0VSlld9byhmBO3JuRpZo",
+      "image_credit": "Niners Nation",
+      "news": [
+        {
+          "url": "https://www.ninersnation.com/san-francisco-49ers-nfl-playoffs/167170/49ers-playoff-picture-niners-get-an-early-christmas-gift-with-the-bears-loss",
+          "title": "The 49ers are in first, but what’s the rest of the NFC playoff picture look like?",
+          "publisher": "Niners Nation",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7Q6RRr7bGg7B34LyjWpZUzvg1I9HdDfgDI_gzMmt0VSlld9byhmBO3JuRpZo"
+        },
+        {
+          "url": "https://ninernoise.com/week-15-rooting-guide-49ers-josh-allen-dismantle-bears",
+          "title": "Week 15 rooting guide: 49ers want nothing more than Josh Allen to dismantle Bears",
+          "publisher": "Niner Noise",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsYZPqAfxx0lEle8y-JOju4exhQmIMZAPw8IADJY_t8_W6_DmRdg8gTRh6oNU"
+        },
+        {
+          "url": "https://heavy.com/sports/nfl/san-francisco-49ers/san-francisco-49ers-get-massive-playoff-boost-after-bears-loss-to-bills/",
+          "title": "San Francisco 49ers Get Massive Playoff Boost After Bears’ Loss to Bills",
+          "publisher": "Heavy.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ94tvbt2nOF2nUoyRqOqRJQA1omCW5dRuBOVt6mTJXiomBJCGaHM3ICBgHdx0"
+        }
+      ]
+    },
+    {
+      "query": "insurance",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-20T07:00:00Z",
+      "related_news_urls": [
+        "https://nypost.com/business/how-to-save-on-car-insurance/",
+        "https://www.businessinsider.com/personal-finance/why-same-driver-gets-different-car-insurance-quotes",
+        "https://www.aol.com/articles/car-insurance-rates-change-age-152246000.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCcmF_8VDTOw09JiKc6QQebh0BuDX8FJnnGXVVyHS-6U0eqqZlgy8BzRCRxiU",
+      "image_credit": "New York Post",
+      "news": [
+        {
+          "url": "https://nypost.com/business/how-to-save-on-car-insurance/",
+          "title": "3 tricks to save money on car insurance before your next renewal",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCcmF_8VDTOw09JiKc6QQebh0BuDX8FJnnGXVVyHS-6U0eqqZlgy8BzRCRxiU"
+        },
+        {
+          "url": "https://www.businessinsider.com/personal-finance/why-same-driver-gets-different-car-insurance-quotes",
+          "title": "Why the same driver gets different car insurance quotes on different websites",
+          "publisher": "Business Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEaBW--0JxKwVpqgNZOBHL4PFg9NMYdcsRKbQ2EWXFQAJM0hrSHI3FP9YsxqU"
+        },
+        {
+          "url": "https://www.aol.com/articles/car-insurance-rates-change-age-152246000.html",
+          "title": "How Car Insurance Rates Change With Age",
+          "publisher": "AOL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-bVqEWTa_U06FEC7AA3h9dyPMnbAolC2G9iSaQS9JRB8rF8prW7ifQqijQd0"
+        }
+      ]
+    },
+    {
+      "query": "dane cook",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T06:50:00Z",
+      "related_news_urls": [
+        "https://popculture.com/celebrity/news/dane-cook-and-kelsi-cook-expecting-baby/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaAZcB3-BUizu6dqPL6mtNnaRD6YnjgfU2glzkS40UrQTXBvlePbjZ3qc1nzI",
+      "image_credit": "PopCulture.com",
+      "news": [
+        {
+          "url": "https://popculture.com/celebrity/news/dane-cook-and-kelsi-cook-expecting-baby/",
+          "title": "54-Year-Old Comic Expecting Baby With His Wife, Who Is 26 Years His Junior",
+          "publisher": "PopCulture.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaAZcB3-BUizu6dqPL6mtNnaRD6YnjgfU2glzkS40UrQTXBvlePbjZ3qc1nzI"
+        }
+      ]
+    },
+    {
+      "query": "lluvia",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T06:50:00Z",
+      "related_news_urls": [
+        "https://www.lagacetadesalamanca.es/salamanca/noticias-importantes-salamanca-hoy-sabado-diciembre-20261219213246-nt.html",
+        "https://www.tribunaavila.com/noticias/471062/avila-registra-cinco-obstaculos-en-la-calzada-y-dos-avisos-por-caida-de-objetos",
+        "https://www.laopiniondezamora.es/castilla-leon/2026/12/19/centena-emergencias-siete-horas-huella-137675019.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTz_nLQUTYETbn2Nvv86iotXB5cPG8ELa0yqatThUx3tBWP0CYHuH8fB6hc9WM",
+      "image_credit": "La Gaceta de Salamanca",
+      "news": [
+        {
+          "url": "https://www.lagacetadesalamanca.es/salamanca/noticias-importantes-salamanca-hoy-sabado-diciembre-20261219213246-nt.html",
+          "title": "Las noticias más importantes en Salamanca hoy sábado 19 de diciembre",
+          "publisher": "La Gaceta de Salamanca",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTz_nLQUTYETbn2Nvv86iotXB5cPG8ELa0yqatThUx3tBWP0CYHuH8fB6hc9WM"
+        },
+        {
+          "url": "https://www.tribunaavila.com/noticias/471062/avila-registra-cinco-obstaculos-en-la-calzada-y-dos-avisos-por-caida-de-objetos",
+          "title": "Ávila registra cinco obstáculos en la calzada y dos avisos por caída de objetos",
+          "publisher": "Tribuna de Ávila.",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTT5nP_XDjVVKJEfnpFJq2EOh_uRb4n0ZWasT9C0s4D1K2kJkkrIF91sq9GusU"
+        },
+        {
+          "url": "https://www.laopiniondezamora.es/castilla-leon/2026/12/19/centena-emergencias-siete-horas-huella-137675019.html",
+          "title": "Más de un centenar de emergencias en siete horas: la huella del mal tiempo en las carreteras de Castilla y Léon",
+          "publisher": "La Opinión de Zamora",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgki4gDFTDmXzc4vvU5AQobGNCp1tuVecYBvc9hKVhGUjqKLiskh-7EekIyQ4"
+        }
+      ]
+    },
+    {
+      "query": "jlo",
+      "approx_searches": "100+",
+      "published_at": "2026-12-20T06:50:00Z",
+      "related_news_urls": [
+        "https://www.instyle.com/jennifer-lopez-black-string-bikini-white-cover-up-12396260",
+        "https://www.tmz.com/2026/12/19/jennifer-lopez-ex-casper-smart-arrested/",
+        "https://www.jubileecast.com/articles/42049/20261220/jennifer-lopez-s-ex-casper-smart-arrested-on-felony-domestic-violence-allegations-released-on-50-000-bond.htm"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcbTAXKBmBe2AibmpC5VSXlVgHzBKluvGpFoFnAblPm1cwbTPdEUw2DvVqzhI",
+      "image_credit": "InStyle",
+      "news": [
+        {
+          "url": "https://www.instyle.com/jennifer-lopez-black-string-bikini-white-cover-up-12396260",
+          "title": "Jennifer Lopez Radiates in a Black String Bikini and Cropped White Cover-Up on Sun-Kissed Getaway",
+          "publisher": "InStyle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcbTAXKBmBe2AibmpC5VSXlVgHzBKluvGpFoFnAblPm1cwbTPdEUw2DvVqzhI"
+        },
+        {
+          "url": "https://www.tmz.com/2026/12/19/jennifer-lopez-ex-casper-smart-arrested/",
+          "title": "Jennifer Lopez's Ex Casper Smart Arrested for Alleged Domestic Violence",
+          "publisher": "TMZ",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2ZC1FVwqFUNCw8vlJh5IqrC3MVgz7SCL4LmjnW0vDKZAr2Id-Fc813uVVi_4"
+        },
+        {
+          "url": "https://www.jubileecast.com/articles/42049/20261220/jennifer-lopez-s-ex-casper-smart-arrested-on-felony-domestic-violence-allegations-released-on-50-000-bond.htm",
+          "title": "Jennifer Lopez’s Ex Casper Smart Arrested on Felony Domestic Violence Allegations, Released on $50,000 Bond",
+          "publisher": "JubileeCast",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLICwuYrUi3YpS0H4shPuQqKBev4eY12z9UYkch2liaZsiFmrkPMzwPYWl2h8"
         }
       ]
     }
