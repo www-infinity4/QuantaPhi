@@ -21,7 +21,8 @@ for(const width of [320,360,393]){
   await expect(visible.locator('.developer-editor')).toBeHidden();
   const creator=stage.frameLocator('iframe[title="QuantaPhi original Quick Card publisher"]');
   await visible.getByRole('button',{name:/Build Quick Card · in this card/}).click();
-  await expect(creator.locator('#quickCardCreate input[name="title"]')).toBeVisible({timeout:18000});
+  await expect(creator.locator('#quickCardCreate input[name="website"]')).toBeVisible({timeout:18000});
+  await creator.locator('details.qcp-advanced summary').click();
   await creator.locator('input[name="title"]').fill('Vintage Radio Creator');
   await section.getByRole('button',{name:'501 Affiliates'}).click();
   await expect(visible.locator('.developer-cover-title')).toHaveText('501 Affiliates');
@@ -55,6 +56,7 @@ test('Developer Quick Card publishes only through the real publisher request flo
  await expect(stage.locator('.developer-slide:not([hidden]) .developer-cover-image')).toBeVisible();
  await expect(stage.locator('.developer-slide:not([hidden]) .developer-studio-toggle')).toHaveAttribute('aria-expanded','true');
  await expect(form).toBeVisible({timeout:20000});
+ await form.locator('details.qcp-advanced summary').click();
  await form.locator('[name="title"]').fill('Original Radio Workshop');
  await form.locator('[name="website"]').fill('https://example.org/radio');
  await form.locator('[name="description"]').fill('Original workshop with historical radio parts and verified sources.');
@@ -63,4 +65,18 @@ test('Developer Quick Card publishes only through the real publisher request flo
  await expect(stage.frameLocator('iframe[title="QuantaPhi original Quick Card publisher"]').locator('#qcpResult')).toContainText('Card published');
  await expect(stage.frameLocator('iframe[title="QuantaPhi original Quick Card publisher"]').locator('#qcpResult')).toContainText('Placement in the homepage rotation requires review');
  expect(attempts).toBe(1);
+});
+
+
+test('developer navigation keeps current card immediately next to arrows on phone',async({page})=>{
+ await page.setViewportSize({width:360,height:800});
+ await page.goto(base+'/',{waitUntil:'domcontentloaded'});
+ const controls=page.locator('#developerCarousel .developer-controls'),stage=page.locator('#developerCardStage');
+ await controls.scrollIntoViewIfNeeded();
+ const order=await stage.evaluate(el=>Boolean(el.compareDocumentPosition(document.getElementById('developerDiscoveryControls')) & Node.DOCUMENT_POSITION_FOLLOWING));
+ expect(order).toBe(true);
+ await page.getByRole('button',{name:'Next developer card'}).click();
+ await expect(stage.locator('.developer-slide:not([hidden]) .developer-cover-title')).toHaveText('Quick Card');
+ const gap=await stage.evaluate(el=>el.getBoundingClientRect().top-document.querySelector('#developerCarousel .developer-controls').getBoundingClientRect().bottom);
+ expect(gap).toBeLessThan(100);
 });
