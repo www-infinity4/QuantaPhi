@@ -3,9 +3,149 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-20T08:00:55.092353Z",
+  "checked_at": "2026-12-20T08:30:56.316518Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "loki",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T08:00:00Z",
+      "related_news_urls": [
+        "https://comicbook.com/marvel/feature/marvel-pulled-an-infinity-war-trick-with-the-most-important-death-in-avengers-doomsday/",
+        "https://www.slashfilm.com/2349844/avengers-doomsday-loki-death-explained/",
+        "https://comicbookmovie.com/avengers/avengers-doomsday/loki-fans-arent-happy-with-avengers-doomsday-after-noticing-several-glaring-plot-holes-spoilers-a231594"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfDmgEE0aaM23zA-3d1NWsameyjc1wg0zxTI4DmQ1dyHsxuFW2XJmBd6LcvSo",
+      "image_credit": "ComicBook.com",
+      "news": [
+        {
+          "url": "https://comicbook.com/marvel/feature/marvel-pulled-an-infinity-war-trick-with-the-most-important-death-in-avengers-doomsday/",
+          "title": "Marvel Pulled an Infinity War Trick with the Most Important Death in Avengers: Doomsday",
+          "publisher": "ComicBook.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfDmgEE0aaM23zA-3d1NWsameyjc1wg0zxTI4DmQ1dyHsxuFW2XJmBd6LcvSo"
+        },
+        {
+          "url": "https://www.slashfilm.com/2349844/avengers-doomsday-loki-death-explained/",
+          "title": "What Happens To Loki In Avengers: Doomsday?",
+          "publisher": "SlashFilm",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2WXJ3qzp4Od0p3Ss4xfRc-y6TJuo2Xza73k5guwuS48X-mgQsOUyZmkNQfoU"
+        },
+        {
+          "url": "https://comicbookmovie.com/avengers/avengers-doomsday/loki-fans-arent-happy-with-avengers-doomsday-after-noticing-several-glaring-plot-holes-spoilers-a231594",
+          "title": "Loki Fans Aren't Happy With Avengers: Doomsday After Noticing Several Glaring Plot Holes — Spoilers",
+          "publisher": "ComicBookMovie.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbR2ROTZjEvdVs9vyG4aDx-IvEzDfHbr6HYyX2PLOOYXVIeovoTnnFJ9hHTKY"
+        }
+      ]
+    },
+    {
+      "query": "kathryn newton",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T08:00:00Z",
+      "related_news_urls": [
+        "https://people.com/kathryn-newton-reveals-the-advice-paul-rudd-gave-her-on-her-first-day-on-a-marvel-set-exclusive-12383450",
+        "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-kathryn-newton-suits-up-as-stature-in-new-behind-the-scenes-photo-a231600",
+        "https://bamsmackpow.com/marvel-cassie-lang-avengers-doomsday-mcu-recast-explained"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAc7B5BW_uQwO-rv61qbDD0U0a7HkTbnQ79PVO_ipnLwsZxSHolMYVEjcS5rM",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/kathryn-newton-reveals-the-advice-paul-rudd-gave-her-on-her-first-day-on-a-marvel-set-exclusive-12383450",
+          "title": "Kathryn Newton Reveals the Advice Paul Rudd Gave Her on Her First Day Working on a Marvel Movie (Exclusive)",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAc7B5BW_uQwO-rv61qbDD0U0a7HkTbnQ79PVO_ipnLwsZxSHolMYVEjcS5rM"
+        },
+        {
+          "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-kathryn-newton-suits-up-as-stature-in-new-behind-the-scenes-photo-a231600",
+          "title": "Avengers: Doomsday: Kathryn Newton Suits Up As Stature In New Behind-The-Scenes Photo",
+          "publisher": "ComicBookMovie.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTduPvrDDCG3nO7bLz5CUwh7canKPtvwQQeopTUJdbDs7b_3QykQXkijcFFQA"
+        },
+        {
+          "url": "https://bamsmackpow.com/marvel-cassie-lang-avengers-doomsday-mcu-recast-explained",
+          "title": "Why Marvel recast [SPOILER] for Avengers: Doomsday",
+          "publisher": "Bam Smack Pow",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReKTHpeDUOwZQ9UdiRC9L8E1Yyb_GTkIGPyx7STcVkORVAliFKpCc9p4FAIE0"
+        }
+      ]
+    },
+    {
+      "query": "did sentry die in doomsday",
+      "approx_searches": "500+",
+      "published_at": "2026-12-20T07:50:00Z",
+      "related_news_urls": [
+        "https://time.com/article/2026/12/18/everyone-who-dies-in-avengers-doomsday/",
+        "https://www.forbes.com/sites/paultassi/2026/12/19/why-ant-man-and-possibly-thor-dont-really-die-in-avengers-doomsday/",
+        "https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-ab3AfMv3Xi8nMVoW7q6l1nlCljjjdcbckWpMauW0aoy3YmLPjLmAHGTdEOs",
+      "image_credit": "Time Magazine",
+      "news": [
+        {
+          "url": "https://time.com/article/2026/12/18/everyone-who-dies-in-avengers-doomsday/",
+          "title": "'Avengers: Doomsday': A Complete Accounting of Everyone Who Dies",
+          "publisher": "Time Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-ab3AfMv3Xi8nMVoW7q6l1nlCljjjdcbckWpMauW0aoy3YmLPjLmAHGTdEOs"
+        },
+        {
+          "url": "https://www.forbes.com/sites/paultassi/2026/12/19/why-ant-man-and-possibly-thor-dont-really-die-in-avengers-doomsday/",
+          "title": "Why Ant-Man And Possibly Thor Don’t Really Die In ‘Avengers: Doomsday’",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRy3ACVZCFsbeVH7Q775l0B3bIXx-ncg5EnfpGOUeravAi0xzzwLhAaxsfotzw"
+        },
+        {
+          "url": "https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/",
+          "title": "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSEPTXXsc9DtfIoBTVMQF2XuSQ-0gsuk8feKdpcMgtUgb8jilUqfyCZKMs9co"
+        }
+      ]
+    },
+    {
+      "query": "marvel secret wars release date",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T07:50:00Z",
+      "related_news_urls": [
+        "https://deadline.com/lists/avengers-secret-wars-news-updates-everything-we-know/",
+        "https://collider.com/marvel-avengers-secret-wars-production-update/",
+        "https://hypebeast.com/2026/12/kevin-feige-confirms-avengers-secret-wars-already-filmed-scenes-ahead-of-2027-production-start"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjbEcwtqus0ftFfLr5xWFcRq3w-3VGP0SMq7usbVvy21hJHnXm2lkO6KBNmS4",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/lists/avengers-secret-wars-news-updates-everything-we-know/",
+          "title": "'Avengers: Secret Wars' News & Updates: Everything We Know",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjbEcwtqus0ftFfLr5xWFcRq3w-3VGP0SMq7usbVvy21hJHnXm2lkO6KBNmS4"
+        },
+        {
+          "url": "https://collider.com/marvel-avengers-secret-wars-production-update/",
+          "title": "Marvel Boss Reveals ‘Avengers: Secret Wars’ Has Already Started Filming",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHVNDre_RpdBjde_rBJhWnjhWYLc1EX-x7Cx_GPYJjnOBLU0WMrIbdPpVRuBc"
+        },
+        {
+          "url": "https://hypebeast.com/2026/12/kevin-feige-confirms-avengers-secret-wars-already-filmed-scenes-ahead-of-2027-production-start",
+          "title": "Kevin Feige Confirms 'Avengers: Secret Wars' Already Filmed Scenes Ahead of 2027 Production Start",
+          "publisher": "Hypebeast",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgHN8jDhGt6n9vmtFAunYPjE_CH5kcVqarP9LHMfN10uhTbLCCJcAAaUvYbwk"
+        }
+      ]
+    },
     {
       "query": "kindergarten",
       "approx_searches": "500+",
@@ -46,19 +186,19 @@
       "approx_searches": "500+",
       "published_at": "2026-12-20T07:40:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/2026/12/17/arts/music/justin-timberlake-abuse-documentary.html",
+        "https://www.cnn.com/2026/12/17/health/justin-timberlake-abuse-docuseries-wellness",
         "https://pitchfork.com/story/justin-timberlake-alleges-childhood-sexual-abuse-by-daycare-worker/",
         "https://www.theguardian.com/news/video/2026/dec/18/why-everyone-is-talking-about-the-justin-timberlake-documentary-the-latest"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQVc2-otPbFNkVFRwfi-IxGWdPqzTE9k2ySwNF_Y-beqeMhBqO6jrKV7VJ0T0",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmWS8grK16NQvshgsrGLMAjAZHK_tXMlzuAzlTaH5-RSv9P8XtAMW4J-4TVnE",
+      "image_credit": "CNN",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/12/17/arts/music/justin-timberlake-abuse-documentary.html",
-          "title": "Justin Timberlake Says He Was Abused as a Young Child",
-          "publisher": "The New York Times",
+          "url": "https://www.cnn.com/2026/12/17/health/justin-timberlake-abuse-docuseries-wellness",
+          "title": "Justin Timberlake says he was abused as a child. Why his story matters",
+          "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQVc2-otPbFNkVFRwfi-IxGWdPqzTE9k2ySwNF_Y-beqeMhBqO6jrKV7VJ0T0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmWS8grK16NQvshgsrGLMAjAZHK_tXMlzuAzlTaH5-RSv9P8XtAMW4J-4TVnE"
         },
         {
           "url": "https://pitchfork.com/story/justin-timberlake-alleges-childhood-sexual-abuse-by-daycare-worker/",
@@ -73,41 +213,6 @@
           "publisher": "The Guardian",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMOdNtFImEDwouCEfZ6synTJuOy7S9H1Aq07jN7GqBXferT80T36q2sKkrZnw"
-        }
-      ]
-    },
-    {
-      "query": "doomsday budget",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-20T07:40:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
-        "https://www.boxofficepro.com/early-weekend-estimates-domestic-box-office-on-pace-for-record-weekend-as-avengers-doomsday-tracks-to-377m-dune-part-three-to-79m-debuts/",
-        "https://www.theringer.com/2026/12/18/marvel/is-avengers-doomsday-the-most-star-studded-movie-ever-endgame-mcu-dunesday"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGTejqsElQC4zbbJs1OWX1IpYf5A1txFuwR_3TD0uglcKHtRg5jcKsAyf6PK8",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
-          "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGTejqsElQC4zbbJs1OWX1IpYf5A1txFuwR_3TD0uglcKHtRg5jcKsAyf6PK8"
-        },
-        {
-          "url": "https://www.boxofficepro.com/early-weekend-estimates-domestic-box-office-on-pace-for-record-weekend-as-avengers-doomsday-tracks-to-377m-dune-part-three-to-79m-debuts/",
-          "title": "EARLY WEEKEND ESTIMATES: Domestic Box Office on Pace for Record Weekend as AVENGERS: DOOMSDAY Track to $377M, DUNE: PART THREE to $79M Debuts",
-          "publisher": "Boxoffice Pro",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNAfl8o7qMFuMYCqhHU4UjNcoHibexZI4egQyinFYI53VpcAfkU8aRzssd888"
-        },
-        {
-          "url": "https://www.theringer.com/2026/12/18/marvel/is-avengers-doomsday-the-most-star-studded-movie-ever-endgame-mcu-dunesday",
-          "title": "Is ‘Avengers: Doomsday’ the Most Star-Studded Movie Ever?",
-          "publisher": "The Ringer",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSv2NOLchiCjTXLY78v-PZOECMRjyN11I2jW_lj-AtHGZ7eMjKEAqnsKIx4Fqs"
         }
       ]
     },
@@ -217,142 +322,37 @@
       ]
     },
     {
-      "query": "when will secret wars come out",
-      "approx_searches": "100+",
-      "published_at": "2026-12-20T07:30:00Z",
+      "query": "where were the guardians of the galaxy in doomsday",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-20T07:20:00Z",
       "related_news_urls": [
-        "https://deadline.com/lists/avengers-secret-wars-news-updates-everything-we-know/",
-        "https://collider.com/marvel-avengers-secret-wars-production-update/",
-        "https://hypebeast.com/2026/12/kevin-feige-confirms-avengers-secret-wars-already-filmed-scenes-ahead-of-2027-production-start"
+        "https://ew.com/avengers-doomsday-surprise-cameos-spoilers-12390249",
+        "https://www.slashfilm.com/2350985/avengers-doomsday-missing-marvel-characters/",
+        "https://mashable.com/entertainment/avengers-doomsday-doctor-doom-prison-spider-man-doctor-strange-captain"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjbEcwtqus0ftFfLr5xWFcRq3w-3VGP0SMq7usbVvy21hJHnXm2lkO6KBNmS4",
-      "image_credit": "Deadline",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdkDT3wU_Boog7ZTNCVTPnAS4g8LWiRyahoWZrkeL9HNciYECF9GQHAAGwpqA",
+      "image_credit": "Entertainment Weekly",
       "news": [
         {
-          "url": "https://deadline.com/lists/avengers-secret-wars-news-updates-everything-we-know/",
-          "title": "'Avengers: Secret Wars' News & Updates: Everything We Know",
-          "publisher": "Deadline",
+          "url": "https://ew.com/avengers-doomsday-surprise-cameos-spoilers-12390249",
+          "title": "‘Avengers: Doomsday’ surprise superhero cameos: [SPOILER] as Spider-Man and more",
+          "publisher": "Entertainment Weekly",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjbEcwtqus0ftFfLr5xWFcRq3w-3VGP0SMq7usbVvy21hJHnXm2lkO6KBNmS4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdkDT3wU_Boog7ZTNCVTPnAS4g8LWiRyahoWZrkeL9HNciYECF9GQHAAGwpqA"
         },
         {
-          "url": "https://collider.com/marvel-avengers-secret-wars-production-update/",
-          "title": "Marvel Boss Reveals ‘Avengers: Secret Wars’ Has Already Started Filming",
-          "publisher": "Collider",
+          "url": "https://www.slashfilm.com/2350985/avengers-doomsday-missing-marvel-characters/",
+          "title": "Every Major Marvel Character Missing From Avengers: Doomsday",
+          "publisher": "SlashFilm",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHVNDre_RpdBjde_rBJhWnjhWYLc1EX-x7Cx_GPYJjnOBLU0WMrIbdPpVRuBc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQufnikRrCdiMxBIBkamA59cl0G0Y6H_Mq2t4DFW9FTCm9_TnOERK33hMvapNI"
         },
         {
-          "url": "https://hypebeast.com/2026/12/kevin-feige-confirms-avengers-secret-wars-already-filmed-scenes-ahead-of-2027-production-start",
-          "title": "Kevin Feige Confirms 'Avengers: Secret Wars' Already Filmed Scenes Ahead of 2027 Production Start",
-          "publisher": "Hypebeast",
+          "url": "https://mashable.com/entertainment/avengers-doomsday-doctor-doom-prison-spider-man-doctor-strange-captain",
+          "title": "'Avengers: Doomsday': Every MCU hero we spotted in Doctor Doom's prison",
+          "publisher": "Mashable",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgHN8jDhGt6n9vmtFAunYPjE_CH5kcVqarP9LHMfN10uhTbLCCJcAAaUvYbwk"
-        }
-      ]
-    },
-    {
-      "query": "jake gyllenhaal",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T07:10:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/donnie-darko-sequel-book-three-movies-worth-material-1237255107/",
-        "https://comicbook.com/movies/news/donnie-darko-sequel-update-reveals-how-jake-gyllenhaal-can-return-exclusive/",
-        "https://www.worldofreel.com/blog/2026/12/19/richard-kelly-says-his-donnie-darko-sequel-has-three-movies-worth-of-material-hopes-to-shoot-next-year"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXNT7LSNEdxCFPHEOiGX8LNrlGj2yEHyY4wSRgvYPE_4Ab0be9EwDWDVv6iFg",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/donnie-darko-sequel-book-three-movies-worth-material-1237255107/",
-          "title": "'Donnie Darko' Sequel Book Has \"Three Movies' Worth Of Material\"",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXNT7LSNEdxCFPHEOiGX8LNrlGj2yEHyY4wSRgvYPE_4Ab0be9EwDWDVv6iFg"
-        },
-        {
-          "url": "https://comicbook.com/movies/news/donnie-darko-sequel-update-reveals-how-jake-gyllenhaal-can-return-exclusive/",
-          "title": "Donnie Darko Sequel Update Reveals How Jake Gyllenhaal Can Return [EXCLUSIVE]",
-          "publisher": "ComicBook.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPUOr9KhudV7Oq7_UWECP-ucQeAiDFq5ufpdll4W33OpJxNoJHHV_CG8owOWI"
-        },
-        {
-          "url": "https://www.worldofreel.com/blog/2026/12/19/richard-kelly-says-his-donnie-darko-sequel-has-three-movies-worth-of-material-hopes-to-shoot-next-year",
-          "title": "Richard Kelly Says His ‘Donnie Darko' Sequel Has “Three Movies' Worth of Material\" — Hopes to Shoot Next Year",
-          "publisher": "World of Reel",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQGaK40utl7nhukIBle1rvcc64WFgXNGEQ-R7pG4uy_aHDA6AVxQYgYsdcts0"
-        }
-      ]
-    },
-    {
-      "query": "elsa pataky",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T07:10:00Z",
-      "related_news_urls": [
-        "https://www.news.com.au/entertainment/books-magazines/magazines/elsa-pataky-poses-nude-for-magazine-shoot-amid-chris-hemsworth-marriage-split-rumours/news-story/f871aaa4ef9907cbdbff1e03ea57d610",
-        "https://www.hellomagazine.com/us/941904/elsa-pataky-poses-nude-in-striking-new-photos/",
-        "https://www.dailystar.co.uk/showbiz/avengers-star-chris-hemsworths-famous-37995425"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbrYl7VldD_YL3s7TKLSKTPGxkP3lAB9lpGNG9sW8EaJyqhwiEV27oVwb14eA",
-      "image_credit": "News.com.au",
-      "news": [
-        {
-          "url": "https://www.news.com.au/entertainment/books-magazines/magazines/elsa-pataky-poses-nude-for-magazine-shoot-amid-chris-hemsworth-marriage-split-rumours/news-story/f871aaa4ef9907cbdbff1e03ea57d610",
-          "title": "Star poses nude amid split rumours",
-          "publisher": "News.com.au",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbrYl7VldD_YL3s7TKLSKTPGxkP3lAB9lpGNG9sW8EaJyqhwiEV27oVwb14eA"
-        },
-        {
-          "url": "https://www.hellomagazine.com/us/941904/elsa-pataky-poses-nude-in-striking-new-photos/",
-          "title": "Elsa Pataky poses nude in striking new photos",
-          "publisher": "HELLO!",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQs7Ca-I31lfhwp9N-wPfttX9IWdj0ejgkk3gAIJO9JjfviDJKW_wjq4AT-U8E"
-        },
-        {
-          "url": "https://www.dailystar.co.uk/showbiz/avengers-star-chris-hemsworths-famous-37995425",
-          "title": "Avengers star Chris Hemsworth's famous wife strips bare with snake around curves",
-          "publisher": "Daily Star",
-          "description": "",
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "query": "ms marvel",
-      "approx_searches": "100+",
-      "published_at": "2026-12-20T07:10:00Z",
-      "related_news_urls": [
-        "https://www.inverse.com/entertainment/avengers-doomsday-ms-marvel-iman-vellani",
-        "https://screenrant.com/avengers-doomsday-iman-vellani-ms-marvel-return-young-avengers-disney-plus-show/",
-        "https://www.imdb.com/news/ni66149034/?ref_=nmnw_art_perm"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2VGlZ63Ih-3sz6MDvOa_SZP_N-ykUBHvLU7v4QwhS-MDPBA2Ukjmo-dJu4MI",
-      "image_credit": "Inverse",
-      "news": [
-        {
-          "url": "https://www.inverse.com/entertainment/avengers-doomsday-ms-marvel-iman-vellani",
-          "title": "'Avengers: Doomsday' Just Added Another Young Avenger To Its Lineup",
-          "publisher": "Inverse",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2VGlZ63Ih-3sz6MDvOa_SZP_N-ykUBHvLU7v4QwhS-MDPBA2Ukjmo-dJu4MI"
-        },
-        {
-          "url": "https://screenrant.com/avengers-doomsday-iman-vellani-ms-marvel-return-young-avengers-disney-plus-show/",
-          "title": "Marvel Officially Confirms Major Doomsday Return That Sets Up The Perfect Avengers TV Show",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdqrpRzNGI4g6xx_nCm-VmWEIMxz5Li2Ya-rriyVzhRLJLrqL76bd8H6u7abQ"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66149034/?ref_=nmnw_art_perm",
-          "title": "Iman Vellani is Added to the Cast of Avengers: Doomsday",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXecjRpe8OdEL6U_HDGMZZ6spgklQ4fAISnBzcg4uHkpBQyt34mF92p90doVk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEwiBIYzCmlD99U_kF3VhZbOYp3_gm5OGfkH9Mpfrn-lNmWuCWNUEUO12etsk"
         }
       ]
     }
