@@ -20,6 +20,11 @@ let selectedDepartment='all',departmentApi=null;
 const now=document.getElementById('oracleCardNow'),status=document.getElementById('oracleCardStatus'),
  next=document.getElementById('oracleCardNext'),prev=document.getElementById('oracleCardPrevious'),scroll=document.getElementById('oracleCardScroll');
 const choices=[
+ ['mallQuick','Shopping Mall'],
+ ['photoReviewQuick','Mine-Sweeper'],
+ ['recordTimelineQuick','Cloud Record'],
+ ['viewMasterQuick','View Master'],
+ ['frontSitemapQuick','Front sitemap'],
  ['fredSpacesRadio','Media Star · Fred’s Spaces · Play show'],
  ['coliseumZeusCard','ZEUS 6.2 · Coliseum Group Builder'],
  ['walmartShoppingCard','Walmart · Pizza and grocery picks'],
@@ -105,6 +110,11 @@ const CARD_DIRECTIONS={
  bubblesIdentitySettingsCard:['bubbles-identity-settings','Account settings','Open private identity planning, SSI letters and document checklist'],
  disabilityHousingCard:['disability-housing','Housing','Prepare a housing intake with disability benefit income'],
  scienceQuickCards:['nasa-science','Science','Study current science and research'],
+ mallQuick:['shopping-mall','Discovery','Compare merchant products and review your list'],
+ photoReviewQuick:['mine-sweeper','Discovery','Review a photo before choosing whether to send it'],
+ recordTimelineQuick:['cloud-record','Discovery','Find recordings and make encrypted backups'],
+ viewMasterQuick:['view-master','Media','Browse photos and tools'],
+ frontSitemapQuick:['front-sitemap','Discovery','Find pages and tools'],
  pixieStoryCard:['pixie-stories','Stories','Read an original Pixie story'],
  googleTrendNba:['trending-nba','Sports','Explore an NBA match and related research'],
  googleTrendMlb:['trending-mlb','Sports','Explore current MLB matchups'],
@@ -197,7 +207,7 @@ const visited=[];
 const seenByTab={'public':new Set(),'for-you':new Set(),'following':new Set()};
 let viewerTouched=false,selectionVersion=0;
 const ORIGINAL_COVERS={
- phiStoryWriter:['Story Writer','Write it. Illustrate it. Make it yours.','/assets/phi-scholastic-reader.webp'],
+ phiStoryWriter:['Story Writer','Write it. Illustrate it. Make it yours.','/apps/icons/story-writer.svg'],
  phiMediaBuilder:['Image & Video Studio','Create something worth sharing.','/assets/phi-data-analyst.webp'],
  infinityConcepts:['Infinity Concepts','Physics, experiments and connected ideas.','/assets/julius-balloon-001.jpg'],
  groupStoryBuild:['Group Stories','Build the next chapter together.','/assets/phi-scholastic-reader.webp'],
@@ -348,7 +358,7 @@ function commitOraclePreference(kind,id=''){
 function adultAllowed(entry){
  if(selectedDepartment==='adult')return agePolicy?.isPreference(entry)||
   Boolean(agePolicy?.read().browsingThisVisit&&agePolicy?.isAdult(entry));
- return agePolicy?agePolicy.canAutoShow(entry):!/21\+|adult|dispensary|cannabis/i.test(entry.category);
+ return agePolicy?agePolicy.canAutoShow(entry):!/21\+|\b18\+|\bmature[\s-]+rated\b|adult|dispensary|cannabis|tobacco|nicotine/i.test(String(entry?.category||''))&&!/^(?:21\+|18\+)(?:$|[\s·:-])|^mature[\s-]+rated\b/i.test(String(entry?.title||''));
 }
 function eligible(){
  const cards=entries.filter(available).filter(adultAllowed).filter(e=>!(feedState?.hidden||[]).includes(e.feedId)).filter(e=>
