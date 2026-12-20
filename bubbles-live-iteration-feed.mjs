@@ -2,7 +2,7 @@
  * skill-like action with optional user criteria and evidence. Display ONLY:
  * browser observations are not wallet settlement or server proof of a write.
  */
-import {newBitSession,applyBitObservation} from './bubbles-bit-session.mjs?v=20261104-credit1';
+import {newBitSession,applyBitObservation,gitsSummary} from './bubbles-bit-session.mjs?v=gits2';
 const TOOL_NAMES=Object.freeze({
  'web.search':['Web','searching sources','search results received'],
  'web.read_page':['Web','reading source page','source page read'],
@@ -170,14 +170,19 @@ export function mountLiveView(doc=typeof document!=='undefined'?document:null){
  const small=doc.createElement('small');
  small.className='ba-current-iteration';
  small.setAttribute('role','status');small.setAttribute('aria-live','polite');
- status.after(small);
+ const nativeLog=panel.querySelector('.ba-native-log');
+ if(nativeLog)nativeLog.append(small);
+ else status.after(small);
  let current=null;
  const jobViews=new Map();
  const begin=()=>{
   current=null;
   small.textContent='Bubbles · checking the request; no GitHub result confirmed yet.';
  };
- const reset=()=>{current=null;jobViews.clear();small.textContent='';};
+ const reset=()=>{
+  current=null;jobViews.clear();small.textContent='';
+  if(nativeLog)nativeLog.replaceChildren(small);
+ };
  const show=(state,ticketId='')=>{
   let view=ticketId?jobViews.get(ticketId):current;
   if(!view){
@@ -190,7 +195,8 @@ export function mountLiveView(doc=typeof document!=='undefined'?document:null){
    const record=doc.createElement('ol');record.className='ba-live-bit-record';
    const footer=doc.createElement('small');footer.className='ba-chat-iteration-footer';
    wrapper.append(heading,record,footer);
-   conversation.append(wrapper);
+   if(nativeLog)nativeLog.append(wrapper);
+   else conversation.append(wrapper);
    view={wrapper,record,footer};
    if(ticketId)jobViews.set(ticketId,view);
    else current=view;
@@ -217,7 +223,7 @@ export function mountLiveView(doc=typeof document!=='undefined'?document:null){
   }
   footer.hidden=Boolean(ticketId);
   footer.textContent=state.credits+' Bubble Bits confirmed · '+Math.max(0,state.candidates-state.credits)+
-   ' receipt candidates pending; no unverified wallet credit.';
+   ' receipt candidates pending'+gitsSummary(state.bitState);
   if(!ticketId||!state.running)small.textContent=state.live;
  };
  return {begin,reset,show};

@@ -171,3 +171,8 @@ Evidence: QuantaPhi PR #2145. Production verification remains pending.
 - Merge commit `7100de5fa6aae54aea729bad2b776c1f32d31fbd` combined both parents. Local artist/ledger checks passed 21/21, Bubbles focused checks passed 167/167 and remaining unified checks passed 180/180. The first 30 GitHub workflow runs observed for that head were `action_required`, not passes.
 - Independent source review found branch-ref truncation, compound-request interception, ambiguous title matching, repository casing mismatch, and receipt-storage errors escaping the Durable Object concurrency gate. Added regressions and fixes, including a second review pass for punctuation and valid hyphenated refs; the follow-up Bubbles suite passed 201/201 locally. Exact-head GitHub checks and independent release review remain outstanding.
 - CodeQL timed out after reporting seven alerts in files unchanged against main; its scan is incomplete and is not a clean security receipt.
+
+
+### Codex reconciliation · PR #1827 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 71fedc4f0 locally with fbf3ef06ea and ran 13 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.
