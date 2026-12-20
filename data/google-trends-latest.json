@@ -3,16 +3,121 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-20T09:31:05.136400Z",
+  "checked_at": "2026-12-20T10:01:03.749956Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "guardians of the galaxy",
+      "approx_searches": "100+",
+      "published_at": "2026-12-20T09:40:00Z",
+      "related_news_urls": [
+        "https://thedirect.com/article/guardians-of-the-galaxy-star-wars-move",
+        "https://ew.com/avengers-doomsday-surprise-cameos-spoilers-12390249",
+        "https://www.slashfilm.com/2350985/avengers-doomsday-missing-marvel-characters/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcD1lk_DqrTRmmkcrJvFgiwudinoFfu45bFw0R1vj-OKzqdTL05BZWUJgA4Vs",
+      "image_credit": "The Direct",
+      "news": [
+        {
+          "url": "https://thedirect.com/article/guardians-of-the-galaxy-star-wars-move",
+          "title": "'Guardians of the Galaxy' Star Makes Historic Jump To Star Wars",
+          "publisher": "The Direct",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcD1lk_DqrTRmmkcrJvFgiwudinoFfu45bFw0R1vj-OKzqdTL05BZWUJgA4Vs"
+        },
+        {
+          "url": "https://ew.com/avengers-doomsday-surprise-cameos-spoilers-12390249",
+          "title": "‘Avengers: Doomsday’ surprise superhero cameos: [SPOILER] as Spider-Man and more",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdkDT3wU_Boog7ZTNCVTPnAS4g8LWiRyahoWZrkeL9HNciYECF9GQHAAGwpqA"
+        },
+        {
+          "url": "https://www.slashfilm.com/2350985/avengers-doomsday-missing-marvel-characters/",
+          "title": "Every Major Marvel Character Missing From Avengers: Doomsday",
+          "publisher": "SlashFilm",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQufnikRrCdiMxBIBkamA59cl0G0Y6H_Mq2t4DFW9FTCm9_TnOERK33hMvapNI"
+        }
+      ]
+    },
+    {
+      "query": "angel",
+      "approx_searches": "100+",
+      "published_at": "2026-12-20T09:30:00Z",
+      "related_news_urls": [
+        "https://athlonsports.com/wnba/atlanta-dream/angel-reese-atlanta-dream-max-extension-salary-cap-shortfall",
+        "https://www.aol.com/articles/angel-reese-could-secure-astonishing-032754000.html",
+        "https://lindyssports.com/other-sports/angel-reese-dream-max-extension-epic"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwdUeiyEP7FIOzbIxOmvgrM379h-F20d6FxhnmibvMy1auDoy6NzzeX9FWwYM",
+      "image_credit": "Athlon Sports",
+      "news": [
+        {
+          "url": "https://athlonsports.com/wnba/atlanta-dream/angel-reese-atlanta-dream-max-extension-salary-cap-shortfall",
+          "title": "Atlanta Dream Facing Problem Ahead of Angel Reese Decision",
+          "publisher": "Athlon Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwdUeiyEP7FIOzbIxOmvgrM379h-F20d6FxhnmibvMy1auDoy6NzzeX9FWwYM"
+        },
+        {
+          "url": "https://www.aol.com/articles/angel-reese-could-secure-astonishing-032754000.html",
+          "title": "Angel Reese could secure astonishing salary increase in WNBA",
+          "publisher": "AOL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK5N2zlWXiS16UruqDdSLTpZfTNp8wzIWSb95BEHU1q7uxIo7UiEDCdzwn1ho"
+        },
+        {
+          "url": "https://lindyssports.com/other-sports/angel-reese-dream-max-extension-epic",
+          "title": "Angel Reese max deal unclear as Dream weighs extension",
+          "publisher": "Lyndy's Sports Annuals",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7pLB93-F3bPGLQqoHawY93r769hHcuEg6-VDKjMXdWRz2POgmjjApqzUANpA"
+        }
+      ]
+    },
+    {
+      "query": "antti niemi hockey",
+      "approx_searches": "200+",
+      "published_at": "2026-12-20T09:20:00Z",
+      "related_news_urls": [
+        "https://kiekko-vantaa.fi/ajankohtaista/jaakiekkoyhteiso-suree-antti-niemen-poismenoa",
+        "https://www.is.fi/nhl/art-2000012492027.html",
+        "https://yle.fi/a/74-20263342"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqgRJNPddP_MfWVVojf1W4N2-F_rT8PPvN3zhtlmCGchbrlIsXMptNHqHU-r4",
+      "image_credit": "Kiekko-Vantaa",
+      "news": [
+        {
+          "url": "https://kiekko-vantaa.fi/ajankohtaista/jaakiekkoyhteiso-suree-antti-niemen-poismenoa",
+          "title": "Jääkiekkoyhteisö suree Antti Niemen poismenoa",
+          "publisher": "Kiekko-Vantaa",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqgRJNPddP_MfWVVojf1W4N2-F_rT8PPvN3zhtlmCGchbrlIsXMptNHqHU-r4"
+        },
+        {
+          "url": "https://www.is.fi/nhl/art-2000012492027.html",
+          "title": "Antti Niemi on kuollut – seuralta tunteikas viesti",
+          "publisher": "Ilta-Sanomat",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSHR0CkT34jcJCHiJFOJMU9H6nN88ymzJ1x3XXgYjdueTrzgU5skGFETBdYdE"
+        },
+        {
+          "url": "https://yle.fi/a/74-20263342",
+          "title": "Stanley Cup -voittaja Antti Niemi, 43, on kuollut",
+          "publisher": "Yle",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRihAcd26VUFcOCpYZ-RhpMyl2wUUR3jUiuKNOjrx89iUJKN7RE4qfxE7xpdaU"
+        }
+      ]
+    },
     {
       "query": "did shang chi die in doomsday",
       "approx_searches": "100+",
       "published_at": "2026-12-20T09:10:00Z",
       "related_news_urls": [
         "https://www.koimoi.com/hollywood-news/shang-chi-sequel-could-finally-answer-these-3-burning-questions-avengers-doomsday-left-unanswered/",
-        "https://demokratis.co.id/en/simu-liu-secret-wars-return",
+        "https://cwibc.co.id/en/simu-liu-secret-wars-return",
         "https://guides.justwatch.com/uk/shang-chi-marvel-god"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR37-d_2oB3yowFhZykbaSLe46Z7Qr0W6O5eFnB6WfC4AK_-Bs3OoWBO8IiU2c",
@@ -26,11 +131,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR37-d_2oB3yowFhZykbaSLe46Z7Qr0W6O5eFnB6WfC4AK_-Bs3OoWBO8IiU2c"
         },
         {
-          "url": "https://demokratis.co.id/en/simu-liu-secret-wars-return",
+          "url": "https://cwibc.co.id/en/simu-liu-secret-wars-return",
           "title": "Simu Liu Confirms Secret Wars Return as Shang Chi Faces Uncertain Fate",
-          "publisher": "Demokratis.co.id",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0J6KbGB3osAiluM4-iCeI-wKHTRTtj7IoMlHmQVl-nh0X-paLNWpWss4UVNY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTEKDbuNw8NcyhaRIJOO0BSim2GPCufsldLFEgpVM_aPS9pSgJx0dgSEw375k"
         },
         {
           "url": "https://guides.justwatch.com/uk/shang-chi-marvel-god",
@@ -38,41 +143,6 @@
           "publisher": "JustWatch",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQFMC0snpv3iTtoaFdHVPI93h2gWIgQzj4_BOGH66-J2nFAy_ZRhFFJlrVuBw"
-        }
-      ]
-    },
-    {
-      "query": "prince",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T08:50:00Z",
-      "related_news_urls": [
-        "https://people.com/meghan-markle-prince-harry-return-california-prince-archie-princess-lilibet-christmas-12392539",
-        "https://www.vogue.com/article/christmas-in-california-meghan-markle-prince-harry-sussex",
-        "https://pagesix.com/2026/12/13/royal-family/prince-harry-and-meghan-markle-hiding-out-from-the-royals-in-california-for-christmas-sources/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVOTiYfvzNoTORbGTJFnQeLOpqtw3zUkv78ivfwMvRJd3Nuh8c9We-23Ltafg",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/meghan-markle-prince-harry-return-california-prince-archie-princess-lilibet-christmas-12392539",
-          "title": "Meghan Markle and Prince Harry Are Back in California with Archie and Lilibet for Christmas",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVOTiYfvzNoTORbGTJFnQeLOpqtw3zUkv78ivfwMvRJd3Nuh8c9We-23Ltafg"
-        },
-        {
-          "url": "https://www.vogue.com/article/christmas-in-california-meghan-markle-prince-harry-sussex",
-          "title": "What Does a California Christmas Look Like for the Sussex Family?",
-          "publisher": "Vogue",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv9nX_MWWYsrM6gZTuO76kmcCBSNkC4ZnAEiz560iMLL3eHrVFJIKV68OLjcE"
-        },
-        {
-          "url": "https://pagesix.com/2026/12/13/royal-family/prince-harry-and-meghan-markle-hiding-out-from-the-royals-in-california-for-christmas-sources/",
-          "title": "Exclusive | Prince Harry and Meghan Markle hiding out from the royals in California for Christmas: sources",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRme7QAIC_boAcVOonO30LcV-P5J7QmKiohmENBhyX_GSDHtG-lwvtx8tun7Ac"
         }
       ]
     },
@@ -117,8 +187,8 @@
       "published_at": "2026-12-20T08:30:00Z",
       "related_news_urls": [
         "https://adigitalboom.com/culture/harrison-ford-movies-and-tv-shows/",
-        "https://stacker.com/stories/movies/harrison-fords-10-best-movies-ranked",
-        "https://beritajejaring.co.id/en/harrison-ford-tv-career-roles"
+        "https://www.limapagi.id/en/harrison-ford-tv-career-shrinking-1923",
+        "https://stacker.com/stories/movies/harrison-fords-10-best-movies-ranked"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeMn06yH46-slY60Sztu4_CRkJIovbRkculOopWo6kEvMco0Fp1XdYVozBVbo",
       "image_credit": "Digital Boom",
@@ -131,18 +201,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeMn06yH46-slY60Sztu4_CRkJIovbRkculOopWo6kEvMco0Fp1XdYVozBVbo"
         },
         {
+          "url": "https://www.limapagi.id/en/harrison-ford-tv-career-shrinking-1923",
+          "title": "Harrison Ford Expands Television Career With Shrinking and 1923",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDUSCX9QgtwZNEELWpF4KyYH7K21SU2fw8ILHFQ61wWigRMKhvQrx5tVbF7QE"
+        },
+        {
           "url": "https://stacker.com/stories/movies/harrison-fords-10-best-movies-ranked",
           "title": "Harrison Ford's 10 Best Movies, Ranked",
           "publisher": "Stacker",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEePXdiuXei6ZpY-Fwh74YWyms_s27ROGsembEm4DNYTM9mfctsyOrJ4LTJRw"
-        },
-        {
-          "url": "https://beritajejaring.co.id/en/harrison-ford-tv-career-roles",
-          "title": "Harrison Ford Expands His TV Career With Shrinking and 1923",
-          "publisher": "BeritaJejaring.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9uj-CESLgBmSdimrj6cLkjo7JhX_mgNh2Dj5G4_6EtCynMS8xS_jQ8B9yMWA"
         }
       ]
     },
@@ -217,6 +287,41 @@
       ]
     },
     {
+      "query": "is there after credits for doomsday",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-20T08:10:00Z",
+      "related_news_urls": [
+        "https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/",
+        "https://mashable.com/entertainment/avengers-doomsday-ending-explainer-tony-stark",
+        "https://www.slashfilm.com/2349723/why-avengers-doomsday-final-scene-tony-stark-marvel-worst-ending/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyLtGDMxMl86N8I5xtsXVgN97Ps3_-9sKbu1aY_lzL1O6lH6icnn8F6Gjqtf0",
+      "image_credit": "Engadget",
+      "news": [
+        {
+          "url": "https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/",
+          "title": "Disney's Infinity Vision Is The Only Good Thing To Come Out Of Avengers: Doomsday",
+          "publisher": "Engadget",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyLtGDMxMl86N8I5xtsXVgN97Ps3_-9sKbu1aY_lzL1O6lH6icnn8F6Gjqtf0"
+        },
+        {
+          "url": "https://mashable.com/entertainment/avengers-doomsday-ending-explainer-tony-stark",
+          "title": "'Avengers: Doomsday' ending explained: Yes, the MCU really just did that",
+          "publisher": "Mashable",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEwiBIYzCmlD99U_kF3VhZbOYp3_gm5OGfkH9Mpfrn-lNmWuCWNUEUO12etsk"
+        },
+        {
+          "url": "https://www.slashfilm.com/2349723/why-avengers-doomsday-final-scene-tony-stark-marvel-worst-ending/",
+          "title": "Avengers: Doomsday's Final Scene Is Marvel's Most Divisive Ending Yet (And Its Worst)",
+          "publisher": "SlashFilm",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQe7E55Ge9roVMQYMI-1WvludeJpeQV8PjDflHvn0AEYUTOOcVPCo0OSF4qjxI"
+        }
+      ]
+    },
+    {
       "query": "bengals vs panthers",
       "approx_searches": "100+",
       "published_at": "2026-12-20T08:10:00Z",
@@ -248,111 +353,6 @@
           "publisher": "Panthers Wire",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9dd4tI0Hcy3lmSQLhImJZ4XkO-C_jXkuMlvO9S_ze-2pCHPOQevR4cMd4VP8"
-        }
-      ]
-    },
-    {
-      "query": "loki",
-      "approx_searches": "200+",
-      "published_at": "2026-12-20T08:00:00Z",
-      "related_news_urls": [
-        "https://comicbook.com/marvel/feature/marvel-pulled-an-infinity-war-trick-with-the-most-important-death-in-avengers-doomsday/",
-        "https://www.slashfilm.com/2349844/avengers-doomsday-loki-death-explained/",
-        "https://comicbookmovie.com/avengers/avengers-doomsday/loki-fans-arent-happy-with-avengers-doomsday-after-noticing-several-glaring-plot-holes-spoilers-a231594"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfDmgEE0aaM23zA-3d1NWsameyjc1wg0zxTI4DmQ1dyHsxuFW2XJmBd6LcvSo",
-      "image_credit": "ComicBook.com",
-      "news": [
-        {
-          "url": "https://comicbook.com/marvel/feature/marvel-pulled-an-infinity-war-trick-with-the-most-important-death-in-avengers-doomsday/",
-          "title": "Marvel Pulled an Infinity War Trick with the Most Important Death in Avengers: Doomsday",
-          "publisher": "ComicBook.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfDmgEE0aaM23zA-3d1NWsameyjc1wg0zxTI4DmQ1dyHsxuFW2XJmBd6LcvSo"
-        },
-        {
-          "url": "https://www.slashfilm.com/2349844/avengers-doomsday-loki-death-explained/",
-          "title": "What Happens To Loki In Avengers: Doomsday?",
-          "publisher": "SlashFilm",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2WXJ3qzp4Od0p3Ss4xfRc-y6TJuo2Xza73k5guwuS48X-mgQsOUyZmkNQfoU"
-        },
-        {
-          "url": "https://comicbookmovie.com/avengers/avengers-doomsday/loki-fans-arent-happy-with-avengers-doomsday-after-noticing-several-glaring-plot-holes-spoilers-a231594",
-          "title": "Loki Fans Aren't Happy With Avengers: Doomsday After Noticing Several Glaring Plot Holes — Spoilers",
-          "publisher": "ComicBookMovie.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbR2ROTZjEvdVs9vyG4aDx-IvEzDfHbr6HYyX2PLOOYXVIeovoTnnFJ9hHTKY"
-        }
-      ]
-    },
-    {
-      "query": "kathryn newton",
-      "approx_searches": "100+",
-      "published_at": "2026-12-20T08:00:00Z",
-      "related_news_urls": [
-        "https://people.com/kathryn-newton-reveals-the-advice-paul-rudd-gave-her-on-her-first-day-on-a-marvel-set-exclusive-12383450",
-        "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-kathryn-newton-suits-up-as-stature-in-new-behind-the-scenes-photo-a231600",
-        "https://www.tmz.com/2026/12/20/kathryn-newton-sexy-pictures/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAc7B5BW_uQwO-rv61qbDD0U0a7HkTbnQ79PVO_ipnLwsZxSHolMYVEjcS5rM",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/kathryn-newton-reveals-the-advice-paul-rudd-gave-her-on-her-first-day-on-a-marvel-set-exclusive-12383450",
-          "title": "Kathryn Newton Reveals the Advice Paul Rudd Gave Her on Her First Day Working on a Marvel Movie (Exclusive)",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAc7B5BW_uQwO-rv61qbDD0U0a7HkTbnQ79PVO_ipnLwsZxSHolMYVEjcS5rM"
-        },
-        {
-          "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-kathryn-newton-suits-up-as-stature-in-new-behind-the-scenes-photo-a231600",
-          "title": "Avengers: Doomsday: Kathryn Newton Suits Up As Stature In New Behind-The-Scenes Photo",
-          "publisher": "ComicBookMovie.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTduPvrDDCG3nO7bLz5CUwh7canKPtvwQQeopTUJdbDs7b_3QykQXkijcFFQA"
-        },
-        {
-          "url": "https://www.tmz.com/2026/12/20/kathryn-newton-sexy-pictures/",
-          "title": "Sunday Slay: Kathryn Newton's Hot Shots Are Marvel-ous!",
-          "publisher": "TMZ",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvj5w0xLonDLw8IRpvSuFnwxmqglcdLL3slMin1XyLC8nrX7Nr-BCBbCwz-CQ"
-        }
-      ]
-    },
-    {
-      "query": "did sentry die in doomsday",
-      "approx_searches": "500+",
-      "published_at": "2026-12-20T07:50:00Z",
-      "related_news_urls": [
-        "https://time.com/article/2026/12/18/everyone-who-dies-in-avengers-doomsday/",
-        "https://www.forbes.com/sites/paultassi/2026/12/19/why-ant-man-and-possibly-thor-dont-really-die-in-avengers-doomsday/",
-        "https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-ab3AfMv3Xi8nMVoW7q6l1nlCljjjdcbckWpMauW0aoy3YmLPjLmAHGTdEOs",
-      "image_credit": "Time Magazine",
-      "news": [
-        {
-          "url": "https://time.com/article/2026/12/18/everyone-who-dies-in-avengers-doomsday/",
-          "title": "'Avengers: Doomsday': A Complete Accounting of Everyone Who Dies",
-          "publisher": "Time Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-ab3AfMv3Xi8nMVoW7q6l1nlCljjjdcbckWpMauW0aoy3YmLPjLmAHGTdEOs"
-        },
-        {
-          "url": "https://www.forbes.com/sites/paultassi/2026/12/19/why-ant-man-and-possibly-thor-dont-really-die-in-avengers-doomsday/",
-          "title": "Why Ant-Man And Possibly Thor Don’t Really Die In ‘Avengers: Doomsday’",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRy3ACVZCFsbeVH7Q775l0B3bIXx-ncg5EnfpGOUeravAi0xzzwLhAaxsfotzw"
-        },
-        {
-          "url": "https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/",
-          "title": "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSEPTXXsc9DtfIoBTVMQF2XuSQ-0gsuk8feKdpcMgtUgb8jilUqfyCZKMs9co"
         }
       ]
     }
