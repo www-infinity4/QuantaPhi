@@ -114,6 +114,22 @@ GitHub issue created during the owner-request scoping session; checkpoint staged
 - **Unfinished steps:** isolated compiled staging Worker deployment/Queue consumer, staging secret/service wiring, actual Wallet-user consent UI test, retention/export/delete and abuse/budget safeguards, independent privacy/security acceptance before production activation. No general issue #1315 completion or user-facing card revenue claims. Keep existing broader issue progress estimate 18% until other feed/ranking acceptance milestones.
 
 
+## November 10, 2026 · Oracle ad-story source milestone (same #1315)
+- Scoped owner request: persistent skip of unwanted 21+ content; adult content never every other card; horizontal swipe navigation; sequential 1–6 authentic creative images per approved card; context-relevant companion ads while the original player remains usable, never inferred monitoring of arbitrary video sessions.
+- Source PR [#1898](https://github.com/www-infinity4/QuantaPhi/pull/1898) uses independent branch `feat/oracle-story-sequence-swipes-1315-20261110`, with `oracle-age-preference.js`, `shopphi-story-core.mjs`, `shopphi-story-player.mjs`, CSS and source integration into the original Oracle and ShopPhi UI.
+- 21+ choice remains **not** server age verification. A skip is saved on the browser; an adult-browse acceptance is session-only and permits no adult paid ads without existing server review. Eligible adult posts are separated by at least 10 ordinary cards. Ordinary ShopPhi ad targeting rejects adult/medical/tobacco/cannabis contexts and does not transfer wallet identifiers, raw prompts, movie watching or private user data.
+- Existing approved card images are used in original order, maximum six; no image padding, invented advertisers, payment or auto-start. Reviewed paid sponsored sequences require explicit creative approval.
+- Test-first file `test/oracle-story-sequencer.test.mjs` and exact-head workflow `.github/workflows/oracle-story-sequencer.yml` created. **CI and independent review still require latest-head readback at this checkpoint**; browser/Android/Cloudflare deployment receipts unknown, no lease claimed, no merge claimed.
+- This is a **bounded source milestone**, not completion of issue-wide Quant feed/ads and privacy; last documented estimated issue progress (18%) remains unchanged pending release/consent/inventory.
+- **Next executable action:** inspect PR #1898 exact-head focused CI; fix regressions, request independent review, reconcile overlap with ShopPhi fade PR #1896 and Follow PR #1883, then verify actual Android swipes and deployed asset separately before considering release.
+
+## December 3, 2026 · PR #1898 main integration
+- **State:** 🔵 source-tested, awaiting exact-head CI and independent review. Canonical issue remains open; overall estimated progress remains 18% (broader ranking, consent, real sponsor and deployed pilot acceptance remain outstanding). Documented total sessions and remaining sessions are unknown; this is one additional integration session.
+- **Scope:** merge fresh main `f52d6422ad69dd24e9a1f82572d5362ca13c96a6` into PR #1898, preserving the later adult-discovery restrictions, eligible creative checks, confirmed feed preferences and smooth navigation from main. Preferences remain browser-local anonymous data, not account-scoped records. No new lease or release claimed.
+- **Local evidence:** focused Oracle workflow commands passed 26 tests; additional follow, placement, Bubbles-context and transition regressions passed 31 tests. These are local results, not exact-head GitHub Actions, deployment or device receipts.
+- **Blockers:** exact-head Actions and independent review pending; merge into main, Cloudflare deployment and real browser/Android acceptance remain separate and unverified.
+- **Next action:** inspect PR #1898's exact-head Actions and request independent review without bypassing any maintainer approval.
+
 ## November 17, 2026 CT · Aware Carousel owner-reviewable programming and repair (#1902)
 
 - Owner request: let the existing aware carousel observe a card, prepare genuine code-writing/repair work, and reuse Bubbles' signed repository engine instead of treating ads as mere impressions.
