@@ -9,9 +9,13 @@ const source=readFileSync(workerUrl,'utf8')
  .replace(/(['"])(\.\.?\/[^'"\n]+\.mjs)\1/g,(_,quote,path)=>quote+new URL(path,workerUrl).href+quote);
 const {BrainClock}=await import('data:text/javascript;base64,'+Buffer.from(source).toString('base64'));
 
-test('real Brain direct execution persists a pending Bit, retries settlement without rerunning GitHub, and recovers after response loss',async()=>{
+async function runBrainCredit({outboxFailure=false}={}){
  const data=new Map([['bot-work-recipient',{userId:'customer_123'}]]),tasks=[];
- const storage={get:async k=>structuredClone(data.get(k)),put:async(k,v)=>data.set(k,structuredClone(v)),delete:async k=>data.delete(k),
+ const storage={get:async k=>structuredClone(data.get(k)),put:async(k,v)=>{
+   const entries=typeof k==='string'?[[k,v]]:Object.entries(k);
+   if(outboxFailure&&entries.some(([key])=>key.startsWith('bit-credit-retry:')))throw Error('fixture_atomic_storage_failure');
+   for(const [key,value] of entries)data.set(key,structuredClone(value));
+  },delete:async k=>data.delete(k),
   list:async({prefix})=>new Map([...data].filter(([key])=>key.startsWith(prefix))),
   transaction:async callback=>callback(storage)};
  let githubCalls=0,walletCalls=0,online=false;
@@ -27,6 +31,16 @@ test('real Brain direct execution persists a pending Bit, retries settlement wit
   const body={action:'read_file',repository:'www-infinity4/QuantaPhi',path:'app.js',ref:'main',requestId,sessionId:proof.sessionId,bitContext:proof};
   assert.equal((await clock.directGithub(body)).status,'working');
   await Promise.all(tasks);
+  if(outboxFailure){
+   const failed=await storage.get('direct-github:'+requestId);
+   assert.equal(failed.status,'blocked');
+   assert.equal(failed.error,'fixture_atomic_storage_failure');
+   assert.equal(failed.receipts.length,0,'failed atomic save must not persist an orphan pending credit');
+   assert.equal(walletCalls,0);
+   assert.equal([...data.keys()].filter(key=>key.startsWith('bit-credit-retry:')).length,0);
+   return;
+  }
+  assert.equal([...data.keys()].filter(key=>key.startsWith('bit-credit-retry:')).length,1);
   let saved=await clock.directGithub({action:'receipt',requestId});
   assert.equal(saved.receipts.length,1);assert.equal(saved.receipts[0].receipt.tool,'github.read_file');
   assert.equal(saved.receipts[0].bit.status,'pending');assert.equal(githubCalls,1);
@@ -40,4 +54,6 @@ test('real Brain direct execution persists a pending Bit, retries settlement wit
   assert.equal(saved.receipts[0].receipt.id,saved.receipts[0].bit.creditId);
   assert.ok(!JSON.stringify(saved.receipts).includes('const ready'));
  }finally{globalThis.fetch=originalFetch;}
-});
+}
+test('real Brain direct execution persists a pending Bit, retries settlement without rerunning GitHub, and recovers after response loss',()=>runBrainCredit());
+test('outbox write failure leaves no orphan pending credit or wallet call',()=>runBrainCredit({outboxFailure:true}));
