@@ -12,7 +12,7 @@ async function live(path){
 }
 test('live QuantaPhi homepage leads to Bubbles',async()=>{
  const {text}=await live('/');
- assert.match(text,/aria-label="Bubbles and app installers"/);
+ assert.match(text,/<nav aria-label="Bubbles and app installers">/);
  assert.match(text,/href="\/bubbles\.html">Open Bubbles AI<\/a>/);
  assert.match(text,/href="\/bubbles-chrome\.html">Install Bubbles in Chrome<\/a>/);
 });

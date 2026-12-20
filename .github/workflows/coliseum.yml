@@ -7,6 +7,8 @@ on:
       - 'workers/coliseum/**'
       - 'test/coliseum-api.test.mjs'
       - 'test/coliseum*'
+      - 'test/zeus-history.test.mjs'
+      - 'bubbles-ai.js'
       - 'test/zeus-session-history.test.mjs'
       - 'test/zeus-session-history-browser.spec.mjs'
       - 'playwright.zeus-session-history.config.mjs'
@@ -37,7 +39,10 @@ jobs:
           node --check coliseum/session-history.mjs
           node --check test/zeus-session-history-browser.spec.mjs
           node --check workers/coliseum/worker.mjs
-          node --test test/coliseum.test.mjs test/coliseum-api.test.mjs test/coliseum-perspectives-consent.test.mjs test/coliseum-perspectives-worker.test.mjs test/nuance-discovery.test.mjs test/zeus-session-history.test.mjs
+          node --check workers/coliseum/zeus-history.mjs
+          node --check coliseum/zeus-history-client.mjs
+          node --check bubbles-ai.js
+          node --test test/coliseum.test.mjs test/coliseum-api.test.mjs test/coliseum-perspectives-consent.test.mjs test/coliseum-perspectives-worker.test.mjs test/nuance-discovery.test.mjs test/zeus-session-history.test.mjs test/zeus-history.test.mjs
       - name: Verify prototype has no fabricated live subscription routes
         run: |
           test -f coliseum/index.html
