@@ -46,7 +46,7 @@ export function mountMixedCreatorCard(root,card){
  root.append(panel);
 
  let saved=savedUrls(),visible=BATCH,filter=ownerView?'owner':dedicatedChannel?.key||'all',query='',busy=false;
- const live=new Map();
+ const live=new Map(), unavailable=new Set();
  const channels=()=>{
   const found=[...CREATOR_CHANNELS];
   for(const raw of saved){
@@ -66,7 +66,7 @@ export function mountMixedCreatorCard(root,card){
   // Preserve a separate owner-only view without claiming verified uploader IDs.
   const owner=REVIEWED_OWNER_VIDEO_LINKS.map(v=>({
    channelId:'owner',videoId:v.videoId,sourceUrl:v.sourceUrl,
-   title:v.title,publishedAt:null,origin:'owner'
+   title:v.displayTitle||v.title,sourceTitle:v.title,publishedAt:null,origin:'owner'
   }));
   if(filter==='owner')rows.push(...owner);
   for(const channel of chs){
@@ -87,7 +87,7 @@ export function mountMixedCreatorCard(root,card){
    if(requested>0)mixed.unshift(...mixed.splice(requested,1));
   }
   return mixed.filter(v=>(filter==='all'||filter===v.channelId)&&
-   (!query||[v.title,titleFor(v,chs)].join(' ').toLocaleLowerCase().includes(query)));
+   (!query||[v.title,v.sourceTitle,titleFor(v,chs)].join(' ').toLocaleLowerCase().includes(query)));
  }
  function setChannelFilter(chs){
   const options=[{id:'all',name:'All channels'},{id:'owner',name:'Owner-submitted videos'},...chs.map(c=>({id:c.key,name:c.name}))];
@@ -110,7 +110,7 @@ export function mountMixedCreatorCard(root,card){
   const rows=getRows(chs),shown=pageCreatorVideos(rows,0,visible);
   feed.replaceChildren();
   status.textContent='Showing '+shown.length+' of '+rows.length+' loaded videos · '+
-   (busy?'checking recent public uploads · ':'')+
+   (busy?'checking recent public uploads · ':unavailable.size?'Some recent uploads unavailable · ':'')+
    'full historic channel archives remain at YouTube.';
   for(const video of shown){
    if(!validCreatorVideo(video))continue;
@@ -121,7 +121,8 @@ export function mountMixedCreatorCard(root,card){
    image.loading='lazy';image.decoding='async';image.addEventListener('error',()=>image.remove(),{once:true});
    const heading=el('h4','',video.title);
    const original=el('p','qcx-note',titleFor(video,chs)+' · '+
-    (video.origin==='rss'&&video.publishedAt?'YouTube published '+new Date(video.publishedAt).toLocaleDateString():
+    (video.origin==='snapshot'?'Saved upload · may be outdated':
+      video.origin==='rss'&&video.publishedAt?'YouTube published '+new Date(video.publishedAt).toLocaleDateString():
       video.origin==='personal'?'owner-added link, publisher/title unverified':
       video.origin==='owner'?'owner source link, uploader/date not confirmed':'reviewed public link, date unverified'));
    const actions=el('div','qcx-controls'),playback=el('div','qcx-player');
@@ -145,13 +146,16 @@ export function mountMixedCreatorCard(root,card){
  }
  async function fetchLatest(channel){
   if(!channel.channelId)return;
+  unavailable.add(channel.key);
   const url='/api/creator-uploads?channel='+encodeURIComponent(channel.channelId);
   try{
    const response=await fetch(url,{credentials:'omit',cache:'no-store',headers:{Accept:'application/json'}});
    if(!response.ok)return;
    const data=await response.json();
    if(!data?.ok||data.channelId!==channel.channelId||data.source!=='YouTube public uploads RSS'||!Array.isArray(data.videos))return;
-   const rows=data.videos.slice(0,15).map(v=>({...v,channelId:channel.key,origin:'rss'})).filter(validCreatorVideo);
+   const stale=data.stale===true||data.delivery==='saved';
+   const rows=data.videos.slice(0,15).map(v=>({...v,channelId:channel.key,origin:stale||v.origin==='snapshot'?'snapshot':'rss'})).filter(validCreatorVideo);
+   if(!stale&&rows.length===data.videos.slice(0,15).length)unavailable.delete(channel.key);
    live.set(channel.key,rows);
   }catch{/* Preserve reviewed links and report partial availability. */}
  }

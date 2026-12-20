@@ -69,3 +69,8 @@ The screenshot's pizza anecdote is user-reported, not evidence of a currently av
 - Added dedicated GitHub Actions workflow for syntax, source, DOM integration and existing Worker tests. At session note time exact-head CI is queued; completion/merger and live Pages readback not asserted.
 - No wallet/identity, advertiser checkout or subscription changes. Original abstract visual is **not** licensed product photography; separate rights gate retained.
 - PR #1485 global 27-department selector remains draft/unmergeable, deliberately untouched; new card has its own bounded department filter while preserving existing Oracle structure.
+
+
+### Codex reconciliation · PR #1627 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with 0c20dc9a9b and ran 3 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.
