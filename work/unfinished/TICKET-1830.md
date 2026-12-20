@@ -44,3 +44,8 @@ Do not inspect a person's device gallery or saved-photos history without purpose
 - No authentic paid original assets have been published; all production/financial/rights checks remain pending.
 - Estimated 24% of full requested experience: local creator draft + tests completed; authentication, rights/moderation, fingerprint registry, D1 transactions & payout, Cloudflare deploy and Android acceptance outstanding.
 - Next safe action: open draft PR, read exact-head CI, repair failures, then test browser at Android widths and obtain independent review.
+
+
+### Codex reconciliation · PR #1831 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with 8f75e7f909 and ran 2 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.

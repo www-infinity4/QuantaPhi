@@ -1,0 +1,113 @@
+name: Unified wallet version inheritance
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Verify active and latest worker versions
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import json
+          import urllib.request
+
+          base = (
+              "https://api.cloudflare.com/client/v4"
+              "/accounts/" + os.environ["CF_ACCOUNT"]
+              + "/workers/scripts/unified-wallet"
+          )
+
+          expected = "b7898d97-4f94-4cad-8a21-efe1beb5a94f"
+
+          def read(path):
+              req = urllib.request.Request(
+                  base + path,
+                  headers={
+                      "Authorization":
+                          "Bearer " + os.environ["CF_TOKEN"]
+                  }
+              )
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  data = json.load(r)
+
+              if not data.get("success"):
+                  raise RuntimeError("API verification failed")
+
+              return data["result"]
+
+          deployments = read("/deployments")
+
+          if isinstance(deployments, dict):
+              deployments = deployments["deployments"]
+
+          active = deployments[0]["versions"]
+
+          if len(active) != 1:
+              raise RuntimeError("Split traffic detected")
+
+          if active[0]["percentage"] != 100:
+              raise RuntimeError("Unexpected traffic allocation")
+
+          active_id = active[0]["version_id"]
+
+          versions = read("/versions")
+
+          if isinstance(versions, dict):
+              versions = versions["items"]
+
+          latest = max(
+              versions,
+              key=lambda v: v["metadata"]["created_on"]
+          )
+
+          latest_id = latest["id"]
+
+          print("ACTIVE VERSION:", active_id)
+          print("LATEST VERSION:", latest_id)
+          print("EXPECTED ROLLBACK:", expected)
+
+          if active_id != expected:
+              raise RuntimeError("Production version changed")
+
+          if latest_id != active_id:
+              raise RuntimeError("Version inheritance mismatch")
+
+          settings = read("/settings")
+
+          assert settings["compatibility_date"] == "2026-10-10"
+          assert settings.get("compatibility_flags", []) == []
+
+          required = {
+              "DB": "d1",
+              "IDENTITY_DB": "d1",
+              "BOT_WORK_SECRET": "secret_text",
+              "WALLET_MASK_SECRET": "secret_text",
+              "RECOVERY_ACCESS_AUD": "plain_text",
+              "RECOVERY_ACCESS_ISSUER": "plain_text",
+              "RECOVERY_OWNER_ACCOUNT_ID": "plain_text",
+              "RECOVERY_OWNER_EMAIL": "plain_text"
+          }
+
+          actual = {
+              b["name"]: b["type"]
+              for b in settings["bindings"]
+          }
+
+          assert actual == required, "Binding inventory changed"
+
+          print("ALL EIGHT BINDINGS VERIFIED")
+          print("VERSION INHERITANCE VERIFIED")
+          print("NO PRODUCTION MUTATIONS")
+          PY
