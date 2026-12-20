@@ -128,6 +128,16 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 - **Next executable action:** open a scoped PR, inspect exact-head Actions results; fix any failing tests on the same branch, then gated permissible merge and live browser/Android verification. Do not close parent issue #1603.
 
 - **PR opened:** [#2045](https://github.com/www-infinity4/QuantaPhi/pull/2045), sourced at commit `199d3ffedd41faf0f2d25e26bcb9365cb720b4db` before this checkpoint metadata update. GitHub reports mergeable at this observation; Actions workflow runs started but were not finished. Exact latest head must be rechecked after this checkpoint commit.\n
+
+## Session 7 — Milky Mama Maria source Quick Card and similar carousel · 2026-11-21
+
+- **Owner link:** https://youtu.be/_LcTKx4QSWw?is=qqZj-McdFdS0YWSp, canonical watch `https://www.youtube.com/watch?v=_LcTKx4QSWw`. Verified public YouTube Open Graph title *Breastfeeding Milk Tutorial | Simple Manual Pump Routine | Pump with Mother Maria*; publisher `Milky Mama Maria`, channel `https://www.youtube.com/@milkymamamarie`, channel ID `UC0CCO_QHCTRUTsVgb9L0gtQ`.
+- **Scope and data provenance:** only 3 separately surfaced exact source IDs are recorded: `_LcTKx4QSWw`, `xU6f-lV2rG4`, `e8G_BD0mX2Q`, with a truthful `complete:false` partial index; no imported exhaustive episode archive, Shorts or Community posts. `/videos` publisher link leads to the source's full available public video list. PublishedAt remains null in reviewed schema; no made-up series numbering.
+- **Code:** `milky-mama-maria-catalog.mjs` validates official URLs, one channel, deduplicates sources and supplies same-channel similarity. Existing Abbe/Julie `youtube-creator-cards.mjs` now displays the creator's channel and reviewed video cards with Next/Previous, search, a horizontal **View similar** selector, original YouTube links, click-only official embed and Stop, and full channel Videos fallback. Source cards register through original Oracle Public/Media catalog; automatic public thumbnail preview deliberately omitted. The content boundary is `lactation-media`, not daycare, Family TV, or advertisements.
+- **GitHub branch:** `feat/milky-mama-maria-video-carousel-1603-20261121` branched from existing Julie player PR #2045 at `8766915c0b3f24023b5b362a9df9cd532960ea9c`. Stacked **draft PR [#2046](https://github.com/www-infinity4/QuantaPhi/pull/2046)** targets the Julie branch to avoid copying its player elsewhere. Parent issue #1603 remains canonical, not duplicated.
+- **Regressions:** `test/milky-mama-maria-quick-cards.test.mjs` was written before source implementation. Added opt-in browser checks at existing 360/1280px widths and CI workflow source/unit checks. Test execution is **unverified**, and both standalone PR #2045 and stacked PR #2046 must pass current exact-head CI, code review, mergeability and site/Android playback checks. Source commits before checkpoint: `f88cfae9` (test), `744ea7b5` (catalog), `6f9583b4` (registration), `99bf6e3f` (carousel), `c032d3cb` (browser test), `89c35a1a` (CI).
+- **Scoped progress estimate:** 4 of 7 acceptance tracks (verified source, validated catalog, UI integration, authored tests) done in source; remaining actual CI/browser run, permitted merges (including #2045 dependency), and deployed/Android readback. Approximately 55% source acceptance, **not production ready**. Documented Maria sessions: 1; remaining unknown. No Moltnook lease, backend source import, Cloudflare permission change or paid API authorized/acquired.
+- **Next executable action:** inspect current #2046 exact-head CI/workflow and mergeability after the checkpoint commit; repair failures on this same branch, then finish #2045 dependency/merge, guarded release and Android provider playback verification. Do not claim that a draft PR is live.
 ## Session 7 — GANA Tribe / Mama Cabbage + Abbe + Julie mixed YouTube feed (2026-11-21)
 
 - **Owner request:** https://youtu.be/OqRb8RKNgQQ?is=gUWlPBKuQJl4u42o, all Mama Cabbage / GANA Tribe channel discovery mixed with AbbeCAdventures, Julie Deru, and channels/videos the owner adds. Public Oracle Media Quick Card with Load More.
@@ -523,6 +533,13 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 - Test-first commit a4fd56503c14ce5159495ac7d7cd2d145f939197; source commit a07a9ca306630dcafa27a60d64f73980be5a1018. RED execution not observed; exact-head CI, review, merge, production and Android acceptance remain unverified.
 - State: implementing, 2/6 scoped gates estimated; one session, remaining unknown. Next: verify exact-head required CI and source review, then eligible guarded merge and public/Android acceptance.
 
+## 2026-12-03 · Maria PR #2046 main reconciliation
+
+- **Issue and branch:** #1603; `feat/milky-mama-maria-video-carousel-1603-20261121`; source parent `e384cd624aedb565b0b0f8ec0e0884a5db297d73`, main parent `cb130a474eb5a0d32096d89df1d4a5cac7d5ed66`. No coordinator lease claimed. Base PR #2045 is merged; #2046 remains draft.
+- **Source and test evidence:** reconciled the Maria source cards and carousel with main's mixed creators, publisher links, player-stop event, workflow and both sets of unfinished records. Corrected an invalid regex in the existing Maria test. The integrated creator workflow's 137 Node tests passed locally; the existing Chromium browser script passed 22 checks at 360px and 1280px, including cross-card player arbitration. Network provider playback and physical Android were not verified.
+- **Status:** 🔵 `source_tested`, estimated 5/7 scoped milestones (source verification, catalog, UI, local automated tests and main integration); exact-head CI and guarded merge/release/Android acceptance remain. Two documented Maria sessions; remaining sessions unknown. The merge commit and exact-head CI are separate receipts, not implied by this checkpoint.
+- **Blockers / next action:** inspect exact-head #2046 focused and required CI and GitHub mergeability after publication; retain publisher rights, production and physical Android checks as separate gates. No deployment, private credential access or wallet credits performed.
+
 ### 2026-12-17 10:52 UTC · Story Writer recovery · Codex
 🟡 Review pending, estimated 65% of this slice, one session spent and 1–2 remaining.
 QuantaPhi fix/story-draft-1603 from 39bed1ac, no coordinator lease issued.
@@ -558,3 +575,8 @@ Owner reported keyboard repair complete separately. No new device test claimed.
 ### Codex reconciliation · PR #2087 · 2026-12-20 UTC
 
 🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with 0e227ae297 and ran 14 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.
+
+
+### Codex reconciliation · PR #2046 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged target 185cf5688 locally with d1b426958e and ran 15 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.

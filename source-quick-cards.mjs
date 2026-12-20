@@ -6,6 +6,7 @@ import {MOTORCYCLE_SOURCES} from './motorcycle-quick-cards.mjs';
 import {CREATOR_SOURCES} from './creator-post-catalog.mjs';
 import {YOUTUBE_CREATOR_SOURCES} from './youtube-creator-catalog.mjs';
 import {JULIE_DERU_SOURCES} from './julie-deru-catalog.mjs';
+import {MARIA_SOURCES} from './milky-mama-maria-catalog.mjs';
 import {CREATOR_MIX_SOURCE,LANDING_AUTISM_SOURCE,AGORA_SOU_MAE_SOURCE,AUTISM_OUT_LOUD_SOURCE} from './youtube-creator-mixed-core.mjs';
 import {REVIEWED_OWNER_VIDEO_CARDS} from './youtube-owner-video-links.mjs';
 import {FAMILY_TV_SOURCE} from './family-parenting-tv-core.mjs';
@@ -59,6 +60,7 @@ export const ACTIVE_SOURCE_CARDS=Object.freeze([
  ...CREATOR_SOURCES,
  ...YOUTUBE_CREATOR_SOURCES,
  ...JULIE_DERU_SOURCES,
+ ...MARIA_SOURCES,
  CREATOR_MIX_SOURCE,
  LANDING_AUTISM_SOURCE,
  AGORA_SOU_MAE_SOURCE,
@@ -80,6 +82,7 @@ export const PUBLIC_SOURCE_IDS=Object.freeze([
  ...CREATOR_SOURCES.map(c=>c.id),
  ...YOUTUBE_CREATOR_SOURCES.map(c=>c.id),
  ...JULIE_DERU_SOURCES.map(c=>c.id),
+ ...MARIA_SOURCES.map(c=>c.id),
  CREATOR_MIX_SOURCE.id,
  LANDING_AUTISM_SOURCE.id,
  AGORA_SOU_MAE_SOURCE.id,
