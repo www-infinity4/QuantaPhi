@@ -6,6 +6,7 @@ import {QUICK_CARD_SOURCES,findSourceCard,validSourceCard,PUBLIC_SOURCE_IDS,isPu
 import {AI_VENTURES} from '../infinity-ai-ventures.mjs';
 import {CREATOR_SOURCES} from '../creator-post-catalog.mjs';
 import {YOUTUBE_CREATOR_SOURCES} from '../youtube-creator-catalog.mjs';
+import {DESTINY_BARBA_SOURCE} from '../destiny-barba-channel-card.mjs';
 import {JULIE_DERU_SOURCES} from '../julie-deru-catalog.mjs';
 import {CREATOR_MIX_SOURCE,LANDING_AUTISM_SOURCE,AGORA_SOU_MAE_SOURCE,AUTISM_OUT_LOUD_SOURCE,DEKRET_SOURCE} from '../youtube-creator-mixed-core.mjs';
 import {REVIEWED_OWNER_VIDEO_CARDS} from '../youtube-owner-video-links.mjs';
@@ -128,6 +129,7 @@ test('functional source cards enter Public while link-only integrations remain s
   'chatgpt','avatar-ai','gemini','claude','copilot','microsoft-ai-builder','harley-davidson','indian-motorcycle','pcla-picocela',
   ...CREATOR_SOURCES.map(c=>c.id),
   ...YOUTUBE_CREATOR_SOURCES.map(c=>c.id),
+  DESTINY_BARBA_SOURCE.id,
   ...JULIE_DERU_SOURCES.map(c=>c.id),
   CREATOR_MIX_SOURCE.id,
   LANDING_AUTISM_SOURCE.id,
