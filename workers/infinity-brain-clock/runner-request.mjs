@@ -92,7 +92,14 @@ export async function submitApprovedBridgeWork({request,claims,body,submit,dispa
   }
   let execution={status:'scheduled_fallback'};
   // A retry does not revive blocked work or redispatch an existing ticket.
-  if(saved.result.startRequested)try{execution=await dispatch(ticket.id);}catch{}
+  if(saved.result.startRequested)try{
+    execution=await dispatch(ticket.id);
+  }catch{
+    execution={
+      status:'runner_dispatch_unverified',
+      reason:'dispatch_exception'
+    };
+  }
   // The Brain already returns an admission reason. Preserve safe machine-readable
   // reason codes so the owner bridge does not reduce a concrete blocker to
   // "job_not_dispatchable". Never forward arbitrary upstream text or secrets.
