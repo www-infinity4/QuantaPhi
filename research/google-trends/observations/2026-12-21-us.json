@@ -3,21 +3,308 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-21T03:01:16.658117Z",
+  "checked_at": "2026-12-21T03:32:19.236679Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "norwegian cruise line",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-21T03:20:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/travel/cruise-passengers-risk-losing-fare-under-strict-cancellation-deadlines-from-major-line",
+        "https://www.yahoo.com/news/videos/major-cruise-line-shakes-fares-133525258.html",
+        "https://demokratis.co.id/en/norwegian-cruise-booking-rules"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJKmwJBnzdke6qwEuKnGoTqCaG6u2OXxnmVp1xVZFU3a-sGgR_J0sHr2_0hW0",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/travel/cruise-passengers-risk-losing-fare-under-strict-cancellation-deadlines-from-major-line",
+          "title": "Cruise passengers risk losing entire fare under strict new cancellation deadlines from major line",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJKmwJBnzdke6qwEuKnGoTqCaG6u2OXxnmVp1xVZFU3a-sGgR_J0sHr2_0hW0"
+        },
+        {
+          "url": "https://www.yahoo.com/news/videos/major-cruise-line-shakes-fares-133525258.html",
+          "title": "Major cruise line shakes up fares, forcing travelers to pay extra for flexibility",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJPDaW9vy7TWay2J5RdGNkGLgC5EfGxx-MLPFrk8xec_DzormM9yvbaFd3QKE"
+        },
+        {
+          "url": "https://demokratis.co.id/en/norwegian-cruise-booking-rules",
+          "title": "Norwegian Cruise Line Tightens Booking and Cancellation Rules",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxsONkMK-5aHXBUEAzu6TZkcQUM2P18yP_EN6au6njXm3v86IWi1PdiVNORQo"
+        }
+      ]
+    },
+    {
+      "query": "elsbeth - season 4",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-21T03:00:00Z",
+      "related_news_urls": [
+        "https://thedirect.com/article/elsbeth-season-4-cbs-howcatchem-rule",
+        "https://www.paramountpressexpress.com/cbs-entertainment/shows/elsbeth/video/?watch=rn5qpvpz7f",
+        "https://cwibc.co.id/en/elsbeth-breaks-murder-formula"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGhOZ3eG2ATAmVZTNBev9mUoHm821LNUCaHJ8IeJxYGHNktNJREr2V-uP8SkI",
+      "image_credit": "The Direct",
+      "news": [
+        {
+          "url": "https://thedirect.com/article/elsbeth-season-4-cbs-howcatchem-rule",
+          "title": "CBS Abandons Elsbeth's Winning Formula After Three Seasons",
+          "publisher": "The Direct",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGhOZ3eG2ATAmVZTNBev9mUoHm821LNUCaHJ8IeJxYGHNktNJREr2V-uP8SkI"
+        },
+        {
+          "url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/elsbeth/video/?watch=rn5qpvpz7f",
+          "title": "CBS Entertainment | Elsbeth | Holdout for a Hero",
+          "publisher": "Paramount Press Express",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-vjigUNh1O1RdFv5NT11CK469R8dhnPOVMkISuC-CPZw74rkv91AE92xp6fY"
+        },
+        {
+          "url": "https://cwibc.co.id/en/elsbeth-breaks-murder-formula",
+          "title": "Elsbeth Breaks Its Murder Formula in Season 4 Episode 7",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDtO5-ubFykJLpWiLfmvS0DIsTKkgPTumD-qB_Abt8UM46DQQLRePEkAqkVHE"
+        }
+      ]
+    },
+    {
+      "query": "andrej stojakovic",
+      "approx_searches": "500+",
+      "published_at": "2026-12-21T03:00:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/mens-college-basketball/articles/no-1-illinois-star-andrej-173504700.html",
+        "https://writingillini.com/illinois-basketball-s-jason-jakstys-electrified-state-farm-center-with-a-slam-made-for-the-nba-dunk-contest",
+        "https://clutchpoints.com/ncaa-basketball/illinois-basketball-news-andrej-stojakovic-injury-update-good-sign-missouri-braggin-rights-showdown"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIpVp9yZYuZpRBffVZZlFE9BOkErfTBjLaHjvKdbQD9m4FYTTF978j8kkulUE",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/no-1-illinois-star-andrej-173504700.html",
+          "title": "No. 1 Illinois Star Andrej Stojakovic Reportedly Returns to Practice",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIpVp9yZYuZpRBffVZZlFE9BOkErfTBjLaHjvKdbQD9m4FYTTF978j8kkulUE"
+        },
+        {
+          "url": "https://writingillini.com/illinois-basketball-s-jason-jakstys-electrified-state-farm-center-with-a-slam-made-for-the-nba-dunk-contest",
+          "title": "Illinois basketball's Jason Jakstys electrified State Farm Center with a slam made for the NBA dunk contest",
+          "publisher": "Writing Illini",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzU_tPPRx5D0O9_azExEXEzM-zzgH0mG3_jsoL04whOU39wqE04BjbMS241sA"
+        },
+        {
+          "url": "https://clutchpoints.com/ncaa-basketball/illinois-basketball-news-andrej-stojakovic-injury-update-good-sign-missouri-braggin-rights-showdown",
+          "title": "Illinois’ Andrej Stojakovic injury update a good sign for Missouri Braggin’ Rights showdown",
+          "publisher": "ClutchPoints",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkfRspoO1Pc79xRAv_XyTwHIWuRBpnRA8aXxD0sE6dsWWp_IlgHvUOBtlpePQ"
+        }
+      ]
+    },
+    {
+      "query": "ian somerhalder",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T03:00:00Z",
+      "related_news_urls": [
+        "https://www.dailymail.com/tvshowbiz/article-16360199/Ian-Somerhalder-Nikki-Reed-marriage-nina-dobrev.html",
+        "https://creepycatalog.com/damon-snapped-the-neck-of-elenas-little-brother-some-vampire-diaries-fans-still-rooted-for-him/",
+        "https://demokratis.co.id/en/damon-salvatore-vampire-diaries-fandom"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTa1rQv6vQcoRwsv4K9Rfzy9cH3j2HGRsgC61IdhaczaqDyT06hpZTmMF7hR1w",
+      "image_credit": "Daily Mail",
+      "news": [
+        {
+          "url": "https://www.dailymail.com/tvshowbiz/article-16360199/Ian-Somerhalder-Nikki-Reed-marriage-nina-dobrev.html",
+          "title": "Ian Somerhalder's desperate attempt to save marriage to Nikki Reed",
+          "publisher": "Daily Mail",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTa1rQv6vQcoRwsv4K9Rfzy9cH3j2HGRsgC61IdhaczaqDyT06hpZTmMF7hR1w"
+        },
+        {
+          "url": "https://creepycatalog.com/damon-snapped-the-neck-of-elenas-little-brother-some-vampire-diaries-fans-still-rooted-for-him/",
+          "title": "Damon Snapped the Neck of Elena’s Little Brother. Some ‘Vampire Diaries’ Fans Still Rooted for Him",
+          "publisher": "Creepy Catalog",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgvHBy9c_f-uBg4PRJY8DJU7aUqncJ1yYv6wJGW1_sMBhNaS_Zuz0IMqFop-4"
+        },
+        {
+          "url": "https://demokratis.co.id/en/damon-salvatore-vampire-diaries-fandom",
+          "title": "Damon Salvatore Won Vampire Diaries Fans Despite His Crimes",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGwg9pNAvK-LidwBXTJD3gX4LooRLP1Nubq_ulOcfdYDBGsLLPQWydNSRwqJU"
+        }
+      ]
+    },
+    {
+      "query": "peter gallagher",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-21T02:50:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/20/opinion/gilded-age-phylicia-rashad-black.html",
+        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/20/the-gilded-age-season-4-finale-recap/93277230007/",
+        "https://collider.com/the-gilded-age-season-4-larry-marian-wedding-louisa-jacobson-harry-richardson/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQUf9chyYTwaZD623ya5mZW9lydFVF6ZysY4F4jEgxcZbXO0Yfib15ngbB3fI",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/20/opinion/gilded-age-phylicia-rashad-black.html",
+          "title": "‘The Gilded Age’ Is Actually a Black Show",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQUf9chyYTwaZD623ya5mZW9lydFVF6ZysY4F4jEgxcZbXO0Yfib15ngbB3fI"
+        },
+        {
+          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/20/the-gilded-age-season-4-finale-recap/93277230007/",
+          "title": "'The Gilded Age' finale recap – Can Marion and the Russells be saved?",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVJV1otadKcl6VI9L_RQH_aOXBMcQVPLLoDtwOSmQyf9Abup4IJOgNcNe-Ijo"
+        },
+        {
+          "url": "https://collider.com/the-gilded-age-season-4-larry-marian-wedding-louisa-jacobson-harry-richardson/",
+          "title": "‘The Gilded Age’ Stars Unpack Marian and Larry’s Game-Changing Season 4 Finale Moment",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdUJW458mGbohmDhL7AjcU05RxcaCCMTdnN4GLqCgiB4i9WGjoWJY6lGCCknA"
+        }
+      ]
+    },
+    {
+      "query": "gilded age season 5",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-21T02:50:00Z",
+      "related_news_urls": [
+        "https://pagesix.com/2026/12/19/entertainment/why-hbos-hit-series-the-gilded-age-stars-so-many-broadway-big-shots/",
+        "https://www.elle.com/culture/movies-tv/a74710245/gilded-age-season-5-news-cast-details/",
+        "https://screenrant.com/gilded-age-movie-hbo-plan-now/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNJHuQolquOaZHcFDqHQ9KOrqjEtF6M6OrM_OS-d8rpnimMUXnoHFmy2Xh5vg",
+      "image_credit": "Page Six",
+      "news": [
+        {
+          "url": "https://pagesix.com/2026/12/19/entertainment/why-hbos-hit-series-the-gilded-age-stars-so-many-broadway-big-shots/",
+          "title": "Exclusive | Why HBO’s hit series ‘The Gilded Age’ stars so many Broadway big shots",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNJHuQolquOaZHcFDqHQ9KOrqjEtF6M6OrM_OS-d8rpnimMUXnoHFmy2Xh5vg"
+        },
+        {
+          "url": "https://www.elle.com/culture/movies-tv/a74710245/gilded-age-season-5-news-cast-details/",
+          "title": "HBO Renewed ‘The Gilded Age’ for Season 5 Ahead of Season 4’s Finale—Here’s When Filming Starts",
+          "publisher": "ELLE",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVMvX5YJ1M0lw6UXPZi1uuxvswBOXz3HGTNgSy8QXTP_CJfZQTbj3x8-ugx-Q"
+        },
+        {
+          "url": "https://screenrant.com/gilded-age-movie-hbo-plan-now/",
+          "title": "It’s Not Too Soon For HBO To Plan A Gilded Age Movie",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_SDeB_z2nnp43GIJV4KAXLHjF6ElxgvQmXcA5W1_Z0TBKfqCNc189q81olw8"
+        }
+      ]
+    },
+    {
+      "query": "ivanka trump praises giants player",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-21T02:50:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/videos/cam-skattebo-seals-giants-with-with-41-yard-run-before-going-down-short-of-end-zone",
+        "https://www.foxnews.com/outkick-sports/giants-cam-skattebo-earns-praise-ivanka-trump-late-game-decision-seal-win-love-smart-play",
+        "https://www.giants.com/video/highlights-cam-skattebo-s-best-plays-from-122-yard-game-vs-browns"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGfbyJXmzSayZzj086s6J63ro0qx8YjYjX-rRlF-G0L6ZbuTbAmyD4vu4xbSg",
+      "image_credit": "NFL.com",
+      "news": [
+        {
+          "url": "https://www.nfl.com/videos/cam-skattebo-seals-giants-with-with-41-yard-run-before-going-down-short-of-end-zone",
+          "title": "New York Giants running back Cam Skattebo seals Giants win with 41-yard run before going down short of end zone",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGfbyJXmzSayZzj086s6J63ro0qx8YjYjX-rRlF-G0L6ZbuTbAmyD4vu4xbSg"
+        },
+        {
+          "url": "https://www.foxnews.com/outkick-sports/giants-cam-skattebo-earns-praise-ivanka-trump-late-game-decision-seal-win-love-smart-play",
+          "title": "Giants' Cam Skattebo earns praise from Ivanka Trump for late-game decision to seal win: 'Love this smart play'",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTso1hmOxwzQMDDUV9ug12V5HLeXaNsZwBL8TEAvzYENZNXApxzeJ0z0z-J_r0"
+        },
+        {
+          "url": "https://www.giants.com/video/highlights-cam-skattebo-s-best-plays-from-122-yard-game-vs-browns",
+          "title": "Highlights: Cam Skattebo's best plays from 122-yard game vs. Browns",
+          "publisher": "Giants.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG66mlHLpdLwwN6qxhuY3JJ2DOHtORQDRFOl2eHBQIaiL21o2wS5RhoIiutHI"
+        }
+      ]
+    },
+    {
+      "query": "hbo series returning after hiatus",
+      "approx_searches": "500+",
+      "published_at": "2026-12-21T02:50:00Z",
+      "related_news_urls": [
+        "https://collider.com/hbo-mare-of-easttown-renewed-season-2-kate-winslet/",
+        "https://screenrant.com/mare-of-easttown-miniseries-full-show-season-2/",
+        "https://beritajejaring.co.id/en/mare-easttown-season-two"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfHZ_r-hLzNfge6S3l8QQzGVeLHoQBn6aC4yTyyPw4pZlcMa4jR66bL7sxpII",
+      "image_credit": "Collider",
+      "news": [
+        {
+          "url": "https://collider.com/hbo-mare-of-easttown-renewed-season-2-kate-winslet/",
+          "title": "HBO’s Hit Crime Thriller Is Finally Returning After a Nearly 5-Year-Wait",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfHZ_r-hLzNfge6S3l8QQzGVeLHoQBn6aC4yTyyPw4pZlcMa4jR66bL7sxpII"
+        },
+        {
+          "url": "https://screenrant.com/mare-of-easttown-miniseries-full-show-season-2/",
+          "title": "HBO's 7-Part Detective Miniseries Is So Good, It's Becoming A Full Series",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRadD3WRZomBZb__QjjIfMvE5KLYK9A4ykV_tuLzr9rd29WS7MPtKKYsQBjV8"
+        },
+        {
+          "url": "https://beritajejaring.co.id/en/mare-easttown-season-two",
+          "title": "HBO Develops Mare of Easttown Season 2 for 2027",
+          "publisher": "BeritaJejaring.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQi2hRteNZhq04M8DUt5CJvll2aE6n87cRXrQuAw-u11K2dzeBIN4hO6GkgaZo"
+        }
+      ]
+    },
     {
       "query": "fred warner",
       "approx_searches": "1000+",
       "published_at": "2026-12-21T02:40:00Z",
       "related_news_urls": [
+        "https://ninernoise.com/fred-warner-snubbed-end-season-awards-despite-being-dpoy-favorite",
         "https://www.si.com/nfl/49ers-tuneup-win-chargers-brock-purdy-mvp-lombardi-trophy",
-        "https://www.ninersnation.com/san-francisco-49ers-news/167358/san-francisco-49ers-news-awards-favorites-to-win-mvp-dpoy-coach-of-year-1st-time-since-1994-brock-purdy",
-        "https://www.nbcsportsbayarea.com/video/nfl/san-francisco-49ers/watch-49ers-talk-nfl-season-awards-analysis/1988624/"
+        "https://www.ninersnation.com/san-francisco-49ers-news/167358/san-francisco-49ers-news-awards-favorites-to-win-mvp-dpoy-coach-of-year-1st-time-since-1994-brock-purdy"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPk4TptEgsZIyG_K0dQ62Nbx2T1Zaxqm9YCHcQ7lh3uLhIH-_eKpQP-ioQpqM",
-      "image_credit": "Sports Illustrated",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiPOX6paO88cJQsAMptZ20Q5ug_NaR5yifwXlRkvVS4z_8Qt0bOz6A79ssmxY",
+      "image_credit": "Niner Noise",
       "news": [
+        {
+          "url": "https://ninernoise.com/fred-warner-snubbed-end-season-awards-despite-being-dpoy-favorite",
+          "title": "Fred Warner will be snubbed in end-of-season awards despite being the DPOY favorite",
+          "publisher": "Niner Noise",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiPOX6paO88cJQsAMptZ20Q5ug_NaR5yifwXlRkvVS4z_8Qt0bOz6A79ssmxY"
+        },
         {
           "url": "https://www.si.com/nfl/49ers-tuneup-win-chargers-brock-purdy-mvp-lombardi-trophy",
           "title": "The 49ers Look Ready to Sweep Award Season, Including the Lombardi Trophy",
@@ -31,13 +318,6 @@
           "publisher": "Niners Nation",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoNyOFAsNFvMOgCmxVizZYMCDCmB7TDt-22uJeHK5uZZHAT0H9VhZGMh5CsoA"
-        },
-        {
-          "url": "https://www.nbcsportsbayarea.com/video/nfl/san-francisco-49ers/watch-49ers-talk-nfl-season-awards-analysis/1988624/",
-          "title": "49ers Talk: San Francisco making compelling case for multiple NFL season awards",
-          "publisher": "NBC Sports Bay Area & California",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQiUxOrM0-4URbEUvqKAPqYI24OJpL1XEu3Oz9R7XznoPzQzlBiEC3qZe3DL4"
         }
       ]
     },
@@ -48,7 +328,7 @@
       "related_news_urls": [
         "https://www.vikings.com/news/will-reichard-stone-cold-kicker-nfl-2026",
         "https://www.bignewsnetwork.com/news/279512070/will-reichard-stone-cold-kicker",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-t-j-hockenson-is-active-for-vikings-lions"
+        "https://www.nfl.com/videos/will-reichard-s-49-yard-fg-ties-the-game-10-apiece-at-halftime"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSW4-KlNB0fJY7GUvs2lSdYlbEUz8QSl7t6ZfK8JFmG8oLG9EdLJWYYcgGGC7Q",
       "image_credit": "Vikings.com",
@@ -68,291 +348,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlGFyK1N0fI0U1UD2XJ3PTQrOgge8GDlUGF_-vfx-V2i4Qzc0-TpLYDrqqNVk"
         },
         {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-t-j-hockenson-is-active-for-vikings-lions",
-          "title": "Sunday Night Football: T.J. Hockenson is active for Vikings-Lions",
-          "publisher": "NBC Sports",
+          "url": "https://www.nfl.com/videos/will-reichard-s-49-yard-fg-ties-the-game-10-apiece-at-halftime",
+          "title": "Will Reichard's 49-yard FG ties the game 10 apiece at halftime",
+          "publisher": "NFL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvqSojrMHdbW11Q8kD951bsC9iksZ0pJfta41JyGaj_7Fs0Rtw4usMdfGeXP0"
-        }
-      ]
-    },
-    {
-      "query": "strait of hormuz",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-21T02:30:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/video/6409957725112",
-        "https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices",
-        "https://www.afp.com/en/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnjRAHsPgw7lsJbnLnk1xUqZuWj8wPHeMqnEHM3tx9bMAV-qllxUYmyvaZjYw",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/video/6409957725112",
-          "title": "Iran ramps up tanker attacks in Strait of Hormuz as 8 vessels hit in 24 hours",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnjRAHsPgw7lsJbnLnk1xUqZuWj8wPHeMqnEHM3tx9bMAV-qllxUYmyvaZjYw"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices",
-          "title": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTVGxwopLpZY0J_1JSteSmw2Rz6uiMY6D4sPoZFrd1YdY9MtUv3V9nS3i-XfJI"
-        },
-        {
-          "url": "https://www.afp.com/en/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis",
-          "title": "Ships in Hormuz hit by strikes, not mines: sources, AFP analysis",
-          "publisher": "AFP.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVwBS-crfx61PsWqL30bfEYTNBm7wKAqysqs9JVx73wEdbLulEKH1avUTLXME"
-        }
-      ]
-    },
-    {
-      "query": "gilded age cast",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-21T02:30:00Z",
-      "related_news_urls": [
-        "https://pagesix.com/2026/12/19/entertainment/why-hbos-hit-series-the-gilded-age-stars-so-many-broadway-big-shots/",
-        "https://www.broadwayworld.com/article/Every-Broadway-Actor-in-Season-4-of-THE-GILDED-AGE-20261220",
-        "https://www.broadwayworld.com/article/Exclusive-THE-GILDED-AGE-Casting-Director-Reveals-Which-5-Time-Tony-Nominee-He-Wants-in-Season-5-20261215"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNJHuQolquOaZHcFDqHQ9KOrqjEtF6M6OrM_OS-d8rpnimMUXnoHFmy2Xh5vg",
-      "image_credit": "Page Six",
-      "news": [
-        {
-          "url": "https://pagesix.com/2026/12/19/entertainment/why-hbos-hit-series-the-gilded-age-stars-so-many-broadway-big-shots/",
-          "title": "Exclusive | Why HBO’s hit series ‘The Gilded Age’ stars so many Broadway big shots",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNJHuQolquOaZHcFDqHQ9KOrqjEtF6M6OrM_OS-d8rpnimMUXnoHFmy2Xh5vg"
-        },
-        {
-          "url": "https://www.broadwayworld.com/article/Every-Broadway-Actor-in-Season-4-of-THE-GILDED-AGE-20261220",
-          "title": "Every Broadway Actor in Season 4 of THE GILDED AGE",
-          "publisher": "BroadwayWorld",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFWLE9DSJYW5LC6riqC_oCZD1lmmf2Z3hV2-nC3jReS7rQ_miH8Biuh-nQVVo"
-        },
-        {
-          "url": "https://www.broadwayworld.com/article/Exclusive-THE-GILDED-AGE-Casting-Director-Reveals-Which-5-Time-Tony-Nominee-He-Wants-in-Season-5-20261215",
-          "title": "Exclusive: THE GILDED AGE Casting Director Reveals Which 5-Time Tony Nominee He Wants in Season 5",
-          "publisher": "BroadwayWorld",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScQAKi5AC7yh6aGj0rCSCJsLkWuzkjMVLRQUa5kfPV7BLsjK7Gx_BoDVA8pIg"
-        }
-      ]
-    },
-    {
-      "query": "lions coach",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-21T02:30:00Z",
-      "related_news_urls": [
-        "https://thevikingage.com/minnesota-vikings-myles-price-detroit-lions-week-15",
-        "https://sports.yahoo.com/nfl/articles/vikings-injury-myles-price-playing-221556968.html",
-        "https://www.vikings.com/video/matt-daniels-on-vikings-special-teams-play-dee-jay-dallas-impact-myles-price-s-status-lions-game"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSffd_OddbGgJBtM4SktbLG4YPlNMExIt3gnnGKUYipvHrwtrPVNTtMFGyzG-s",
-      "image_credit": "The Viking Age",
-      "news": [
-        {
-          "url": "https://thevikingage.com/minnesota-vikings-myles-price-detroit-lions-week-15",
-          "title": "Lions coach wants to face Myles Price, and the Vikings may grant his wish",
-          "publisher": "The Viking Age",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSffd_OddbGgJBtM4SktbLG4YPlNMExIt3gnnGKUYipvHrwtrPVNTtMFGyzG-s"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/vikings-injury-myles-price-playing-221556968.html",
-          "title": "Vikings injury update: Is Myles Price playing in Week 15?",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROaXmxp6d3_4lCBNKsvt8KQyK1DOqxOBGTl5SbBgSYd5SfAB3GH8Q5QMlXu2I"
-        },
-        {
-          "url": "https://www.vikings.com/video/matt-daniels-on-vikings-special-teams-play-dee-jay-dallas-impact-myles-price-s-status-lions-game",
-          "title": "Matt Daniels on Vikings Special Teams Play, Dee Jay Dallas' Impact, Myles Price's Status, Lions Game",
-          "publisher": "Vikings.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9154ND68L5islElAvZlt2F_nC21L3x7DaBbJLpYwOvc35Y81SpghcIpk3BAc"
-        }
-      ]
-    },
-    {
-      "query": "walton goggins",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T02:30:00Z",
-      "related_news_urls": [
-        "https://movieweb.com/django-unchained-dicaprio-goggins-pluto-stream-december-2026/",
-        "https://www.imdb.com/news/ni66162329/?ref_=nmnw_art_perm",
-        "https://journalarta.com/en/2026/12/18/leonardo-dicaprio-walton-goggins-django-unchained-pluto-tv/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLvM5m7JbwTKTbit9Fvl9Q-dmyBt6Jowh_tMjt_rfvlXF2_lfHTqx7D9YVs9I",
-      "image_credit": "MovieWeb",
-      "news": [
-        {
-          "url": "https://movieweb.com/django-unchained-dicaprio-goggins-pluto-stream-december-2026/",
-          "title": "Leonardo DiCaprio & Walton Goggins' 165-Minute Western Action Hit Resurfaces on Free Streaming",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLvM5m7JbwTKTbit9Fvl9Q-dmyBt6Jowh_tMjt_rfvlXF2_lfHTqx7D9YVs9I"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66162329/?ref_=nmnw_art_perm",
-          "title": "Leonardo DiCaprio & Walton Goggins' 165-Minute Western Action Hit Resurfaces on Free Streaming",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEAdZ0HTPB8rv4C1STO7W-0z9gZFATNWO58KHzXgpF5KMbqYSxbx3FnVPcMds"
-        },
-        {
-          "url": "https://journalarta.com/en/2026/12/18/leonardo-dicaprio-walton-goggins-django-unchained-pluto-tv/",
-          "title": "Leonardo DiCaprio, Walton Goggins’ Western Hits No. 3 on Pluto TV",
-          "publisher": "JournalArta",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTd8COKlcGC2rInKlehJ20GOKJ06R6lkfF_wU1Ks6KVqe-51pndRtH1HTEVDn8"
-        }
-      ]
-    },
-    {
-      "query": "udta teer",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-21T02:30:00Z",
-      "related_news_urls": [
-        "https://www.rediff.com/movies/report/ott-releases-this-week-ramayana-udta-teer-om/20261218.htm",
-        "https://collider.com/ramayana-rise-of-a-legend-pvod-release-jiohotstar-worldwide-box-office-200-million/",
-        "https://www.esquireindia.co.in/entertainment/what-to-stream/6-best-ott-shows-and-movies-to-watch-tonight-on-prime-video-netflix-lionsgate-play-and-more"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD-r-wzttTNia6smdW7d2INx6AIi1sRbokWewbyyZmlXC9XRwBkzTFndhsbf8",
-      "image_credit": "Rediff.com",
-      "news": [
-        {
-          "url": "https://www.rediff.com/movies/report/ott-releases-this-week-ramayana-udta-teer-om/20261218.htm",
-          "title": "OTT Releases This Week: Ramayana, Udta Teer, OM",
-          "publisher": "Rediff.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD-r-wzttTNia6smdW7d2INx6AIi1sRbokWewbyyZmlXC9XRwBkzTFndhsbf8"
-        },
-        {
-          "url": "https://collider.com/ramayana-rise-of-a-legend-pvod-release-jiohotstar-worldwide-box-office-200-million/",
-          "title": "India’s $200 Million Fantasy Epic Officially Makes Digital Debut",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTajq8NemPBilflyNxYM7ndDewtu9Ew93dvrdxMhYPtq0cUakZG1x1A4OrLIcI"
-        },
-        {
-          "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/6-best-ott-shows-and-movies-to-watch-tonight-on-prime-video-netflix-lionsgate-play-and-more",
-          "title": "6 Best OTT Shows And Movies To Watch Tonight On Prime Video, Netflix, Lionsgate Play And More",
-          "publisher": "Esquire India",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBisa_djM_nQA4liHApOQg03uDOtjLPwBxUbM1pmFkgjwkXOIJBDllyDnNa3k"
-        }
-      ]
-    },
-    {
-      "query": "colin jost",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-21T02:30:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/michael-che-tricks-colin-jost-taking-shot-snl-weekend-update-1237255172/",
-        "https://bleedingcool.com/tv/snl-52-preview-colin-jost-michael-ches-joke-swap-a-look-back/",
-        "https://karlobag.eu/en/entertainment/michael-che-surprises-colin-jost-during-the-final-weekend-update-of-the-year-wit-xayxb/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSlsCxOkM3EAVCPh_86-0jSb8uZ6S41MLMDSHeL0VNAtdfUhx6YwCpv0J3m1uI",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/michael-che-tricks-colin-jost-taking-shot-snl-weekend-update-1237255172/",
-          "title": "Michael Che Tricks Colin Jost Into Taking Shot On ‘SNL’s Final Weekend Update Of 2026: “Don’t Tell The FCC”",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSlsCxOkM3EAVCPh_86-0jSb8uZ6S41MLMDSHeL0VNAtdfUhx6YwCpv0J3m1uI"
-        },
-        {
-          "url": "https://bleedingcool.com/tv/snl-52-preview-colin-jost-michael-ches-joke-swap-a-look-back/",
-          "title": "SNL 52 Preview: Colin Jost & Michael Che's \"Joke Swap\": A Look Back",
-          "publisher": "Bleeding Cool News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZ0jvDbEpIbD-CDcZTkMdb4e3_mlhiV1SoWE94eNbhVfJ8TYNktRZre-dC6m0"
-        },
-        {
-          "url": "https://karlobag.eu/en/entertainment/michael-che-surprises-colin-jost-during-the-final-weekend-update-of-the-year-wit-xayxb/",
-          "title": "Michael Che Surprises Colin Jost During the Final Weekend Update of the Year With an Unexpected On-Air Drink",
-          "publisher": "KarloBag.eu",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjn-83QD8Hv0-ZQcQfHQkX8KHJ7r2iokbw4t1WKP9_ri-7m0i-xGpvf65d7O0"
-        }
-      ]
-    },
-    {
-      "query": "scarlett johansson",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-21T02:20:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/",
-        "https://screenrant.com/the-batman-part-ii-scarlett-johansson-mystery-role/",
-        "https://www.yahoo.com/entertainment/movies/articles/scarlett-johansson-may-play-far-172200121.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5xHqDI_hE05hWLVSktyx2R-451X_K5x7K3ZrfrCw3BkSr6k3v7MNWC0T7XSo",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/",
-          "title": "Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our Moment’",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5xHqDI_hE05hWLVSktyx2R-451X_K5x7K3ZrfrCw3BkSr6k3v7MNWC0T7XSo"
-        },
-        {
-          "url": "https://screenrant.com/the-batman-part-ii-scarlett-johansson-mystery-role/",
-          "title": "Scarlett Johansson Teases Mystery The Batman 2 Role",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7tB3Fg2vA-8hT9EEktN74nuDusGIRUehnoR1chvHrhh7S-6w_7gqaa7ZnmEQ"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/scarlett-johansson-may-play-far-172200121.html",
-          "title": "Scarlett Johansson May Play a Far Darker Batman Villain Than Poison Ivy",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeHOki_BVaoI9Q1FDbgBfiOm-MYK6V2YqN4bIOMNVRMlaJLHX3ncf3e7zBN74"
-        }
-      ]
-    },
-    {
-      "query": "utep basketball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T02:20:00Z",
-      "related_news_urls": [
-        "https://kfoxtv.com/news/local/watch-live-utep-vs-howard-at-the-65th-annual-weststar-don-haskins-sun-bowl-invitational",
-        "https://www.sportsgambler.com/betting-tips/basketball/howard-bison-vs-utep-miners-prediction-odds-2026-12-20/",
-        "https://pickdawgz.com/college-basketball-picks/howard-vs-utep-prediction-12-20-2026-todays-college-basketball-picks/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJraDPDvNIGLHL0Y0CNZsYUED0w79k3eH5EusbKGEfVnjutGIFZ0LN9XfcqUQ",
-      "image_credit": "KFOX",
-      "news": [
-        {
-          "url": "https://kfoxtv.com/news/local/watch-live-utep-vs-howard-at-the-65th-annual-weststar-don-haskins-sun-bowl-invitational",
-          "title": "WATCH LIVE: UTEP vs Howard at the 65th Annual WestStar Don Haskins Sun Bowl Invitational",
-          "publisher": "KFOX",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJraDPDvNIGLHL0Y0CNZsYUED0w79k3eH5EusbKGEfVnjutGIFZ0LN9XfcqUQ"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/howard-bison-vs-utep-miners-prediction-odds-2026-12-20/",
-          "title": "Howard vs UTEP Prediction, Picks & Odds | 20 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVoFIzuwYVdIUp8rPuEEdXTpoKrvUh2FfH4Ugs0vagYDF51P3fqfy4vAQs1_w"
-        },
-        {
-          "url": "https://pickdawgz.com/college-basketball-picks/howard-vs-utep-prediction-12-20-2026-todays-college-basketball-picks/",
-          "title": "Howard vs UTEP Prediction 12/20/2026 Today’s College Basketball Picks",
-          "publisher": "PickDawgz",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxS62JH3GW085b8Vi1lJKz0C3TOmej4fTnq823uhn-tI1BwfjMwMJ9my0mV8Q"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1I-uguh1TwhT-ucAIhjPN35asn3ZfmjpItKv3khqPGmoodkB4GR2OuOQvbkQ"
         }
       ]
     }
