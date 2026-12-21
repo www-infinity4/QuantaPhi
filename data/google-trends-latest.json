@@ -3,172 +3,293 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-21T02:01:20.741773Z",
+  "checked_at": "2026-12-21T02:32:32.972194Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "neuromancer apple tv",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-21T01:40:00Z",
+      "query": "rudolph the red nosed reindeer",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-21T02:10:00Z",
       "related_news_urls": [
-        "https://www.tvline.com/2350949/apple-tv-january-2027-movies-tv-shows-list/",
-        "https://www.vitalthrills.com/apple-tv-january-2027/",
-        "https://www.imdb.com/news/ni66161751/?ref_=ttnw_art_perm"
+        "https://www.vice.com/en/article/the-forgotten-controversy-that-changed-the-ending-of-rudolph-the-red-nosed-reindeer-forever/",
+        "https://www.newsbreak.com/doyouremember--500253/5077854192990-nbc-aired-rudolph-thursday-night-and-left-out-this-scene",
+        "https://ca.news.yahoo.com/rudolph-red-nosed-reindeer-scene-150003005.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOfuLVxK-yF3_nwnm1mneinynsjjBRqXK4vujh7j4O8Uj9p9u4p5HNX5N--aQ",
-      "image_credit": "TVLine",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQESpUuLYvCYlHyZ9ql-7WMgztsoqPxLcjuk0MhB89tnSgt1v8DnI1Sb2TWVSc",
+      "image_credit": "VICE",
       "news": [
         {
-          "url": "https://www.tvline.com/2350949/apple-tv-january-2027-movies-tv-shows-list/",
-          "title": "Everything Coming To Apple TV In January 2027: Full List Of Movies & TV Shows",
-          "publisher": "TVLine",
+          "url": "https://www.vice.com/en/article/the-forgotten-controversy-that-changed-the-ending-of-rudolph-the-red-nosed-reindeer-forever/",
+          "title": "The Forgotten Controversy That Changed the Ending of ‘Rudolph the Red-Nosed Reindeer’ Forever",
+          "publisher": "VICE",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOfuLVxK-yF3_nwnm1mneinynsjjBRqXK4vujh7j4O8Uj9p9u4p5HNX5N--aQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQESpUuLYvCYlHyZ9ql-7WMgztsoqPxLcjuk0MhB89tnSgt1v8DnI1Sb2TWVSc"
         },
         {
-          "url": "https://www.vitalthrills.com/apple-tv-january-2027/",
-          "title": "Apple TV January 2027 Schedule Announced",
-          "publisher": "Vital Thrills",
+          "url": "https://www.newsbreak.com/doyouremember--500253/5077854192990-nbc-aired-rudolph-thursday-night-and-left-out-this-scene",
+          "title": "NBC Aired ‘Rudolph’ Thursday Night And Left Out This Scene",
+          "publisher": "NewsBreak: Local News & Alerts",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyUKapu_UD91wYc8ueShurUwSBbSwWF9NZbDm6gNdD8aSa2FcgxbMq3ZDVra0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHkLJcRqq3b48gsNM3uL8kMNbkK5xpKNiTq8a_YWXX93n94ACCTPZMlCspY4Y"
         },
         {
-          "url": "https://www.imdb.com/news/ni66161751/?ref_=ttnw_art_perm",
-          "title": "Apple TV January 2027 Schedule Announced",
+          "url": "https://ca.news.yahoo.com/rudolph-red-nosed-reindeer-scene-150003005.html",
+          "title": "The 'Rudolph the Red-Nosed Reindeer' Scene That Was Added After Its Original Broadcast",
+          "publisher": "Yahoo News Canada",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC1A11-mGuRf7iOLdQlkmBGtmiBM9xZddfcI7DU5toTXhJnBvklpWX7Ga_Mkg"
+        }
+      ]
+    },
+    {
+      "query": "michigan",
+      "approx_searches": "500+",
+      "published_at": "2026-12-21T02:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50813136/michigan-jake-dickert-hopes-last-coach-bolt-season",
+        "https://www.freep.com/story/sports/college/university-michigan/wolverines/2026/12/20/michigan-football-scottie-hazelton-defensive-coordinator/93263406007/",
+        "https://sports.yahoo.com/college-football/breaking-news/article/wake-forest-coordinators-rob-ezell-and-scottie-hazelton-joining-jake-dickert-at-michigan-184850065.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCKWmrHz4zkkOoylj2gWNbbKC7nAMjRCN9NyoKPU3GLL3MGCTtltIWnJ03r9g",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50813136/michigan-jake-dickert-hopes-last-coach-bolt-season",
+          "title": "Michigan's Jake Dickert hopes he's last coach to leave team during season",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCKWmrHz4zkkOoylj2gWNbbKC7nAMjRCN9NyoKPU3GLL3MGCTtltIWnJ03r9g"
+        },
+        {
+          "url": "https://www.freep.com/story/sports/college/university-michigan/wolverines/2026/12/20/michigan-football-scottie-hazelton-defensive-coordinator/93263406007/",
+          "title": "Michigan football tabs Scottie Hazelton as defensive coordinator",
+          "publisher": "Detroit Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRmrNk211CloF5GqUVJJoMygpZuo1wBvce8oEPWYuoxz8gnwuK7-7Lu_tL9TU"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/breaking-news/article/wake-forest-coordinators-rob-ezell-and-scottie-hazelton-joining-jake-dickert-at-michigan-184850065.html",
+          "title": "Wake Forest coordinators Rob Ezell and Scottie Hazelton joining Jake Dickert at Michigan",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3rJmXA2k3dvp2qVqU20vvt33LePzhipSiFFVDWscvhV9EzID11KfyJ7CzFZE"
+        }
+      ]
+    },
+    {
+      "query": "david boreanaz",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T02:10:00Z",
+      "related_news_urls": [
+        "https://ew.com/the-rockford-files-reboot-release-date-cast-trailer-12378922",
+        "https://www.cbr.com/terriers-perfect-rockford-files-replacement-before-reboot/",
+        "https://www.yahoo.com/entertainment/tv/articles/david-boreanaz-reboot-iconic-nbc-181549349.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzh5sVw6yKr16v-l0Nh_zYSUyZOGiSDe51kV2myDk-P0nWv9tSUFcf6t4pkSo",
+      "image_credit": "Entertainment Weekly",
+      "news": [
+        {
+          "url": "https://ew.com/the-rockford-files-reboot-release-date-cast-trailer-12378922",
+          "title": "When does The Rockford Files premiere? Inside David Boreanaz’s reboot of the classic detective series",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzh5sVw6yKr16v-l0Nh_zYSUyZOGiSDe51kV2myDk-P0nWv9tSUFcf6t4pkSo"
+        },
+        {
+          "url": "https://www.cbr.com/terriers-perfect-rockford-files-replacement-before-reboot/",
+          "title": "The 13-Episode Rockford Files Replacement to Binge Before David Boreanaz's Reboot",
+          "publisher": "Comic Book Resources",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvoRlv9-KampkgPsnxycEG_o4Lv7gXPeG-itCJ953dfbMivXk7YFYQCBMMCDs"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/david-boreanaz-reboot-iconic-nbc-181549349.html",
+          "title": "David Boreanaz' New Reboot Of Iconic NBC Detective Series Casts Crime Thriller Star & 3 Others",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9NAnmvLbEFWRxqpROaesk6UQ5VEYk5WlShuDyQmA1Mxb3ATX3ZDleAb9Pfyg"
+        }
+      ]
+    },
+    {
+      "query": "john grisham",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T02:10:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/news/ni66160507/?ref_=nwc_art_perm",
+        "https://tvbrittanyf.com/2026/12/19/the-rainmaker-usa-season-2-episode-10-merle-dandridge-interview/",
+        "https://medium.com/@bfrederick/the-rainmaker-showrunner-michael-seitzman-season-2-finale-interview-2b2e60f38bcd"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1he8dSTGhxYnFpvaB1NZEtTC2KAptwZfTLUHrKZuNQP71swss-4UuHU4HtB0",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/news/ni66160507/?ref_=nwc_art_perm",
+          "title": "Is ‘The Rainmaker’ Returning for Season 3?",
           "publisher": "IMDb",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJfhPfk7ltIzjn9a7DRJ5Lgkz8WmKAEYVt6ns4YqgZCqgH3qUc9iEg2OY0vBA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1he8dSTGhxYnFpvaB1NZEtTC2KAptwZfTLUHrKZuNQP71swss-4UuHU4HtB0"
+        },
+        {
+          "url": "https://tvbrittanyf.com/2026/12/19/the-rainmaker-usa-season-2-episode-10-merle-dandridge-interview/",
+          "title": "The Rainmaker’s Merle Dandridge weighs in on Amanda Vonn’s fate: ‘She always keeps going’",
+          "publisher": "TVBrittanyF.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4-VEhIFdNTMH2wNIkVK8_6BBCPx7xtJnwfylW40e-OsX4LQ3X91AfPbinRZw"
+        },
+        {
+          "url": "https://medium.com/@bfrederick/the-rainmaker-showrunner-michael-seitzman-season-2-finale-interview-2b2e60f38bcd",
+          "title": "The Rainmaker showrunner Michael Seitzman explains how Season 2 of the USA series leveled up",
+          "publisher": "Medium",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvQpVuFVm3Qb0jbs5arMF3hf3L8FU1_P_RtwfbouTTM-iSLaPpvJiXpg3mF40"
         }
       ]
     },
     {
-      "query": "jordan mason",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-21T01:40:00Z",
+      "query": "pacers vs clippers",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-21T02:00:00Z",
       "related_news_urls": [
-        "https://www.si.com/onsi/fantasy/start-em-sit-em/fantasy-football-week-15-start-em-sit-em-sean-tucker-vs-jaylen-warren",
-        "https://www.rotoballer.com/who-should-i-start-for-week-15-jordan-mason-aaron-jones-sr-jordan-addison-jahmyr-gibbs-myles-price-amon-ra-st-brown-justin-jefferson-isaac-teslaa-tai-felton-jacob-saylors/2026454",
-        "https://www.fantasypros.com/nfl/notes/521297/jaylen-warren-2026-week-15-outlook.php"
+        "https://www.sportsgambler.com/betting-tips/basketball/indiana-pacers-vs-la-clippers-prediction-odds-6019982/",
+        "https://www.actionnetwork.com/nba/indiana-pacers-vs-los-angeles-clippers-prediction-pick-nba-odds-for-sunday-december-20",
+        "https://www.docsports.com/free-picks/nba/2026/indiana-pacers-vs-los-angeles-clippers-prediction-12-20-2026-preview-and-pick.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9Mu19OnfUYNsqwO3YkYNAG2T2Mii0cLwhm-73x2AHyXT1c9IWn2PR20De7Ew",
-      "image_credit": "Sports Illustrated",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdDtFXhCA57u0LcSvIYCTxfw7fpY9_A44wLe2sZcW8eS0yfNHndbFnlcZOckc",
+      "image_credit": "Sportsgambler",
       "news": [
         {
-          "url": "https://www.si.com/onsi/fantasy/start-em-sit-em/fantasy-football-week-15-start-em-sit-em-sean-tucker-vs-jaylen-warren",
-          "title": "Fantasy Football Week 15 Start ‘Em, Sit ‘Em: Sean Tucker vs. Jaylen Warren",
-          "publisher": "Sports Illustrated",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/indiana-pacers-vs-la-clippers-prediction-odds-6019982/",
+          "title": "Indiana Pacers vs LA Clippers Prediction, Picks & Odds | NBA Sunday",
+          "publisher": "Sportsgambler",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9Mu19OnfUYNsqwO3YkYNAG2T2Mii0cLwhm-73x2AHyXT1c9IWn2PR20De7Ew"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdDtFXhCA57u0LcSvIYCTxfw7fpY9_A44wLe2sZcW8eS0yfNHndbFnlcZOckc"
         },
         {
-          "url": "https://www.rotoballer.com/who-should-i-start-for-week-15-jordan-mason-aaron-jones-sr-jordan-addison-jahmyr-gibbs-myles-price-amon-ra-st-brown-justin-jefferson-isaac-teslaa-tai-felton-jacob-saylors/2026454",
-          "title": "Who Should I Start for Week 15? Jordan Mason, Aaron Jones Sr., Jordan Addison, Jahmyr Gibbs, Myles Price, Amon-Ra St. Brown, Justin Jefferson, Isaac TeSlaa, Tai Felton, Jacob Saylo",
-          "publisher": "RotoBaller",
+          "url": "https://www.actionnetwork.com/nba/indiana-pacers-vs-los-angeles-clippers-prediction-pick-nba-odds-for-sunday-december-20",
+          "title": "Pacers vs Clippers Prediction, Pick, NBA Odds for Sunday, December 20",
+          "publisher": "Action Network",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0geqNZXLmWf3cwi1WcDS2g8Q-nWLuOwixfriHvNf-uFBmEyfxRG_AAAQ6RYM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrSaRzbXKzU-Ixw-WFFKrbpSfUkVZk2NeO_5VKquS9PD30c-jwtOaDFXEpp4A"
         },
         {
-          "url": "https://www.fantasypros.com/nfl/notes/521297/jaylen-warren-2026-week-15-outlook.php",
-          "title": "Jaylen Warren Week 15 Outlook - Ravens at Steelers",
-          "publisher": "FantasyPros",
+          "url": "https://www.docsports.com/free-picks/nba/2026/indiana-pacers-vs-los-angeles-clippers-prediction-12-20-2026-preview-and-pick.html",
+          "title": "Indiana Pacers vs Los Angeles Clippers Prediction, 12/20/2026 Preview and Pick",
+          "publisher": "Doc's Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqwA7jGYiFo0pbf2TsyRcVreWfLlAwUl9SAUdBOQxJkzqp6T_RVb8srtwJSnE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlwLqG0BNjYRWk1j2jy5GX_7H-6UoiIH5C-e4OJdAtdc8UH9uVm5-_9E7q-8c"
         }
       ]
     },
     {
-      "query": "devin white",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T01:40:00Z",
+      "query": "justin jefferson",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-21T02:00:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/lions-dc-reveals-dual-role-225820526.html"
+        "https://sports.yahoo.com/nfl/articles/lions-star-gets-hit-nfl-190256034.html",
+        "https://www.si.com/nfl/lions/onsi/detroit-lions-kerby-joseph-receives-fine-for-illegal-hit-against-titans",
+        "https://www.thefalcoholic.com/atlanta-falcons-game-information/99383/jawaan-taylor-fined-unnecessary-roughness-horse-collar-tackle-vs-lions-week-13"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVU8DhLTK7olm9TG3U-fH5RYOR84t0HQ1blzle44PyWSwxWsRGm1T75sCyYws",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdVgA6UffNieJuToHlvIZwQZd9t1W5TkUgdEkKGe-PUZbOSxrW-dVPvJTTd5Y",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nfl/articles/lions-dc-reveals-dual-role-225820526.html",
-          "title": "Lions DC Reveals Dual Role for ‘Unbelievable’ Addition",
+          "url": "https://sports.yahoo.com/nfl/articles/lions-star-gets-hit-nfl-190256034.html",
+          "title": "Lions star gets hit with NFL punishment before Vikings game",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVU8DhLTK7olm9TG3U-fH5RYOR84t0HQ1blzle44PyWSwxWsRGm1T75sCyYws"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdVgA6UffNieJuToHlvIZwQZd9t1W5TkUgdEkKGe-PUZbOSxrW-dVPvJTTd5Y"
+        },
+        {
+          "url": "https://www.si.com/nfl/lions/onsi/detroit-lions-kerby-joseph-receives-fine-for-illegal-hit-against-titans",
+          "title": "Detroit Lions Kerby Joseph Receives Fine for Illegal Hit Against Titans",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-jN9cqI9ooLeHg-FnqcSvDbFS0BNKo6lX8Kna0lMK9LKpJ69FqnDcUsLaBw0"
+        },
+        {
+          "url": "https://www.thefalcoholic.com/atlanta-falcons-game-information/99383/jawaan-taylor-fined-unnecessary-roughness-horse-collar-tackle-vs-lions-week-13",
+          "title": "Jawaan Taylor fined for horse collar tackle in Week 13 vs. Lions",
+          "publisher": "The Falcoholic",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQGXx1Xw8cIStdPDdUTW1cUnpAPTFrH-61iL4u1GGSeNFdq-5z-qw-IOUjw-0"
         }
       ]
     },
     {
-      "query": "michelle pfeiffer",
+      "query": "la granja vip",
+      "approx_searches": "500+",
+      "published_at": "2026-12-21T02:00:00Z",
+      "related_news_urls": [
+        "https://www.tvazteca.com/aztecauno/la-granja-vip/la-granja-vip-final-ver-en-vivo-por-internet-y-totalmente-gratis-quien-es-el-ganador-hoy-domingo-20-de-diciembre-de-2026-transmision-online-para-descubrir-quien-gana-el-primer-lugar-y-se-lleva-la-cifra-millonaria-de-la-segunda-temporada/",
+        "https://www.infobae.com/mexico/2026/12/20/de-la-expulsion-de-monica-escobedo-a-los-pleitos-de-niurka-los-escandalos-que-marcaron-la-granja-vip-rumbo-a-la-gran-final/",
+        "https://www.tvynovelas.com/famosos/niurka-le-quita-700-mil-pesos-a-su-archirival-en-la-granja-vip"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfEzu6XmO8tcklf8BWWrHem-XIT1WPNjWTSZj_Bqqzy20txELkx0LSc-zk_Ks",
+      "image_credit": "TV Azteca",
+      "news": [
+        {
+          "url": "https://www.tvazteca.com/aztecauno/la-granja-vip/la-granja-vip-final-ver-en-vivo-por-internet-y-totalmente-gratis-quien-es-el-ganador-hoy-domingo-20-de-diciembre-de-2026-transmision-online-para-descubrir-quien-gana-el-primer-lugar-y-se-lleva-la-cifra-millonaria-de-la-segunda-temporada/",
+          "title": "La Granja VIP Final: Ver EN VIVO, POR INTERNET y GRATIS quién es el ganador HOY domingo 20 de diciembre de 2026; transmisión online",
+          "publisher": "TV Azteca",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfEzu6XmO8tcklf8BWWrHem-XIT1WPNjWTSZj_Bqqzy20txELkx0LSc-zk_Ks"
+        },
+        {
+          "url": "https://www.infobae.com/mexico/2026/12/20/de-la-expulsion-de-monica-escobedo-a-los-pleitos-de-niurka-los-escandalos-que-marcaron-la-granja-vip-rumbo-a-la-gran-final/",
+          "title": "De la expulsión de Mónica Escobedo a los pleitos de Niurka: los escándalos que marcaron La Granja VIP rumbo a la gran final",
+          "publisher": "Infobae",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-KIFk_q3niNK-o-Ktf7ZOH6ZLY5OyO9I0NR8AelcN7GkLyZgPqGbkI660r2Y"
+        },
+        {
+          "url": "https://www.tvynovelas.com/famosos/niurka-le-quita-700-mil-pesos-a-su-archirival-en-la-granja-vip",
+          "title": "Niurka le quita 700 mil pesos a su archirival en La Granja VIP",
+          "publisher": "TVyNovelas",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpyCtq5jb1Eygx4VVF4toxuKnwr_2A-3eKB-ab5Wna1vOamIMRDOJG9AFLq5g"
+        }
+      ]
+    },
+    {
+      "query": "ohio state vs stanford",
       "approx_searches": "200+",
-      "published_at": "2026-12-21T01:40:00Z",
+      "published_at": "2026-12-21T02:00:00Z",
       "related_news_urls": [
-        "https://adigitalboom.com/culture/michelle-pfeiffer-movies-and-tv-shows/",
-        "https://www.limapagi.id/en/michelle-pfeiffer-golden-globe-nominations",
-        "https://bsinews.id/en/michelle-pfeiffer-madison-golden-globes"
+        "https://www.vavel.com/en-us/ncaa/college-basketball/2026/12/20/1284667-ohio-state-vs-stanford-live-buckeyes-and-cardinal-score-updates-in-women-s-college-basketball.html",
+        "https://www.on3.com/sites/cardinal-sports-report/news/preview-stanford-heads-to-chase-center-to-battle-no-17-ohio-state/",
+        "https://gostanford.com/news/2026/12/18/cardinal-faces-no-17-ohio-state-at-chase-center"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVFFOm9QVEhSAihQL897K6zKAsBahGfsZZwmOSFR7KsSY4ycjG8PjhTMhfdPI",
-      "image_credit": "Digital Boom",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQn9EQHi-I-K82vKoG-f7jN2Utjc1p0EYrD-nljZlQOiArjBwboTKyGH8Ifn2o",
+      "image_credit": "VAVEL.com",
       "news": [
         {
-          "url": "https://adigitalboom.com/culture/michelle-pfeiffer-movies-and-tv-shows/",
-          "title": "Michelle Pfeiffer Movies and TV Shows: The Madison and More",
-          "publisher": "Digital Boom",
+          "url": "https://www.vavel.com/en-us/ncaa/college-basketball/2026/12/20/1284667-ohio-state-vs-stanford-live-buckeyes-and-cardinal-score-updates-in-women-s-college-basketball.html",
+          "title": "Ohio State vs Stanford LIVE, Buckeyes and Cardinal Score Updates in Women's College Basketball (47-30)",
+          "publisher": "VAVEL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVFFOm9QVEhSAihQL897K6zKAsBahGfsZZwmOSFR7KsSY4ycjG8PjhTMhfdPI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQn9EQHi-I-K82vKoG-f7jN2Utjc1p0EYrD-nljZlQOiArjBwboTKyGH8Ifn2o"
         },
         {
-          "url": "https://www.limapagi.id/en/michelle-pfeiffer-golden-globe-nominations",
-          "title": "Michelle Pfeiffer Earns Two Golden Globe Nominations for 2027",
-          "publisher": "Limapagi",
+          "url": "https://www.on3.com/sites/cardinal-sports-report/news/preview-stanford-heads-to-chase-center-to-battle-no-17-ohio-state/",
+          "title": "Preview: Stanford Women's Basketball heads to Chase Center to battle No. 17 Ohio State",
+          "publisher": "On3",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH-qYa0oIiE9vIR5Qps6rPYfyhAJp3LRfnlZnBqYXh2o0cZfdWYGfNdK2VYOc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsB8cYZ4UINFXZMWaxcLuWvfl07Rg7hZ4QomPJ5Ys0-zN078fFRTcfjbAeWCE"
         },
         {
-          "url": "https://bsinews.id/en/michelle-pfeiffer-madison-golden-globes",
-          "title": "Michelle Pfeiffer Leads The Madison With Two Golden Globe Nominations",
-          "publisher": "bsinews.id",
+          "url": "https://gostanford.com/news/2026/12/18/cardinal-faces-no-17-ohio-state-at-chase-center",
+          "title": "Cardinal Faces No. 17 Ohio State at Chase Center",
+          "publisher": "Stanford Cardinal",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH-qYa0oIiE9vIR5Qps6rPYfyhAJp3LRfnlZnBqYXh2o0cZfdWYGfNdK2VYOc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThPvhQ_7Yzn0cFbM4ou4nhr1imjcgNkUB_k4dZp45CAmlMSs6op-Dc6nsbdfw"
         }
       ]
     },
     {
-      "query": "kirk cousins",
+      "query": "jahmyr gibbs",
       "approx_searches": "10000+",
-      "published_at": "2026-12-21T01:30:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-has-a-117-5-career-passer-rating-vs-the-lions",
-        "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/18/detroit-lions-minnesota-vikings-kirk-cousins-dan-campbell-kelvin-sheppard-justin-jefferson/93291559007/",
-        "https://www.espn.com/nfl/story/_/id/50799200/minnesota-vikings-kirk-cousins-snf-detroit-lions"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQq6hY0MMN38ZnEb9TiM04lg2rNbAOqv8q-3PllNv6MPwBPbfyoUMDyk_v0co0",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-has-a-117-5-career-passer-rating-vs-the-lions",
-          "title": "Kirk Cousins has a 117.5 career passer rating vs. the Lions",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQq6hY0MMN38ZnEb9TiM04lg2rNbAOqv8q-3PllNv6MPwBPbfyoUMDyk_v0co0"
-        },
-        {
-          "url": "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/18/detroit-lions-minnesota-vikings-kirk-cousins-dan-campbell-kelvin-sheppard-justin-jefferson/93291559007/",
-          "title": "Vikings QB Kirk Cousins is 'familiar foe' to Lions but presents new challenge",
-          "publisher": "The Detroit News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQP8u5NP3LRfSVPiF9GG-GoW5C-vUrK6DxzR8q8e45c9xLVabj3g9CkkiUBko4"
-        },
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50799200/minnesota-vikings-kirk-cousins-snf-detroit-lions",
-          "title": "The Vikings got Kirk Cousins for games like SNF vs. Lions",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNvIV8YGdI63oRHrJF8UR854lW3Lsz7PTxOTpD3noZboEpEkZam9nb9ZPw3Hg"
-        }
-      ]
-    },
-    {
-      "query": "detroit lions vs minnesota vikings match player stats",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-21T01:30:00Z",
+      "published_at": "2026-12-21T01:50:00Z",
       "related_news_urls": [
         "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
         "https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html",
@@ -201,142 +322,37 @@
       ]
     },
     {
-      "query": "niu vs iowa",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-21T01:30:00Z",
+      "query": "amon-ra st. brown",
+      "approx_searches": "500+",
+      "published_at": "2026-12-21T01:50:00Z",
       "related_news_urls": [
-        "https://hawkeyeswire.usatoday.com/story/sports/college/hawkeyes/womens-basketball/2026/12/20/where-to-watch-iowa-womens-basketball-vs-northern-illinois-today/93318373007/",
-        "https://www.on3.com/teams/iowa-hawkeyes/news/iowa-womens-basketball-tip-time-preview-northern-illinois-huskies/",
-        "https://sports.yahoo.com/womens-college-basketball/articles/hawkeye-women-basketball-iowa-vs-000000530.html"
+        "https://sports.yahoo.com/nfl/articles/nfl-wide-receiver-amon-ra-204700166.html",
+        "https://athlonsports.com/nfl/trending/amon-ra-st-brown-detroit-lions-literacy-fundraiser-89000",
+        "https://www.detroitlions.com/news/lions-at-vikings-how-to-watch-listen-and-follow-2026"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwUU2vztpXIBxccRrFt6yvH6XJG78nuKB1S0vteWqaVofe5Y68kd5zeasZ9ts",
-      "image_credit": "Hawkeyes Wire",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpZpgwJ7h0wiB289lFT9XVw3jWGMvrmkB1DEANWmkpRf1fU1vsLccGKrtOrn8",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://hawkeyeswire.usatoday.com/story/sports/college/hawkeyes/womens-basketball/2026/12/20/where-to-watch-iowa-womens-basketball-vs-northern-illinois-today/93318373007/",
-          "title": "Where to watch Iowa women's basketball vs. Northern Illinois today",
-          "publisher": "Hawkeyes Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwUU2vztpXIBxccRrFt6yvH6XJG78nuKB1S0vteWqaVofe5Y68kd5zeasZ9ts"
-        },
-        {
-          "url": "https://www.on3.com/teams/iowa-hawkeyes/news/iowa-womens-basketball-tip-time-preview-northern-illinois-huskies/",
-          "title": "Iowa Women's Basketball Tip Time Preview: Northern Illinois Huskies",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVuzBEz87T_PO0DYQBZMd9Im6b9LeaFWk9y4P8LzhjfSZAP76sd3_eViujSYY"
-        },
-        {
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/hawkeye-women-basketball-iowa-vs-000000530.html",
-          "title": "Hawkeye Women’s Basketball: Iowa vs Northern Illinois Fan Discussion",
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-wide-receiver-amon-ra-204700166.html",
+          "title": "NFL Wide Receiver Amon-Ra St. Brown Focuses on Classrooms Instead of the End Zone",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAEhPONFzrglIXf8onhpyg-NwRTU7X4Hga29bZpXNWW2WpP0SMGzeBmUnRmI4"
-        }
-      ]
-    },
-    {
-      "query": "bobby wagner",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-21T01:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50811998/bobby-wagner-jamal-crawford-isaiah-thomas-pickup-basketball",
-        "https://bleacherreport.com/articles/25546678-bobby-wagners-pickup-games-jamal-crawford-isaiah-thomas-revealed-after-nfl-return-lions",
-        "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/18/bobby-wagner-detroit-lions-minnesota-vikings-kelvin-sheppard-devin-white-derrick-barnes/93279375007/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVekOpBfhOsA5rnbb8A7CuDU0UqXaWYQ9P4SWqJm03KJgtotJP92ZhyH6tAKI",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50811998/bobby-wagner-jamal-crawford-isaiah-thomas-pickup-basketball",
-          "title": "Inside Lions LB Bobby Wagner's pickup games with ex-NBAers Isaiah Thomas and Jamal Crawford",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVekOpBfhOsA5rnbb8A7CuDU0UqXaWYQ9P4SWqJm03KJgtotJP92ZhyH6tAKI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpZpgwJ7h0wiB289lFT9XVw3jWGMvrmkB1DEANWmkpRf1fU1vsLccGKrtOrn8"
         },
         {
-          "url": "https://bleacherreport.com/articles/25546678-bobby-wagners-pickup-games-jamal-crawford-isaiah-thomas-revealed-after-nfl-return-lions",
-          "title": "Bobby Wagner's Pickup Games with Jamal Crawford, Isaiah Thomas Revealed After NFL Return with Lions",
-          "publisher": "Bleacher Report",
+          "url": "https://athlonsports.com/nfl/trending/amon-ra-st-brown-detroit-lions-literacy-fundraiser-89000",
+          "title": "Amon-Ra St. Brown's foundation fights Michigan's 60% third-grade reading failure rate; his gala raised $89,000 from 167 supporters",
+          "publisher": "Athlon Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMvKbmTYL1UV_sRWP7bUhGPVD7VLNQJrxAEozKDsW99JkDQtoUygrciDufQLc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS51seKWPs51mvchO0U5KdF88n5a6kzo-yhb50FH7ELK5bGsjTPzUKVWNjWs64"
         },
         {
-          "url": "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/18/bobby-wagner-detroit-lions-minnesota-vikings-kelvin-sheppard-devin-white-derrick-barnes/93279375007/",
-          "title": "How Bobby Wagner has been 'tremendous' in short time with Lions",
-          "publisher": "The Detroit News",
+          "url": "https://www.detroitlions.com/news/lions-at-vikings-how-to-watch-listen-and-follow-2026",
+          "title": "Lions at Vikings: How to watch, listen and follow",
+          "publisher": "Detroit Lions",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStWAZ4UEn8on0BsOZYnxTLzXeU_Mg8h2QBfJ8gSaHGdE3J8iAG0XyNhqZDXXs"
-        }
-      ]
-    },
-    {
-      "query": "kyler murray",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T01:30:00Z",
-      "related_news_urls": [
-        "https://www.usatoday.com/story/sports/high-school/football/2026/12/19/trey-wright-kyler-murray-texas-high-school-football-yardage-record/93310335007/",
-        "https://247sports.com/article/2028-qb-trey-wright-discusses-record-breaking-season-commitment-status-following-stellar-state-championship-294623784/",
-        "https://www.on3.com/rivals/news/elite-usc-commit-trey-wright-highlights-top-performers-and-history-made-at-texas-state-championships/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2POCFprQBQpMwWq7ig4OxqsDKUdUXBNpJ8e-E8k6DGn73rPiWswWybVfK1bY",
-      "image_credit": "USA Today",
-      "news": [
-        {
-          "url": "https://www.usatoday.com/story/sports/high-school/football/2026/12/19/trey-wright-kyler-murray-texas-high-school-football-yardage-record/93310335007/",
-          "title": "USC commit Trey Wright breaks Kyler Murray's single-season record",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2POCFprQBQpMwWq7ig4OxqsDKUdUXBNpJ8e-E8k6DGn73rPiWswWybVfK1bY"
-        },
-        {
-          "url": "https://247sports.com/article/2028-qb-trey-wright-discusses-record-breaking-season-commitment-status-following-stellar-state-championship-294623784/",
-          "title": "2028 QB Trey Wright discusses record breaking season, commitment status following stellar state championship",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcwnvUoyt9ejY58MnRsU1lACxXcHGSYqkJpeJTyVOvU-foZL-yodGOTsp1ZT4"
-        },
-        {
-          "url": "https://www.on3.com/rivals/news/elite-usc-commit-trey-wright-highlights-top-performers-and-history-made-at-texas-state-championships/",
-          "title": "Elite USC commit Trey Wright highlights top performers and history made at Texas state championships",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXtwqsCi52--yWMfq4VXgCS8H7giTwW16QwmK8dzz6oE3nmK4E0u1Kg_NMl0s"
-        }
-      ]
-    },
-    {
-      "query": "jared goff wife",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T01:30:00Z",
-      "related_news_urls": [
-        "https://www.mensjournal.com/news/jared-goff-wife-model-christen-harper-shared-sports-illustrated-swimsuit-video",
-        "https://www.si.com/onsi/athlete-lifestyle/jared-goffs-wife-christen-harper-shares-family-update-for-the-holidays",
-        "https://theblast.com/903011/jared-goff-wife-lions-wags-holiday-night-out/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS05Z0zomBC62Wof-pZ9Gp4lC3CENq6ppVUxbzFcVwfILB-lsjaJi8G16lmDNc",
-      "image_credit": "Men's Journal",
-      "news": [
-        {
-          "url": "https://www.mensjournal.com/news/jared-goff-wife-model-christen-harper-shared-sports-illustrated-swimsuit-video",
-          "title": "Jared Goff Wife: Model Christen Harper Shared Sports Illustrated Swimsuit Video",
-          "publisher": "Men's Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS05Z0zomBC62Wof-pZ9Gp4lC3CENq6ppVUxbzFcVwfILB-lsjaJi8G16lmDNc"
-        },
-        {
-          "url": "https://www.si.com/onsi/athlete-lifestyle/jared-goffs-wife-christen-harper-shares-family-update-for-the-holidays",
-          "title": "Jared Goff's Wife Christen Harper Shares a Family Update for the Holidays",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQou1bFNxkBXeLZrE-lfasBf4R5sfB9Zh6iAhAtvQkXb3MNBv3Y-eCFWhLW8_E"
-        },
-        {
-          "url": "https://theblast.com/903011/jared-goff-wife-lions-wags-holiday-night-out/",
-          "title": "Jared Goff’s Wife Takes Fans Inside Detroit Lions WAGs’ Holiday Night Out",
-          "publisher": "The Blast",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHrbOZaTG07pJsR1ikddDx49uRU8KwXwvaKLKy5_CPVU2xZ70hA6V1lzy-AV8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbADn0SENwPtmMxYYqbBC3JdLvFbMharocN_MhN-GcG5uZNIShVTnaqp-Czfk"
         }
       ]
     }
