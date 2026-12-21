@@ -3,41 +3,146 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-21T15:30:56.672266Z",
+  "checked_at": "2026-12-21T16:01:10.996117Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "s&p",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-21T15:10:00Z",
+      "query": "vgt",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T15:30:00Z",
       "related_news_urls": [
-        "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026",
-        "https://www.post-gazette.com/business/personal-finance/stock-market-today-december-21-2026-P3UTMNMKJY74TUYTSZDKS4RRQM/",
-        "https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2"
+        "https://www.nasdaq.com/articles/worried-about-next-bear-market-heres-1-etf-history-says-has-always-come-back-stronger",
+        "https://www.trefis.com/stock/vug/articles/634681/vug-etf-fell-hard-is-it-a-dip-to-buy/2026-12-14",
+        "https://pluang.com/en/news-feed/risiko-gelembung-ai-vgt-saham-terbesar-apple-nvidia-microsoft"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL5OjCOOJ_DxUoogygATHkAw-5VUrtDxyHga_zjG2jhh4EIVnEluaAmmO1gX4",
-      "image_credit": "WSJ",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzjE67x5TSC4rj_xYAc7SY4pgKASbDQ26d6pgANslRqcysl0vTttch1msabZQ",
+      "image_credit": "Nasdaq",
       "news": [
         {
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026",
-          "title": "Stock Market Today: Nasdaq Jumps at Open as Stocks Extend Rally — Live Updates",
-          "publisher": "WSJ",
+          "url": "https://www.nasdaq.com/articles/worried-about-next-bear-market-heres-1-etf-history-says-has-always-come-back-stronger",
+          "title": "Worried About the Next Bear Market? Here's the 1 ETF That History Says Has Always Come Back Stronger.",
+          "publisher": "Nasdaq",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL5OjCOOJ_DxUoogygATHkAw-5VUrtDxyHga_zjG2jhh4EIVnEluaAmmO1gX4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzjE67x5TSC4rj_xYAc7SY4pgKASbDQ26d6pgANslRqcysl0vTttch1msabZQ"
         },
         {
-          "url": "https://www.post-gazette.com/business/personal-finance/stock-market-today-december-21-2026-P3UTMNMKJY74TUYTSZDKS4RRQM/",
-          "title": "Wall Street rises toward a 4th straight gain",
-          "publisher": "Pittsburgh Post-Gazette",
+          "url": "https://www.trefis.com/stock/vug/articles/634681/vug-etf-fell-hard-is-it-a-dip-to-buy/2026-12-14",
+          "title": "Is VUG ETF’s 16% Fall A Dip To Buy?",
+          "publisher": "Trefis",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6ZyiAmwaUyyg491S_eLWmW36ABTiorwd706-NUTSawK4dK1SZIlC3GGbbzng"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6sLjC3d2q1QDuGbO68Aea0D0d6O-xGEJx5zBSi6veEB2ZQVgd9JjHoiP-kFw"
         },
         {
-          "url": "https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2",
-          "title": "US futures climb following last week’s blistering pace",
-          "publisher": "AP News",
+          "url": "https://pluang.com/en/news-feed/risiko-gelembung-ai-vgt-saham-terbesar-apple-nvidia-microsoft",
+          "title": "Vanguard’s tech ETF has grown earnings quickly, but Apple, Nvidia and Microsoft make up 44.9% of its holdings.",
+          "publisher": "Pluang",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjzWPf4bI0zu1hZKTNdQTcWT08hGLJVxSa35Iwm-HqSvGKpb8x78HRMmZeevE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuTtHW-kwhFdunwoqXlUp7lhv-XfuXOZ4rnIDqyyWNnk49-L16Pr_K22jcL1w"
+        }
+      ]
+    },
+    {
+      "query": "mit no claude",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T15:30:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+        "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai",
+        "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_vY8SIjH6w6xYGNvClbHHdvEleSISODdTMjf47craVcqsolojBBXFe6Ne1-w",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "title": "Anthropic to block Claude from being used to pretrain new AI models",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_vY8SIjH6w6xYGNvClbHHdvEleSISODdTMjf47craVcqsolojBBXFe6Ne1-w"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai",
+          "title": "Anthropic's critics say it's trying to keep the next AI breakthrough for itself",
+          "publisher": "Axios",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQy93iNL6Qx0Y4UMNtPr_k3du_ebQGx78B7yW_7YNRNDIspoR6wqcceXavhGPk"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+          "publisher": "TechCrunch",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-CE7yoSMpMWz2ojUixPZmdg7bsAe_Z6vddlLA2hNCsHoCHT5gyzFUyW3Dj2E"
+        }
+      ]
+    },
+    {
+      "query": "vti stock",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T15:20:00Z",
+      "related_news_urls": [
+        "https://247wallst.com/personal-finance/2026/12/21/they-will-pay-about-9400-a-year-in-tax-to-convert-115000-a-year-from-63-to-69-their-first-rmd-at-75-will-be-about-43900-instead-of-94900/",
+        "https://www.kiplinger.com/taxes/tax-planning/the-roth-conversion-math-for-high-net-worth-retirees",
+        "https://finance.yahoo.com/economy/policy/articles/why-affluent-couples-over-60-102727487.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMpEDcgXg5tNcYmd5dmrUG9ec9CJQ0ljFAkXbtXkKf1D2wDrGHp2uFsgZWGNQ",
+      "image_credit": "24/7 Wall St.",
+      "news": [
+        {
+          "url": "https://247wallst.com/personal-finance/2026/12/21/they-will-pay-about-9400-a-year-in-tax-to-convert-115000-a-year-from-63-to-69-their-first-rmd-at-75-will-be-about-43900-instead-of-94900/",
+          "title": "They Will Pay About $9,400 a Year in Tax to Convert $115,000 a Year From 63 to 69. Their First RMD at 75 Will Be About $43,900 Instead of $94,900",
+          "publisher": "24/7 Wall St.",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMpEDcgXg5tNcYmd5dmrUG9ec9CJQ0ljFAkXbtXkKf1D2wDrGHp2uFsgZWGNQ"
+        },
+        {
+          "url": "https://www.kiplinger.com/taxes/tax-planning/the-roth-conversion-math-for-high-net-worth-retirees",
+          "title": "Why the 24% Tax Bracket Isn't the Real Ceiling for $5 Million-Plus Retirees Planning Roth Conversions",
+          "publisher": "Kiplinger",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrRNvDMZXUr6eSHjvE5xfLJvVrSscjHPC4YH-eEXtqKD0nAtRf_Tg2W1OonNc"
+        },
+        {
+          "url": "https://finance.yahoo.com/economy/policy/articles/why-affluent-couples-over-60-102727487.html",
+          "title": "Why Affluent Couples Over 60 Convert Right Up to $416,650 of Taxable Income and Not a Dollar More. The Next Dollar Is Taxed at 32%",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJoLaLZDrVAJk1vD1RbqyEI85UjNS3r1nX2Yoq-av0tIkBpjBSEMbyxXeWz_M"
+        }
+      ]
+    },
+    {
+      "query": "s&p 500 retirement wave risk",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T15:10:00Z",
+      "related_news_urls": [
+        "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f",
+        "https://seekingalpha.com/news/4684869-america-s-aging-population-presents-five-investment-opportunities-bofa-says",
+        "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-barlows-research-roundup-rising-risks-to-index-investors/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCPXk8cVj9YlHor95piYa6GrDMt0TU0un0T1Ye9PUN01hX86wyEdFHGSWfJnw",
+      "image_credit": "MarketWatch",
+      "news": [
+        {
+          "url": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f",
+          "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
+          "publisher": "MarketWatch",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCPXk8cVj9YlHor95piYa6GrDMt0TU0un0T1Ye9PUN01hX86wyEdFHGSWfJnw"
+        },
+        {
+          "url": "https://seekingalpha.com/news/4684869-america-s-aging-population-presents-five-investment-opportunities-bofa-says",
+          "title": "America’s aging population presents five investment opportunities, BofA says (SP500)",
+          "publisher": "Seeking Alpha",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6gcNANcXxDr7-m6jr9tUuVRBKGcyXTL6wsiSoBUoMBrA7igxYr5R58NDm5LU"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-barlows-research-roundup-rising-risks-to-index-investors/",
+          "title": "Barlow’s Research Roundup: Rising risks to index investors",
+          "publisher": "The Globe and Mail",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSw0Xg3A8etCY4xkUr0UWOmt6kmrOIoTdgPNw-_ELQejowk_SY4DehTdhCMSmk"
         }
       ]
     },
@@ -78,22 +183,22 @@
     },
     {
       "query": "app state vs middle tenn.",
-      "approx_searches": "2000+",
+      "approx_searches": "5000+",
       "published_at": "2026-12-21T15:00:00Z",
       "related_news_urls": [
-        "https://www.actionnetwork.com/ncaaf/app-state-mountaineers-vs-middle-tennessee-blue-raiders-prediction-pick-odds-myrtle-beach-bowl-monday-december-21",
+        "https://www.covers.com/ncaaf/app-state-vs-middle-tennessee-prediction-picks-best-bets-odds-today-dec-21-2026",
         "https://sports.yahoo.com/college-football/articles/monday-college-football-open-thread-143437689.html",
         "https://www.cbssports.com/prediction/news/app-state-mtsu-wmu-texas-state-odds-picks-predictions-use-polymarket-promo-code-cbssports-for-25-bonus/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSShZ00bV_u_xn43mixZ678tCJyWBljEXyl2JkqUZ2vVwJuCB2MnZlI_SkPGY",
-      "image_credit": "Action Network",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIyVXuDxd5DitZkhAho8RgAF47869R-eJMiFh_V5AWxF5NaysY0c8KwjO9XQw",
+      "image_credit": "Covers.com",
       "news": [
         {
-          "url": "https://www.actionnetwork.com/ncaaf/app-state-mountaineers-vs-middle-tennessee-blue-raiders-prediction-pick-odds-myrtle-beach-bowl-monday-december-21",
-          "title": "App State vs Middle Tennessee Prediction, Odds, Time, Picks: 2026 Myrtle Beach Bowl",
-          "publisher": "Action Network",
+          "url": "https://www.covers.com/ncaaf/app-state-vs-middle-tennessee-prediction-picks-best-bets-odds-today-dec-21-2026",
+          "title": "App State vs Middle Tennessee Prediction, Top Picks & Odds Today: College Football Myrtle Beach Bowl",
+          "publisher": "Covers.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSShZ00bV_u_xn43mixZ678tCJyWBljEXyl2JkqUZ2vVwJuCB2MnZlI_SkPGY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIyVXuDxd5DitZkhAho8RgAF47869R-eJMiFh_V5AWxF5NaysY0c8KwjO9XQw"
         },
         {
           "url": "https://sports.yahoo.com/college-football/articles/monday-college-football-open-thread-143437689.html",
@@ -108,6 +213,76 @@
           "publisher": "CBS Sports",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTG_I46dA5fm-0VtwKpN5FyTxoCHH3GfHQU_LNQxKo7dWXs3XX7HvqgVrwQEYs"
+        }
+      ]
+    },
+    {
+      "query": "polar bears arrive in iceland",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-21T15:00:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/news/polar-bears-killed-iceland-likely-mother-cub/",
+        "https://icelandmonitor.mbl.is/news/nature_and_travel/2026/12/20/search_for_polar_bear_continues_after_cub_was_shot/",
+        "https://www.icelandreview.com/news/adult-polar-bear-remains-missing-after-cub-is-killed-on-skagi/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVjyNhE_ay5M8lxsoWa44Q_qk0G0w_QS3hUxEfHJpilm2L3jne_YxpfqU9nFA",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/news/polar-bears-killed-iceland-likely-mother-cub/",
+          "title": "2 polar bears, likely a mother and her cub, came ashore in Iceland. They were killed by police.",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVjyNhE_ay5M8lxsoWa44Q_qk0G0w_QS3hUxEfHJpilm2L3jne_YxpfqU9nFA"
+        },
+        {
+          "url": "https://icelandmonitor.mbl.is/news/nature_and_travel/2026/12/20/search_for_polar_bear_continues_after_cub_was_shot/",
+          "title": "Search for polar bear continues after cub was shot",
+          "publisher": "Iceland Monitor",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMq5Mpb3jYgzvcqOfcusc-XZlRDRplLC_UDCf6Fo_C-wWGwmdJ6e8rStPrpPY"
+        },
+        {
+          "url": "https://www.icelandreview.com/news/adult-polar-bear-remains-missing-after-cub-is-killed-on-skagi/",
+          "title": "Adult Polar Bear Remains Missing After Cub Is Killed on Skagi",
+          "publisher": "Iceland Review",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_wcZvdDaD-CnI1g2B_6nebpaOaS9Dk9V9Vi6YeQxExebN-7gH5c36pDvkr_A"
+        }
+      ]
+    },
+    {
+      "query": "openai voyager",
+      "approx_searches": "500+",
+      "published_at": "2026-12-21T15:00:00Z",
+      "related_news_urls": [
+        "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+        "https://openai.com/index/voyager/",
+        "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnL3aGFrulX2pfAy70Sq_rE6cnEXWlgw_eAPU_jd9Ym5kkfJfcYNqAco90gaQ",
+      "image_credit": "Axios",
+      "news": [
+        {
+          "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+          "title": "SCOOP: OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI",
+          "publisher": "Axios",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnL3aGFrulX2pfAy70Sq_rE6cnEXWlgw_eAPU_jd9Ym5kkfJfcYNqAco90gaQ"
+        },
+        {
+          "url": "https://openai.com/index/voyager/",
+          "title": "Voyager",
+          "publisher": "OpenAI",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfGMXBoBOX9VJm2JfwH3VJ643s-zAs0pMGpiT55Hek4m1TKDgLxBdbkrMWCQE"
+        },
+        {
+          "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+          "title": "GPT-Ada is now in private preview for GitHub Copilot",
+          "publisher": "The GitHub Blog",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtGtY2XpqhGtDdC5HrlxewqA0QF87FxTpgXk3Eeynxk08_EimDhfeMzVVIyC8"
         }
       ]
     },
@@ -147,146 +322,6 @@
       ]
     },
     {
-      "query": "s&p500",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T15:00:00Z",
-      "related_news_urls": [
-        "https://insight.factset.com/sp-500-cy-2027-earnings-preview-analysts-expect-earnings-growth-of-16.4",
-        "https://finance.yahoo.com/markets/stocks/articles/nvidia-broadcom-microsoft-micron-deliver-062810375.html",
-        "https://seekingalpha.com/article/4977519-for-now-take-2027-expected-sp-500-eps-and-revenue-growth-rates-with-grain-of-salt"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIEP9dllTaQrVVBD24IXSSLHyLCgHSxhgq9MivoM4D21GDUeSppNz4ezLwZR4",
-      "image_credit": "FactSet Insight",
-      "news": [
-        {
-          "url": "https://insight.factset.com/sp-500-cy-2027-earnings-preview-analysts-expect-earnings-growth-of-16.4",
-          "title": "S&P 500 CY 2027 Earnings Preview: Analysts Expect Earnings Growth of 16.4%",
-          "publisher": "FactSet Insight",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIEP9dllTaQrVVBD24IXSSLHyLCgHSxhgq9MivoM4D21GDUeSppNz4ezLwZR4"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-broadcom-microsoft-micron-deliver-062810375.html",
-          "title": "Nvidia, Broadcom, Microsoft and Micron Will Deliver “Half of the Expected 16% Growth” in S&P Earnings, Talkington Says",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpswGGc5uLahx2jTH6XMB8MoXcX11diHFrdDhU5_o5t1ndLLr2SEEPmuxLDSk"
-        },
-        {
-          "url": "https://seekingalpha.com/article/4977519-for-now-take-2027-expected-sp-500-eps-and-revenue-growth-rates-with-grain-of-salt",
-          "title": "For Now, Take The 2027 Expected S&P 500 EPS And Revenue Growth Rates With A Grain Of Salt",
-          "publisher": "Seeking Alpha",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQM-eojhoNCwb1cLoOEJYf1RIPrWXH7hX2FXJWlHmiH7q3JmQ8YHSX2eb8YJf8"
-        }
-      ]
-    },
-    {
-      "query": "polar bears arrive in iceland",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-21T15:00:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/news/polar-bears-killed-iceland-likely-mother-cub/",
-        "https://icelandmonitor.mbl.is/news/nature_and_travel/2026/12/20/search_for_polar_bear_continues_after_cub_was_shot/",
-        "https://www.euronews.com/2026/12/21/two-polar-bears-in-iceland-shot-to-protect-public-after-major-operation-media-says"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVjyNhE_ay5M8lxsoWa44Q_qk0G0w_QS3hUxEfHJpilm2L3jne_YxpfqU9nFA",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/news/polar-bears-killed-iceland-likely-mother-cub/",
-          "title": "2 polar bears, likely a mother and her cub, came ashore in Iceland. They were killed by police.",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVjyNhE_ay5M8lxsoWa44Q_qk0G0w_QS3hUxEfHJpilm2L3jne_YxpfqU9nFA"
-        },
-        {
-          "url": "https://icelandmonitor.mbl.is/news/nature_and_travel/2026/12/20/search_for_polar_bear_continues_after_cub_was_shot/",
-          "title": "Search for polar bear continues after cub was shot",
-          "publisher": "Iceland Monitor",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMq5Mpb3jYgzvcqOfcusc-XZlRDRplLC_UDCf6Fo_C-wWGwmdJ6e8rStPrpPY"
-        },
-        {
-          "url": "https://www.euronews.com/2026/12/21/two-polar-bears-in-iceland-shot-to-protect-public-after-major-operation-media-says",
-          "title": "Two polar bears shot in Iceland after major operation, media says",
-          "publisher": "Euronews.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQ5hxdKwSN9O04nCu1WLLbEKCkey7mywH-Pa6FJecm5K47EciLeuCZ2c0r8Jw"
-        }
-      ]
-    },
-    {
-      "query": "openai voyager",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T15:00:00Z",
-      "related_news_urls": [
-        "https://openai.com/index/gpt-ada-physics/",
-        "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
-        "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSON9AJOzTEmNrvJaHyuV7IggmhuPp51twoa2WTkwlW3jIRfpMgU9jWKMMn0Rk",
-      "image_credit": "OpenAI",
-      "news": [
-        {
-          "url": "https://openai.com/index/gpt-ada-physics/",
-          "title": "GPT-Ada helps physicists make progress on decades-old problems",
-          "publisher": "OpenAI",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSON9AJOzTEmNrvJaHyuV7IggmhuPp51twoa2WTkwlW3jIRfpMgU9jWKMMn0Rk"
-        },
-        {
-          "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
-          "title": "SCOOP: OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI",
-          "publisher": "Axios",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnL3aGFrulX2pfAy70Sq_rE6cnEXWlgw_eAPU_jd9Ym5kkfJfcYNqAco90gaQ"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-          "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4vrN4X0H8wp4jTWXlwE-qtwir1AMQY2gxoZEwe2Rx3hgRm949z4bNXLxyyOc"
-        }
-      ]
-    },
-    {
-      "query": "emmy rossum",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T14:50:00Z",
-      "related_news_urls": [
-        "https://movieweb.com/furious-streaming-recommendation/",
-        "https://decider.com/2026/12/21/furious-star-emmy-rossum-felt-drawn-to-darker-roles-after-surviving-child-stardom/",
-        "https://www.cnn.com/2026/12/14/entertainment/emmy-rossum-furious"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXKM3RuuA2kO8_G6QreEhbwarq0MtD0YjjQZiaR7L920YAeMND3eOIT8Wyjhs",
-      "image_credit": "MovieWeb",
-      "news": [
-        {
-          "url": "https://movieweb.com/furious-streaming-recommendation/",
-          "title": "Hulu’s Greatest Crime Thriller With 99% on Rotten Tomatoes Beats 'Mindhunter' At Its Own Game",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXKM3RuuA2kO8_G6QreEhbwarq0MtD0YjjQZiaR7L920YAeMND3eOIT8Wyjhs"
-        },
-        {
-          "url": "https://decider.com/2026/12/21/furious-star-emmy-rossum-felt-drawn-to-darker-roles-after-surviving-child-stardom/",
-          "title": "‘Furious’ star Emmy Rossum felt drawn to darker roles after surviving child stardom",
-          "publisher": "Decider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX8IPqYgx2yGQdzd3r3_Bz5fdILgoiv3fceIQQCewanpiSABdyRk4iLgFNxTU"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/14/entertainment/emmy-rossum-furious",
-          "title": "Emmy Rossum brought rage and despair to ‘Furious’",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4MQldB7oXO67dhyo62lrC_UsOsLOQ5wQ0MFJTH90fuuYtvJI2Wo5OZLxm0rE"
-        }
-      ]
-    },
-    {
       "query": "scarlett johansson netflix sci-fi movie",
       "approx_searches": "1000+",
       "published_at": "2026-12-21T14:50:00Z",
@@ -318,41 +353,6 @@
           "publisher": "The New York Times",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqhFqGPAFAuVaXfbz-hBGUhvKg36vo5aiQTmGTWVsMrNk6jLXNwAXGbon4gcs"
-        }
-      ]
-    },
-    {
-      "query": "brandon marsh trade rumors phillies",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T14:50:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/mlb/articles/phillies-acquire-outfielder-brandon-marsh-110000541.html",
-        "https://www.mlbtraderumors.com/2026/12/reds-sign-three-players-to-minor-league-deals.html",
-        "https://thatballsouttahere.com/phillies-sign-former-guardians-minor-league-slugger-bid-improve-outfield-depth"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpx5j3NA8nx5v1NyR3lxKOenERkN0gS1tmfujB2HsLHlGCrKfRSmzx3MQvwds",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/mlb/articles/phillies-acquire-outfielder-brandon-marsh-110000541.html",
-          "title": "Phillies Acquire New Outfielder After Brandon Marsh Trade Update",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpx5j3NA8nx5v1NyR3lxKOenERkN0gS1tmfujB2HsLHlGCrKfRSmzx3MQvwds"
-        },
-        {
-          "url": "https://www.mlbtraderumors.com/2026/12/reds-sign-three-players-to-minor-league-deals.html",
-          "title": "Reds Sign Three Players To Minor League Deals",
-          "publisher": "MLB Trade Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQO8UtAh-uXzKvhaUo-NOT7j1mcdPmYMiR_MpPUqWnhVXSvHfaaoMadwzou1R0"
-        },
-        {
-          "url": "https://thatballsouttahere.com/phillies-sign-former-guardians-minor-league-slugger-bid-improve-outfield-depth",
-          "title": "Phillies sign former Guardians minor league slugger in bid to improve outfield depth",
-          "publisher": "That Balls Outta Here",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQ_KeHR6g_hBY1_lAAUNIWxniRxVgc3W5fGN0TGs-7jLa6FYtZ8r6i8yoI4OQ"
         }
       ]
     }
