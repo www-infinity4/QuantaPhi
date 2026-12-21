@@ -3,21 +3,300 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-21T18:31:05.681386Z",
+  "checked_at": "2026-12-21T19:00:56.399713Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "capitals vs maple leafs",
+      "query": "isabel may",
       "approx_searches": "500+",
+      "published_at": "2026-12-21T18:40:00Z",
+      "related_news_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-features/isabel-may-interview-mr-irrelevant-1236777755/",
+        "https://awardsbuzz.com/interview-mr-irrelevant-actress-isabel-may-on-the-joy-of-challenging-co-star-david-corenswet-in-their-emotional-scenes/",
+        "https://www.imdb.com/news/ni66163201/?ref_=nwc_art_perm"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHHdiHAzMRqoVlJ1tk3wk9H5TvGqAvwJd6aWd-tmyRxZ4TSaBfRNC0FYh42Rw",
+      "image_credit": "The Hollywood Reporter",
+      "news": [
+        {
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/isabel-may-interview-mr-irrelevant-1236777755/",
+          "title": "The Actress Who Scored 100 With Women",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHHdiHAzMRqoVlJ1tk3wk9H5TvGqAvwJd6aWd-tmyRxZ4TSaBfRNC0FYh42Rw"
+        },
+        {
+          "url": "https://awardsbuzz.com/interview-mr-irrelevant-actress-isabel-may-on-the-joy-of-challenging-co-star-david-corenswet-in-their-emotional-scenes/",
+          "title": "Interview: Isabel May talks ‘Mr. Irrelevant’",
+          "publisher": "Awards Buzz",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbHDXrn8v8LsP5OSr_dsAJwxfMsRds22vijCslEVnHj3EePizEt_HsDmFsCg0"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66163201/?ref_=nwc_art_perm",
+          "title": "The Actress Who Scored 100 With Women",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbz_DeDZkA0EWpMRRku81rGmsnW_zS_F5CUrC9sudOIYJN8x0akrvWCtZjsNo"
+        }
+      ]
+    },
+    {
+      "query": "brittany mahomes",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T18:40:00Z",
+      "related_news_urls": [
+        "https://people.com/brittany-patrick-mahomes-best-time-chiefs-holiday-party-meet-santa-12401905",
+        "https://www.kansascity.com/sports/spt-columns-blogs/for-petes-sake/article318645427.html",
+        "https://sports.yahoo.com/nfl/articles/mahomes-finds-family-focus-bengals-173125245.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTh_ByysUTG3lnWSmujeayisq_oIFJiDPBPhlorWE9OD9E4EV5x_93_SF290vw",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/brittany-patrick-mahomes-best-time-chiefs-holiday-party-meet-santa-12401905",
+          "title": "Brittany and Patrick Mahomes’ 3 Kids Have the ‘Best Time’ Meeting Santa at the Kansas City Chiefs’ Holiday Party",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTh_ByysUTG3lnWSmujeayisq_oIFJiDPBPhlorWE9OD9E4EV5x_93_SF290vw"
+        },
+        {
+          "url": "https://www.kansascity.com/sports/spt-columns-blogs/for-petes-sake/article318645427.html",
+          "title": "The Chiefs' team Christmas party included silly photos, ugly sweaters and Santa",
+          "publisher": "Kansas City Star",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSFDXspY_VP1oGyF2hFmuUZzT3Jn2E-8Fy0-vJ-jkLlpm5A68npyl3xTnUM80"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/mahomes-finds-family-focus-bengals-173125245.html",
+          "title": "Mahomes Finds Family Focus After Bengals Loss",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdxafzDnlhe8cl9j-WbwDweQfqtoQFBDvjWneYYe40j767g6KBdoEUpcqIBwI"
+        }
+      ]
+    },
+    {
+      "query": "summer house trailer",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T18:40:00Z",
+      "related_news_urls": [
+        "https://deadline.com/gallery/summer-house-season-11-cast-photos-bravo/",
+        "https://www.usmagazine.com/entertainment/news/summer-house-season-11-trailer-ends-with-west-wilson-shocker/",
+        "https://www.bravotv.com/the-daily-dish/summer-house-season-11-trailer-lindsay-hubbard-joe-bradley-romance-first-look"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHpis0mFk8bsSNLgqqhl-nqQbqOqGu4Jum-pCKOYdyJO4hUICsics87kaHjcw",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/gallery/summer-house-season-11-cast-photos-bravo/",
+          "title": "‘Summer House’ Season 11 Cast Photos, Trailer & Premiere Date Set At Bravo",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHpis0mFk8bsSNLgqqhl-nqQbqOqGu4Jum-pCKOYdyJO4hUICsics87kaHjcw"
+        },
+        {
+          "url": "https://www.usmagazine.com/entertainment/news/summer-house-season-11-trailer-ends-with-west-wilson-shocker/",
+          "title": "‘Summer House’ Season 11 Trailer Ends With Shocking Revelation About West Wilson After Scandal",
+          "publisher": "Us Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBcKwjmv1K3GcrqipZ4sNCtCz1vw01Imq7Y3eEuKEhPRLfT-5xwfX_ZGAsAWQ"
+        },
+        {
+          "url": "https://www.bravotv.com/the-daily-dish/summer-house-season-11-trailer-lindsay-hubbard-joe-bradley-romance-first-look",
+          "title": "Summer House Season 11 Trailer: See First Look at Lindsay & Joe Bradley — and Carl's Reaction",
+          "publisher": "Bravo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-0eoF3zNytqEFvCMO51fba5GpyN9N9RKX-qodj50d91YroiT8IWJz-S0PRTA"
+        }
+      ]
+    },
+    {
+      "query": "clavicular",
+      "approx_searches": "500+",
+      "published_at": "2026-12-21T18:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/21/us/clavicular-rape-charges-arraignment.html",
+        "https://www.cbsnews.com/boston/video/clavicular-influencer-known-for-looksmaxxing-back-in-court-on-2-rape-charges/",
+        "https://www.wvnews.com/newsfeed/world/us-looksmaxxer-rape-charge/image_72925bce-7b94-5724-9479-23f2a0ad2545.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIAKzthb4FcwsXYm8lcjdqOSeVnO8CS6jdcJR-8Q1st2hT6Pq6I9UiauxVZjk",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/21/us/clavicular-rape-charges-arraignment.html",
+          "title": "Male Beauty Influencer Clavicular Pleads Not Guilty to a New Rape Charge",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIAKzthb4FcwsXYm8lcjdqOSeVnO8CS6jdcJR-8Q1st2hT6Pq6I9UiauxVZjk"
+        },
+        {
+          "url": "https://www.cbsnews.com/boston/video/clavicular-influencer-known-for-looksmaxxing-back-in-court-on-2-rape-charges/",
+          "title": "Clavicular, influencer known for \"Looksmaxxing,\" back in court on 2 rape charges",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRO33_wdRVmuRk6jCQfJY2OsvL10blBLF9F5PeBBECL1pwu7AURdVYkUjfuKxE"
+        },
+        {
+          "url": "https://www.wvnews.com/newsfeed/world/us-looksmaxxer-rape-charge/image_72925bce-7b94-5724-9479-23f2a0ad2545.html",
+          "title": "US Looksmaxxer Rape Charge",
+          "publisher": "WV News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5pyrVRhg9ZD2YwiSfB9KUYM8Yeibwc7OVucBVsxIpHoaHJUO8H-cRLHzjf7Y"
+        }
+      ]
+    },
+    {
+      "query": "usc upstate vs miami fl",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T18:30:00Z",
+      "related_news_urls": [
+        "https://www.actionnetwork.com/ncaab/usc-upstate-spartans-vs-miami-hurricanes-prediction-pick-odds-college-basketball-monday-december-21",
+        "https://athlonsports.com/college-basketball/usc-upstate-spartans-at-miami-hurricanes-ncaab-prediction-picks-odds-dec21-2026",
+        "https://www.accuscore.com/game/cmxwk6s9px47ipn01os10a37y"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT03BBPo3zkExT2wJ-_-2WGcEu8u2ZfAzpafwqtFBAHzGAb39JtMN1NaUMuEzU",
+      "image_credit": "Action Network",
+      "news": [
+        {
+          "url": "https://www.actionnetwork.com/ncaab/usc-upstate-spartans-vs-miami-hurricanes-prediction-pick-odds-college-basketball-monday-december-21",
+          "title": "USC Upstate vs Miami Prediction, Odds, Start Time: Expert College Basketball Odds for Monday, Dec. 21",
+          "publisher": "Action Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT03BBPo3zkExT2wJ-_-2WGcEu8u2ZfAzpafwqtFBAHzGAb39JtMN1NaUMuEzU"
+        },
+        {
+          "url": "https://athlonsports.com/college-basketball/usc-upstate-spartans-at-miami-hurricanes-ncaab-prediction-picks-odds-dec21-2026",
+          "title": "Miami vs. USC Upstate Preview: Miami Looks to Extend Eight-Game Home Winning Streak Against USC Upstate",
+          "publisher": "Athlon Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNbJN8OZyYqBuf5mDz2LnD2CRmcYAhQSk2_GhZ_NNapgtAEYItir34bwiqZmM"
+        },
+        {
+          "url": "https://www.accuscore.com/game/cmxwk6s9px47ipn01os10a37y",
+          "title": "South Carolina Upstate vs Miami Prediction (Dec 21): Miami 100% — Odds, TV Channel & Live Score",
+          "publisher": "AccuScore",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2hWQPJXuwAK2xfkYNySsZaofNiB39-I8jvkEGsgoBteIBkRrBgfCsPcwnrpI"
+        }
+      ]
+    },
+    {
+      "query": "opus 5.6",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T18:30:00Z",
+      "related_news_urls": [
+        "https://cryptobriefing.com/claude-opus-sonnet-5-6-spotted-claude-code/",
+        "https://emergent.sh/news/claude-sonnet-5-6-release-date"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5Uhd61iMquCcePdaGvdjAOHEzvhT8za1dM6smes-OFcCb5W-uhXUAJHDyGPM",
+      "image_credit": "Crypto Briefing",
+      "news": [
+        {
+          "url": "https://cryptobriefing.com/claude-opus-sonnet-5-6-spotted-claude-code/",
+          "title": "Claude Opus 5.6 and Sonnet 5.6 model IDs spotted in Claude Code build, TestingCatalog reports",
+          "publisher": "Crypto Briefing",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5Uhd61iMquCcePdaGvdjAOHEzvhT8za1dM6smes-OFcCb5W-uhXUAJHDyGPM"
+        },
+        {
+          "url": "https://emergent.sh/news/claude-sonnet-5-6-release-date",
+          "title": "Claude Sonnet 5.6 Release Date: Latest Leaks and What Anthropic Has Said",
+          "publisher": "Emergent",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmAVio1ERyM0MqTLH2H52taEDCMG8fwrFcrz8nQ7dki8r7fPqSyZxUD20JCp0"
+        }
+      ]
+    },
+    {
+      "query": "dungeon crawler carl production update",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T18:30:00Z",
+      "related_news_urls": [
+        "https://screenrant.com/dungeon-crawler-carl-tv-series-filming-window-change-jeff-hays/",
+        "https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378/",
+        "https://www.thewrap.com/creative-content/movies/dungeon-crawler-carl-film-taika-waititi-to-direct-universal/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_wnaIMm0xv1GMY1KZyTeNf-3mam-nmyME72GfNZ-v75f7w9mleeW3fSlQqoU",
+      "image_credit": "ScreenRant",
+      "news": [
+        {
+          "url": "https://screenrant.com/dungeon-crawler-carl-tv-series-filming-window-change-jeff-hays/",
+          "title": "Seth MacFarlane's Dungeon Crawler Carl TV Series Gets Disappointing New Production Update From Star",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_wnaIMm0xv1GMY1KZyTeNf-3mam-nmyME72GfNZ-v75f7w9mleeW3fSlQqoU"
+        },
+        {
+          "url": "https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378/",
+          "title": "‘Dungeon Crawler Carl’ Movie in the Works From Taika Waititi, Joining Peacock’s TV Series as Franchise Expands (EXCLUSIVE)",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEwyp7q8Nb3HLjv6gyczEaTdMm5dxGBEH_WAlxp8GgpOJ0jtlgNfJ50uvVy7Q"
+        },
+        {
+          "url": "https://www.thewrap.com/creative-content/movies/dungeon-crawler-carl-film-taika-waititi-to-direct-universal/",
+          "title": "‘Dungeon Crawler Carl’ Film in the Works From Taika Waititi at Universal",
+          "publisher": "TheWrap",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMMtBxVgv6lQ8sPlQKTpkvq_D9wPfyJ-v39INkWmGNu1ENkbRefkBROkS0WgY"
+        }
+      ]
+    },
+    {
+      "query": "jeff probst",
+      "approx_searches": "500+",
+      "published_at": "2026-12-21T18:20:00Z",
+      "related_news_urls": [
+        "https://ew.com/jeff-probst-explains-2-hour-episodes-survivor-52-exclusive-12378273",
+        "https://www.yahoo.com/entertainment/tv/articles/survivor-52-cast-feature-jeopardy-153901724.html",
+        "https://deadline.com/2026/12/survivor-52-first-look-video-cbs-1237252896/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMOFnryZKGGX5GnvjMFLcYGrkbgZi_ULM7WC8XSlCrcAoUYiFu4Aywlhf5gsU",
+      "image_credit": "Entertainment Weekly",
+      "news": [
+        {
+          "url": "https://ew.com/jeff-probst-explains-2-hour-episodes-survivor-52-exclusive-12378273",
+          "title": "Jeff Probst explains how 2-hour episodes will impact ‘Survivor 52’ (exclusive)",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMOFnryZKGGX5GnvjMFLcYGrkbgZi_ULM7WC8XSlCrcAoUYiFu4Aywlhf5gsU"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/survivor-52-cast-feature-jeopardy-153901724.html",
+          "title": "Survivor 52 cast to feature Jeopardy champion Drew Goins",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHWsKQV_HajjUdchtAwDPHw82T_eRM74eX8bc2xVviKIgQedS5QFNWv58diEk"
+        },
+        {
+          "url": "https://deadline.com/2026/12/survivor-52-first-look-video-cbs-1237252896/",
+          "title": "‘Survivor 52’ First Look Revealed Following Season 51 Finale On CBS",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-1U1HZgoGw2QvposE0p_AGQWmhVt03gshrigKNoJuGoLgF12PWuW5VAtiF7c"
+        }
+      ]
+    },
+    {
+      "query": "capitals vs maple leafs",
+      "approx_searches": "2000+",
       "published_at": "2026-12-21T18:10:00Z",
       "related_news_urls": [
+        "https://www.nhl.com/news/washington-capitals-toronto-maple-leafs-game-preview-december-21-2026",
         "https://russianmachineneverbreaks.com/2026/12/21/capitals-lineup-tweak-maple-leafs-last-game-christmas-holiday-break-nhl/",
-        "https://www.nhl.com/mapleleafs/news/game-day-vs-capitals-dec-21-2026",
-        "https://www.actionnetwork.com/nhl/washington-capitals-vs-toronto-maple-leafs-prediction-pick-nhl-odds-monday-december-21"
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/washington-capitals-vs-toronto-maple-leafs-prediction-odds-2026-12-21/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvTPhro6iYhyaSq0_66yh_Nr2yPrUljIfyGLvg0cKb8EfwIgr0L0jxLq7Bpw4",
-      "image_credit": "RMNB",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "image_credit": "NHL.com",
       "news": [
+        {
+          "url": "https://www.nhl.com/news/washington-capitals-toronto-maple-leafs-game-preview-december-21-2026",
+          "title": "Capitals at Maple Leafs projected lineups",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
+        },
         {
           "url": "https://russianmachineneverbreaks.com/2026/12/21/capitals-lineup-tweak-maple-leafs-last-game-christmas-holiday-break-nhl/",
           "title": "Capitals to make slight lineup tweak against Maple Leafs in last game before Christmas holiday break",
@@ -26,63 +305,22 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvTPhro6iYhyaSq0_66yh_Nr2yPrUljIfyGLvg0cKb8EfwIgr0L0jxLq7Bpw4"
         },
         {
-          "url": "https://www.nhl.com/mapleleafs/news/game-day-vs-capitals-dec-21-2026",
-          "title": "GAME DAY vs Capitals | Dec. 21, 2026",
-          "publisher": "NHL.com",
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/washington-capitals-vs-toronto-maple-leafs-prediction-odds-2026-12-21/",
+          "title": "Washington Capitals vs Toronto Maple Leafs Prediction, Picks & Odds | 21 Dec 2026",
+          "publisher": "Sportsgambler",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPHGJP_6uiStQeLul_7X51dYMFwtbKZxLa8y0-sMbw3WbYcQ7j3VfADFp5LgY"
-        },
-        {
-          "url": "https://www.actionnetwork.com/nhl/washington-capitals-vs-toronto-maple-leafs-prediction-pick-nhl-odds-monday-december-21",
-          "title": "Capitals vs Maple Leafs Prediction, Pick, NHL Odds for Monday, December 21",
-          "publisher": "Action Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPZHztUs-l0lFY2XMWezVxjkDtXvSqtesTgPdLrBU3O8wYYe59MuKfrdKa_ok"
-        }
-      ]
-    },
-    {
-      "query": "market",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-21T18:10:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html",
-        "https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2",
-        "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5rlAT9wDu2yPubMASwAG7fElCGKq5azmBM6B3dCvZM9Z93IM4A77irqKEWrc",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html",
-          "title": "Stock market today: Dow, S&P 500, edge higher in kick off to shortened Christmas trading week",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5rlAT9wDu2yPubMASwAG7fElCGKq5azmBM6B3dCvZM9Z93IM4A77irqKEWrc"
-        },
-        {
-          "url": "https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2",
-          "title": "US stocks tick higher as Wall Street heads for a 4th straight gain",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSVnT8hsLtoKxQtTGw5xjJLK5wb080NEr-3KVLKd9gMRURT8_Ma9jueqE2FNE"
-        },
-        {
-          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/",
-          "title": "Wall Street rises as megacaps extend rally, offset chip weakness",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZ0hviBocIQUMzUixSe2iG4i3cWjrPnF3iNdJDKydMwtIW7i-moWiYB6gv-Xs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZhUmFn3KnVpp109WB-xjRfLGumPFX-7p9iquh9bdDwxDa6XwiP4MH0omLHlc"
         }
       ]
     },
     {
       "query": "taika waititi",
-      "approx_searches": "200+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-21T18:10:00Z",
       "related_news_urls": [
         "https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378/",
-        "https://geekvibesnation.com/klara-and-the-sun-blu-ray-january/"
+        "https://www.thewrap.com/creative-content/movies/dungeon-crawler-carl-film-taika-waititi-to-direct-universal/",
+        "https://gizmodo.com/dungeon-crawler-carl-will-now-be-a-taika-waititi-movie-too-2000854798"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEwyp7q8Nb3HLjv6gyczEaTdMm5dxGBEH_WAlxp8GgpOJ0jtlgNfJ50uvVy7Q",
       "image_credit": "Variety",
@@ -95,256 +333,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEwyp7q8Nb3HLjv6gyczEaTdMm5dxGBEH_WAlxp8GgpOJ0jtlgNfJ50uvVy7Q"
         },
         {
-          "url": "https://geekvibesnation.com/klara-and-the-sun-blu-ray-january/",
-          "title": "Sony To Release The Taika Waititi Drama ‘Klara And The Sun’ On Blu-Ray This January",
-          "publisher": "Geek Vibes Nation",
+          "url": "https://www.thewrap.com/creative-content/movies/dungeon-crawler-carl-film-taika-waititi-to-direct-universal/",
+          "title": "‘Dungeon Crawler Carl’ Film in the Works From Taika Waititi at Universal",
+          "publisher": "TheWrap",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyHP1loX4kgOPVgu_rcSiPpaLxzIim685ld4Eyl-hVkHHzgc9-5iqOtmsR0jk"
-        }
-      ]
-    },
-    {
-      "query": "adam schefter",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T18:10:00Z",
-      "related_news_urls": [
-        "https://www.cbssports.com/nfl/news/how-to-fix-slumping-steelers-mike-mccarthy-take-aaron-rodgers-advice/",
-        "https://sports.yahoo.com/nfl/articles/ship-already-sailed-steelers-chance-175905850.html",
-        "https://www.espn.com/video/clip/_/id/50848749/mike-mccarthy-fired-minute-season-over"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3J0mFGtxODjzPZ1l3ynY6_QAjcW7mbLUK1eyRDecZDehVjQSYec0Q_p7N69g",
-      "image_credit": "CBS Sports",
-      "news": [
-        {
-          "url": "https://www.cbssports.com/nfl/news/how-to-fix-slumping-steelers-mike-mccarthy-take-aaron-rodgers-advice/",
-          "title": "How to fix slumping Steelers: Mike McCarthy needs to take Aaron Rodgers' advice before it's too late",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3J0mFGtxODjzPZ1l3ynY6_QAjcW7mbLUK1eyRDecZDehVjQSYec0Q_p7N69g"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMMtBxVgv6lQ8sPlQKTpkvq_D9wPfyJ-v39INkWmGNu1ENkbRefkBROkS0WgY"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/ship-already-sailed-steelers-chance-175905850.html",
-          "title": "Ship Has Already Sailed on Steelers Chance to Make Right",
-          "publisher": "Yahoo Sports",
+          "url": "https://gizmodo.com/dungeon-crawler-carl-will-now-be-a-taika-waititi-movie-too-2000854798",
+          "title": "‘Dungeon Crawler Carl’ Will Now Be a Taika Waititi Movie, Too",
+          "publisher": "Gizmodo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRer1AkrHl_434IBgFXvu-Hy3qXlDGYpz4DHKdBBbCi8Emabq1U2l1qYA4apj0"
-        },
-        {
-          "url": "https://www.espn.com/video/clip/_/id/50848749/mike-mccarthy-fired-minute-season-over",
-          "title": "Stephen A: 'Mike McCarthy should be fired the minute the season is over'",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuSOvs7HJbOrS8OJK6SfISRNthSbPkeXNhWMj9zi02Rzhp6Rqbv6qlf2BQ_3k"
-        }
-      ]
-    },
-    {
-      "query": "spacex stock",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-21T18:00:00Z",
-      "related_news_urls": [
-        "https://apnews.com/article/musk-rocket-spacex-starship-f585cfb6b1850622b7a9dac5c770d985",
-        "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt",
-        "https://finance.yahoo.com/markets/stocks/articles/elon-musk-pushed-back-starship-145132802.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ01zeqQfE-2wLCofG3sXBWzkD7j2lcI8jVNbxREr8rHRZGgYyLOykl-GUISK0",
-      "image_credit": "AP News",
-      "news": [
-        {
-          "url": "https://apnews.com/article/musk-rocket-spacex-starship-f585cfb6b1850622b7a9dac5c770d985",
-          "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ01zeqQfE-2wLCofG3sXBWzkD7j2lcI8jVNbxREr8rHRZGgYyLOykl-GUISK0"
-        },
-        {
-          "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt",
-          "title": "SpaceX Starship Flight 16 live updates: Starship ready for 2nd launch attempt after abort",
-          "publisher": "Space",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgdcbkmsh-gP3pz9l9vCipUnnHbjJcl7vVrfYtWXXLBa7L8kVghs5JViGmLJQ"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-pushed-back-starship-145132802.html",
-          "title": "Elon Musk Pushed Back Starship’s Double-Catch Flight, Citing Weather and Launchpad Glitches. SpaceX Stock Has Jumped 8% in a Week Anyway",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSULFP1rCFgpXNGMUX1wzMp2JDRwrHOndllnhSzzWpjz0UJsD9t39EBy28UetE"
-        }
-      ]
-    },
-    {
-      "query": "rio ave vs benfica",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-21T18:00:00Z",
-      "related_news_urls": [
-        "https://www.abola.pt/noticias/pesos-pesados-de-volta-o-onze-do-benfica-contra-o-rio-ave-2026122116443297373",
-        "https://24horas.pt/noticia/marco-esquece-sporting-e-empurra-schjelderup-para-rui-costa",
-        "https://maisfutebol.iol.pt/jogo/aominuto/famalicao/porto/13838212"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQz1G8DN0C6IeC-okJlOmttVW0YuRQEWF20I36idH84WP2MZAq_byPcEUP6cCk",
-      "image_credit": "A Bola",
-      "news": [
-        {
-          "url": "https://www.abola.pt/noticias/pesos-pesados-de-volta-o-onze-do-benfica-contra-o-rio-ave-2026122116443297373",
-          "title": "'Pesos-pesados' de volta: o onze do Benfica contra o Rio Ave",
-          "publisher": "A Bola",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQz1G8DN0C6IeC-okJlOmttVW0YuRQEWF20I36idH84WP2MZAq_byPcEUP6cCk"
-        },
-        {
-          "url": "https://24horas.pt/noticia/marco-esquece-sporting-e-empurra-schjelderup-para-rui-costa",
-          "title": "MARCO ESQUECE SPORTING E EMPURRA SCHJELDERUP PARA RUI COSTA",
-          "publisher": "24Horas.pt",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZ5NsVCD6bprf2RBPjFGoKDYimXcawH6F2mF36GdwBm0-nqLRtkxnbhrU1DbA"
-        },
-        {
-          "url": "https://maisfutebol.iol.pt/jogo/aominuto/famalicao/porto/13838212",
-          "title": "Famalicão X Porto - AO MINUTO",
-          "publisher": "Maisfutebol",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcbRqo8id4kyQvsIQRcse54FBWuy9qh7iUMagrKrD1BhfsY3gU5WujdTh9NIM"
-        }
-      ]
-    },
-    {
-      "query": "ap top 25",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T18:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/womens-college-basketball/story/_/id/50849312/kentucky-no-5-ap-women-poll-1st-13-years",
-        "https://www.on3.com/teams/kentucky-wildcats/news/kentucky-wbb-makes-another-jump-ap-poll-top-25-rankings/",
-        "https://www.cbssports.com/womens-college-basketball/news/womens-college-basketball-rankings-south-carolina-notre-dame/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6HguGqKXIxFXas-S3zX3UFkPq6aZTIIqds5ZT4zdZMPYA0OQKJ0u4ne2KyQw",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/womens-college-basketball/story/_/id/50849312/kentucky-no-5-ap-women-poll-1st-13-years",
-          "title": "Kentucky jumps to No. 5 in AP women's basketball poll for first time in 13 years",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6HguGqKXIxFXas-S3zX3UFkPq6aZTIIqds5ZT4zdZMPYA0OQKJ0u4ne2KyQw"
-        },
-        {
-          "url": "https://www.on3.com/teams/kentucky-wildcats/news/kentucky-wbb-makes-another-jump-ap-poll-top-25-rankings/",
-          "title": "Kentucky WBB makes another jump in AP Poll Top 25 Rankings",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyAQXN1_BM6akhz8AAeEc7Pmn2kr8cCkVo5GBtcVwgjXXUPnhlibmIzyUvyxg"
-        },
-        {
-          "url": "https://www.cbssports.com/womens-college-basketball/news/womens-college-basketball-rankings-south-carolina-notre-dame/",
-          "title": "Women's college basketball rankings: South Carolina stays at No. 1, Notre Dame drops after ugly weekend",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_RieXiuIEY0Kj4Rk2OE_RhW_JuWZdv7ki5ks513xrrbnpQXb0EFju2_q7sOY"
-        }
-      ]
-    },
-    {
-      "query": "jim cramer stock picks",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T18:00:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/own-spacex-jim-cramer-says-013006262.html",
-        "https://www.thestreet.com/investing/stocks/jim-cramer-makes-stunning-call-nvidia-spacex-stock",
-        "https://247wallst.com/investing/2026/12/16/jim-cramer-just-called-nvidia-and-micron-bears-disguised-as-bulls-their-dirt-cheap-valuations-are-the-tell/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOthSIaJ7Ev6xOnVvJcy9OuTV9OyAGqO4pgPLi8_Cl_6eo0nd4TTN6bfwln2c",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/own-spacex-jim-cramer-says-013006262.html",
-          "title": "‘Own SpaceX’: Jim Cramer Says SPCX Stock Is His Top 10-Year Pick, Calls It an ‘Amazing Company’ and CEO Elon Musk a ‘Visionary’",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOthSIaJ7Ev6xOnVvJcy9OuTV9OyAGqO4pgPLi8_Cl_6eo0nd4TTN6bfwln2c"
-        },
-        {
-          "url": "https://www.thestreet.com/investing/stocks/jim-cramer-makes-stunning-call-nvidia-spacex-stock",
-          "title": "Jim Cramer sends strong signal to Nvidia, SpaceX stock investors",
-          "publisher": "TheStreet",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDc3ovTiq_3YX-iZptDgzsFoZVFj8wMpniVcLNYQVUDQIMCWCeOgr32NY13ZA"
-        },
-        {
-          "url": "https://247wallst.com/investing/2026/12/16/jim-cramer-just-called-nvidia-and-micron-bears-disguised-as-bulls-their-dirt-cheap-valuations-are-the-tell/",
-          "title": "Jim Cramer Just Called Nvidia and Micron \"Bears Disguised as Bulls.\" Their Dirt-Cheap Valuations Are the Tell.",
-          "publisher": "24/7 Wall St.",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlyatPsIgcpCye9SyJE30SjhSvbe54QlzeonMbPm6VsP57UB-_Er48LYemkEA"
-        }
-      ]
-    },
-    {
-      "query": "the pitt season 3 trailer",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T17:50:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/the-pitt-season-3-trailer-robby-noah-wyle-photos-1237255668/",
-        "https://www.hollywoodreporter.com/tv/tv-news/the-pitt-season-3-trailer-noah-wyle-nice-learning-lessons-1236781354/",
-        "https://time.com/article/2026/12/17/the-pitt-season-3-interview/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFhN8ZBhgZhpO_SDFRiHCPMiG5sQLt04yryUPnE1lv4bqOJTkNBfjZKmcTioc",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/the-pitt-season-3-trailer-robby-noah-wyle-photos-1237255668/",
-          "title": "‘The Pitt’ Season 3 Trailer: Robby Is Back & A New Chaotic & Intense ER Shift Begins",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFhN8ZBhgZhpO_SDFRiHCPMiG5sQLt04yryUPnE1lv4bqOJTkNBfjZKmcTioc"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/the-pitt-season-3-trailer-noah-wyle-nice-learning-lessons-1236781354/",
-          "title": "‘The Pitt’ Season Three Trailer: Noah Wyle’s Dr. Robby Talks “Learning Some Lessons” in “Strange,” Emotional Return",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3V-01VBbjq9KoSwVwG0UaJhKI0tWpx8HNNXzKLHuvzKZiZe4EkIXWWfk7pB0"
-        },
-        {
-          "url": "https://time.com/article/2026/12/17/the-pitt-season-3-interview/",
-          "title": "'The Pitt' Will Put Its Doctors to the Test in Season 3",
-          "publisher": "Time Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKsDBT1QYu9K39c4VpAKO-4PGH6aFFOj6PWHvlfXVPfLfIdJD2WQdom6mutHw"
-        }
-      ]
-    },
-    {
-      "query": "rosie o'donnell saved by blake",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T17:50:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/entertainment/rosie-odonnell-nearly-choked-death-pizza-crust-son-blake-saved-her",
-        "https://www.tvinsider.com/1344660/rosie-odonnell-medical-emergency-choking-son-blake-saved-her/",
-        "https://www.yahoo.com/entertainment/videos/rosie-odonnell-almost-choked-death-130000521.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTOlNrFg8cy24hAon7Ey7_iuU8_Dv8vX8-kQBeI7xhxjl3Cc11b-tHoUHNgFU",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/entertainment/rosie-odonnell-nearly-choked-death-pizza-crust-son-blake-saved-her",
-          "title": "Rosie O'Donnell says she nearly choked to death on pizza crust before son Blake saved her",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTOlNrFg8cy24hAon7Ey7_iuU8_Dv8vX8-kQBeI7xhxjl3Cc11b-tHoUHNgFU"
-        },
-        {
-          "url": "https://www.tvinsider.com/1344660/rosie-odonnell-medical-emergency-choking-son-blake-saved-her/",
-          "title": "Rosie O’Donnell Suffers Medical Emergency After Returning to US — and Her Son Saved Her",
-          "publisher": "TV Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQOSCw1raW9s-coHfPlpXL5rzYmQsEiVnlMyRhPg4ogEa0bBDkxOrTIqw6PQo"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/videos/rosie-odonnell-almost-choked-death-130000521.html",
-          "title": "Rosie O'Donnell Almost Choked To Death On Pizza",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0UYeO0cWTSLHijKcVLlpuW9uJMZQoarJ69SvbweC_Bm5pfRiLIeeKl7GqYY8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOVKUIFNQk2cwvCdpR0YjNg42s_Ceo_ekIAaRqD7D6HrJ_MhCuMqS0Bq9BQ5A"
         }
       ]
     }
