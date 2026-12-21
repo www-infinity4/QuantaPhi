@@ -21,3 +21,15 @@
 .shopping-mall #status{margin-bottom:6px}
 .shopping-mall #product h2{line-height:1.2}
 .shopping-mall #photo{height:clamp(130px,24dvh,260px)}
+
+.shopping-mall #budget{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:8px}
+.shopping-mall #budget label{margin:8px 0 0;font-size:14px}
+.shopping-mall #budget :is(input,select){font-size:16px}
+.shopping-mall #offer{padding:12px 14px;background:#143e48;color:#fff;border-radius:12px}
+.shopping-mall #amount{display:block;font-size:28px;font-variant-numeric:tabular-nums}
+.shopping-mall #alternatives{display:grid;gap:5px}
+.shopping-mall #alternatives button{font-size:14px;text-align:left;white-space:normal}
+.shopping-mall details{margin:18px 0}
+.shopping-mall summary{cursor:pointer;font-weight:700;padding:10px 0}
+.shopping-mall #merchant{background:#a5222c;color:white;text-decoration:none;border-radius:10px;padding:12px}
+.shopping-mall [hidden]{display:none!important}

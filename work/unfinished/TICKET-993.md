@@ -6,18 +6,18 @@ state: source_tested
 dot: "🟡"
 progress_percent: 60
 progress_basis: "Browser listing and review tested. No merchant payment settlement."
-sessions_spent: 2
+sessions_spent: 3
 sessions_remaining_estimate: unknown
 agent: "Codex"
 lease_id: null
 fence: null
 lease_expires_at: null
 task_session_id: null
-last_observed_at_utc: "2026-12-20T20:31:32Z"
+last_observed_at_utc: "2026-12-20T21:29:27Z"
 repo: www-infinity4/QuantaPhi
-branch: feat/mall-sandisk-993-1220
+branch: feat/mall-budget-993-1220
 head_sha: null
-base_sha: f0a10f038930377fe46ea0cf04169a06b18df6f2
+base_sha: c4ba5eb1d191724d11170bd401a59d86bb78c036
 pr: null
 merged: false
 deployed: false
@@ -35,3 +35,9 @@ Offline Chromium list persistence, search and merchant links passed at 320, 360 
 After #2308, add three manufacturer catalog entries (URLs and SKU in shopping-mall/hardware.mjs).
 The supplied Google redirect was inaccessible. Checked the matching black 128 GB model and both supporting models against SanDisk directly. Independent editorial selections, no paid placement, live prices, tracking or payment integration. Confirm media permissions before release.
 Offline Chromium scripts/mall-window.py passed 320/360/393/1280 with actual mall modules and an isolated homepage guide, external images blocked and synthetic audio. Remaining work includes Android radio, production readback and the existing merchant dependency. No deployment claimed.
+
+
+## Budget and comparisons · 2026-12-20
+Stacked on #2340. 15 US item references and 17 directories. Independent picks only.
+Weekly manual review of compare.mjs due before 2026-12-27 UTC. Recheck each listing, size, availability and USD price at its source before renewing individual dates. Use a separate dated batch for future imports. Retail prices from merchant listings and shopping feeds are estimates. No live inventory, automated MCP ingestion, endorsements, payments or fulfillment.
+Chromium mall-window.py covers 320/360/393/1280, estimated totals, expiration, comparison, seller links, save/restore, guide and synthetic audio. Next verify real Android return, media, more SKUs and provider agreements. No deployment or settlement evidence. Overall issue remains yellow at 60%.
