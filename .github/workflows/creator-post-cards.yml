@@ -89,7 +89,7 @@ jobs:
           node --check workers/family-parenting-tv/worker.mjs
       - name: Verify database, placement and source integration
         run: node --test test/destiny-barba-channel-card.test.mjs test/milk-mamas-quick-card.test.mjs test/family-parenting-tv.test.mjs test/youtube-creator-quick-cards.test.mjs test/youtube-owner-five-links-20261121.test.mjs test/julie-deru-quick-cards.test.mjs test/youtube-creator-mixed.test.mjs test/creator-posts.test.mjs test/source-quick-cards.test.mjs test/quanta-card-feed.test.mjs test/quanta-card-experience.test.mjs test/oracle-placement-engine.test.mjs test/oracle-feed-persistence.test.mjs test/cardone-offer.test.cjs test/unfinished-ledger.test.mjs
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
       - name: Install browser tools
