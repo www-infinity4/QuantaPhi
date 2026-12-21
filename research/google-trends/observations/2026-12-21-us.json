@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-21T12:01:09.937793Z",
+  "checked_at": "2026-12-21T12:34:31.377919Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "weather forecast",
+      "query": "luongo",
       "approx_searches": "100+",
-      "published_at": "2026-12-21T11:40:00Z",
+      "published_at": "2026-12-21T12:20:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/news/videos/wpri-12-weather-now-12-091000397.html",
-        "https://www.newsbreak.com/13-on-your-side-524574/5082752295269-13-on-your-side-forecast-quiet-monday-travel-impacts-ahead-for-christmas-eve",
-        "https://www.aol.com/articles/heavy-rain-strong-winds-expected-022944000.html"
+        "https://www.radioamica.it/palermo-i-carabinieri-del-radiomobile-portano-doni-ai-piccoli-delloncoematologia-pediatrica-e-regalano-un-monitor-al-reparto/",
+        "https://www.100torri.it/2026/12/20/torino-cirie-e-chivasso-torna-liniziativa-di-babbo-natale-con-i-carabinieri-nei-reparti-pediatrici/",
+        "https://www.costaviolanews.it/locri-i-carabinieri-in-visita-ai-piccoli-pazienti-del-reparto-di-pediatria-un-gesto-di-vicinanza-e-solidarieta/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1eBWRSgJotjFQOAwLzVoYOZnI6kdpv0NmukY5VhlnXu-OM42UTA3YuF07r3s",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjGZ6W5kjwpB-Klp6WhkdPgro2Cp495N27mA-CFhL_c8e9QePkH9YgtfP31Z8",
+      "image_credit": "- Amica News",
       "news": [
         {
-          "url": "https://www.yahoo.com/news/videos/wpri-12-weather-now-12-091000397.html",
-          "title": "WPRI 12 Weather Now 12/21/26: Early showers to sun today, gusty",
+          "url": "https://www.radioamica.it/palermo-i-carabinieri-del-radiomobile-portano-doni-ai-piccoli-delloncoematologia-pediatrica-e-regalano-un-monitor-al-reparto/",
+          "title": "Palermo, i Carabinieri del Radiomobile portano doni ai piccoli dell’Oncoematologia Pediatrica e regalano un monitor al reparto",
+          "publisher": "- Amica News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjGZ6W5kjwpB-Klp6WhkdPgro2Cp495N27mA-CFhL_c8e9QePkH9YgtfP31Z8"
+        },
+        {
+          "url": "https://www.100torri.it/2026/12/20/torino-cirie-e-chivasso-torna-liniziativa-di-babbo-natale-con-i-carabinieri-nei-reparti-pediatrici/",
+          "title": "TORINO, CIRIÈ E CHIVASSO. TORNA L’INIZIATIVA DI BABBO NATALE CON I CARABINIERI NEI REPARTI PEDIATRICI",
+          "publisher": "CentoTorri",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSurSHZ-piqlzhi6UalA4AWPqgrzZVsaNPenaSPTOc7AHyhULAHNZ_x4qL8G8I"
+        },
+        {
+          "url": "https://www.costaviolanews.it/locri-i-carabinieri-in-visita-ai-piccoli-pazienti-del-reparto-di-pediatria-un-gesto-di-vicinanza-e-solidarieta/",
+          "title": "Locri, i Carabinieri in visita ai piccoli pazienti del reparto di pediatria: un gesto di vicinanza e solidarietà",
+          "publisher": "Costa Viola News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQStaFudOZTcEvT_pQ81MEJ6MOG9Lif0nooSgidK-1xfEZ4rJAWCdcelcX-KvE"
+        }
+      ]
+    },
+    {
+      "query": "wcax",
+      "approx_searches": "100+",
+      "published_at": "2026-12-21T12:20:00Z",
+      "related_news_urls": [
+        "https://www.wcax.com/2026/12/19/landmark-cheese-knocked-off-its-block/",
+        "https://www.nbcboston.com/news/local/vermont-cheese-maple-syrup-crime/4066449/",
+        "https://www.mynbc5.com/article/photos-damage-dakin-farm-ferrisburgh/74750767"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLzu7Qgbx7snqD_QuMgsBjIuQHlOFi6EA0n_I6_BkdiSkEJ1nXnv6kU4IGw5g",
+      "image_credit": "WCAX",
+      "news": [
+        {
+          "url": "https://www.wcax.com/2026/12/19/landmark-cheese-knocked-off-its-block/",
+          "title": "Landmark cheese knocked off its block",
+          "publisher": "WCAX",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLzu7Qgbx7snqD_QuMgsBjIuQHlOFi6EA0n_I6_BkdiSkEJ1nXnv6kU4IGw5g"
+        },
+        {
+          "url": "https://www.nbcboston.com/news/local/vermont-cheese-maple-syrup-crime/4066449/",
+          "title": "Large cheese, maple syrup displays damaged outside Vermont farm",
+          "publisher": "NBC Boston",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbRbcsKxx--ciyc3abODkEZU6rsVmGsxsl-K3B3sArwUAFt7jlGFq4xTWjdr4"
+        },
+        {
+          "url": "https://www.mynbc5.com/article/photos-damage-dakin-farm-ferrisburgh/74750767",
+          "title": "Photos: Damage to maple syrup, cheese displays at Dakin Farms",
+          "publisher": "WPTZ",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-vzQGpwBoZ4DPsvZX7NCdmOnveA_cY6ayWU2Trp9siy-w1un7rgM0ydFCR2M"
+        }
+      ]
+    },
+    {
+      "query": "sony playstation",
+      "approx_searches": "500+",
+      "published_at": "2026-12-21T12:10:00Z",
+      "related_news_urls": [
+        "https://www.notebookcheck.net/PlayStation-celebrates-physical-games-in-deleted-post-despite-ending-PS5-disc-sales.1484644.0.html",
+        "https://kotaku.com/physical-disc-sales-are-surging-all-over-except-for-gaming-2001011422",
+        "https://www.thegamer.com/playstation-christmas-tweet-backlash-deleted-physical-games-memories/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcmKJpncFKTvMrkKYP2-NfXRGz0SPjxeJphvDktjsHyqOlTGP1F2CXK3sqXv4",
+      "image_credit": "Notebookcheck",
+      "news": [
+        {
+          "url": "https://www.notebookcheck.net/PlayStation-celebrates-physical-games-in-deleted-post-despite-ending-PS5-disc-sales.1484644.0.html",
+          "title": "PlayStation celebrates physical games in deleted post despite ending PS5 disc sales",
+          "publisher": "Notebookcheck",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcmKJpncFKTvMrkKYP2-NfXRGz0SPjxeJphvDktjsHyqOlTGP1F2CXK3sqXv4"
+        },
+        {
+          "url": "https://kotaku.com/physical-disc-sales-are-surging-all-over-except-for-gaming-2001011422",
+          "title": "Physical Disc Sales Are Surging All Over… Except For Gaming",
+          "publisher": "Kotaku",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwhaG2TbyWFddPwSe02oioA4niVJDZrvZyKjoZc2dFQopWspgPK9OzelTV2Y0"
+        },
+        {
+          "url": "https://www.thegamer.com/playstation-christmas-tweet-backlash-deleted-physical-games-memories/",
+          "title": "PlayStation Briefly Forgets It’s Killing Physical Games With Awkward Tweet",
+          "publisher": "TheGamer",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuvMMJWGAeG6B-Zl9Dt9ppVKV3NnoqHpQDjy651GfXfzA6hHjmk3dEEo1_BXg"
+        }
+      ]
+    },
+    {
+      "query": "mrvl stock",
+      "approx_searches": "100+",
+      "published_at": "2026-12-21T12:10:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/technology/ai/articles/biggest-ai-opportunity-2027-might-180342682.html",
+        "https://www.barchart.com/story/news/9339743/down-39-in-the-past-6-months-bank-of-america-says-its-time-to-buy-the-dip-in-marvell-stock",
+        "https://www.trefis.com/stock/mrvl/articles/636723/is-marvell-stock-stronger-than-it-looks/2026-12-18"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-ET2QWx-0_zliNPu3bvvxWDFMIMzs8qa50X7lmmMN99-uJjOuSwRG8R7qX0Q",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/biggest-ai-opportunity-2027-might-180342682.html",
+          "title": "The Biggest AI Opportunity of 2027 Might Not Be Where You Think",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-ET2QWx-0_zliNPu3bvvxWDFMIMzs8qa50X7lmmMN99-uJjOuSwRG8R7qX0Q"
+        },
+        {
+          "url": "https://www.barchart.com/story/news/9339743/down-39-in-the-past-6-months-bank-of-america-says-its-time-to-buy-the-dip-in-marvell-stock",
+          "title": "Down 39% in the Past 6 Months, Bank of America Says It’s Time to Buy the Dip in Marvell Stock",
+          "publisher": "Barchart.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmvO_aaWn_oe9mo0Xy72mzmhjOysku2HBK5Bk1ek0nBf0o5wuLG0t4OydtXxw"
+        },
+        {
+          "url": "https://www.trefis.com/stock/mrvl/articles/636723/is-marvell-stock-stronger-than-it-looks/2026-12-18",
+          "title": "Is Marvell Stock Stronger Than It Looks?",
+          "publisher": "Trefis",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRf2VZLJrkF8ng3MkLCQENhECs_3TA7WVyAqZM6YmspkHiEkYj_RUFUSVWhkZQ"
+        }
+      ]
+    },
+    {
+      "query": "mohamed mounir",
+      "approx_searches": "100+",
+      "published_at": "2026-12-21T12:10:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/arabic/articles/cr9d7nqwgp87o",
+        "https://www.aljazeera.net/arts/2026/12/21/%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%84%D9%81%D9%86%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1",
+        "https://www.youm7.com/story/2026/12/21/%D8%B5%D9%88%D8%AA-%D9%85%D8%B5%D8%B1-%D8%A8%D8%B9%D9%8A%D9%88%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%83%D9%8A%D9%81-%D9%88%D8%AF%D8%B9%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D9%83%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D9%8A%D9%86%D8%AC/7663494"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZZOqjEIGNUTf0EkIbJIqACnRUEWPn5_mBd6RTVDmrvvW630talo8AIgFNI5Q",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/arabic/articles/cr9d7nqwgp87o",
+          "title": "رفض أن يغيّر شكله، فغيّر شكل الموسيقى... وداعاً محمد منير",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZZOqjEIGNUTf0EkIbJIqACnRUEWPn5_mBd6RTVDmrvvW630talo8AIgFNI5Q"
+        },
+        {
+          "url": "https://www.aljazeera.net/arts/2026/12/21/%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%84%D9%81%D9%86%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1",
+          "title": "رحيل \"الكينغ\".. وفاة الفنان المصري محمد منير عن 72 عاما",
+          "publisher": "الجزيرة نت",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3lYGyeMez92Wla1nYo-3xE7y_uTax7h9xoMUi_X7FsxbYGTZndjiWdfMNd3c"
+        },
+        {
+          "url": "https://www.youm7.com/story/2026/12/21/%D8%B5%D9%88%D8%AA-%D9%85%D8%B5%D8%B1-%D8%A8%D8%B9%D9%8A%D9%88%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%83%D9%8A%D9%81-%D9%88%D8%AF%D8%B9%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D9%83%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D9%8A%D9%86%D8%AC/7663494",
+          "title": "صوت مصر بعيون العالم.. كيف ودعت المنصات الوكالات الدولية الكينج محمد منير؟",
+          "publisher": "اليوم السابع",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8j27986mKKxaxAhwq8sfP_9J75w8JTRvUoRYMbg8u5Lv8fogFXukR01dTmUM"
+        }
+      ]
+    },
+    {
+      "query": "mcentee",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-21T12:10:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html",
+        "https://www.npr.org/2026/12/21/nx-s1-6087146/vice-president-jd-vance-faces-jeers-at-turning-point-usa-event",
+        "https://www.bbc.com/news/articles/c933g3k08dd7o"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShpgH_WZIVhYr_0LRISsEYbsPthMpsEoq9Z7zhSh5kBEMdt-nDWlYEq_rwMnE",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html",
+          "title": "John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShpgH_WZIVhYr_0LRISsEYbsPthMpsEoq9Z7zhSh5kBEMdt-nDWlYEq_rwMnE"
+        },
+        {
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6087146/vice-president-jd-vance-faces-jeers-at-turning-point-usa-event",
+          "title": "Vice President JD Vance faces jeers at Turning Point USA event",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": null
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/c933g3k08dd7o",
+          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBOP_0LEmAJ9Q9aR0l3DL1gscUpyLwX5gMFwBDf59GZhFVtb7kiqFO9tiKE7s"
+        }
+      ]
+    },
+    {
+      "query": "boston red sox",
+      "approx_searches": "100+",
+      "published_at": "2026-12-21T12:00:00Z",
+      "related_news_urls": [
+        "https://talksox.com/boston-red-sox-news/red-sox/ranking-3-best-and-3-worst-contracts-on-red-soxs-roster-r3784/",
+        "https://sports.yahoo.com/mlb/articles/international-amateur-signing-period-suspension-015016989.html",
+        "https://en.albat.com/thebigs/mlb-unveils-the-blueprint-for-the-international-draft-it-wants-to-push-in-the-next-collective-bargaining-agreement-20261220-0026.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOApnoHJHOM8UJoxdFmeTr8gbYpSi8pU7BNH3Ij-iJIg9qBYohcCNwStenal4",
+      "image_credit": "Talk Sox",
+      "news": [
+        {
+          "url": "https://talksox.com/boston-red-sox-news/red-sox/ranking-3-best-and-3-worst-contracts-on-red-soxs-roster-r3784/",
+          "title": "Ranking 3 Best and 3 Worst Contracts on Red Sox's Roster",
+          "publisher": "Talk Sox",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOApnoHJHOM8UJoxdFmeTr8gbYpSi8pU7BNH3Ij-iJIg9qBYohcCNwStenal4"
+        },
+        {
+          "url": "https://sports.yahoo.com/mlb/articles/international-amateur-signing-period-suspension-015016989.html",
+          "title": "How International Amateur Signing Period Suspension Impacts Boston Red Sox",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxoy3J1RHyJV_RNu3ypefNcdmTRZ6uxYGGwkWnflaMFTV0NP9THvqw0DnfpjY"
+        },
+        {
+          "url": "https://en.albat.com/thebigs/mlb-unveils-the-blueprint-for-the-international-draft-it-wants-to-push-in-the-next-collective-bargaining-agreement-20261220-0026.html",
+          "title": "MLB Unveils the Blueprint for the International Draft It Wants to Push in the Next Collective Bargaining Agreement",
+          "publisher": "Al Bat",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvdVPaz3LeRqWRPZNryBoNcU-aFBxSrVRDMqkrjRYEpIZQdp0SO-x9NA4rwZQ"
+        }
+      ]
+    },
+    {
+      "query": "orlando health",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T11:40:00Z",
+      "related_news_urls": [
+        "https://www.wesh.com/article/orlando-health-cyber-event-system-outage/74757425",
+        "https://www.yahoo.com/news/articles/orlando-health-reports-cyber-event-095157918.html",
+        "https://www.fox35orlando.com/news/cyber-event-disrupts-orlando-health-electronic-systems-phone-lines"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBifEv92RaB5WqPRpqeaISrvxQqt7Gq8VHAtwrlmnMxXVciiU_a7u_UDg2X1M",
+      "image_credit": "WESH",
+      "news": [
+        {
+          "url": "https://www.wesh.com/article/orlando-health-cyber-event-system-outage/74757425",
+          "title": "Orlando Health reports 'cyber event' disrupting electronic systems, phone lines",
+          "publisher": "WESH",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBifEv92RaB5WqPRpqeaISrvxQqt7Gq8VHAtwrlmnMxXVciiU_a7u_UDg2X1M"
+        },
+        {
+          "url": "https://www.yahoo.com/news/articles/orlando-health-reports-cyber-event-095157918.html",
+          "title": "Orlando Health reports ‘cyber event’ impacting systems",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1eBWRSgJotjFQOAwLzVoYOZnI6kdpv0NmukY5VhlnXu-OM42UTA3YuF07r3s"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRppYWEl-dkOQATHDE4YJLeqeLhyXgS0BTmWboh5xK0hjGaXpX8GEv5tgDNUug"
         },
         {
-          "url": "https://www.newsbreak.com/13-on-your-side-524574/5082752295269-13-on-your-side-forecast-quiet-monday-travel-impacts-ahead-for-christmas-eve",
-          "title": "13 ON YOUR SIDE Forecast: Quiet Monday, travel impacts ahead for Christmas Eve",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://www.fox35orlando.com/news/cyber-event-disrupts-orlando-health-electronic-systems-phone-lines",
+          "title": "'Cyber event' disrupts Orlando Health electronic systems, phone lines",
+          "publisher": "FOX 35 Orlando",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQAqCFT-taK1mMKs6bKbjX8XPvR6lwFqMI2fF6phqIPHdETMrKOTEQqGUpE9Q"
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "query": "weather forecast",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T11:40:00Z",
+      "related_news_urls": [
+        "https://www.explorejeffersonpa.com/sponsored/2026/12/21/7-day-weather-forecast-for-jefferson-county-3942-185673/",
+        "https://www.explorejeffersonpa.com/sponsored/2026/12/20/7-day-weather-forecast-for-jefferson-county-3941-185654/",
+        "https://www.explorejeffersonpa.com/sponsored/2026/12/19/7-day-weather-forecast-for-jefferson-county-3940-185569/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpQCsqbOJwCVMkFrwdfjwbEYGnCdmUU7qsMpDGd6dt62vd9B0bZhPhojLNdPA",
+      "image_credit": "exploreJefferson",
+      "news": [
+        {
+          "url": "https://www.explorejeffersonpa.com/sponsored/2026/12/21/7-day-weather-forecast-for-jefferson-county-3942-185673/",
+          "title": "7-Day Weather Forecast for Jefferson County",
+          "publisher": "exploreJefferson",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpQCsqbOJwCVMkFrwdfjwbEYGnCdmUU7qsMpDGd6dt62vd9B0bZhPhojLNdPA"
         },
         {
-          "url": "https://www.aol.com/articles/heavy-rain-strong-winds-expected-022944000.html",
-          "title": "Heavy rain, strong winds to continue overnight Monday",
-          "publisher": "AOL.com",
+          "url": "https://www.explorejeffersonpa.com/sponsored/2026/12/20/7-day-weather-forecast-for-jefferson-county-3941-185654/",
+          "title": "7-Day Weather Forecast for Jefferson County",
+          "publisher": "exploreJefferson",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT44VBVmzveTL3hCFe_pWY8WHZAOfgIUUe5RQBO77qg4PpT6BNNTkl_2ACHqvo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDQHd2hHk1JHib1Nr7dPKjm1S3PVZhmmEK1UrwYEXHuMxhI_Y9tHfUXr9D1os"
+        },
+        {
+          "url": "https://www.explorejeffersonpa.com/sponsored/2026/12/19/7-day-weather-forecast-for-jefferson-county-3940-185569/",
+          "title": "7-Day Weather Forecast for Jefferson County",
+          "publisher": "exploreJefferson",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpQCsqbOJwCVMkFrwdfjwbEYGnCdmUU7qsMpDGd6dt62vd9B0bZhPhojLNdPA"
         }
       ]
     },
     {
       "query": "dallas weather",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-21T11:40:00Z",
       "related_news_urls": [
-        "https://www.fox4news.com/weather/dallas-weather-severe-storms-could-impact-christmas-travel-ahead-arctic-blast",
-        "https://www.ksat.com/weather/2026/12/20/from-the-80s-to-feezing-a-big-christmas-cooldown-is-coming/",
-        "https://www.kwtx.com/2026/12/20/first-alert-weather-day-tuesday-december-22nd/"
+        "https://www.fox7austin.com/weather/austin-weather-severe-storms-could-disrupt-christmas-travel-ahead-arctic-blast",
+        "https://www.yahoo.com/news/weather-news/articles/texas-faces-severe-storms-snow-111657148.html",
+        "https://www.kxan.com/weather/forecast/cold-front-this-week-brings-severe-risk/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRn2M6RmbSlmxoQqFocyXbKOtITCtpbpuMkkrvl7PwHm7q09e_dwHGxryPiLCA",
-      "image_credit": "FOX 4 News Dallas-Fort Worth",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsODgiBtPDWndkmfz0OuNmNajqvgmVEV-CA84Jl91UWo8WhZtoVRBGlIfnfNs",
+      "image_credit": "FOX 7 Austin",
       "news": [
         {
-          "url": "https://www.fox4news.com/weather/dallas-weather-severe-storms-could-impact-christmas-travel-ahead-arctic-blast",
-          "title": "Dallas weather: Severe storms could impact Christmas travel ahead of Arctic blast",
-          "publisher": "FOX 4 News Dallas-Fort Worth",
+          "url": "https://www.fox7austin.com/weather/austin-weather-severe-storms-could-disrupt-christmas-travel-ahead-arctic-blast",
+          "title": "Austin weather: Severe storms could disrupt Christmas travel ahead of Arctic blast",
+          "publisher": "FOX 7 Austin",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRn2M6RmbSlmxoQqFocyXbKOtITCtpbpuMkkrvl7PwHm7q09e_dwHGxryPiLCA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsODgiBtPDWndkmfz0OuNmNajqvgmVEV-CA84Jl91UWo8WhZtoVRBGlIfnfNs"
         },
         {
-          "url": "https://www.ksat.com/weather/2026/12/20/from-the-80s-to-feezing-a-big-christmas-cooldown-is-coming/",
-          "title": "Few showers today, before a storm risk Tuesday",
-          "publisher": "KSAT",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzzLA9rTje3AghRZ8CRnyG20_pIX6wB77Npx_1jGNI_Bl6KaKHWLuDGtzMHcc"
-        },
-        {
-          "url": "https://www.kwtx.com/2026/12/20/first-alert-weather-day-tuesday-december-22nd/",
-          "title": "FIRST ALERT WEATHER DAY: Tuesday, December 22nd",
-          "publisher": "KWTX",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRa0XOz5thsNitckwb4n6YMwNOFJN2qlMvLvJSzZ_HDepgPtMZcBPIgBYuybcQ"
-        }
-      ]
-    },
-    {
-      "query": "pick 3",
-      "approx_searches": "100+",
-      "published_at": "2026-12-21T11:30:00Z",
-      "related_news_urls": [
-        "https://www.kitsapsun.com/story/news/local/2026/12/21/washington-lottery-results-sunday-december-20-2026/93329192007/",
-        "https://www.theunionstar.com/hit-5-jackpot-survives-washington-lottery-winning-numbers-for-december-19-2026-pick-3-9-2-8-hit-5-10-27-31-37-39-did-you-win/",
-        "https://www.mcgoo.com.au/check-your-ticket-now-washington-lottery-winning-numbers-for-december-20-2026-pick-3-1-1-8-hit-5-4-6-10-11-39-did-you-win/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZj0XxLqorM9WGbJcmGfWrf0yzZqoTMRyJtN1Q9hLwVlILM0V6MsDdRR8vCw0",
-      "image_credit": "Kitsap Sun",
-      "news": [
-        {
-          "url": "https://www.kitsapsun.com/story/news/local/2026/12/21/washington-lottery-results-sunday-december-20-2026/93329192007/",
-          "title": "Washington Lottery Cash Pop, Pick 3 results for Dec. 20, 2026",
-          "publisher": "Kitsap Sun",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZj0XxLqorM9WGbJcmGfWrf0yzZqoTMRyJtN1Q9hLwVlILM0V6MsDdRR8vCw0"
-        },
-        {
-          "url": "https://www.theunionstar.com/hit-5-jackpot-survives-washington-lottery-winning-numbers-for-december-19-2026-pick-3-9-2-8-hit-5-10-27-31-37-39-did-you-win/",
-          "title": "Hit 5 Jackpot Survives — Washington Lottery Winning Numbers for December 19, 2026: Pick 3 9-2-8, Hit 5 10-27-31-37-39 — Did You Win?",
-          "publisher": "The Union Star",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSb3BtM2VATB4_4X8On3MZ7TY2mbekjFT5JAMpdbvZapZPOi4l7fRmrAkKO1Fk"
-        },
-        {
-          "url": "https://www.mcgoo.com.au/check-your-ticket-now-washington-lottery-winning-numbers-for-december-20-2026-pick-3-1-1-8-hit-5-4-6-10-11-39-did-you-win/",
-          "title": "Check Your Ticket Now — Washington Lottery Winning Numbers for December 20, 2026: Pick 3 1-1-8, Hit 5 4-6-10-11-39 — Did You Win?",
-          "publisher": "www.mcgoo.com.au",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYYTCoJZoVCpFTslwwRxI5z2LGF6XVmDQ8Zd2_7GjCpJuCAdOXFHw-tEc4m8E"
-        }
-      ]
-    },
-    {
-      "query": "wnba",
-      "approx_searches": "100+",
-      "published_at": "2026-12-21T11:20:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/wnba/articles/jemele-hill-says-angel-reese-113155031.html",
-        "https://www.newsbreak.com/essentially-sports-363861119/5082418503709-beyond-caitlin-clark-there-is-a-hunger-veteran-espn-host-breaks-down-angel-reese-s-one-advantage-fever-star-can-t-match-outside-wnba",
-        "https://www.sportskeeda.com/us/wnba/news-she-wasn-t-lying-jemele-hill-backs-angel-reese-s-infamous-remarks-about-deserving-credit-wnba-growth"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcacvHdGGftByIIVH8DAjn-7eFdBtRoNFotDS2B7JgKbHqXEtAkpaUl6qKYss",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/wnba/articles/jemele-hill-says-angel-reese-113155031.html",
-          "title": "Jemele Hill says Angel Reese proved there’s ‘hunger and thirst’ beyond Caitlin Clark in WNBA",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcacvHdGGftByIIVH8DAjn-7eFdBtRoNFotDS2B7JgKbHqXEtAkpaUl6qKYss"
-        },
-        {
-          "url": "https://www.newsbreak.com/essentially-sports-363861119/5082418503709-beyond-caitlin-clark-there-is-a-hunger-veteran-espn-host-breaks-down-angel-reese-s-one-advantage-fever-star-can-t-match-outside-wnba",
-          "title": "“Beyond Caitlin Clark, There is a Hunger”: Veteran ESPN Host Breaks Down Angel Reese’s One Advantage Fever Star Can’t Match Outside WNBA",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzuJwS6uh91KWHmISvAuscd1sO__Ss5EXXMs8SOun-HYluRN9rOB6wt9HqTWs"
-        },
-        {
-          "url": "https://www.sportskeeda.com/us/wnba/news-she-wasn-t-lying-jemele-hill-backs-angel-reese-s-infamous-remarks-about-deserving-credit-wnba-growth",
-          "title": "\"She Wasn't Lying\" - Jemele Hill Backs Angel Reese's Infamous Remarks About Deserving Credit for WNBA Growth",
-          "publisher": "Sportskeeda",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4yXTVv7C9xkpFH_jQnT0lU-N0RLtbAFZh10KKpi8Eynyd5Xf6m7R_G2wDu1k"
-        }
-      ]
-    },
-    {
-      "query": "indiana fever",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T11:10:00Z",
-      "related_news_urls": [
-        "https://www.indystar.com/story/sports/basketball/wnba/fever/2026/12/21/who-could-indiana-fever-target-in-wnba-free-agency/92384831007/",
-        "https://bleacherreport.com/articles/25546410-potential-landing-spots-kelsey-mitchell",
-        "https://sports.yahoo.com/wnba/articles/kelsey-mitchell-responds-personal-decision-024231790.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT01FoCinVWR36hiRFU30pUyhB_eSu8SDCst9xqJLdT1P-HWgUOCkk3bsqwjIw",
-      "image_credit": "IndyStar",
-      "news": [
-        {
-          "url": "https://www.indystar.com/story/sports/basketball/wnba/fever/2026/12/21/who-could-indiana-fever-target-in-wnba-free-agency/92384831007/",
-          "title": "Who could the Indiana Fever target in free agency? MVP candidates, hometown favorites",
-          "publisher": "IndyStar",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT01FoCinVWR36hiRFU30pUyhB_eSu8SDCst9xqJLdT1P-HWgUOCkk3bsqwjIw"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25546410-potential-landing-spots-kelsey-mitchell",
-          "title": "Potential Landing Spots for Kelsey Mitchell",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFJSWSfQFHCs4fXGI3L27e01Z6Z5aeTVvwC0EN3skJx3Uja6X8MwsmKe_a66s"
-        },
-        {
-          "url": "https://sports.yahoo.com/wnba/articles/kelsey-mitchell-responds-personal-decision-024231790.html",
-          "title": "Kelsey Mitchell Responds to Personal Decision by Indiana Fever Assistant Coach",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-_9UAEjANU-Bc5yxs3_f-KojGWBZ0xrOeS6LVr4jLfh94aDo8ZuxnSWZPt_s"
-        }
-      ]
-    },
-    {
-      "query": "buffalo bills news",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-21T11:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50835505/buffalo-bills-hold-outlast-chicago-bears-get-12-2",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-defends-onside-kick-decision-gave-us-the-opportunity-to-control-the-game",
-        "https://www.nfl.com/news/bills-clinch-afc-east-playoff-berth-win-bears"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSSXSrs0VAG2AWorjSRQ8O5oUmiHYJ1ZsOdPoFSuoxtN6Z9VbZ4B4W7gWElNE",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50835505/buffalo-bills-hold-outlast-chicago-bears-get-12-2",
-          "title": "Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSSXSrs0VAG2AWorjSRQ8O5oUmiHYJ1ZsOdPoFSuoxtN6Z9VbZ4B4W7gWElNE"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-defends-onside-kick-decision-gave-us-the-opportunity-to-control-the-game",
-          "title": "Ben Johnson defends onside kick decision: Gave us the opportunity to control the game",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLKuqMQ0LCJaHX90hRcBoq2MD2vNiGz0_g8lD5jdQt87LCxI02Wb_R6XXAslg"
-        },
-        {
-          "url": "https://www.nfl.com/news/bills-clinch-afc-east-playoff-berth-win-bears",
-          "title": "Bills clinch sixth AFC East title in seven years, are first AFC team to secure playoff berth",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSy0__K1yL56oUzR0NGvnZ4FpgcsL5EVxOdjw50do2bQT4Nn4P5hkXtz2ZH1ZE"
-        }
-      ]
-    },
-    {
-      "query": "kim mulkey",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-21T11:00:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/lsu/longformarticle/lsu-tigers-womens-basketball-everything-kim-mulkey-said-after-beating-geno-auriemma-uconn-huskies-294681548/",
-        "https://www.espn.com/womens-college-basketball/story/_/id/50842989/auriemma-again-points-discipline-uconn-falls-lsu",
-        "https://www.ctinsider.com/sports/uconn-womens-basketball/article/lsu-nashville-score-uconn-vs-lsu-22590446.php"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNMXQuP2AKen6KESQN5pRXtEBGKR9x3mJRXLO_LdMWzuLSBi73ZoIT8L2twaU",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/lsu/longformarticle/lsu-tigers-womens-basketball-everything-kim-mulkey-said-after-beating-geno-auriemma-uconn-huskies-294681548/",
-          "title": "Everything Kim Mulkey said after No. 7 LSU’s statement win over Geno Auriemma and UConn",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNMXQuP2AKen6KESQN5pRXtEBGKR9x3mJRXLO_LdMWzuLSBi73ZoIT8L2twaU"
-        },
-        {
-          "url": "https://www.espn.com/womens-college-basketball/story/_/id/50842989/auriemma-again-points-discipline-uconn-falls-lsu",
-          "title": "Auriemma again points to discipline as UConn falls to LSU",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTF2i--RVoPsaP5wXDW_mVpHkTGNT_sz2sK9rXeQNzK17a3zkXs4XqQCNbTN8A"
-        },
-        {
-          "url": "https://www.ctinsider.com/sports/uconn-womens-basketball/article/lsu-nashville-score-uconn-vs-lsu-22590446.php",
-          "title": "UConn women's basketball drops to 9-5 with loss to LSU",
-          "publisher": "CT Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-srdjEawvmpGU8QeKTwD9a-xxQ4Ca0TMXnpDYZHbDR2QVcOtz7PpIichTSjE"
-        }
-      ]
-    },
-    {
-      "query": "is christmas eve a federal holiday",
-      "approx_searches": "100+",
-      "published_at": "2026-12-21T11:00:00Z",
-      "related_news_urls": [
-        "https://www.fastcompany.com/91657830/is-christmas-eve-2026-federal-holiday-trump-executive-order-gives-some-workers-time-off",
-        "https://www.newsobserver.com/news/local/article318604526.html",
-        "https://www.fedweek.com/issue-briefs/opm-addresses-pay-and-leave-issues-for-christmas-eve-day-off/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSAJPNkEWBDW7xphkEbfHDzcFHYRlF1uMJdO83Rmj2kblfEd5wffyMqf1D9nLU",
-      "image_credit": "Fast Company",
-      "news": [
-        {
-          "url": "https://www.fastcompany.com/91657830/is-christmas-eve-2026-federal-holiday-trump-executive-order-gives-some-workers-time-off",
-          "title": "Is Christmas Eve a federal holiday? Trump 2026 executive order gives some workers time off",
-          "publisher": "Fast Company",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSAJPNkEWBDW7xphkEbfHDzcFHYRlF1uMJdO83Rmj2kblfEd5wffyMqf1D9nLU"
-        },
-        {
-          "url": "https://www.newsobserver.com/news/local/article318604526.html",
-          "title": "Trump made Christmas Eve a federal holiday. Which workers get a day off in NC?",
-          "publisher": "Raleigh News & Observer",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPurL2kHWUFcdLtDBK2LFnNfHh-GmzqmCM7nFnYhaupfX5AEUnZ1BZJKANSbI"
-        },
-        {
-          "url": "https://www.fedweek.com/issue-briefs/opm-addresses-pay-and-leave-issues-for-christmas-eve-day-off/",
-          "title": "OPM Addresses Pay and Leave Issues for Christmas Eve Day Off",
-          "publisher": "FEDweek",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRU-SxBPDv6TysDq-iGXKPU0YHeXI1NDfObWu9a5406p2x5UxvzBInTjIHVlsA"
-        }
-      ]
-    },
-    {
-      "query": "weekend box office",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-21T11:00:00Z",
-      "related_news_urls": [
-        "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-1/",
-        "https://www.yahoo.com/entertainment/movies/article/avengers-doomsday-nears-1-billion-as-dunesday-makes-box-office-history-095702924.html",
-        "https://www.boxofficepro.com/early-weekend-estimates-domestic-box-office-on-pace-for-record-weekend-as-avengers-doomsday-tracks-to-377m-dune-part-three-to-79m-debuts/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSl-BM8zrDW_3PPh6oT4FH5mRVvPNaXg9cAYBeiFcdllvpimQOLmPT3zjecQbI",
-      "image_credit": "Rotten Tomatoes",
-      "news": [
-        {
-          "url": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-1/",
-          "title": "Weekend Box Office: Avengers: Doomsday Scores the Biggest Opening Weekend of All Time",
-          "publisher": "Rotten Tomatoes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSl-BM8zrDW_3PPh6oT4FH5mRVvPNaXg9cAYBeiFcdllvpimQOLmPT3zjecQbI"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/article/avengers-doomsday-nears-1-billion-as-dunesday-makes-box-office-history-095702924.html",
-          "title": "'Avengers: Doomsday' nears $1 billion as 'Dunesday' makes box office history",
+          "url": "https://www.yahoo.com/news/weather-news/articles/texas-faces-severe-storms-snow-111657148.html",
+          "title": "Texas faces severe storms, snow and a Christmas freeze. Here's where.",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBhQ7C6DV3qlR7unHMXKbUogNa1vHOKxJehgbGV6VBoqj5h8iZ3iG0QpmpwBQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlQRsVNSjH1UHLK2-jE3QEJOvWtyk7uVeutucYtAPKKaCSGf5uwfGMM_uWo98"
         },
         {
-          "url": "https://www.boxofficepro.com/early-weekend-estimates-domestic-box-office-on-pace-for-record-weekend-as-avengers-doomsday-tracks-to-377m-dune-part-three-to-79m-debuts/",
-          "title": "Early Weekend Estimates: Domestic Box Office on Pace for Record Weekend as AVENGERS: DOOMSDAY Track to $377M, DUNE: PART THREE to $79M Debuts",
-          "publisher": "Boxoffice Pro",
+          "url": "https://www.kxan.com/weather/forecast/cold-front-this-week-brings-severe-risk/",
+          "title": "Warming up, severe weather risk on Tuesday",
+          "publisher": "KXAN Austin",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNAfl8o7qMFuMYCqhHU4UjNcoHibexZI4egQyinFYI53VpcAfkU8aRzssd888"
-        }
-      ]
-    },
-    {
-      "query": "ukraine news",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T11:00:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/news/articles/cxnvvyqjeldzo",
-        "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again",
-        "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCuJ3LBqF3Hk3pGDzkbf5BN6b9jWxs0LuNO1dQBUEmZFokQo2d04fwYzo07aQ",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/news/articles/cxnvvyqjeldzo",
-          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCuJ3LBqF3Hk3pGDzkbf5BN6b9jWxs0LuNO1dQBUEmZFokQo2d04fwYzo07aQ"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again",
-          "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
-          "publisher": "Al Jazeera",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMockzgDh2XVK4QvpXIkJinSqnn_Nd1eNPEhG_Xfnj-86h-MyOOJdJYeHsqxk"
-        },
-        {
-          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
-          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlnMD0idMH741beBXu5oDcD_252HuS2ZJnMNZlc8y2eywI0wH7hBj-cbODjGg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1ML9cypizKRSfPHfjKDyOHkR21hw7Ejdek0eNXoQXa-8e6aTxegX_JsepFK8"
         }
       ]
     }
