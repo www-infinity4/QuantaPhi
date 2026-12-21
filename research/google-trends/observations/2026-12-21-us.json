@@ -3,41 +3,181 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-21T21:30:55.543704Z",
+  "checked_at": "2026-12-21T22:01:10.284790Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "porto fc",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T21:10:00Z",
+      "query": "kevin durant",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-21T21:40:00Z",
       "related_news_urls": [
-        "https://dailycannon.com/2026/12/arsenal-scout-froholdt-porto-liverpool/",
-        "https://www.justarsenal.com/arsenal-leads-liverpool-in-the-race-for-porto-youngster/428197",
-        "https://sports.yahoo.com/soccer/articles/liverpool-facing-stiff-competition-talented-200000538.html"
+        "https://sports.yahoo.com/nba/articles/kevin-durant-wants-whole-game-210511534.html",
+        "https://sports.yahoo.com/nba/articles/rockets-kevin-durant-pushes-back-193047882.html",
+        "https://athlonsports.com/nba/houston-rockets/kevin-durant-sounds-off-after-rockets-loss-to-raptors"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFajElsmkHLxomqbehGu-MFX1spIKRqQd317TjP6zlA-BbD1oyyWhRyDf0nyU",
-      "image_credit": "Daily Cannon",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqaZ-3U1OI5KB-xuPXv5_kamGUnx8aVNbjQNHVkQzE84MP_1GU3v2O86N19kw",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://dailycannon.com/2026/12/arsenal-scout-froholdt-porto-liverpool/",
-          "title": "Arsenal scouts impressed by Porto star’s performances vs Liverpool & Feyenoord",
-          "publisher": "Daily Cannon",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFajElsmkHLxomqbehGu-MFX1spIKRqQd317TjP6zlA-BbD1oyyWhRyDf0nyU"
-        },
-        {
-          "url": "https://www.justarsenal.com/arsenal-leads-liverpool-in-the-race-for-porto-youngster/428197",
-          "title": "Arsenal leads Liverpool in the race for Porto youngster",
-          "publisher": "Just Arsenal News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSw_HTLNCQUkMZbpzrqs4VKkfOyQKVJo81l_c-iwOBwwEm8ZZjQlYsnRwVrT0g"
-        },
-        {
-          "url": "https://sports.yahoo.com/soccer/articles/liverpool-facing-stiff-competition-talented-200000538.html",
-          "title": "Liverpool Are Facing Stiff Competition For This Talented Midfielder: Should Iraola Move In For Him?",
+          "url": "https://sports.yahoo.com/nba/articles/kevin-durant-wants-whole-game-210511534.html",
+          "title": "Kevin Durant Wants The Whole Game On The Table After Toronto Loss",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWJz7FZ57eTHnWg007SznkU-4mjIrxte183KO4fS6u4V2EugSvqs7Ma_xNTWI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqaZ-3U1OI5KB-xuPXv5_kamGUnx8aVNbjQNHVkQzE84MP_1GU3v2O86N19kw"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/rockets-kevin-durant-pushes-back-193047882.html",
+          "title": "Rockets’ Kevin Durant Pushes Back After Question About His Fourth-Quarter Role",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO65JvotdAdx6ZziNvMOfC0V6ShGnIoa8E4XT6MeP_aIQiagTlILgMwkDUjhM"
+        },
+        {
+          "url": "https://athlonsports.com/nba/houston-rockets/kevin-durant-sounds-off-after-rockets-loss-to-raptors",
+          "title": "Kevin Durant Sounds Off After Rockets’ Loss to Raptors",
+          "publisher": "Athlon Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4z0hPPUakcXfFIOeVsEMLnfypWcuUNTZRmsz1Z_xit3Aisyl9VB4OoT25uA4"
+        }
+      ]
+    },
+    {
+      "query": "rashod bateman",
+      "approx_searches": "500+",
+      "published_at": "2026-12-21T21:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/ravens-issue-statement-rashod-bateman-214332737.html",
+        "https://www.thebanner.com/community/criminal-justice/rashod-bateman-ravens-georgia-domestic-violence-case-HWMK5GESV5A7RBGH462XWIBKXM/",
+        "https://www.cbssports.com/fantasy/football/news/ravens-rashod-bateman-drops-behind-lane-in-receiver-pecking-order/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcST0LGWwdLDnHD5zJIJykgg9KMCpI9lUVkX5AwckgGNIUmb15SSAxy7r7lRTYI",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/ravens-issue-statement-rashod-bateman-214332737.html",
+          "title": "Ravens issue statement after Rashod Bateman is indicted in Georgia",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcST0LGWwdLDnHD5zJIJykgg9KMCpI9lUVkX5AwckgGNIUmb15SSAxy7r7lRTYI"
+        },
+        {
+          "url": "https://www.thebanner.com/community/criminal-justice/rashod-bateman-ravens-georgia-domestic-violence-case-HWMK5GESV5A7RBGH462XWIBKXM/",
+          "title": "Ravens’ Rashod Bateman indicted by grand jury in Georgia domestic violence case",
+          "publisher": "The Baltimore Banner",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7AejZXmHJJFARzoQf0esImSMf3gdmc-24pKmnJ1fT_5L3NnLBob9Z2VWoSBM"
+        },
+        {
+          "url": "https://www.cbssports.com/fantasy/football/news/ravens-rashod-bateman-drops-behind-lane-in-receiver-pecking-order/",
+          "title": "Ravens' Rashod Bateman: Drops behind Lane in receiver pecking order",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQexRa8Hx2pyBcRXQyiO9IuI3sXxcQNc-vdCL5C--eX5-DsojU8VR8G9OHo9oo"
+        }
+      ]
+    },
+    {
+      "query": "kirby smart",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T21:30:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/georgia/article/the-story-behind-georgia-coach-kirby-smart-and-byu-coach-kalani-sitakes-unlikely-friendship-294708108/",
+        "https://sports.yahoo.com/college-football/articles/away-game-kalani-sitake-confronts-203142871.html",
+        "https://www.dawgnation.com/football/around-the-dawghouse/georgia-has-show-its-an-improved-team-against-byu-qb-bear-bachmeier/GJQPMSIW5FF3JIAFJBGMRH6GP4/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPTgHwesBCyl5EBgIC7AsBi5DP6BLKxKEAJQpbWfsyVMnq82szYXBFJp9nS08",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/georgia/article/the-story-behind-georgia-coach-kirby-smart-and-byu-coach-kalani-sitakes-unlikely-friendship-294708108/",
+          "title": "The story behind Georgia coach Kirby Smart and BYU coach Kalani Sitake's unlikely friendship",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPTgHwesBCyl5EBgIC7AsBi5DP6BLKxKEAJQpbWfsyVMnq82szYXBFJp9nS08"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/away-game-kalani-sitake-confronts-203142871.html",
+          "title": "“Away Game”: Kalani Sitake Confronts Harsh CFP Reality as Kirby Smart’s Georgia Poses Double Threat to BYU",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQE0ryvSyr7jcHuBAxYOk4uc0QdHO-NSzjIoBsicqJg9SZ_u1inXAqfEbSC09I"
+        },
+        {
+          "url": "https://www.dawgnation.com/football/around-the-dawghouse/georgia-has-show-its-an-improved-team-against-byu-qb-bear-bachmeier/GJQPMSIW5FF3JIAFJBGMRH6GP4/",
+          "title": "Georgia has to show it’s an improved team against BYU QB Bear Bachmeier",
+          "publisher": "DawgNation",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ4cnwTPl4y-LtfAc-27pL_6Ie5CJD4xfMGG6MFEW9eG_42f5NbVi-_p5rIkM"
+        }
+      ]
+    },
+    {
+      "query": "cliff bleszinski",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T21:20:00Z",
+      "related_news_urls": [
+        "https://www.gamesindustry.biz/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-are-using-ai-though-nobodys-willing-to-admit-theyre-doing-it",
+        "https://wccftech.com/cliff-bleszinski-ai-developers-tim-sweeney-2027-new-gaming-era/",
+        "https://www.invenglobal.com/articles/30307/gears-of-war-creator-cliff-bleszinski-says-most-developers-he-knows-use-ai"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc8c3nJlY-azS3UIpodAIRefGVWmErZ_SXjWQvOkazyMoWJZSzg_hRAJ4pvWk",
+      "image_credit": "GamesIndustry.biz",
+      "news": [
+        {
+          "url": "https://www.gamesindustry.biz/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-are-using-ai-though-nobodys-willing-to-admit-theyre-doing-it",
+          "title": "Gears of War creator Cliff Bleszinski says \"vast majority\" of devs are using AI, though \"nobody's willing to admit they're doing it\"",
+          "publisher": "GamesIndustry.biz",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc8c3nJlY-azS3UIpodAIRefGVWmErZ_SXjWQvOkazyMoWJZSzg_hRAJ4pvWk"
+        },
+        {
+          "url": "https://wccftech.com/cliff-bleszinski-ai-developers-tim-sweeney-2027-new-gaming-era/",
+          "title": "Cliff Bleszinski: “AI Is Used by Almost Everyone I Know, but Nobody Wants to Admit It”, as Epic’s Tim Sweeney Says 2027 Marks New Gaming Era",
+          "publisher": "Wccftech",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS81qDGkPkogJ_YqooOIVb6tvRfwpk09h4ivHC8Vvegj3ivGnN12BPva_G7Dy8"
+        },
+        {
+          "url": "https://www.invenglobal.com/articles/30307/gears-of-war-creator-cliff-bleszinski-says-most-developers-he-knows-use-ai",
+          "title": "Gears of War creator Cliff Bleszinski says most developers he knows use AI",
+          "publisher": "Inven Global",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTc-o9Hb3XCotj1VyE2rhLwGa1GuJKLg193FcS3K4-HSWdnMsND7VlUt4di0sM"
+        }
+      ]
+    },
+    {
+      "query": "jim hiller",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T21:20:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/mapleleafs/video/jim-hiller-pre-game-december-21-2026-6410000168112",
+        "https://www.nytimes.com/athletic/7875986/2026/12/19/maple-leafs-coach-jim-hiller-fire-chants/",
+        "https://sports.yahoo.com/nhl/articles/john-tavares-sends-strong-jim-154500005.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-hgF1I8hFaBPJcuPYc3GJ4BbTeHVml3s4Dvid6XA-M79IxyU8kUMfvW0GpGc",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/mapleleafs/video/jim-hiller-pre-game-december-21-2026-6410000168112",
+          "title": "Jim Hiller | Pre Game vs Washington Capitals | December 21, 2026",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-hgF1I8hFaBPJcuPYc3GJ4BbTeHVml3s4Dvid6XA-M79IxyU8kUMfvW0GpGc"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7875986/2026/12/19/maple-leafs-coach-jim-hiller-fire-chants/",
+          "title": "Maple Leafs coach Jim Hiller ‘not surprised’ by ‘Fire Hiller’ chants from fans - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiXBFyR8x48xI9nKS6BLt4SBehu8Mu3cs1pL-jwCYkEbBG_4zhBvDYCMgvFak"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/john-tavares-sends-strong-jim-154500005.html",
+          "title": "John Tavares Sends Strong Jim Hiller Message After Maple Leafs Fans’ Chants",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwsr-LM_VL_JJgdwswoo5Pa7kjEpy33VGp1PmK7zU-QhQOZmZeyxBnTAAFB3I"
         }
       ]
     },
@@ -50,7 +190,7 @@
         "https://www.actionnetwork.com/ncaab/tulsa-golden-hurricane-vs-san-francisco-dons-prediction-pick-odds-college-basketball-monday-december-21",
         "https://pickdawgz.com/college-basketball-picks/tulsa-vs-san-francisco-prediction-12-21-2026-todays-college-basketball-picks/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCH3rnA9A8cYyr7m4Eazv4gsqo0Wug2AX1YCslySQTpg4rAXxbmvNRpefj9lc",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdL5CltRpJtMnW1mBgWhGBDOYJPsZVqIx0pSEXY7nmxg3NJRl1f9y9NZqd0Kk",
       "image_credit": "Sportsgambler",
       "news": [
         {
@@ -58,7 +198,7 @@
           "title": "Tulsa vs San Francisco Prediction, Picks & Odds | 21 Dec 2026",
           "publisher": "Sportsgambler",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCH3rnA9A8cYyr7m4Eazv4gsqo0Wug2AX1YCslySQTpg4rAXxbmvNRpefj9lc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdL5CltRpJtMnW1mBgWhGBDOYJPsZVqIx0pSEXY7nmxg3NJRl1f9y9NZqd0Kk"
         },
         {
           "url": "https://www.actionnetwork.com/ncaab/tulsa-golden-hurricane-vs-san-francisco-dons-prediction-pick-odds-college-basketball-monday-december-21",
@@ -77,72 +217,72 @@
       ]
     },
     {
-      "query": "stock",
-      "approx_searches": "2000+",
+      "query": "porto fc",
+      "approx_searches": "500+",
       "published_at": "2026-12-21T21:10:00Z",
       "related_news_urls": [
-        "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html",
-        "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-cybersecurity-stocks-openai-ai-agents-rogue/card/dow-ends-up-220-points-s-p-500-and-nasdaq-log-fourth-straight-day-of-gains-as-megacap-tech-stocks-climb-K2qJadc9K10rbU6SpzZe",
-        "https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2"
+        "https://www.reutersconnect.com/item/spacex-launches-the-16th-flight-of-its-starship-spacecraft-at-their-launch-complex-in-starbase/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkxDUEFZS1JPTg%3D%3D?utm_medium=rcom-article-media&utm_campaign=rcom-rcp-lead",
+        "https://www.reutersconnect.com/item/starship-43-and-super-heavy-v3-booster-23-at-pad-2-before-the-second-attempt-to-launch-the-spacecraft-on-its-16th-test-flight-from-the-spacex-launch-complex-in-starbase/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkRDUEFQQk9YWg%3D%3D?utm_medium=rcom-article-media&utm_campaign=rcom-rcp-lead",
+        "https://www.reutersconnect.com/item/fis-alpine-ski-world-cup-mens-slalom/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0wxQVJWREM"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSYVKiDAPuvkq-mSA8TS-KQ_q0hxgHmAzWZMLVID2Txkec1zYFf3BM_ZS-Z20",
-      "image_credit": "Yahoo Finance",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRjJA5K7tB4pu67n54Q6RgxOPrDPW5Z4dtmc8VrAAfA3SVL9AZNG4Nii-NocE",
+      "image_credit": "Reuters Connect",
       "news": [
         {
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html",
-          "title": "Stock market today: Dow, S&P 500, Nasdaq rise for 4th straight day to kick off shortened Christmas week",
-          "publisher": "Yahoo Finance",
+          "url": "https://www.reutersconnect.com/item/spacex-launches-the-16th-flight-of-its-starship-spacecraft-at-their-launch-complex-in-starbase/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkxDUEFZS1JPTg%3D%3D?utm_medium=rcom-article-media&utm_campaign=rcom-rcp-lead",
+          "title": "Licensable picture: SpaceX launches the 16th flight of its Starship spacecraft at their launch complex in Starbase",
+          "publisher": "Reuters Connect",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSYVKiDAPuvkq-mSA8TS-KQ_q0hxgHmAzWZMLVID2Txkec1zYFf3BM_ZS-Z20"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRjJA5K7tB4pu67n54Q6RgxOPrDPW5Z4dtmc8VrAAfA3SVL9AZNG4Nii-NocE"
         },
         {
-          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-cybersecurity-stocks-openai-ai-agents-rogue/card/dow-ends-up-220-points-s-p-500-and-nasdaq-log-fourth-straight-day-of-gains-as-megacap-tech-stocks-climb-K2qJadc9K10rbU6SpzZe",
-          "title": "Dow ends up 220 points, S&P 500 and Nasdaq log fourth straight day of gains as megacap tech stocks climb",
-          "publisher": "MarketWatch",
+          "url": "https://www.reutersconnect.com/item/starship-43-and-super-heavy-v3-booster-23-at-pad-2-before-the-second-attempt-to-launch-the-spacecraft-on-its-16th-test-flight-from-the-spacex-launch-complex-in-starbase/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkRDUEFQQk9YWg%3D%3D?utm_medium=rcom-article-media&utm_campaign=rcom-rcp-lead",
+          "title": "Licensable picture: Starship 43 and Super Heavy v3 Booster 23 at pad 2 before the second attempt to launch the spacecraft on its 16th test flight from the SpaceX launch complex in ",
+          "publisher": "Reuters Connect",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWpLtxMpAOsv0qLkH0I5gMgfPPTQc-7isCGzxPEfgvB-kDUWjV02wL3LG_-bc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXFh53SN2JkVE04Qot1t01KSnvJzWI8qeLgVxT8DJU8HQ8y8po_N4TLVM0RL0"
         },
         {
-          "url": "https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2",
-          "title": "US stocks tick higher as Wall Street heads for a 4th straight gain",
-          "publisher": "AP News",
+          "url": "https://www.reutersconnect.com/item/fis-alpine-ski-world-cup-mens-slalom/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0wxQVJWREM",
+          "title": "FIS Alpine Ski World Cup - Men's Slalom",
+          "publisher": "Reuters Connect",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSVnT8hsLtoKxQtTGw5xjJLK5wb080NEr-3KVLKd9gMRURT8_Ma9jueqE2FNE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiTN0djBeF6rgxvIoB2KcbFY37_1JW8jR8BSvVItWSHtPImDa03GWoz0-zd-8"
         }
       ]
     },
     {
-      "query": "danny welbeck",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T21:00:00Z",
+      "query": "nvidia spacex anthropic stock outlook",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T21:10:00Z",
       "related_news_urls": [
-        "https://www.espn.com/soccer/story/_/id/50821031/chelsea-xabi-alonso-danny-welbeck-premier-league",
-        "https://sports.yahoo.com/soccer/articles/alonso-needs-bench-ineffectual-chelsea-072500009.html",
-        "https://www.yardbarker.com/soccer/articles/chelsea_fans_slam_ace_who_was_utterly_useless_vs_man_city_they_want_him_gone/s1_17898_44703280"
+        "https://seekingalpha.com/news/4685463-morgan-stanley-sees-spacex-launch-surge-robotaxi-boom-robot-disappointment-in-2027",
+        "https://www.thestreet.com/investing/stocks/morgan-stanley-sends-a-strong-signal-to-spacex-investors",
+        "https://www.investing.com/news/stock-market-news/spacex-is-rewriting-the-rules-of-the-space-industry-which-stocks-could-benefit-5096755"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8YjNYipn6Ax3HhoYdNmlPCvJdyNggkoHGU0FdT-j3REKn4rl0_XRVOM--aSM",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2fcoD1t9FwuDHeGgywmq_Bx4qBzS6q5qq0GbGHfPLxhLwr3dAQKy2Le8_q5o",
+      "image_credit": "Seeking Alpha",
       "news": [
         {
-          "url": "https://www.espn.com/soccer/story/_/id/50821031/chelsea-xabi-alonso-danny-welbeck-premier-league",
-          "title": "Xabi Alonso happy to bank on Danny Welbeck as injuries hit Chelsea forward line",
-          "publisher": "ESPN",
+          "url": "https://seekingalpha.com/news/4685463-morgan-stanley-sees-spacex-launch-surge-robotaxi-boom-robot-disappointment-in-2027",
+          "title": "Morgan Stanley sees SpaceX launch surge, robotaxi boom, robot disappointment in 2027 (SPCX)",
+          "publisher": "Seeking Alpha",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8YjNYipn6Ax3HhoYdNmlPCvJdyNggkoHGU0FdT-j3REKn4rl0_XRVOM--aSM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2fcoD1t9FwuDHeGgywmq_Bx4qBzS6q5qq0GbGHfPLxhLwr3dAQKy2Le8_q5o"
         },
         {
-          "url": "https://sports.yahoo.com/soccer/articles/alonso-needs-bench-ineffectual-chelsea-072500009.html",
-          "title": "Alonso needs to bench ineffectual Chelsea striker Welbeck; he is hindering the team",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.thestreet.com/investing/stocks/morgan-stanley-sends-a-strong-signal-to-spacex-investors",
+          "title": "Morgan Stanley sends a strong signal to SpaceX investors",
+          "publisher": "TheStreet",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkldKuN8tGhW-j5A-kiX2x_INMxbAiemSUZPmkL6IoczRiNcJ4I9e9bXL-2Ds"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJ-RqOdwkKksd66nqo65t-bKPLuRJn6eM8iBb1fWDnq3Os4ZLtXxtYSbnxBis"
         },
         {
-          "url": "https://www.yardbarker.com/soccer/articles/chelsea_fans_slam_ace_who_was_utterly_useless_vs_man_city_they_want_him_gone/s1_17898_44703280",
-          "title": "Chelsea Fans Slam Ace Who Was ‘Utterly Useless’ vs Man City - They Want Him Gone",
-          "publisher": "Yardbarker",
+          "url": "https://www.investing.com/news/stock-market-news/spacex-is-rewriting-the-rules-of-the-space-industry-which-stocks-could-benefit-5096755",
+          "title": "SpaceX is rewriting the rules of the space industry. Which stocks could benefit?",
+          "publisher": "Investing.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVEFpzkTOhor_Kk1tOFknlBJ_mKY1w84OIPnZPgVL3o3LuBzTITKeA9fwQpmQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHwixUcQKtEptxMpiLIK7YgE8Ql4lCAI0eS_XCqprZutMSzTj-79hJjGxysCE"
         }
       ]
     },
@@ -182,177 +322,37 @@
       ]
     },
     {
-      "query": "edoardo mapelli mozzi",
+      "query": "danny welbeck",
       "approx_searches": "500+",
-      "published_at": "2026-12-21T20:50:00Z",
+      "published_at": "2026-12-21T21:00:00Z",
       "related_news_urls": [
-        "https://people.com/princess-beatrice-husband-leaves-sweet-comment-kate-middleton-prince-william-christmas-card-12403205",
-        "https://jang.com.pk/en/77992-beatrices-husband-moves-closer-to-kate-william-as-andrews-trial-looms-news",
-        "https://parade.com/news/princess-beatrice-husband-edoardo-mapelli-mozzi-kate-middleton-prince-william-christmas-card"
+        "https://www.espn.com/soccer/story/_/id/50821031/chelsea-xabi-alonso-danny-welbeck-premier-league",
+        "https://sports.yahoo.com/soccer/articles/alonso-needs-bench-ineffectual-chelsea-072500009.html",
+        "https://www.yardbarker.com/soccer/articles/chelsea_fans_slam_ace_who_was_utterly_useless_vs_man_city_they_want_him_gone/s1_17898_44703280"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkGat5H1CIDy9-CHcMjpd7dmiB6mLWergeFELmjno5Tz4SVXRQCtv9I0Ut_w8",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/princess-beatrice-husband-leaves-sweet-comment-kate-middleton-prince-william-christmas-card-12403205",
-          "title": "Princess Beatrice’s Husband Leaves Sweet Comment on Kate Middleton and Prince William’s Christmas Card",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkGat5H1CIDy9-CHcMjpd7dmiB6mLWergeFELmjno5Tz4SVXRQCtv9I0Ut_w8"
-        },
-        {
-          "url": "https://jang.com.pk/en/77992-beatrices-husband-moves-closer-to-kate-william-as-andrews-trial-looms-news",
-          "title": "Beatrice's husband 'moves closer' to Kate, William as Andrew's trial looms",
-          "publisher": "Jang",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwwCqzBvihfZRiCimmTYp608nJRflVXdzv_DH9PIBFdoCH64LSTO5RYfK6_z8"
-        },
-        {
-          "url": "https://parade.com/news/princess-beatrice-husband-edoardo-mapelli-mozzi-kate-middleton-prince-william-christmas-card",
-          "title": "Princess Beatrice’s Husband Shares Sweet Reaction to Kate Middleton and Prince William’s Christmas Card",
-          "publisher": "Parade Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQHyYQ6ATi4i2hRkZNM-lf_VPQ1qi6ThCY7Tr1Wm0j-N5nTM05m5YivkL-vKI"
-        }
-      ]
-    },
-    {
-      "query": "epl",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-21T20:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/soccer/story/_/id/50847289/man-united-relegation-premier-league-arsenal",
-        "https://www.arsenal.com/feature/arsenal-analysed-how-we-managed-to-beat-man-utd-aIqmF4O2PT3z",
-        "https://www.theguardian.com/sport/2026/dec/21/manchester-united-bottom-premier-league-christmas"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2cPYSPKWJUSbIZy6le3Vj7SLZSKdLtlhgyuhwgxuaJb_ZJpopviXVQNeYhBI",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8YjNYipn6Ax3HhoYdNmlPCvJdyNggkoHGU0FdT-j3REKn4rl0_XRVOM--aSM",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/soccer/story/_/id/50847289/man-united-relegation-premier-league-arsenal",
-          "title": "Man United's Arsenal loss leaves them bottom, but they can get out of this mess",
+          "url": "https://www.espn.com/soccer/story/_/id/50821031/chelsea-xabi-alonso-danny-welbeck-premier-league",
+          "title": "Xabi Alonso happy to bank on Danny Welbeck as injuries hit Chelsea forward line",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2cPYSPKWJUSbIZy6le3Vj7SLZSKdLtlhgyuhwgxuaJb_ZJpopviXVQNeYhBI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8YjNYipn6Ax3HhoYdNmlPCvJdyNggkoHGU0FdT-j3REKn4rl0_XRVOM--aSM"
         },
         {
-          "url": "https://www.arsenal.com/feature/arsenal-analysed-how-we-managed-to-beat-man-utd-aIqmF4O2PT3z",
-          "title": "Arsenal Analysed: How we managed to beat Man Utd",
-          "publisher": "Arsenal.com",
+          "url": "https://sports.yahoo.com/soccer/articles/alonso-needs-bench-ineffectual-chelsea-072500009.html",
+          "title": "Alonso needs to bench ineffectual Chelsea striker Welbeck; he is hindering the team",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4cbbuxA25S39QwQ0ahrIx8m-0DE53S7NvsjKk-yMz8_JdA_kNnfcdgwtaMKE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkldKuN8tGhW-j5A-kiX2x_INMxbAiemSUZPmkL6IoczRiNcJ4I9e9bXL-2Ds"
         },
         {
-          "url": "https://www.theguardian.com/sport/2026/dec/21/manchester-united-bottom-premier-league-christmas",
-          "title": "Manchester United and the reality of being bottom at Christmas",
-          "publisher": "The Guardian",
+          "url": "https://www.yardbarker.com/soccer/articles/chelsea_fans_slam_ace_who_was_utterly_useless_vs_man_city_they_want_him_gone/s1_17898_44703280",
+          "title": "Chelsea Fans Slam Ace Who Was ‘Utterly Useless’ vs Man City - They Want Him Gone",
+          "publisher": "Yardbarker",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQ3pJgy5E5oHc-VcwHKsIioyTBv1_o6Vmmz11zddMReYLBfM4OzioQLyfPuwo"
-        }
-      ]
-    },
-    {
-      "query": "ben affleck",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T20:40:00Z",
-      "related_news_urls": [
-        "https://www.hola.com/us/celebrities/20261221942295/jennifer-lopez-ben-affleck-new-romance-rumors-after-divorce/",
-        "https://www.complex.com/pop-culture/a/bernadette-giacomazzo/ben-affleck-jennifer-lopez-hookup",
-        "https://www.nydailynews.com/2026/12/20/ben-affleck-jennifer-lopez-hookups-jensen-huang/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMrC7KbuplYIbuulSqtUMZ-BcCMppGzZCZDBRfJvTPAH149dyDJCILI1cRmzs",
-      "image_credit": "HOLA",
-      "news": [
-        {
-          "url": "https://www.hola.com/us/celebrities/20261221942295/jennifer-lopez-ben-affleck-new-romance-rumors-after-divorce/",
-          "title": "Jennifer Lopez and Ben Affleck spark new romance rumors after divorce: ‘Their chemistry has always been insane’",
-          "publisher": "HOLA",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMrC7KbuplYIbuulSqtUMZ-BcCMppGzZCZDBRfJvTPAH149dyDJCILI1cRmzs"
-        },
-        {
-          "url": "https://www.complex.com/pop-culture/a/bernadette-giacomazzo/ben-affleck-jennifer-lopez-hookup",
-          "title": "Ben Affleck and Jennifer Lopez Reportedly Hooking Up: 'Their Chemistry Has Always Been Insane'",
-          "publisher": "Complex",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2qW2KiiPjHG-b-r_VupJGZjFGCykrxWLgW_bX28RAzc9NQ79S1OVJ2JJFJFc"
-        },
-        {
-          "url": "https://www.nydailynews.com/2026/12/20/ben-affleck-jennifer-lopez-hookups-jensen-huang/",
-          "title": "JOHNSON: Ben Affleck, Jennifer Lopez just can’t quit each other: source",
-          "publisher": "New York Daily News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQt8Xbml1palhj0jxkzgkMplyIhvy4JSrZYkYFngF8fUWaDQW-d_STRb5lDBfY"
-        }
-      ]
-    },
-    {
-      "query": "iraq",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T20:40:00Z",
-      "related_news_urls": [
-        "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway",
-        "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJpVLIO0cU-Sy--1QZoZvLAO-cTfrFP0ij1dHl3v_2F7HqZIE83hiD3XRHFBQ",
-      "image_credit": "The Washington Post",
-      "news": [
-        {
-          "url": "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
-          "title": "U.S. forces launch strike in Iraq against Iran-backed militia, official says",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJpVLIO0cU-Sy--1QZoZvLAO-cTfrFP0ij1dHl3v_2F7HqZIE83hiD3XRHFBQ"
-        },
-        {
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway",
-          "title": "Four people killed in drone attack on Iraq highway",
-          "publisher": "Al Jazeera",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTiVqtjWNo1X5Tvm5Ez4Siyjpt9Br0qLyYZ1eUuCYT_48e7e1c8C4wXxU3XMNU"
-        },
-        {
-          "url": "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq",
-          "title": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCkm_3x8zz7bIJ6zWuYxjcIcVRJxaicPxy695wDL-DEYFkAaiAHU2zjP2CN5w"
-        }
-      ]
-    },
-    {
-      "query": "spacex launch",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-21T20:30:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/21/science/live-news/spacex-starship-flight-16-double-catch-attempt",
-        "https://www.wral.com/news/ap/74dde-spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/",
-        "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJ5IiTz_zCOS3KuuzpQXqLNPOQ9FFRjQryUe02NdrE2Vn-LUmfzMGwY1oXl8U",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/21/science/live-news/spacex-starship-flight-16-double-catch-attempt",
-          "title": "Live updates: SpaceX shoots for double catch in unprecedented Starship test flight",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJ5IiTz_zCOS3KuuzpQXqLNPOQ9FFRjQryUe02NdrE2Vn-LUmfzMGwY1oXl8U"
-        },
-        {
-          "url": "https://www.wral.com/news/ap/74dde-spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/",
-          "title": "SpaceX Starship blasts off on a test flight redo, aiming for a double catch back at the pad",
-          "publisher": "WRAL",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7pNwhjosiz2TOEsMuwhQCHbR_p4ltXVc9upyjB6CB2eLWi9HLTORgygF2qTc"
-        },
-        {
-          "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt",
-          "title": "SpaceX Starship Flight 16 live updates: LIFTOFF! SpaceX launches Starship Flight 16 test flight",
-          "publisher": "Space",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ5VBdRE5dG0MNoX1-7YLPu70rEs2StEs3_zj1_K5lP666xp4JcGR5vK0Iksg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVEFpzkTOhor_Kk1tOFknlBJ_mKY1w84OIPnZPgVL3o3LuBzTITKeA9fwQpmQ"
         }
       ]
     }
