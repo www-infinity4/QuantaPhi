@@ -3,17 +3,87 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-21T08:33:02.740941Z",
+  "checked_at": "2026-12-21T09:01:10.574774Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "kelsey mitchell",
+      "query": "on",
       "approx_searches": "100+",
+      "published_at": "2026-12-21T08:40:00Z",
+      "related_news_urls": [
+        "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery",
+        "https://www.wsj.com/tech/cybersecurity/cyberattacks-affect-nearly-40-state-unemployment-offices-6566163f",
+        "https://www.wmtw.com/article/maine-dept-of-labor-releases-unemployment-benefit-payments-following-cybersecurity-incident/74750584"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSq9SeHqm-n3wy-LRSlP3SJ2OIe1F9Hw6K-H6e9nlVATyYDdwVQMTVZROExiCI",
+      "image_credit": "CT.GOV-Connecticut's Official State Website (.gov)",
+      "news": [
+        {
+          "url": "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery",
+          "title": "ReEmployCT Cyberattack Recovery",
+          "publisher": "CT.GOV-Connecticut's Official State Website (.gov)",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSq9SeHqm-n3wy-LRSlP3SJ2OIe1F9Hw6K-H6e9nlVATyYDdwVQMTVZROExiCI"
+        },
+        {
+          "url": "https://www.wsj.com/tech/cybersecurity/cyberattacks-affect-nearly-40-state-unemployment-offices-6566163f",
+          "title": "Widespread Cyberattacks With AI Fingerprints Hit State Unemployment Offices",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUwdcSNKhTjgDEvS0BW5uscHp_bOzovq_f_-r6fjhQCWPO-NWk8j8tHBtKQQs"
+        },
+        {
+          "url": "https://www.wmtw.com/article/maine-dept-of-labor-releases-unemployment-benefit-payments-following-cybersecurity-incident/74750584",
+          "title": "Maine Dept. of Labor releases unemployment benefit payments following cybersecurity incident",
+          "publisher": "WMTW",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRn1R-Q5LoPlegCm5Kx56C9tK6ykUFS_if5bImzdZ6V0w2Iz-qUDG6dDimZE4o"
+        }
+      ]
+    },
+    {
+      "query": "trump immigration",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T08:30:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/legal/government/texas-democrats-inherit-trumps-deportation-machine-can-they-rein-it-2026-12-20/",
+        "https://apnews.com/article/border-security-immigration-midterms-texas-ice-e827084728968f5631b990f8f160152c",
+        "https://www.latintimes.com/texas-democrats-ice-cooperation-trump-deportations-602987"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSJlieolE3wyPaB9bWoHNnpUB8W1yvYrMwnHAwQlA4AtnHVkpzD2Qs6zs0fzQ",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/legal/government/texas-democrats-inherit-trumps-deportation-machine-can-they-rein-it-2026-12-20/",
+          "title": "Texas Democrats inherit Trump's deportation machine. Can they rein it in?",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSJlieolE3wyPaB9bWoHNnpUB8W1yvYrMwnHAwQlA4AtnHVkpzD2Qs6zs0fzQ"
+        },
+        {
+          "url": "https://apnews.com/article/border-security-immigration-midterms-texas-ice-e827084728968f5631b990f8f160152c",
+          "title": "Incoming Democrats could shake up state support for Trump’s mass deportation push",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjtxz2OCo456Qs13o0wFjGsxAuTUrnGcXtgX6FTWas-DEQCbc2-J55CKYZWC8"
+        },
+        {
+          "url": "https://www.latintimes.com/texas-democrats-ice-cooperation-trump-deportations-602987",
+          "title": "How New Democratic Leaders From Texas to Iowa Could Limit Cooperation With ICE — and What Stands in Their Way",
+          "publisher": "Latin Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSM7BM2IzorirIWhtb31HHQussgfGB2IKGQ80EVmVb1YhBTpbQIBUm0fzLkk0c"
+        }
+      ]
+    },
+    {
+      "query": "kelsey mitchell",
+      "approx_searches": "200+",
       "published_at": "2026-12-21T08:20:00Z",
       "related_news_urls": [
         "https://sports.yahoo.com/wnba/articles/caitlin-clark-sophie-cunningham-others-025927257.html",
-        "https://www.essentiallysports.com/wnba-basketball-news-caitlin-clark-sophie-cunningham-others-react-after-kelsey-mitchell-makes-emotional-admission-over-her-activity-outside-wnba/",
-        "https://www.newsbreak.com/essentially-sports-363861119/5082325619551-caitlin-clark-sophie-cunningham-others-react-after-kelsey-mitchell-makes-emotional-admission-over-her-activity-outside-wnba"
+        "https://lindyssports.com/other-sports/kelsey-mitchell-mark-mitchell-classic-taft-cincinnati",
+        "https://athlonsports.com/wnba/indiana-fever/kelsey-mitchell-official-update-outside-wnba"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaTU9e0cGuHwPtgRkzgY0pS2YYxtZut8zWpD0aRg0pdh7gBgx65N8wyGiFXrg",
       "image_credit": "Yahoo Sports",
@@ -26,18 +96,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaTU9e0cGuHwPtgRkzgY0pS2YYxtZut8zWpD0aRg0pdh7gBgx65N8wyGiFXrg"
         },
         {
-          "url": "https://www.essentiallysports.com/wnba-basketball-news-caitlin-clark-sophie-cunningham-others-react-after-kelsey-mitchell-makes-emotional-admission-over-her-activity-outside-wnba/",
-          "title": "Caitlin Clark, Sophie Cunningham & Others React After Kelsey Mitchell Makes Emotional Admission Over Her Activity Outside WNBA",
-          "publisher": "EssentiallySports",
+          "url": "https://lindyssports.com/other-sports/kelsey-mitchell-mark-mitchell-classic-taft-cincinnati",
+          "title": "Fever free agent Kelsey Mitchell shares tribute to her late father",
+          "publisher": "Lyndy's Sports Annuals",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6NYgQVo4CGYkbdn2tvUA5yhJuUsmrRMsjgjuKAP8mVVgU9QxaGOekx2HsEpY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxVlAqjdnS0rr6_ZK2miie4afRBOS6CkWPRa0S-Tiu06355aD8gd70KmQR5S4"
         },
         {
-          "url": "https://www.newsbreak.com/essentially-sports-363861119/5082325619551-caitlin-clark-sophie-cunningham-others-react-after-kelsey-mitchell-makes-emotional-admission-over-her-activity-outside-wnba",
-          "title": "Caitlin Clark, Sophie Cunningham & Others React After Kelsey Mitchell Makes Emotional Admission Over Her Activity Outside WNBA",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://athlonsports.com/wnba/indiana-fever/kelsey-mitchell-official-update-outside-wnba",
+          "title": "Indiana Fever’s Kelsey Mitchell Shares Official Update Outside WNBA",
+          "publisher": "Athlon Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSExrjnDbc9vvBblNfwtyHm6v2rwJY7bQAznL6ZbCOJFreZh6gWgJhv0LiK6BY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNbReMqJph1kOPYy6dCCKZfkf8pP9zR_lPwmHVZNMxuE6FvYETa4oOeZfzFqQ"
         }
       ]
     },
@@ -139,6 +209,41 @@
       ]
     },
     {
+      "query": "invincible",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T07:40:00Z",
+      "related_news_urls": [
+        "https://bleedingcool.com/comics/image-comics-get-44-invincible-variant-covers-throughout-march-2027/",
+        "https://gadget.qoo10.co.id/en/news/skybound-invincible-month-2-deluxe-reprints-collections/",
+        "https://toonado.com/other/invincible-season-5-gets-huge-image-comics-tie-in-with-invincible-deluxe-1-and-44-variants-a10514"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSBM5ytzkLEn2Xw3zVPUSZzYwcHne2yRjxOIbm4aI8dJ1cfvcjqwjbyFgTucU",
+      "image_credit": "Bleeding Cool News",
+      "news": [
+        {
+          "url": "https://bleedingcool.com/comics/image-comics-get-44-invincible-variant-covers-throughout-march-2027/",
+          "title": "Image Comics Get 44 Invincible Variant Covers Throughout March 2027",
+          "publisher": "Bleeding Cool News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSBM5ytzkLEn2Xw3zVPUSZzYwcHne2yRjxOIbm4aI8dJ1cfvcjqwjbyFgTucU"
+        },
+        {
+          "url": "https://gadget.qoo10.co.id/en/news/skybound-invincible-month-2-deluxe-reprints-collections/",
+          "title": "Skybound Expands Invincible Month 2 With Deluxe Reprints and Collections",
+          "publisher": "gadget.qoo10.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTlwxblWBcOlLBxYlhBNBVoqkdxgN1vIi588Ne-EWgOXSTzJ1p5CzqKFKtAJA"
+        },
+        {
+          "url": "https://toonado.com/other/invincible-season-5-gets-huge-image-comics-tie-in-with-invincible-deluxe-1-and-44-variants-a10514",
+          "title": "Invincible Season 5 Gets Huge Image Comics Tie-In With Invincible Deluxe #1 And 44 Variants",
+          "publisher": "Toonado.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAVjKfytK5rDf3cg4i9XByftvogiFuo5-eCcbaG2MBcStaJdixwn1NCdcMB-A"
+        }
+      ]
+    },
+    {
       "query": "galactus",
       "approx_searches": "100+",
       "published_at": "2026-12-21T07:30:00Z",
@@ -178,33 +283,33 @@
       "approx_searches": "100+",
       "published_at": "2026-12-21T07:20:00Z",
       "related_news_urls": [
-        "https://www.cbc.ca/arts/iman-vellani-in-avengers-doomsday-and-mouse-in-one-weekend-9.7468088",
-        "https://beritajejaring.co.id/en/vellani-avengers-doomsday-mouse",
-        "https://tribune.com.pk/story/2645948/pakistani-origin-ms-marvel-returns-in-superhero-garb"
+        "https://www.inverse.com/entertainment/avengers-doomsday-ms-marvel-iman-vellani",
+        "https://screenrant.com/avengers-doomsday-iman-vellani-ms-marvel-return-young-avengers-disney-plus-show/",
+        "https://www.imdb.com/news/ni66149034/?ref_=nmnw_art_perm"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_NFCJ_pDF5Wh18OqdNaWY4OpG8HZLjAuUIRf9z68j0U-3EX2V3z8U36gA94Q",
-      "image_credit": "CBC",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2VGlZ63Ih-3sz6MDvOa_SZP_N-ykUBHvLU7v4QwhS-MDPBA2Ukjmo-dJu4MI",
+      "image_credit": "Inverse",
       "news": [
         {
-          "url": "https://www.cbc.ca/arts/iman-vellani-in-avengers-doomsday-and-mouse-in-one-weekend-9.7468088",
-          "title": "Iman Vellani goes from Ms. Marvel to indie darling in one wild box office weekend",
-          "publisher": "CBC",
+          "url": "https://www.inverse.com/entertainment/avengers-doomsday-ms-marvel-iman-vellani",
+          "title": "'Avengers: Doomsday' Just Added Another Young Avenger To Its Lineup",
+          "publisher": "Inverse",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_NFCJ_pDF5Wh18OqdNaWY4OpG8HZLjAuUIRf9z68j0U-3EX2V3z8U36gA94Q"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2VGlZ63Ih-3sz6MDvOa_SZP_N-ykUBHvLU7v4QwhS-MDPBA2Ukjmo-dJu4MI"
         },
         {
-          "url": "https://beritajejaring.co.id/en/vellani-avengers-doomsday-mouse",
-          "title": "Iman Vellani Balances Avengers Doomsday and Indie Drama Mouse",
-          "publisher": "BeritaJejaring.co.id",
+          "url": "https://screenrant.com/avengers-doomsday-iman-vellani-ms-marvel-return-young-avengers-disney-plus-show/",
+          "title": "Marvel Officially Confirms Major Doomsday Return That Sets Up The Perfect Avengers TV Show",
+          "publisher": "ScreenRant",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLiQUCl1hyfcXujB5vOcnUpC1Ptvn7Dp14GqF8UoutyBjMDBnEZUdAcSQN3m0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdqrpRzNGI4g6xx_nCm-VmWEIMxz5Li2Ya-rriyVzhRLJLrqL76bd8H6u7abQ"
         },
         {
-          "url": "https://tribune.com.pk/story/2645948/pakistani-origin-ms-marvel-returns-in-superhero-garb",
-          "title": "Pakistani-origin Ms Marvel returns in superhero garb",
-          "publisher": "The Express Tribune",
+          "url": "https://www.imdb.com/news/ni66149034/?ref_=nmnw_art_perm",
+          "title": "Iman Vellani is Added to the Cast of Avengers: Doomsday",
+          "publisher": "IMDb",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5bDlj_13ztcCnxyT-etWab-Od13THXj3r_LYqPZqdwqsJvbvbFXkHc9IJ89M"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXecjRpe8OdEL6U_HDGMZZ6spgklQ4fAISnBzcg4uHkpBQyt34mF92p90doVk"
         }
       ]
     },
@@ -240,103 +345,6 @@
           "publisher": "The Hollywood Reporter",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCuIVHBm0i6AGjDB2c3LHsxFIraK2gXsd63JdzMKYyUx1eGubSqkQ_uYMsXww"
-        }
-      ]
-    },
-    {
-      "query": "is thor really dead in doomsday",
-      "approx_searches": "100+",
-      "published_at": "2026-12-21T07:10:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/movies/article/who-dies-in-avengers-doomsday-all-the-major-character-deaths-explained-083559403.html",
-        "https://www.forbes.com/sites/paultassi/2026/12/19/why-ant-man-and-possibly-thor-dont-really-die-in-avengers-doomsday/",
-        "https://gizmodo.com/avengers-doomsday-left-us-with-so-many-spoilers-to-break-down-2000853311"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI6JnMOTiZNPd4_d_Wrcrd_CJC7ZrvdLwsAuMBXbMW8kXtfkFUYt4X3rZs3gc",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/article/who-dies-in-avengers-doomsday-all-the-major-character-deaths-explained-083559403.html",
-          "title": "Who dies in 'Avengers: Doomsday'? All the major character deaths explained.",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI6JnMOTiZNPd4_d_Wrcrd_CJC7ZrvdLwsAuMBXbMW8kXtfkFUYt4X3rZs3gc"
-        },
-        {
-          "url": "https://www.forbes.com/sites/paultassi/2026/12/19/why-ant-man-and-possibly-thor-dont-really-die-in-avengers-doomsday/",
-          "title": "Why Ant-Man And Possibly Thor Don’t Really Die In ‘Avengers: Doomsday’",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRy3ACVZCFsbeVH7Q775l0B3bIXx-ncg5EnfpGOUeravAi0xzzwLhAaxsfotzw"
-        },
-        {
-          "url": "https://gizmodo.com/avengers-doomsday-left-us-with-so-many-spoilers-to-break-down-2000853311",
-          "title": "‘Avengers: Doomsday’ Left Us With So Many Spoilers to Break Down",
-          "publisher": "Gizmodo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTWd5QT2oCLrhaGAk8iCMffSzTfXxBssVVEM4cfUvKFCwtZZKtWrfS_H0fYK4"
-        }
-      ]
-    },
-    {
-      "query": "remodeling",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T07:00:00Z",
-      "related_news_urls": [
-        "https://aberdeeninsider.com/building-permits-include-remodeling-for-northeastern-mental-health/",
-        "https://www.heraldnet.com/2026/12/18/lynnwood-hygiene-center-struggles-to-find-temporary-space-during-remodel/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAgbfuz32xMscRGMSNsGG_BLkRRFUzuGNtcObQOvEkfsptVy3563DPFnRMH_A",
-      "image_credit": "Aberdeen Insider",
-      "news": [
-        {
-          "url": "https://aberdeeninsider.com/building-permits-include-remodeling-for-northeastern-mental-health/",
-          "title": "Building Permits Include Remodeling For Northeastern Mental Health",
-          "publisher": "Aberdeen Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAgbfuz32xMscRGMSNsGG_BLkRRFUzuGNtcObQOvEkfsptVy3563DPFnRMH_A"
-        },
-        {
-          "url": "https://www.heraldnet.com/2026/12/18/lynnwood-hygiene-center-struggles-to-find-temporary-space-during-remodel/",
-          "title": "Lynnwood hygiene center struggles to find temporary space during remodel",
-          "publisher": "HeraldNet.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLxqCbc8yFtShLDAVCSGYTEjqZZiyhWX9-QFAOP2R6f6FBmSEFQSVkesgFqmM"
-        }
-      ]
-    },
-    {
-      "query": "mcu movies in order",
-      "approx_searches": "100+",
-      "published_at": "2026-12-21T06:50:00Z",
-      "related_news_urls": [
-        "https://www.bgr.com/2349362/avengers-marvel-movies-ranked-worst-best/",
-        "https://www.esquire.com/entertainment/movies/a74709681/marvel-cinematic-universe-movies-ranked/",
-        "https://www.goodhousekeeping.com/entertainment/movies/a74677159/how-to-watch-marvel-movies-in-order/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4qsGNkKjX4guU1v6i8dACHLMIjT4v3gYXQK1uwLPCnFuFWoUkkVEWXvrs8Mc",
-      "image_credit": "BGR",
-      "news": [
-        {
-          "url": "https://www.bgr.com/2349362/avengers-marvel-movies-ranked-worst-best/",
-          "title": "Every Avengers Movie, Ranked (Including Doomsday)",
-          "publisher": "BGR",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4qsGNkKjX4guU1v6i8dACHLMIjT4v3gYXQK1uwLPCnFuFWoUkkVEWXvrs8Mc"
-        },
-        {
-          "url": "https://www.esquire.com/entertainment/movies/a74709681/marvel-cinematic-universe-movies-ranked/",
-          "title": "All 39 Marvel Cinematic Universe Movies, Ranked",
-          "publisher": "Esquire",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKXE4B6HXaKChQZLYIAQ6ZXdFwsgn1xAOA7Ke2SozB_hHO78yfObJxoIPgiE0"
-        },
-        {
-          "url": "https://www.goodhousekeeping.com/entertainment/movies/a74677159/how-to-watch-marvel-movies-in-order/",
-          "title": "Ready for 'Doomsday'? Here’s How to Watch All the Marvel Movies and TV Shows in Order",
-          "publisher": "Good Housekeeping",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfTYUOl_pfaBVbX3iHImQENSTfd5INhClIRJ-nvaf1Eycjvl8MtlflGcEKDKY"
         }
       ]
     }
