@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-21T16:32:38.354129Z",
+  "checked_at": "2026-12-21T17:03:18.920984Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -84,6 +84,18 @@
       "trend_checked_at": "2026-12-08T23:01:20.692010Z",
       "trend_published_at": "2026-12-08T22:40:00Z",
       "approx_searches": "200+"
+    },
+    {
+      "id": "ru6fXSib6Ws",
+      "title": "The Exorcist: Martyrs",
+      "video_id": "ru6fXSib6Ws",
+      "video_title": "The Exorcist: Martyrs Trailer #2 (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-21T16:31:53Z",
+      "source_url": "https://www.youtube.com/watch?v=ru6fXSib6Ws",
+      "poster": "https://i.ytimg.com/vi/ru6fXSib6Ws/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "w4bKolse7J8",
@@ -731,18 +743,6 @@
       "published_at": "2026-11-25T16:39:13Z",
       "source_url": "https://www.youtube.com/watch?v=lgchJrHfIDw",
       "poster": "https://i.ytimg.com/vi/lgchJrHfIDw/hqdefault.jpg",
-      "google_trending": false
-    },
-    {
-      "id": "3OGpbg-_HQU",
-      "title": "Paper Tiger",
-      "video_id": "3OGpbg-_HQU",
-      "video_title": "Paper Tiger Final Trailer (2026)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-11-24T21:17:04Z",
-      "source_url": "https://www.youtube.com/watch?v=3OGpbg-_HQU",
-      "poster": "https://i.ytimg.com/vi/3OGpbg-_HQU/hqdefault.jpg",
       "google_trending": false
     }
   ]
