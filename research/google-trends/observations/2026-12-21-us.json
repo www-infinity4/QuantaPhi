@@ -3,9 +3,44 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-21T06:44:21.415406Z",
+  "checked_at": "2026-12-21T07:01:15.739592Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "fresno weather",
+      "approx_searches": "500+",
+      "published_at": "2026-12-21T06:40:00Z",
+      "related_news_urls": [
+        "https://www.sacbee.com/news/weather-news/article318540658.html",
+        "https://hoodline.com/2026/12/foggy-fresno-faces-sunday-soaker-before-deep-freeze/",
+        "https://www.mercedsunstar.com/news/weather-news/article318649357.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSeRdO1dHotvogwe2F6_2_mVWQO_fMQUuOFs-EI25csx0GBcRkdb0-BK803_E",
+      "image_credit": "Sacramento Bee",
+      "news": [
+        {
+          "url": "https://www.sacbee.com/news/weather-news/article318540658.html",
+          "title": "Tule fog returns for another week. Here’s where to expect it in the Central Valley",
+          "publisher": "Sacramento Bee",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSeRdO1dHotvogwe2F6_2_mVWQO_fMQUuOFs-EI25csx0GBcRkdb0-BK803_E"
+        },
+        {
+          "url": "https://hoodline.com/2026/12/foggy-fresno-faces-sunday-soaker-before-deep-freeze/",
+          "title": "Fresno Weather Forecast: Fog, Rain And A Deep Freeze",
+          "publisher": "Hoodline",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTr3AdwDoR9rr8Gh3ZPlqo6od4kHMY4UxyVgDFywwe2fFi0WH9Fi6SQRFjjF4M"
+        },
+        {
+          "url": "https://www.mercedsunstar.com/news/weather-news/article318649357.html",
+          "title": "Dense fog advisory active for Northern California until Sunday morning",
+          "publisher": "Merced Sun-Star",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_jkL5M564dKkQwUit3Ch2jzJqZ8du2VsXUfHpamy9802EBYG_6EI1mn9F4B8"
+        }
+      ]
+    },
     {
       "query": "prisoners",
       "approx_searches": "200+",
@@ -47,8 +82,8 @@
       "published_at": "2026-12-21T06:20:00Z",
       "related_news_urls": [
         "https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk",
-        "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-        "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
+        "https://www.bloomberg.com/news/newsletters/2026-12-21/openai-halts-experimental-ai-after-agents-pursue-own-goals",
+        "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWbqXqyMEppyl80GAOhptWMp1k5-KSpJ9g2Oqg8S-ZhZJVnEl5vOas_20puXw",
       "image_credit": "CNN",
@@ -61,18 +96,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWbqXqyMEppyl80GAOhptWMp1k5-KSpJ9g2Oqg8S-ZhZJVnEl5vOas_20puXw"
         },
         {
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-21/openai-halts-experimental-ai-after-agents-pursue-own-goals",
+          "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6xswOPWfMBF-LRTrhKUDSAw23uYu_Xz-8PMfRluSU2p1yvifR0ejKRrFD-4s"
+        },
+        {
           "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
           "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
           "publisher": "CNBC",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSko-sYyOjujQa-cr9A8nMJn6ynHNbQoejqaD3F4QYKAxLcLmWbOG8bVZwdN2w"
-        },
-        {
-          "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-          "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPlvoHpRkC5lK_zXJAHo1ogYiEUlPxuux74-CmwK17fsY2IFaiIv3mAblBHMA"
         }
       ]
     },
@@ -82,8 +117,8 @@
       "published_at": "2026-12-21T06:20:00Z",
       "related_news_urls": [
         "https://www.kron4.com/weather/san-francisco-zoolights-canceled-sunday-due-to-weather/",
-        "https://www.yahoo.com/news/weather-news/articles/san-francisco-zoolights-canceled-sunday-174313789.html",
-        "https://www.sfgate.com/weather/article/bay-area-storm-christmas-week-22590588.php"
+        "https://demokratis.co.id/en/san-francisco-zoo-cancels-zoolights",
+        "https://cwibc.co.id/en/san-francisco-zoo-zoolights-cancellation"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8l4UwDU9kYBDJdLMH4wjbCJ6REq182mVSkuLPlrUJ1RMYuSLHFRWkutn8Ouo",
       "image_credit": "KRON4",
@@ -96,18 +131,53 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8l4UwDU9kYBDJdLMH4wjbCJ6REq182mVSkuLPlrUJ1RMYuSLHFRWkutn8Ouo"
         },
         {
-          "url": "https://www.yahoo.com/news/weather-news/articles/san-francisco-zoolights-canceled-sunday-174313789.html",
-          "title": "San Francisco Zoolights canceled Sunday due to weather",
-          "publisher": "Yahoo",
+          "url": "https://demokratis.co.id/en/san-francisco-zoo-cancels-zoolights",
+          "title": "San Francisco Zoo Cancels ZooLights as Storm Hits Bay Area",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9n9S9UcdiYO7cvl5lYnUlQFJqAWFQeXNMxJfAfPBYxA0XOsyYhMMQ-JJUZ5o"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVuMKUXWHZehjV92T9Lphg4ZESKXiCw-POSDAo2S1jgW0dbLtgBuOnKSud6n8"
         },
         {
-          "url": "https://www.sfgate.com/weather/article/bay-area-storm-christmas-week-22590588.php",
-          "title": "Swiftly moving storm could produce waterspouts over Bay Area",
-          "publisher": "SFGATE",
+          "url": "https://cwibc.co.id/en/san-francisco-zoo-zoolights-cancellation",
+          "title": "San Francisco Zoo Cancels ZooLights Due to Severe Weather",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFWJ9w_lpQwGzJPHbNjwGvPdCQm_RXg1G00ljt82dFgFsUMnYZ2gQsadhCzaM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVuMKUXWHZehjV92T9Lphg4ZESKXiCw-POSDAo2S1jgW0dbLtgBuOnKSud6n8"
+        }
+      ]
+    },
+    {
+      "query": "marvel",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-21T06:20:00Z",
+      "related_news_urls": [
+        "https://editorial.rottentomatoes.com/article/avengers-doomsday-audience-reviews/",
+        "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-rated-lowest-franchise-024238164.html",
+        "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXzLL6GA8opCTjV7T4B084rVkrvvpr_7uIq5QV79cHLKd_e6hf2DaRrjYdnjE",
+      "image_credit": "Rotten Tomatoes",
+      "news": [
+        {
+          "url": "https://editorial.rottentomatoes.com/article/avengers-doomsday-audience-reviews/",
+          "title": "Avengers: Doomsday Audience Reviews: The Avengers Shine In A Movie As Chaotic As The Multiverse",
+          "publisher": "Rotten Tomatoes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXzLL6GA8opCTjV7T4B084rVkrvvpr_7uIq5QV79cHLKd_e6hf2DaRrjYdnjE"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-rated-lowest-franchise-024238164.html",
+          "title": "Avengers: Doomsday Rated Lowest in Franchise History on IMDb with 6.8 Score",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAJ2TEyBlLPHiwHxEQD6EMTlKAwPncSRWL8p9H8yeZL-5C3c01XXHXzeAl6-M"
+        },
+        {
+          "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
+          "title": "Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYnkhgGmORXamrslb97wSkqyLJMGBeimetZjy9WQ2EsBgpFFa57lfw7U2blNc"
         }
       ]
     },
@@ -148,7 +218,7 @@
     },
     {
       "query": "paul atreides",
-      "approx_searches": "1000+",
+      "approx_searches": "500+",
       "published_at": "2026-12-21T06:10:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/16/movies/dune-part-three-review.html",
@@ -283,76 +353,6 @@
           "publisher": "People.com",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9NvlSqsezIB6Ils8GZC1of0FM65EAmfXahcf3Eml7O--PqYa8e0KjOMdZ_6I"
-        }
-      ]
-    },
-    {
-      "query": "jeremiah fears",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T05:20:00Z",
-      "related_news_urls": [
-        "https://www.corsicanadailysun.com/sports/national_sports/spurs-pelicans-basketball/image_12abacc2-17c0-5d30-9385-42d8426d60b6.html",
-        "https://www.bdtonline.com/sports/national_sports/spurs-cavaliers-basketball/image_5b0b2559-2b32-5ff3-8252-e04c3662f128.html",
-        "https://www.idahopress.com/sports/national/bulls-spurs-basketball/image_32ed6f4c-1508-5d81-b1d6-6f54d7b317da.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZFhZQOxMRymEU6G3Mp4f-nz_JpU7vtoAqpBZU9-f1sHBKE1xYO3uwlXV86Iw",
-      "image_credit": "Corsicana Daily Sun",
-      "news": [
-        {
-          "url": "https://www.corsicanadailysun.com/sports/national_sports/spurs-pelicans-basketball/image_12abacc2-17c0-5d30-9385-42d8426d60b6.html",
-          "title": "Spurs Pelicans Basketball",
-          "publisher": "Corsicana Daily Sun",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZFhZQOxMRymEU6G3Mp4f-nz_JpU7vtoAqpBZU9-f1sHBKE1xYO3uwlXV86Iw"
-        },
-        {
-          "url": "https://www.bdtonline.com/sports/national_sports/spurs-cavaliers-basketball/image_5b0b2559-2b32-5ff3-8252-e04c3662f128.html",
-          "title": "Spurs Cavaliers Basketball",
-          "publisher": "Bluefield Daily Telegraph",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxx4XfvklArGKnHTgP_ZJZ8WKNXH1fpxAe1IznKQuj3_WdxdxgQCxXyMF5a7Q"
-        },
-        {
-          "url": "https://www.idahopress.com/sports/national/bulls-spurs-basketball/image_32ed6f4c-1508-5d81-b1d6-6f54d7b317da.html",
-          "title": "Bulls Spurs Basketball",
-          "publisher": "Idaho Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8HRzd35GyeFefPr8pcosoVoMpvo-omTdeQ09glO212NoGNlGscpz6RrU109o"
-        }
-      ]
-    },
-    {
-      "query": "pike",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-21T05:10:00Z",
-      "related_news_urls": [
-        "https://www.newsnationnow.com/crime/christa-pike-sister-injuries-botched-execution-nerve-damage/",
-        "https://www.cnn.com/2026/12/15/us/christa-pike-hearing",
-        "https://abcnews.com/US/christa-pikes-attorneys-fight-restrictions-mental-healthcare-access/story?id=138905690"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD6CibB8IJGPYtcNI_xOlefrIXnLPWuLrhcq7rMpbnkZXcmrGeGVAPWHlUD2A",
-      "image_credit": "NewsNation",
-      "news": [
-        {
-          "url": "https://www.newsnationnow.com/crime/christa-pike-sister-injuries-botched-execution-nerve-damage/",
-          "title": "Christa Pike’s sister reveals lasting injuries after botched execution",
-          "publisher": "NewsNation",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD6CibB8IJGPYtcNI_xOlefrIXnLPWuLrhcq7rMpbnkZXcmrGeGVAPWHlUD2A"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/15/us/christa-pike-hearing",
-          "title": "Christa Pike survived a botched execution. Now her lawyers and Tennessee are fighting over who gets to evaluate her",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzF_jU0zC1YCp_0Vwz9PDvQHO33Zexzz_jiJJVksizxawknNpb2L-_Ms_2q1U"
-        },
-        {
-          "url": "https://abcnews.com/US/christa-pikes-attorneys-fight-restrictions-mental-healthcare-access/story?id=138905690",
-          "title": "Christa Pike's attorneys fight restrictions on mental healthcare access after botched execution",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTR5xs_zXMvJSEEJ7Ieo42wJ5tN4acfqu61Ld1mEHFpV-R1os0P8tmOpOBvK88"
         }
       ]
     }
