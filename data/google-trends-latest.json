@@ -3,82 +3,257 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-21T20:31:02.774500Z",
+  "checked_at": "2026-12-21T21:00:58.611340Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "country music",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-21T20:10:00Z",
+      "query": "epl",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-21T20:40:00Z",
       "related_news_urls": [
-        "https://www.foxnews.com/outkick-culture/country-music-deer-hunting-collide-singer-hardy-lands-monster-buck-season",
-        "https://www.wideopencountry.com/country-star-bags-a-massive-180-inch-buck-in-texas-and-you-wont-believe-what-a-hunt-like-that-costs/",
-        "https://www.whiskeyriff.com/2026/12/18/hardy-bags-180-inch-monster-buck-during-south-texas-hunt/"
+        "https://www.espn.com/soccer/story/_/id/50847289/man-united-relegation-premier-league-arsenal",
+        "https://www.arsenal.com/feature/arsenal-analysed-how-we-managed-to-beat-man-utd-aIqmF4O2PT3z",
+        "https://www.theguardian.com/sport/2026/dec/21/manchester-united-bottom-premier-league-christmas"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL7Xd_LQ24ve4aCt1cs4doGjv9xbqfNt8WuhGgF5m1FU5bn0CUVQ5mknoNaZ4",
-      "image_credit": "Fox News",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2cPYSPKWJUSbIZy6le3Vj7SLZSKdLtlhgyuhwgxuaJb_ZJpopviXVQNeYhBI",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.foxnews.com/outkick-culture/country-music-deer-hunting-collide-singer-hardy-lands-monster-buck-season",
-          "title": "Country music and deer hunting collide as singer HARDY lands a monster buck this season",
-          "publisher": "Fox News",
+          "url": "https://www.espn.com/soccer/story/_/id/50847289/man-united-relegation-premier-league-arsenal",
+          "title": "Man United's Arsenal loss leaves them bottom, but they can get out of this mess",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL7Xd_LQ24ve4aCt1cs4doGjv9xbqfNt8WuhGgF5m1FU5bn0CUVQ5mknoNaZ4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2cPYSPKWJUSbIZy6le3Vj7SLZSKdLtlhgyuhwgxuaJb_ZJpopviXVQNeYhBI"
         },
         {
-          "url": "https://www.wideopencountry.com/country-star-bags-a-massive-180-inch-buck-in-texas-and-you-wont-believe-what-a-hunt-like-that-costs/",
-          "title": "Country Star Bags a Massive 180-Inch Buck in Texas, and You Won’t Believe What a Hunt Like That Costs",
-          "publisher": "Wide Open Country",
+          "url": "https://www.arsenal.com/feature/arsenal-analysed-how-we-managed-to-beat-man-utd-aIqmF4O2PT3z",
+          "title": "Arsenal Analysed: How we managed to beat Man Utd",
+          "publisher": "Arsenal.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSt_MOBhtKGuaQ3u3lNlv16Pity_HuGhbG6uPSMHNI9P_6zq-fxQvRYMM3mhQI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4cbbuxA25S39QwQ0ahrIx8m-0DE53S7NvsjKk-yMz8_JdA_kNnfcdgwtaMKE"
         },
         {
-          "url": "https://www.whiskeyriff.com/2026/12/18/hardy-bags-180-inch-monster-buck-during-south-texas-hunt/",
-          "title": "HARDY Bags 180-Inch Monster Buck During South Texas Hunt",
-          "publisher": "Whiskey Riff",
+          "url": "https://www.theguardian.com/sport/2026/dec/21/manchester-united-bottom-premier-league-christmas",
+          "title": "Manchester United and the reality of being bottom at Christmas",
+          "publisher": "The Guardian",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStXw8clnsbWbDcR2WroszCjysrirWK_2aQ_rn5kjD44Z5bGPw3hYoHvVm0oQc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQ3pJgy5E5oHc-VcwHKsIioyTBv1_o6Vmmz11zddMReYLBfM4OzioQLyfPuwo"
         }
       ]
     },
     {
-      "query": "alysson",
+      "query": "ben affleck",
       "approx_searches": "500+",
-      "published_at": "2026-12-21T20:10:00Z",
+      "published_at": "2026-12-21T20:40:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cm3eg275z7gkt",
-        "https://www.theguardian.com/football/video/2026/dec/14/mateta-downs-united-villa-knock-coventry-and-arsenal-blitz-bournemouth-football-weekly-video",
-        "https://www.skysports.com/football/news/13623414/arsenal-lift-the-mood-at-the-emirates-as-aston-villa-finally-flex-their-muscles-premier-league-hits-and-misses"
+        "https://www.hola.com/us/celebrities/20261221942295/jennifer-lopez-ben-affleck-new-romance-rumors-after-divorce/",
+        "https://www.complex.com/pop-culture/a/bernadette-giacomazzo/ben-affleck-jennifer-lopez-hookup",
+        "https://www.nydailynews.com/2026/12/18/ben-affleck-jennifer-lopez-rumored-to-occasionally-hook-up-source/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJA3u60fG2CPSgCSOOw8h-qKM_hVw8OmiHOcX7mIYhnXANl2EAzRbIy6GgOtc",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMrC7KbuplYIbuulSqtUMZ-BcCMppGzZCZDBRfJvTPAH149dyDJCILI1cRmzs",
+      "image_credit": "HOLA",
       "news": [
         {
-          "url": "https://www.bbc.com/sport/football/live/cm3eg275z7gkt",
-          "title": "Coventry City 0-6 Aston Villa: Nicolas Jackson scores hat-trick in big Premier League win",
-          "publisher": "BBC",
+          "url": "https://www.hola.com/us/celebrities/20261221942295/jennifer-lopez-ben-affleck-new-romance-rumors-after-divorce/",
+          "title": "Jennifer Lopez and Ben Affleck spark new romance rumors after divorce: ‘Their chemistry has always been insane’",
+          "publisher": "HOLA",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJA3u60fG2CPSgCSOOw8h-qKM_hVw8OmiHOcX7mIYhnXANl2EAzRbIy6GgOtc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMrC7KbuplYIbuulSqtUMZ-BcCMppGzZCZDBRfJvTPAH149dyDJCILI1cRmzs"
         },
         {
-          "url": "https://www.theguardian.com/football/video/2026/dec/14/mateta-downs-united-villa-knock-coventry-and-arsenal-blitz-bournemouth-football-weekly-video",
-          "title": "Mateta sinks Manchester United and Villa hit Coventry for six | Football Weekly – video",
-          "publisher": "The Guardian",
+          "url": "https://www.complex.com/pop-culture/a/bernadette-giacomazzo/ben-affleck-jennifer-lopez-hookup",
+          "title": "Ben Affleck and Jennifer Lopez Reportedly Hooking Up: 'Their Chemistry Has Always Been Insane'",
+          "publisher": "Complex",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQvzyohYZOs3UfRUo3SbxWMUX6AwOJYVdJaLiCBrshvlu7OYka9IStFRJO110"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2qW2KiiPjHG-b-r_VupJGZjFGCykrxWLgW_bX28RAzc9NQ79S1OVJ2JJFJFc"
         },
         {
-          "url": "https://www.skysports.com/football/news/13623414/arsenal-lift-the-mood-at-the-emirates-as-aston-villa-finally-flex-their-muscles-premier-league-hits-and-misses",
-          "title": "Arsenal lift the mood at the Emirates as Aston Villa finally flex their muscles - Premier League hits and misses",
-          "publisher": "Sky Sports",
+          "url": "https://www.nydailynews.com/2026/12/18/ben-affleck-jennifer-lopez-rumored-to-occasionally-hook-up-source/",
+          "title": "Ben Affleck, Jennifer Lopez occasionally hook up in secret: source",
+          "publisher": "New York Daily News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTRNjeTuxgOLY7D40XQSTZthb0H_qlUDZFreo2X7Z5UMPLBKhxP_WH_G2_mr0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzr8qniILSrQfsTSkmXxcA3RZ3Xc8GN-aUNhR-AzJ3I6fUNUlGp8KBn8dPHrM"
+        }
+      ]
+    },
+    {
+      "query": "payton gendron",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-21T20:30:00Z",
+      "related_news_urls": [
+        "https://www.nbcnews.com/news/us-news/man-killed-10-black-people-new-york-convicted-hate-crimes-get-death-se-rcna615862",
+        "https://abcnews.com/US/payton-gendron-buffalo-supermarket-mass-shooter-found-guilty/story?id=139100749",
+        "https://apnews.com/article/payton-gendron-buffalo-death-penalty-ba64b0b0eaa8f56470898590e1f6c314"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSk1DxSzgkfmyBzl6wBK6WubCB7BSLpDpE-wciIvA3wg_1NyGyHXDZeq_rJMYM",
+      "image_credit": "NBC News",
+      "news": [
+        {
+          "url": "https://www.nbcnews.com/news/us-news/man-killed-10-black-people-new-york-convicted-hate-crimes-get-death-se-rcna615862",
+          "title": "Man who killed 10 Black people in New York is convicted of hate crimes and could get death sentence",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSk1DxSzgkfmyBzl6wBK6WubCB7BSLpDpE-wciIvA3wg_1NyGyHXDZeq_rJMYM"
+        },
+        {
+          "url": "https://abcnews.com/US/payton-gendron-buffalo-supermarket-mass-shooter-found-guilty/story?id=139100749",
+          "title": "Payton Gendron, Buffalo supermarket mass shooter, found guilty in federal court",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoRmjsR3hjzivLoVjKfxkTV4xjsAqti-6DboBxi6XeUAhmSLSdw99yeaX62OU"
+        },
+        {
+          "url": "https://apnews.com/article/payton-gendron-buffalo-death-penalty-ba64b0b0eaa8f56470898590e1f6c314",
+          "title": "Jury begins deliberating case that could lead to death penalty for Buffalo supermarket shooter",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4tnJu-7F1ayXcMbQG4lMYbKyBRs6jpALH9dN-E0OEVrpXdpvX0U0z-tlxjt8"
+        }
+      ]
+    },
+    {
+      "query": "post office closed federal holidays",
+      "approx_searches": "500+",
+      "published_at": "2026-12-21T20:30:00Z",
+      "related_news_urls": [
+        "https://www.al.com/news/2026/12/plan-ahead-all-us-post-offices-closing-for-multiple-days-in-coming-weeks.html",
+        "https://www.yahoo.com/news/us/articles/post-office-hours-deadlines-delivery-161355003.html",
+        "https://www.democratandchronicle.com/story/news/2026/12/21/christmas-eve-christmas-day-mail-delivery-usps-ups-fedex-hours/93333438007/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYdkAFbpqjlDEv6rOmbtnkrQDLK8lXqm1nleI04-D6wFhPgZvR71BNFGMpBdY",
+      "image_credit": "AL.com",
+      "news": [
+        {
+          "url": "https://www.al.com/news/2026/12/plan-ahead-all-us-post-offices-closing-for-multiple-days-in-coming-weeks.html",
+          "title": "Plan ahead: All US Post Offices closing for multiple days in coming weeks",
+          "publisher": "AL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYdkAFbpqjlDEv6rOmbtnkrQDLK8lXqm1nleI04-D6wFhPgZvR71BNFGMpBdY"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/post-office-hours-deadlines-delivery-161355003.html",
+          "title": "Post office hours, deadlines and delivery dates as Christmas nears in NC",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDnQRYyko7CJjjn5zylNYLXe78L93lIfuLTDacy1CFNAx1FXG_uwOEisRnX44"
+        },
+        {
+          "url": "https://www.democratandchronicle.com/story/news/2026/12/21/christmas-eve-christmas-day-mail-delivery-usps-ups-fedex-hours/93333438007/",
+          "title": "Is mail delivered on Christmas Eve and Christmas Day? See USPS, UPS and FedEx holiday schedules",
+          "publisher": "Democrat and Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQV0etEGDtk2cib2B1g6eOMRin5DnrL7XmiZkv5H6VKmgfdEvHl2chLBwXZhwM"
+        }
+      ]
+    },
+    {
+      "query": "will howard steelers",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T20:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
+        "https://www.nfl.com/news/steelers-will-howard-starting-qb-panthers-mason-rudolph-injury",
+        "https://www.dkpittsburghsports.com/team/steelers/feed/topic/steelers-will-howard-start-quarterback-panthers-news-nfl-cah"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMPaDxJNOq49VDPtOqE3oJIg7Uh_CMQueKYdtVxKClP4oUlE2giaWOuxaMeV0",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
+          "title": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMPaDxJNOq49VDPtOqE3oJIg7Uh_CMQueKYdtVxKClP4oUlE2giaWOuxaMeV0"
+        },
+        {
+          "url": "https://www.nfl.com/news/steelers-will-howard-starting-qb-panthers-mason-rudolph-injury",
+          "title": "Steelers to start Will Howard at QB vs. Panthers with Mason Rudolph (hamstring) out multiple weeks",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTrRdHbmaIxfF3M4r738DKRuB1Fa3_B5LdYmD7LaQtoh6K1WofipwfV722nXM"
+        },
+        {
+          "url": "https://www.dkpittsburghsports.com/team/steelers/feed/topic/steelers-will-howard-start-quarterback-panthers-news-nfl-cah",
+          "title": "Steelers' Will Howard to start at quarterback vs. Panthers",
+          "publisher": "DK Pittsburgh Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHuyMbMkTh2-VWHcduYR0oGJ2ewsO99q7JveAeb-QzqqGeMyfXNYFTOWTPRCk"
+        }
+      ]
+    },
+    {
+      "query": "kanye west",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T20:30:00Z",
+      "related_news_urls": [
+        "https://www.tmz.com/2026/12/21/kanye-west-and-bianca-censori-inside-vow-renewal-ceremony/",
+        "https://www.usatoday.com/story/entertainment/music/2026/12/21/kanye-west-bianca-censori-renew-vows/93336686007/",
+        "https://pagesix.com/2026/12/14/celebrity-news/kanye-west-bianca-censori-erect-giant-dome-at-35m-beverly-hills-mansion-before-rumored-vow-renewal/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR75fAnQErCo5HwnFu5O5ccSuOKAM883kSwBGFp8VPyccyJ7eZ44Mu_q40r_oU",
+      "image_credit": "TMZ",
+      "news": [
+        {
+          "url": "https://www.tmz.com/2026/12/21/kanye-west-and-bianca-censori-inside-vow-renewal-ceremony/",
+          "title": "Kanye West & Bianca Censori: Inside Lavish Vow Renewal Ceremony",
+          "publisher": "TMZ",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR75fAnQErCo5HwnFu5O5ccSuOKAM883kSwBGFp8VPyccyJ7eZ44Mu_q40r_oU"
+        },
+        {
+          "url": "https://www.usatoday.com/story/entertainment/music/2026/12/21/kanye-west-bianca-censori-renew-vows/93336686007/",
+          "title": "Kanye West and Bianca Censori renew vows 4 years after wedding",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReE-b0_crkovUHg1nOe4gW4LebgY5GkHK9qq8dr0nMrPN6rFFPDNN-PzR4lIA"
+        },
+        {
+          "url": "https://pagesix.com/2026/12/14/celebrity-news/kanye-west-bianca-censori-erect-giant-dome-at-35m-beverly-hills-mansion-before-rumored-vow-renewal/",
+          "title": "Kanye West and Bianca Censori erect giant dome at $35M Beverly Hills mansion ahead of rumored vow renewal",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTctiMlKpUW0HOm7zwSZ6JgiSGhJMvOReWfgScWEn-Oz0jpFNsWw_3u5QAUi_I"
+        }
+      ]
+    },
+    {
+      "query": "49ers chiefs week 16 preview",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T20:20:00Z",
+      "related_news_urls": [
+        "https://www.ninersnation.com/san-francisco-49ers-odds/167534/49ers-vs-chiefs-odds-week-16-opening-lines-point-spread-total",
+        "https://sports.yahoo.com/betting/articles/49ers-betting-odds-massive-week-164454823.html",
+        "https://ninerswire.usatoday.com/story/sports/nfl/niners/2026/12/21/nfl-betting-lines-49ers-chiefs-opening-point-spread/93328925007/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNpEuSxEiujj_MMrPjH6P9Sl8mO7PNvXobB8R81sT8C1mVN0nqmt7ecj8FeKk",
+      "image_credit": "Niners Nation",
+      "news": [
+        {
+          "url": "https://www.ninersnation.com/san-francisco-49ers-odds/167534/49ers-vs-chiefs-odds-week-16-opening-lines-point-spread-total",
+          "title": "49ers vs. Chiefs odds: Patrick Mahomes is a home underdog against the Niners",
+          "publisher": "Niners Nation",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNpEuSxEiujj_MMrPjH6P9Sl8mO7PNvXobB8R81sT8C1mVN0nqmt7ecj8FeKk"
+        },
+        {
+          "url": "https://sports.yahoo.com/betting/articles/49ers-betting-odds-massive-week-164454823.html",
+          "title": "49ers’ Betting Odds for Massive Week 16 Matchup Against Chiefs Revealed",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTadVWu-WXQS2dZnQe67JfzjNdaf7vgrv0P_SstQK7ounjWqKWuD_ijVB9T-ro"
+        },
+        {
+          "url": "https://ninerswire.usatoday.com/story/sports/nfl/niners/2026/12/21/nfl-betting-lines-49ers-chiefs-opening-point-spread/93328925007/",
+          "title": "49ers vs. Chiefs betting line is shocking given recent history",
+          "publisher": "Niners Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ99fg8MotjOPonfvIa_4-2v51fHJ-ZmSKQcNaVnktz40W3nvsYO561Px-YKsY"
         }
       ]
     },
     {
       "query": "mls draft",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-21T20:10:00Z",
       "related_news_urls": [
         "https://www.mlssoccer.com/news/2027-mls-superdraft-eligible-players",
@@ -113,12 +288,12 @@
     },
     {
       "query": "drew allar",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-21T20:10:00Z",
       "related_news_urls": [
         "https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/179770/steelers-wr-sees-bright-future-for-drew-allar",
-        "https://www.si.com/nfl/steelers/onsi/pittsburgh-steelers-drew-allar-come-long-way-everyone-sees",
-        "https://triblive.com/sports/first-call-drew-allar-draws-praise-from-mike-mccarthy-penguins-need-quick-bounce-back-after-ugly-shot-total/"
+        "https://steelersdepot.com/2026/12/he-can-sling-that-thing-steelers-players-like-drew-allar-a-lot-james-harrison-says/",
+        "https://www.si.com/nfl/steelers/onsi/pittsburgh-steelers-drew-allar-come-long-way-everyone-sees"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLviuJEmj5B5eDeFeyK1Klry7JLC6Zn-Ign81rqDznwGBZDWVPo9Xb_NQMWkk",
       "image_credit": "Behind the Steel Curtain",
@@ -131,228 +306,53 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLviuJEmj5B5eDeFeyK1Klry7JLC6Zn-Ign81rqDznwGBZDWVPo9Xb_NQMWkk"
         },
         {
+          "url": "https://steelersdepot.com/2026/12/he-can-sling-that-thing-steelers-players-like-drew-allar-a-lot-james-harrison-says/",
+          "title": "‘He Can Sling That Thing’: Steelers Players Like Drew Allar ‘A Lot’, James Harrison Says",
+          "publisher": "Steelers Depot",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnIjY6b3SGSURkTXoNfNFF-8ljTIX2UAd_V8rbX2d3yBKV7PMjY55Tw8fy3Oo"
+        },
+        {
           "url": "https://www.si.com/nfl/steelers/onsi/pittsburgh-steelers-drew-allar-come-long-way-everyone-sees",
           "title": "Steelers QB Drew Allar Has Come a Long Way, And Everyone Sees It",
           "publisher": "Sports Illustrated",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSe_itUdINDwVDQlJAl1ufIhH-fU19Ccxg6ncqKRAXsnrW8LnFvgUxWqPc6IHw"
-        },
-        {
-          "url": "https://triblive.com/sports/first-call-drew-allar-draws-praise-from-mike-mccarthy-penguins-need-quick-bounce-back-after-ugly-shot-total/",
-          "title": "First Call: Drew Allar draws praise from Mike McCarthy; Penguins need quick rebound after ugly shot total",
-          "publisher": "TribLIVE.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvrd47w7kQ8wC0qGBvwQ4vNep8hqtEmjfyxkdvunQTa831mMzS95xArUcxUbc"
         }
       ]
     },
     {
-      "query": "bryce underwood",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-21T20:00:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/michigan-football-qb-bryce-underwood-200722126.html",
-        "https://www.mlive.com/wolverines/football/2026/12/will-qb-bryce-underwood-stay-at-michigan-jake-dickert-offers-first-clues.html",
-        "https://gbmwolverine.com/predicting-what-happens-with-michigan-qbs-bryce-underwood-and-tommy-carr"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-Ccc8zkkXbWljyJzcxyRP9RmlsAD2-FbOBlPi4LGDPOqqHN09FE2EMVWOgCI",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/michigan-football-qb-bryce-underwood-200722126.html",
-          "title": "Michigan Football QB Bryce Underwood to enter the transfer portal",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-Ccc8zkkXbWljyJzcxyRP9RmlsAD2-FbOBlPi4LGDPOqqHN09FE2EMVWOgCI"
-        },
-        {
-          "url": "https://www.mlive.com/wolverines/football/2026/12/will-qb-bryce-underwood-stay-at-michigan-jake-dickert-offers-first-clues.html",
-          "title": "Will QB Bryce Underwood stay at Michigan? Jake Dickert offers first clues",
-          "publisher": "MLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6ErAeQE9aiuAiCzlzRcCB3OMl-joZGmE4VdAokU_tWZd6PbSgt2fL33n2G5Y"
-        },
-        {
-          "url": "https://gbmwolverine.com/predicting-what-happens-with-michigan-qbs-bryce-underwood-and-tommy-carr",
-          "title": "Predicting what happens with Michigan QBs Bryce Underwood and Tommy Carr",
-          "publisher": "GBMWolverine",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSFxk6-9VmV6wnar8cvEyF-16GCk3DSy1D7hINllet_GjKq_Z3A5enk5vyyKc"
-        }
-      ]
-    },
-    {
-      "query": "famalicão vs porto",
+      "query": "country music",
       "approx_searches": "1000+",
-      "published_at": "2026-12-21T20:00:00Z",
+      "published_at": "2026-12-21T20:10:00Z",
       "related_news_urls": [
-        "https://www.correiodamanhacanada.com/farioli-quer-manter-maioria-do-plantel-do-fc-porto-no-mercado-de-janeiro/",
-        "https://observador.pt/liveblogs/famalicao-fc-porto-dragao-quer-passar-natal-na-lideranca-isolada-do-campeonato/",
-        "https://www.fcporto.pt/pt/noticias/20261221-pt-o-onze-portista-em-famalicao"
+        "https://www.foxnews.com/outkick-culture/country-music-deer-hunting-collide-singer-hardy-lands-monster-buck-season",
+        "https://www.limapagi.id/en/hardy-180-inch-texas-buck",
+        "https://www.whiskeyriff.com/2026/12/18/hardy-bags-180-inch-monster-buck-during-south-texas-hunt/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZkZX5JVkbiIO7tkZXkLQKqec2LarUKkE5DEZ0ZPy-2ew6SC33bx7CCDhEFvA",
-      "image_credit": "Correio da Manhã Canadá",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL7Xd_LQ24ve4aCt1cs4doGjv9xbqfNt8WuhGgF5m1FU5bn0CUVQ5mknoNaZ4",
+      "image_credit": "Fox News",
       "news": [
         {
-          "url": "https://www.correiodamanhacanada.com/farioli-quer-manter-maioria-do-plantel-do-fc-porto-no-mercado-de-janeiro/",
-          "title": "Farioli quer manter maioria do plantel do FC Porto no mercado de janeiro",
-          "publisher": "Correio da Manhã Canadá",
+          "url": "https://www.foxnews.com/outkick-culture/country-music-deer-hunting-collide-singer-hardy-lands-monster-buck-season",
+          "title": "Country music and deer hunting collide as singer HARDY lands a monster buck this season",
+          "publisher": "Fox News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZkZX5JVkbiIO7tkZXkLQKqec2LarUKkE5DEZ0ZPy-2ew6SC33bx7CCDhEFvA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL7Xd_LQ24ve4aCt1cs4doGjv9xbqfNt8WuhGgF5m1FU5bn0CUVQ5mknoNaZ4"
         },
         {
-          "url": "https://observador.pt/liveblogs/famalicao-fc-porto-dragao-quer-passar-natal-na-lideranca-isolada-do-campeonato/",
-          "title": "Em direto/ Famalicão-FC Porto. Dragão quer passar Natal na liderança isolada do Campeonato",
-          "publisher": "Observador",
+          "url": "https://www.limapagi.id/en/hardy-180-inch-texas-buck",
+          "title": "HARDY Lands 180-Inch Buck During Texas Hunting Trip",
+          "publisher": "Limapagi",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR28w6gzaQOh7gwKa5XOGYghdvilA1hktMAc8u1Pjk9lrHfWcByeOrzerx0QCQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSS7IAPT7dwVcc8WJHIpf_kphIpammZbly0h5KuUtim4WXp0b1lpbq7N1Ejpfs"
         },
         {
-          "url": "https://www.fcporto.pt/pt/noticias/20261221-pt-o-onze-portista-em-famalicao",
-          "title": "Notícias - O onze portista em Famalicão",
-          "publisher": "FC Porto",
+          "url": "https://www.whiskeyriff.com/2026/12/18/hardy-bags-180-inch-monster-buck-during-south-texas-hunt/",
+          "title": "HARDY Bags 180-Inch Monster Buck During South Texas Hunt",
+          "publisher": "Whiskey Riff",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKGy5RH8gIbD1TJ9oGnuPnglo_0kYYzhr1rGTxFe3FXJjTNQJ8i3FTI0-UvZs"
-        }
-      ]
-    },
-    {
-      "query": "spcx",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-21T19:40:00Z",
-      "related_news_urls": [
-        "https://apnews.com/article/musk-rocket-spacex-starship-f585cfb6b1850622b7a9dac5c770d985",
-        "https://news.sky.com/story/spacex-launch-latest-elon-musks-firm-prepares-to-launch-historic-double-catch-mission-after-delay-13626598",
-        "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ01zeqQfE-2wLCofG3sXBWzkD7j2lcI8jVNbxREr8rHRZGgYyLOykl-GUISK0",
-      "image_credit": "AP News",
-      "news": [
-        {
-          "url": "https://apnews.com/article/musk-rocket-spacex-starship-f585cfb6b1850622b7a9dac5c770d985",
-          "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ01zeqQfE-2wLCofG3sXBWzkD7j2lcI8jVNbxREr8rHRZGgYyLOykl-GUISK0"
-        },
-        {
-          "url": "https://news.sky.com/story/spacex-launch-latest-elon-musks-firm-prepares-to-launch-historic-double-catch-mission-after-delay-13626598",
-          "title": "SpaceX launch latest: Elon Musk's firm prepares to launch historic 'double-catch' mission after delay",
-          "publisher": "Sky News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRq6zmJoi_S8Y3w_4uhfNPnU56tG6gaWIJH0I3f-Q1PROuTZzrIxsJrXIGu7vQ"
-        },
-        {
-          "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt",
-          "title": "SpaceX Starship Flight 16 live updates: Starship ready for 2nd launch attempt after abort",
-          "publisher": "Space",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgdcbkmsh-gP3pz9l9vCipUnnHbjJcl7vVrfYtWXXLBa7L8kVghs5JViGmLJQ"
-        }
-      ]
-    },
-    {
-      "query": "spacex stock price",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-21T19:40:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-10-on-its-first-day-in-the-nasdaq-100-155354200.html",
-        "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
-        "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtE05gyOeR7_VZhfH3GAMtsZs06Mtsce_kyFq7bwbXQzkV4__yhoJqLPaeouc",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-10-on-its-first-day-in-the-nasdaq-100-155354200.html",
-          "title": "Anthropic stock sinks 10% on its first day in the Nasdaq-100",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtE05gyOeR7_VZhfH3GAMtsZs06Mtsce_kyFq7bwbXQzkV4__yhoJqLPaeouc"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
-          "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRg-V13voO8vQ4_SVogNblyyXqpDqeTZgftq6vJOn8BdVeFR2ptx_NqddMLW0A"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
-          "title": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3RNTnKlsw3TdJ-Pkr-q3Ud0kBb7zut4a7Hv5qwMfdDyU831YyGYZibJUUNWI"
-        }
-      ]
-    },
-    {
-      "query": "gj kinne",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T19:40:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/ole-miss-coach-hiring-could-192713467.html",
-        "https://www.clarionledger.com/story/sports/college/ole-miss/2026/12/21/ole-miss-football-quarterback-2027-transfer-portal-deuce-knight/93199886007/",
-        "https://heavy.com/sports/college-football/ole-miss-mississippi-rebels/ole-miss-gj-kinne-offensive-coordinator/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTst83wawxob2YwBULerwL2XJrT9SAElsTxXcRDp8Yf3S9UytIpMq4ANBY9Nnk",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/ole-miss-coach-hiring-could-192713467.html",
-          "title": "Ole Miss Coach Hiring Could Bring Transfer QB, Too",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTst83wawxob2YwBULerwL2XJrT9SAElsTxXcRDp8Yf3S9UytIpMq4ANBY9Nnk"
-        },
-        {
-          "url": "https://www.clarionledger.com/story/sports/college/ole-miss/2026/12/21/ole-miss-football-quarterback-2027-transfer-portal-deuce-knight/93199886007/",
-          "title": "What Pete Golding said about Ole Miss' QB portal search, Deuce Knight's status for 2027",
-          "publisher": "The Clarion-Ledger",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsckFmKkJ3gefJ-IYwTMB98jRb78Pf5BJReSNS5LhYVE03wH8bDV-aQM4YOKQ"
-        },
-        {
-          "url": "https://heavy.com/sports/college-football/ole-miss-mississippi-rebels/ole-miss-gj-kinne-offensive-coordinator/",
-          "title": "Ole Miss Set to Hire HC Behind Nation’s No. 2 Offense",
-          "publisher": "Heavy.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7aNPyA9zddE0FxspbOcgVqqD7oXxrTj2FBsMSEnlB8CIUlkmNaKY-GGKUjM0"
-        }
-      ]
-    },
-    {
-      "query": "trump accounts.gov",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T19:40:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/personal-finance/investing/article/elon-musk-is-giving-kids-spacex-shares-heres-how-to-get-them-154331134.html",
-        "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
-        "https://www.bloomberg.com/news/articles/2026-12-21/trump-thanks-musk-executives-for-investment-account-donations"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQko_OxgRHtwnMdvJYjRF-N3K2AkAiyh2Oiv05WyncBFNjazBrvC1-mnDuaqDg",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/personal-finance/investing/article/elon-musk-is-giving-kids-spacex-shares-heres-how-to-get-them-154331134.html",
-          "title": "Elon Musk is giving kids SpaceX shares. Here's how to get them.",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQko_OxgRHtwnMdvJYjRF-N3K2AkAiyh2Oiv05WyncBFNjazBrvC1-mnDuaqDg"
-        },
-        {
-          "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
-          "title": "What to know about Trump Accounts — and their $1,000 gift",
-          "publisher": "NPR",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdh8xgXFAAa_acNVTz_iCCE22weeYAneeuecrZdxeyl8pKhrOcMn9yySsUKPU"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/trump-thanks-musk-executives-for-investment-account-donations",
-          "title": "Trump Thanks Musk, Executives for Investment Account Donations",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQk8WodcVuxZ0TkvC8Bht-UMpGNPs7oF1P2ktTTBjg_fd6xcQV4GRH_THHi8pE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStXw8clnsbWbDcR2WroszCjysrirWK_2aQ_rn5kjD44Z5bGPw3hYoHvVm0oQc"
         }
       ]
     }
