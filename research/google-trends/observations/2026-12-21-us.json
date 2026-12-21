@@ -3,52 +3,192 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-21T17:31:06.597120Z",
+  "checked_at": "2026-12-21T18:01:22.046792Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "friday the 13th",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T17:40:00Z",
+      "related_news_urls": [
+        "https://ew.com/jason-first-look-13th-friday-the-13th-movie-scariest-jason-has-ever-been-exclusive-12392755",
+        "https://bloody-disgusting.com/movie/3979130/jason-first-look/",
+        "https://screenrant.com/friday-the-13th-new-movie-jason-voorhees-return-images/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQBD0SXJC6EFVbhL1B8s7OVVLWQdHwkFzwhW8fQ3vsasuLcKfnDdsNhFaPknc",
+      "image_credit": "Entertainment Weekly",
+      "news": [
+        {
+          "url": "https://ew.com/jason-first-look-13th-friday-the-13th-movie-scariest-jason-has-ever-been-exclusive-12392755",
+          "title": "‘Jason’ first look reveals 13th ‘Friday the 13th’ and ‘the scariest Jason has ever been’ (exclusive)",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQBD0SXJC6EFVbhL1B8s7OVVLWQdHwkFzwhW8fQ3vsasuLcKfnDdsNhFaPknc"
+        },
+        {
+          "url": "https://bloody-disgusting.com/movie/3979130/jason-first-look/",
+          "title": "First Look at Steve Miner’s New ‘JASON’ Movie Teases a Brutal New Jason Voorhees",
+          "publisher": "Bloody Disgusting",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYyd469iy49lEXxj9s3NNNlT84b5oVSx2dF-kwwjyCybz5gJRfPzah6bnu8YE"
+        },
+        {
+          "url": "https://screenrant.com/friday-the-13th-new-movie-jason-voorhees-return-images/",
+          "title": "First Look At New Jason Voorhees Unveiled For Friday The 13th Reboot Movie",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgijidp1yZzdJYn9PehIqUzAnkRzUE3yln44LV-uuq6rn3EGk7_ZpVzuBl3gM"
+        }
+      ]
+    },
+    {
+      "query": "jenna bush hager holiday card",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T17:30:00Z",
+      "related_news_urls": [
+        "https://people.com/jenna-bush-hager-poses-alongside-her-family-in-new-holiday-card-12402648",
+        "https://www.today.com/parents/family/jenna-bush-hager-holiday-card-2026-rcna615169",
+        "https://www.instyle.com/jenna-bush-hager-family-holiday-card-husband-kids-12393147"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgg5U8m1Stlxw780-3yGsHuKsA8DjaR60EGuMauja58ZdTfOmNrf9NGuMpsQs",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/jenna-bush-hager-poses-alongside-her-family-in-new-holiday-card-12402648",
+          "title": "Jenna Bush Hager Gets Unique with Her Family Holiday Card as Her 3 Kids Show Off Their Different Skills",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgg5U8m1Stlxw780-3yGsHuKsA8DjaR60EGuMauja58ZdTfOmNrf9NGuMpsQs"
+        },
+        {
+          "url": "https://www.today.com/parents/family/jenna-bush-hager-holiday-card-2026-rcna615169",
+          "title": "Jenna Bush Hager’s 2026 Holiday Card Has a Little Surprise in the Left Corner",
+          "publisher": "TODAY.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXGAXVY0U4_QN_Rwa2_NgxeTgDi7ymiriNhp93zFd3DXBMY7rq_mf5waugF7Y"
+        },
+        {
+          "url": "https://www.instyle.com/jenna-bush-hager-family-holiday-card-husband-kids-12393147",
+          "title": "Jenna Bush Hager Shares Rare Photos of Her Husband and All 3 Kids for Family Holiday Card",
+          "publisher": "InStyle",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOjtfMzkkEKb-kQy61AOkyhlqyVvDJ7cdTbeBwTAkQQx1x5f5r2dUX2eSjywM"
+        }
+      ]
+    },
+    {
+      "query": "detroit mercy vs michigan",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T17:20:00Z",
+      "related_news_urls": [
+        "https://www.maizenbrew.com/michigan-mens-basketball/131812/michigan-wolverines-basketball-detroit-mercy-college-basketball-preview",
+        "https://www.sportsgambler.com/betting-tips/basketball/detroit-mercy-titans-vs-michigan-wolverines-prediction-odds-2026-12-21/",
+        "https://umhoops.com/2026/12/21/game-13-detroit-mercy-at-michigan-preview/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvVN5cEs7Mqwbc8GWS9pDjMaedwvCk9frAqH1xegWjcKpnueUdHDjF6di4gsA",
+      "image_credit": "Maize n Brew",
+      "news": [
+        {
+          "url": "https://www.maizenbrew.com/michigan-mens-basketball/131812/michigan-wolverines-basketball-detroit-mercy-college-basketball-preview",
+          "title": "Detroit Mercy at Michigan College Basketball Preview",
+          "publisher": "Maize n Brew",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvVN5cEs7Mqwbc8GWS9pDjMaedwvCk9frAqH1xegWjcKpnueUdHDjF6di4gsA"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/detroit-mercy-titans-vs-michigan-wolverines-prediction-odds-2026-12-21/",
+          "title": "Detroit vs Michigan Prediction, Picks & Odds | 21 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYCNMKVXSfKhwUnbJbsioLIoBNhud_aTiQGeD8GDF5KL9yi1cSusVeC1ETMvE"
+        },
+        {
+          "url": "https://umhoops.com/2026/12/21/game-13-detroit-mercy-at-michigan-preview/",
+          "title": "Game 13: Detroit Mercy at Michigan Preview",
+          "publisher": "UM Hoops.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-h-Xk0fxl-hwl5WoVDRbMI95UhWBJoG2hUzeaEzCeSI3KhMqJpiYjLqBzv5c"
+        }
+      ]
+    },
+    {
+      "query": "elizabeth smart",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T17:20:00Z",
+      "related_news_urls": [
+        "https://people.com/elizabeth-smart-son-said-he-would-not-have-gotten-kidnapped-like-her-12390590",
+        "https://www.eonline.com/news/1438975/elizabeth-smarts-says-son-told-her-he-would-not-have-gotten-kidnapped",
+        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/elizabeth-smart-son-9-told-161726934.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpc1SsQjq9eqESuKgpCXRJrrYkUODFHN5SM2rPNIJDwRF3hsBxyqU9zRj5qEg",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/elizabeth-smart-son-said-he-would-not-have-gotten-kidnapped-like-her-12390590",
+          "title": "Elizabeth Smart Recalls Her Son Saying He ‘Would Not Have Gotten Kidnapped’ Like Her",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpc1SsQjq9eqESuKgpCXRJrrYkUODFHN5SM2rPNIJDwRF3hsBxyqU9zRj5qEg"
+        },
+        {
+          "url": "https://www.eonline.com/news/1438975/elizabeth-smarts-says-son-told-her-he-would-not-have-gotten-kidnapped",
+          "title": "Elizabeth Smart Reveals 9-Year-Old Son’s Surprising Take on Her Abduction",
+          "publisher": "E! News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPqKs95-iPpt26Tvca8A8QmvBw1p5h6aBW6nCitEAjpenoIYqL-j8-ihQhgAU"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/elizabeth-smart-son-9-told-161726934.html",
+          "title": "Elizabeth Smart’s Son, 9, Told Her He ‘Would Not Have Gotten Kidnapped’ Like She Did",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwa7NRYCdDAHAequ9XODxHc8FPFg-LsgX60xtvAN-0L98SZJxuamQt2YNuADY"
+        }
+      ]
+    },
     {
       "query": "space x stock price",
       "approx_searches": "1000+",
       "published_at": "2026-12-21T17:10:00Z",
       "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/spcx-stock-clocks-gains-week-010129087.html",
-        "https://www.fool.com/investing/2026/12/21/here-s-the-price-where-i-d-buy-spacex-stock-now-that-its-usd104-billion-insider-unlock-is-behind-it/",
-        "https://www.benzinga.com/markets/tech/26/12/64332884/whats-going-on-with-spacex-stock-monday"
+        "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-10-on-its-first-day-in-the-nasdaq-100-155354200.html",
+        "https://www.reuters.com/business/anthropic-poised-fall-first-day-nasdaq-100-index-driven-support-put-test-2026-12-21/",
+        "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuAJG5eZw3_5t2qLR2bhcF2KaSsB-sGddEyzk5flqyD2wZFyP7LL0csvHGfJc",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtE05gyOeR7_VZhfH3GAMtsZs06Mtsce_kyFq7bwbXQzkV4__yhoJqLPaeouc",
       "image_credit": "Yahoo Finance",
       "news": [
         {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/spcx-stock-clocks-gains-week-010129087.html",
-          "title": "SPCX Stock Clocks Gains This Week: Citi Points To Quickening Starship Cadence Before Flight 16 And A 20-Year Competitive Lead",
+          "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-10-on-its-first-day-in-the-nasdaq-100-155354200.html",
+          "title": "Anthropic stock sinks 10% on its first day in the Nasdaq-100",
           "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuAJG5eZw3_5t2qLR2bhcF2KaSsB-sGddEyzk5flqyD2wZFyP7LL0csvHGfJc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtE05gyOeR7_VZhfH3GAMtsZs06Mtsce_kyFq7bwbXQzkV4__yhoJqLPaeouc"
         },
         {
-          "url": "https://www.fool.com/investing/2026/12/21/here-s-the-price-where-i-d-buy-spacex-stock-now-that-its-usd104-billion-insider-unlock-is-behind-it/",
-          "title": "Here's the Price Where I'd Buy SpaceX Stock Now That Its $104 Billion Insider Unlock Is Behind It",
-          "publisher": "The Motley Fool",
+          "url": "https://www.reuters.com/business/anthropic-poised-fall-first-day-nasdaq-100-index-driven-support-put-test-2026-12-21/",
+          "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test",
+          "publisher": "Reuters",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsW_mJGqIeGNQKT9U4gEsU9BoeP7RnEp88E-OeGMkLMsfs9OUtt7WNSxKzZLE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXj8BMFoqZvDvDkNTnrt9G6nB6T3Tj5eaLliMZlmyt81aXnOR1dG8IauNAhfs"
         },
         {
-          "url": "https://www.benzinga.com/markets/tech/26/12/64332884/whats-going-on-with-spacex-stock-monday",
-          "title": "What's Going On With SpaceX Stock Monday? - SpaceX (NASDAQ:SPCX)",
-          "publisher": "Benzinga",
+          "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
+          "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+          "publisher": "CNBC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlN0cPM5oew5CldPMNVIROhzjcMqpPizaMyGmYF7871SHG2VRNcPOif3E2SZE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRg-V13voO8vQ4_SVogNblyyXqpDqeTZgftq6vJOn8BdVeFR2ptx_NqddMLW0A"
         }
       ]
     },
     {
       "query": "hubble exploding star photo",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-21T17:10:00Z",
       "related_news_urls": [
         "https://www.space.com/astronomy/hubble-space-telescope/hubble-watches-a-star-explode-space-photo-of-the-day-for-dec-21-2026",
-        "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
-        "https://www.earth.com/space/hubble-spots-a-tiny-blue-spark-beneath-the-glow-of-a-spiral-galaxy/"
+        "https://www.popsci.com/science/hubble-space-telescope-supernova-photo/",
+        "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQFnBkoWl4LKU9cBIT0FVZfrcnRxdzZPbemlD_vIMRBH_JyBVIm5yi7KnO4GM",
       "image_credit": "Space",
@@ -61,28 +201,72 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQFnBkoWl4LKU9cBIT0FVZfrcnRxdzZPbemlD_vIMRBH_JyBVIm5yi7KnO4GM"
         },
         {
+          "url": "https://www.popsci.com/science/hubble-space-telescope-supernova-photo/",
+          "title": "Spot the supernova lurking beneath a galactic core in new Hubble image",
+          "publisher": "Popular Science",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvshuR7zIuqmT4W4atyQmC1u_IYSemZyIEEGk1kNPuU3aExeLtf7w-ZiOZ5Z4"
+        },
+        {
           "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
           "title": "NASA’s Hubble Catches an Exploding Star",
           "publisher": "NASA Science (.gov)",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQutJ0Yjwvoi3JapMLUiISmbqTqoMdJPd7WibzjQHzNBafIqURWnHD0GzjiBHk"
-        },
-        {
-          "url": "https://www.earth.com/space/hubble-spots-a-tiny-blue-spark-beneath-the-glow-of-a-spiral-galaxy/",
-          "title": "Hubble spots a tiny blue spark beneath the glow of a spiral galaxy",
-          "publisher": "Earth.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShvRw24Ubo0Im0j-9p40x1vYeevIp0p9Z7Fx7U7z0RLleDwxSyT-2XjMtew_I"
         }
       ]
     },
     {
-      "query": "capital one cars.com acquisition",
+      "query": "incarnate word basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T17:10:00Z",
+      "related_news_urls": [
+        "https://www.sportsgambler.com/betting-tips/basketball/new-orleans-privateers-vs-incarnate-word-cardinals-prediction-odds-2026-12-21/",
+        "https://www.foxsports.com/articles/cbk/new-orleans-visits-incarnate-word-following-habibs-24point-showing",
+        "https://www.bleachernation.com/how-to-watch/2026/12/20/how-to-watch-incarnate-word-cardinals-vs-new-orleans-privateers-live-stream-or-on-tv/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-hYvvU8Fdyaub-QnNAgEZZ9H540kcmu5JWauguvOqcRhcDKqJwPmT09FP62Q",
+      "image_credit": "Sportsgambler",
+      "news": [
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/new-orleans-privateers-vs-incarnate-word-cardinals-prediction-odds-2026-12-21/",
+          "title": "New Orleans vs Incarnate Word Prediction, Picks & Odds | 21 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-hYvvU8Fdyaub-QnNAgEZZ9H540kcmu5JWauguvOqcRhcDKqJwPmT09FP62Q"
+        },
+        {
+          "url": "https://www.foxsports.com/articles/cbk/new-orleans-visits-incarnate-word-following-habibs-24point-showing",
+          "title": "New Orleans visits Incarnate Word following Habib's 24-point showing",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZbMDYyeJQpeciPrvCnbboR9O0J49FLr4Mwf6F2WyEgGvcuYLtPUOQwqclDs"
+        },
+        {
+          "url": "https://www.bleachernation.com/how-to-watch/2026/12/20/how-to-watch-incarnate-word-cardinals-vs-new-orleans-privateers-live-stream-or-on-tv/",
+          "title": "How to Watch Incarnate Word Cardinals vs. New Orleans Privateers: Live Stream or on TV",
+          "publisher": "Bleacher Nation",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7w_D80JwksH3-2-Koy1egr-cWGnrzmO4OPOuJq_ZL4JLkRDUQnwMEL1z9ap0"
+        }
+      ]
+    },
+    {
+      "query": "al-riyadh vs al hilal sfc standings",
       "approx_searches": "500+",
+      "published_at": "2026-12-21T17:00:00Z",
+      "related_news_urls": [],
+      "image_url": null,
+      "image_credit": "",
+      "news": []
+    },
+    {
+      "query": "capital one cars.com acquisition",
+      "approx_searches": "1000+",
       "published_at": "2026-12-21T16:40:00Z",
       "related_news_urls": [
         "https://finance.yahoo.com/markets/stocks/article/capital-one-makes-a-993-million-bet-it-can-change-how-americans-buy-cars-150358360.html",
-        "https://www.10tv.com/article/syndication/associatedpress/capital-one-financial-buying-carscom-in-deal-valued-at-993-million/616-ce99fea9-a1bb-467b-b0aa-9a94a708613f",
+        "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
         "https://www.wsj.com/business/autos/capital-one-nears-deal-for-vehicle-shopping-site-cars-com-d781fcb6"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdQx31DTLpVgo3qnFmCuv7XtgdsXRurVX2xdC0IVPBa8e6cIwuaqoMmD8hxBs",
@@ -96,11 +280,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdQx31DTLpVgo3qnFmCuv7XtgdsXRurVX2xdC0IVPBa8e6cIwuaqoMmD8hxBs"
         },
         {
-          "url": "https://www.10tv.com/article/syndication/associatedpress/capital-one-financial-buying-carscom-in-deal-valued-at-993-million/616-ce99fea9-a1bb-467b-b0aa-9a94a708613f",
-          "title": "Capital One Financial buying Cars.com in deal valued at $993 million",
-          "publisher": "10TV",
+          "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+          "title": "Capital One to buy Cars.com for about $993 million",
+          "publisher": "CNBC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFpzZl8aBpkskzr4zS-BV7d8d689fgW__IJlQYHkV2tqx5VVNubmy0wIHRDc4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQe1VZTkuhTB0-SJZU-iutuKKKz-4ACbYYWbr1vLYY5jOYDHEh7Ep5oPEVbOc8"
         },
         {
           "url": "https://www.wsj.com/business/autos/capital-one-nears-deal-for-vehicle-shopping-site-cars-com-d781fcb6",
@@ -112,247 +296,37 @@
       ]
     },
     {
-      "query": "kamario taylor",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T16:40:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/kamario-taylor-reveals-details-injury-110204022.html",
-        "https://www.wkyc.com/video/sports/locked-on/lo-southeast/mississippi-state-bulldogs-show/biggest-question-kamario-taylors-health-will-define-mississippi-states-2027-football-season/535-9705ebaf-5b4b-41a8-af7d-cc8a3cd760ae",
-        "https://www.clarionledger.com/story/sports/college/mississippi-state/2026/12/16/kamario-taylor-injury-mississippi-state-qb-turf-toe/93195236007/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrAXscJ7lqwR23VJ8EwPcBZNOCx74psJTFfZ4bujQKgpF5qCuxEfwfhaX6DJ8",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/kamario-taylor-reveals-details-injury-110204022.html",
-          "title": "Kamario Taylor reveals new details about injury that ended Mississippi State QB's season",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrAXscJ7lqwR23VJ8EwPcBZNOCx74psJTFfZ4bujQKgpF5qCuxEfwfhaX6DJ8"
-        },
-        {
-          "url": "https://www.wkyc.com/video/sports/locked-on/lo-southeast/mississippi-state-bulldogs-show/biggest-question-kamario-taylors-health-will-define-mississippi-states-2027-football-season/535-9705ebaf-5b4b-41a8-af7d-cc8a3cd760ae",
-          "title": "BIGGEST QUESTION: Kamario Taylor's Health Will DEFINE Mississippi State's 2027 Football Season",
-          "publisher": "WKYC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOnVllFTn7M-0Ux2Z-MwYDzN0VzmaCqM6OWNjxccKU7NPpChv6eAeuO7Y_Y_M"
-        },
-        {
-          "url": "https://www.clarionledger.com/story/sports/college/mississippi-state/2026/12/16/kamario-taylor-injury-mississippi-state-qb-turf-toe/93195236007/",
-          "title": "Answering the biggest Kamario Taylor injury questions about Mississippi State QB for 2027",
-          "publisher": "The Clarion-Ledger",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMZXPoSGgBc4vgYoHEpoDYLhJoTdZpUrGECW3jRPSDXSEVMBS05VcINBBR1KE"
-        }
-      ]
-    },
-    {
-      "query": "al-ittihad vs al-shabab",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-21T16:30:00Z",
-      "related_news_urls": [
-        "https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-shabab-prediction-team-news-lineups_611534.html",
-        "https://www.ysscores.com/en/news/14129270/vising-i-wont-make-excuses-for-absences-against-al-shabab",
-        "https://www.telecomasia.net/sports-betting/tips/accumulator/accumulator-tip-for-21-december-2026/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-OVyNRKeWQHAZB1tw9HKmZyEQ72znRckh8BraU2qytGIzQX2Q7YAME2o8TN8",
-      "image_credit": "Sports Mole",
-      "news": [
-        {
-          "url": "https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-shabab-prediction-team-news-lineups_611534.html",
-          "title": "Preview: Al Ittihad vs Al Shabab - prediction, team news, lineups",
-          "publisher": "Sports Mole",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-OVyNRKeWQHAZB1tw9HKmZyEQ72znRckh8BraU2qytGIzQX2Q7YAME2o8TN8"
-        },
-        {
-          "url": "https://www.ysscores.com/en/news/14129270/vising-i-wont-make-excuses-for-absences-against-al-shabab",
-          "title": "Vising: I won't make excuses for absences against… | Yalla Shoot",
-          "publisher": "YSscores",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQahGZvrlDBM5XXDcKGEnr41iDSEu4ZDCaMiefN9-AYuiOLbi87Xrn6O0i8MMk"
-        },
-        {
-          "url": "https://www.telecomasia.net/sports-betting/tips/accumulator/accumulator-tip-for-21-december-2026/",
-          "title": "Goal Market Selections: Accumulator Tips for December 21st, 2026",
-          "publisher": "Telecom Asia Sport",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdELNEkGO-kxNqmey8CfYOcxjUO9OSbGBTVFoKza3biy3pkxhkcaBvdbiX-m0"
-        }
-      ]
-    },
-    {
-      "query": "elon musk",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-21T16:30:00Z",
-      "related_news_urls": [
-        "https://apnews.com/article/musk-rocket-spacex-starship-f585cfb6b1850622b7a9dac5c770d985",
-        "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt",
-        "https://finance.yahoo.com/markets/stocks/articles/elon-musk-pushed-back-starship-145132802.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ01zeqQfE-2wLCofG3sXBWzkD7j2lcI8jVNbxREr8rHRZGgYyLOykl-GUISK0",
-      "image_credit": "AP News",
-      "news": [
-        {
-          "url": "https://apnews.com/article/musk-rocket-spacex-starship-f585cfb6b1850622b7a9dac5c770d985",
-          "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ01zeqQfE-2wLCofG3sXBWzkD7j2lcI8jVNbxREr8rHRZGgYyLOykl-GUISK0"
-        },
-        {
-          "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt",
-          "title": "SpaceX Starship Flight 16 live updates: Starship ready for 2nd launch attempt after abort",
-          "publisher": "Space",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgdcbkmsh-gP3pz9l9vCipUnnHbjJcl7vVrfYtWXXLBa7L8kVghs5JViGmLJQ"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-pushed-back-starship-145132802.html",
-          "title": "Elon Musk Pushed Back Starship’s Double-Catch Flight, Citing Weather and Launchpad Glitches. SpaceX Stock Has Jumped 8% in a Week Anyway",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSULFP1rCFgpXNGMUX1wzMp2JDRwrHOndllnhSzzWpjz0UJsD9t39EBy28UetE"
-        }
-      ]
-    },
-    {
-      "query": "2026 disney home alone reboot",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-21T16:30:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/entertainment/home-alone-sequel-macaulay-culkin-works-where-original-cast-now",
-        "https://openthemagazine.com/entertainment/home-alone-sequel-macaulay-culkin-returns-as-adult-kevin-mccallister-in-new-disney-film",
-        "https://www.theunionstar.com/one-of-the-most-boring-movies-ever-created-fans-split-over-macaulay-culkin-home-alone-sequel-will-adult-kevin-work/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbD0bfe-e-04CI8X6NDdC-y9rwUsLcKxNRhCEIUKkG8ozy6C9LH1oliVrWk7o",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/entertainment/home-alone-sequel-macaulay-culkin-works-where-original-cast-now",
-          "title": "'Home Alone' sequel with Macaulay Culkin in the works: Where the original cast is now",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbD0bfe-e-04CI8X6NDdC-y9rwUsLcKxNRhCEIUKkG8ozy6C9LH1oliVrWk7o"
-        },
-        {
-          "url": "https://openthemagazine.com/entertainment/home-alone-sequel-macaulay-culkin-returns-as-adult-kevin-mccallister-in-new-disney-film",
-          "title": "Home Alone sequel: Macaulay Culkin returns as adult Kevin McCallister in new Disney film",
-          "publisher": "Open Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmiJlc07pWAM9MtBtalIB5Z-hTa8QcAfY1fofDc-kSyaWnPyTubV9_s3g2dh4"
-        },
-        {
-          "url": "https://www.theunionstar.com/one-of-the-most-boring-movies-ever-created-fans-split-over-macaulay-culkin-home-alone-sequel-will-adult-kevin-work/",
-          "title": "“One of the Most Boring Movies Ever Created”: Fans Split Over Macaulay Culkin Home Alone Sequel — Will Adult Kevin Work?",
-          "publisher": "The Union Star",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2bH9UJM0gRYrZlZTA6g_jc0A9YCuWcdI_YeGbl5VE0ytNIwCJ0acpoD6aCtI"
-        }
-      ]
-    },
-    {
-      "query": "trabzonspor vs kocaelispor",
+      "query": "trump accounts for kids",
       "approx_searches": "2000+",
-      "published_at": "2026-12-21T16:20:00Z",
+      "published_at": "2026-12-21T16:30:00Z",
       "related_news_urls": [
-        "https://www.trabzonspor.org.tr/tr/haberler/futbolcumuz-ernest-mucinin-saglik-durumuyla-ilgili-aciklama-1-21-12-2026",
-        "https://www.ozgurkocaeli.com.tr/haber/29375119/selcuk-inandan-ilk-11de-tek-degisiklik",
-        "https://spor.haber7.com/trabzonspor/haber/3686866-trabzonspor-kocaelispor-canli"
+        "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html",
+        "https://www.washingtonpost.com/politics/2026/12/21/administration-expand-chlld-care-program-stay-at-home-parents/",
+        "https://www.yahoo.com/news/politics/articles/trump-administration-wants-pay-parents-151756095.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTA7IBuh5Y-4Clu-zaij42LbSxWa3me-4HyS7EH5DUHXml3pVKRNOHjoyIFTtU",
-      "image_credit": "Trabzonspor Kulübü Resmi Web Sitesi",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC1w64D-FzUeDDwsLlopzlh2QIaUYP3tFhMHL1HH1siXWW7DwCpsOIATlNmEQ",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.trabzonspor.org.tr/tr/haberler/futbolcumuz-ernest-mucinin-saglik-durumuyla-ilgili-aciklama-1-21-12-2026",
-          "title": "Futbolcumuz Ernest Muçi’nin Sağlık Durumuyla İlgili Açıklama",
-          "publisher": "Trabzonspor Kulübü Resmi Web Sitesi",
+          "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html",
+          "title": "Trump Administration Proposes Paying Married Stay-at-Home Parents",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTA7IBuh5Y-4Clu-zaij42LbSxWa3me-4HyS7EH5DUHXml3pVKRNOHjoyIFTtU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC1w64D-FzUeDDwsLlopzlh2QIaUYP3tFhMHL1HH1siXWW7DwCpsOIATlNmEQ"
         },
         {
-          "url": "https://www.ozgurkocaeli.com.tr/haber/29375119/selcuk-inandan-ilk-11de-tek-degisiklik",
-          "title": "Selçuk İnan’dan ilk 11’de tek değişiklik",
-          "publisher": "Özgür Kocaeli",
+          "url": "https://www.washingtonpost.com/politics/2026/12/21/administration-expand-chlld-care-program-stay-at-home-parents/",
+          "title": "Administration to let stay-at-home parents collect child care subsidies",
+          "publisher": "The Washington Post",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3tyxY4ARg9X_RNwTwmDVYfUzwgpdDZdJnp-oSznK3WvvuOuAq0l6B0LvBlGo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7XLz58a4qFxf6jFzH6g7-dnBkBhBsJlgtPO4D6t4GiJXnw4AZ75V10Qt7eJA"
         },
         {
-          "url": "https://spor.haber7.com/trabzonspor/haber/3686866-trabzonspor-kocaelispor-canli",
-          "title": "Trabzonspor - Kocaelispor! CANLI",
-          "publisher": "Haber 7",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-administration-wants-pay-parents-151756095.html",
+          "title": "Trump administration wants to pay some parents to stay at home with their children",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRZHh0FAfj3D4iKWzKohQz8BF1hBzUX-dRoQzExKVJ5pegGntmMfAeClb4FSs"
-        }
-      ]
-    },
-    {
-      "query": "free steam games december",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-21T16:20:00Z",
-      "related_news_urls": [
-        "https://www.cbr.com/free-steam-games-december-2026-christmas-pixel-art-combat/",
-        "https://screenrant.com/steam-8-free-games-december-21-2026/",
-        "https://www.pcguide.com/news/steam-users-can-grab-these-8-games-for-free-right-now/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvZOSjEDognmdn8z7v_SMYZb_t2fqBmtOdf7ayG1SwML78SRZNMCdMlS3ba5A",
-      "image_credit": "Comic Book Resources",
-      "news": [
-        {
-          "url": "https://www.cbr.com/free-steam-games-december-2026-christmas-pixel-art-combat/",
-          "title": "Steam Rolls Out 4 Free-to-Keep Games for December",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvZOSjEDognmdn8z7v_SMYZb_t2fqBmtOdf7ayG1SwML78SRZNMCdMlS3ba5A"
-        },
-        {
-          "url": "https://screenrant.com/steam-8-free-games-december-21-2026/",
-          "title": "Steam Gamers Can Kick Off Their Week With 8 New Free Games (December 21)",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7CrCuoR5ChWRCMemkr4UQnWuLWv61vqsEX9rK99OP97Z7Afrt5hslCZ5Mjak"
-        },
-        {
-          "url": "https://www.pcguide.com/news/steam-users-can-grab-these-8-games-for-free-right-now/",
-          "title": "Steam users can grab these 8 games for free right now",
-          "publisher": "PC Guide",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzDAm8n01W-knpFx9L5RvTz90dgNjsa0C5PUXORuk3GdJxK6KgF2CGVYhCoVM"
-        }
-      ]
-    },
-    {
-      "query": "kith lord of the rings",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-21T16:10:00Z",
-      "related_news_urls": [
-        "https://hypebeast.com/2026/12/kith-lord-of-the-rings-elijah-wood-collection-release-info",
-        "https://www.hollywoodreporter.com/lifestyle/style/elijah-wood-lord-of-the-rings-fashion-collab-kith-brand-shop-1236780330/",
-        "https://houseofheat.co/kith/kith-lord-of-the-rings-25th-anniversary-collection"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8WpOHM9gEo54rDCZsVIS5a3WeUELqDlTb9UHbepNWMBOGq8aZ2JiOg0fkx5I",
-      "image_credit": "Hypebeast",
-      "news": [
-        {
-          "url": "https://hypebeast.com/2026/12/kith-lord-of-the-rings-elijah-wood-collection-release-info",
-          "title": "Elijah Wood Returns to Middle-earth for Kith's 'The Lord of the Rings' Collection",
-          "publisher": "Hypebeast",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8WpOHM9gEo54rDCZsVIS5a3WeUELqDlTb9UHbepNWMBOGq8aZ2JiOg0fkx5I"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/lifestyle/style/elijah-wood-lord-of-the-rings-fashion-collab-kith-brand-shop-1236780330/",
-          "title": "Elijah Wood Returns to ‘Lord of the Rings’ — for a Fashion Collab With Kith on Milestone Anniversary",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPAMZ-uby15OpjO-DKFciq8y_GJk9F3js9qQgBL2eI2HBC3JEb3fBsJoNp7m4"
-        },
-        {
-          "url": "https://houseofheat.co/kith/kith-lord-of-the-rings-25th-anniversary-collection",
-          "title": "How to Buy: Kith’s The Lord of the Rings 25th Anniversary Collection (Dec. 21)",
-          "publisher": "House of Heat°",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTljy3pkH_YcwKiwHn5gIfae2Xu-LIx9m6buSD5TrI4_DO6v0oQIwLr1Q6AyLo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR81xtpp5QwI_OaC2MR4B3zaKIlGNZlVTxXgKcUfUZfkM9xFTaDm4RUFJPYAXs"
         }
       ]
     }
