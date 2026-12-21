@@ -3,9 +3,114 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-21T09:01:10.574774Z",
+  "checked_at": "2026-12-21T09:31:28.701302Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "adam sandler",
+      "approx_searches": "100+",
+      "published_at": "2026-12-21T09:10:00Z",
+      "related_news_urls": [
+        "https://adigitalboom.com/culture/adam-sandler-movies-and-tv-shows/",
+        "https://www.yahoo.com/entertainment/music/new-albums/articles/ashlee-simpson-pete-wentz-son-195909376.html",
+        "https://parade.com/news/ashlee-simpson-pete-wentzs-son-bronx-ame-college-as-adam-sandler-and-anne-hathaway"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGViLwURJYnosSk-2MRe7tCAy25YE1kAxjFcxi2isL9o_IxRe1alvs3jUmoHw",
+      "image_credit": "Digital Boom",
+      "news": [
+        {
+          "url": "https://adigitalboom.com/culture/adam-sandler-movies-and-tv-shows/",
+          "title": "Adam Sandler Movies and TV Shows, Newest First",
+          "publisher": "Digital Boom",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGViLwURJYnosSk-2MRe7tCAy25YE1kAxjFcxi2isL9o_IxRe1alvs3jUmoHw"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/ashlee-simpson-pete-wentz-son-195909376.html",
+          "title": "Ashlee Simpson and Pete Wentz’s Son Bronx, 18, Will Attend New York University Next Fall",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmqe0TFkmQSagGZWz4D3RUi91zyiuTySP7Ni6NMwwQjca6cPgPKL5ApHIzEuQ"
+        },
+        {
+          "url": "https://parade.com/news/ashlee-simpson-pete-wentzs-son-bronx-ame-college-as-adam-sandler-and-anne-hathaway",
+          "title": "Ashlee Simpson and Pete Wentz's Son Bronx Just Got Into the Same College as Adam Sandler and Anne Hathaway: What We Know About His Plans",
+          "publisher": "Parade Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6-gWOJgQfCPvCFtOKNXUamDbw8vIR_6kPwWrGaI6Y_-h4cZ3PSDPxb70WUUA"
+        }
+      ]
+    },
+    {
+      "query": "adhd",
+      "approx_searches": "100+",
+      "published_at": "2026-12-21T08:50:00Z",
+      "related_news_urls": [
+        "https://medicalxpress.com/news/2026-12-kids-adhd.html",
+        "https://www.vice.com/en/article/is-vyvanse-really-a-divorce-drug-the-viral-nickname-explained/",
+        "https://www.nacionale.com/en/articles/can-vyvanse-change-your-personality-adhd-medication-relationships"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRauq5jWo6krU6up25pEP5wlTNiHghtfFbZ0OOXd5DD2O38PNQJK9s9IolvmBQ",
+      "image_credit": "Medical Xpress",
+      "news": [
+        {
+          "url": "https://medicalxpress.com/news/2026-12-kids-adhd.html",
+          "title": "Why kids with ADHD are more likely to get injured, and what to do about it",
+          "publisher": "Medical Xpress",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRauq5jWo6krU6up25pEP5wlTNiHghtfFbZ0OOXd5DD2O38PNQJK9s9IolvmBQ"
+        },
+        {
+          "url": "https://www.vice.com/en/article/is-vyvanse-really-a-divorce-drug-the-viral-nickname-explained/",
+          "title": "Is Vyvanse Really a ‘Divorce Drug’? The Viral Nickname Explained.",
+          "publisher": "VICE",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp5tXGGgXRCFMJ6A8Gkb0pmWUogx7hqiIedFJroE1ikyIG0iQfoIru99SJt4c"
+        },
+        {
+          "url": "https://www.nacionale.com/en/articles/can-vyvanse-change-your-personality-adhd-medication-relationships",
+          "title": "Can Vyvanse change your personality? What doctors say about feeling flat or irritable on it",
+          "publisher": "Nacionale",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtGFtp59sMFELe0SfLq8mnlJrq0HBS2yz2GAuHbpYJyTkM1cQ5ZiWXzidDpjg"
+        }
+      ]
+    },
+    {
+      "query": "leto ii",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T08:50:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/16/movies/dune-part-three-review.html",
+        "https://www.cbsnews.com/news/dune-part-three-director-denis-villeneuve/",
+        "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0zdCeiztpIeONlVEHMMF3KuCccy8SOyWtVMoRIwcXiqX1AEwm429wtzEMbOs",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/16/movies/dune-part-three-review.html",
+          "title": "‘Dune: Part Three’ Review: From Hero to Despot, Across Stars and Sand",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0zdCeiztpIeONlVEHMMF3KuCccy8SOyWtVMoRIwcXiqX1AEwm429wtzEMbOs"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/dune-part-three-director-denis-villeneuve/",
+          "title": "\"Dune: Part Three\" director Denis Villeneuve on becoming a filmmaker: \"It was not supposed to happen\"",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmsy6vajVJdVKdBYMTGZ5SzI6VUoR-EdSSBHdsWDR_MdPlyL8gaOTFRDsP6A0"
+        },
+        {
+          "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+          "title": "Review: With Dune Part III , we have a sci-fi trilogy for the ages",
+          "publisher": "Ars Technica",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpieAAFzZflSd68mZVbOy9nhYySoffalQvoqbRfBgoxwvkF_AKB4L4ygevn1U"
+        }
+      ]
+    },
     {
       "query": "on",
       "approx_searches": "100+",
@@ -43,7 +148,7 @@
     },
     {
       "query": "trump immigration",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-21T08:30:00Z",
       "related_news_urls": [
         "https://www.reuters.com/legal/government/texas-democrats-inherit-trumps-deportation-machine-can-they-rein-it-2026-12-20/",
@@ -214,8 +319,8 @@
       "published_at": "2026-12-21T07:40:00Z",
       "related_news_urls": [
         "https://bleedingcool.com/comics/image-comics-get-44-invincible-variant-covers-throughout-march-2027/",
-        "https://gadget.qoo10.co.id/en/news/skybound-invincible-month-2-deluxe-reprints-collections/",
-        "https://toonado.com/other/invincible-season-5-gets-huge-image-comics-tie-in-with-invincible-deluxe-1-and-44-variants-a10514"
+        "https://toonado.com/other/invincible-season-5-gets-huge-image-comics-tie-in-with-invincible-deluxe-1-and-44-variants-a10514",
+        "https://peradaban.id/en/skybound-invincible-march-2027"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSBM5ytzkLEn2Xw3zVPUSZzYwcHne2yRjxOIbm4aI8dJ1cfvcjqwjbyFgTucU",
       "image_credit": "Bleeding Cool News",
@@ -228,123 +333,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSBM5ytzkLEn2Xw3zVPUSZzYwcHne2yRjxOIbm4aI8dJ1cfvcjqwjbyFgTucU"
         },
         {
-          "url": "https://gadget.qoo10.co.id/en/news/skybound-invincible-month-2-deluxe-reprints-collections/",
-          "title": "Skybound Expands Invincible Month 2 With Deluxe Reprints and Collections",
-          "publisher": "gadget.qoo10.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTlwxblWBcOlLBxYlhBNBVoqkdxgN1vIi588Ne-EWgOXSTzJ1p5CzqKFKtAJA"
-        },
-        {
           "url": "https://toonado.com/other/invincible-season-5-gets-huge-image-comics-tie-in-with-invincible-deluxe-1-and-44-variants-a10514",
           "title": "Invincible Season 5 Gets Huge Image Comics Tie-In With Invincible Deluxe #1 And 44 Variants",
           "publisher": "Toonado.com",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAVjKfytK5rDf3cg4i9XByftvogiFuo5-eCcbaG2MBcStaJdixwn1NCdcMB-A"
-        }
-      ]
-    },
-    {
-      "query": "galactus",
-      "approx_searches": "100+",
-      "published_at": "2026-12-21T07:30:00Z",
-      "related_news_urls": [
-        "https://screenrant.com/living-tribunal-adjudicator-herald-marvel-lore/",
-        "https://comicbook.com/movies/feature/whats-the-world-heart-avengers-doomsdays-surprise-plot-device-explained/",
-        "https://www.inverse.com/entertainment/what-is-the-world-heart-loki-avengers-doomsday"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNnKKhwiLUcZ0qEcaImwKA_fSRVyaQP9tD8ZLHNi4N2JjmrplpHEYigNd2q5A",
-      "image_credit": "ScreenRant",
-      "news": [
-        {
-          "url": "https://screenrant.com/living-tribunal-adjudicator-herald-marvel-lore/",
-          "title": "Marvel Just Gave Galactus' Boss His Own Silver Surfer",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNnKKhwiLUcZ0qEcaImwKA_fSRVyaQP9tD8ZLHNi4N2JjmrplpHEYigNd2q5A"
         },
         {
-          "url": "https://comicbook.com/movies/feature/whats-the-world-heart-avengers-doomsdays-surprise-plot-device-explained/",
-          "title": "What’s the World Heart? Avengers: Doomsday’s Surprise Plot Device Explained",
-          "publisher": "ComicBook.com",
+          "url": "https://peradaban.id/en/skybound-invincible-march-2027",
+          "title": "Skybound Expands Invincible Reprints for March 2027",
+          "publisher": "Peradaban.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9QChLbWv7j4KtmLeOig8yzP_oSDMRTsYjf-QBFSlQXkXOtrihL-5jsMwUxD0"
-        },
-        {
-          "url": "https://www.inverse.com/entertainment/what-is-the-world-heart-loki-avengers-doomsday",
-          "title": "What Is The World Heart? 'Avengers: Doomsday's Multiverse MacGuffin, Explained",
-          "publisher": "Inverse",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3YdK1xjqnSBXdpZwRaE5hBq9_5K5eTWlGiTJ-riHKXR8j21KI4lvINqoW-5Y"
-        }
-      ]
-    },
-    {
-      "query": "ms marvel",
-      "approx_searches": "100+",
-      "published_at": "2026-12-21T07:20:00Z",
-      "related_news_urls": [
-        "https://www.inverse.com/entertainment/avengers-doomsday-ms-marvel-iman-vellani",
-        "https://screenrant.com/avengers-doomsday-iman-vellani-ms-marvel-return-young-avengers-disney-plus-show/",
-        "https://www.imdb.com/news/ni66149034/?ref_=nmnw_art_perm"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2VGlZ63Ih-3sz6MDvOa_SZP_N-ykUBHvLU7v4QwhS-MDPBA2Ukjmo-dJu4MI",
-      "image_credit": "Inverse",
-      "news": [
-        {
-          "url": "https://www.inverse.com/entertainment/avengers-doomsday-ms-marvel-iman-vellani",
-          "title": "'Avengers: Doomsday' Just Added Another Young Avenger To Its Lineup",
-          "publisher": "Inverse",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2VGlZ63Ih-3sz6MDvOa_SZP_N-ykUBHvLU7v4QwhS-MDPBA2Ukjmo-dJu4MI"
-        },
-        {
-          "url": "https://screenrant.com/avengers-doomsday-iman-vellani-ms-marvel-return-young-avengers-disney-plus-show/",
-          "title": "Marvel Officially Confirms Major Doomsday Return That Sets Up The Perfect Avengers TV Show",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdqrpRzNGI4g6xx_nCm-VmWEIMxz5Li2Ya-rriyVzhRLJLrqL76bd8H6u7abQ"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66149034/?ref_=nmnw_art_perm",
-          "title": "Iman Vellani is Added to the Cast of Avengers: Doomsday",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXecjRpe8OdEL6U_HDGMZZ6spgklQ4fAISnBzcg4uHkpBQyt34mF92p90doVk"
-        }
-      ]
-    },
-    {
-      "query": "the marvels",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-21T07:10:00Z",
-      "related_news_urls": [
-        "https://editorial.rottentomatoes.com/article/avengers-doomsday-audience-reviews/",
-        "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
-        "https://www.hollywoodreporter.com/movies/movie-features/the-question-marvel-must-ask-itself-now-1236780385/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXzLL6GA8opCTjV7T4B084rVkrvvpr_7uIq5QV79cHLKd_e6hf2DaRrjYdnjE",
-      "image_credit": "Rotten Tomatoes",
-      "news": [
-        {
-          "url": "https://editorial.rottentomatoes.com/article/avengers-doomsday-audience-reviews/",
-          "title": "Avengers: Doomsday Audience Reviews: The Avengers Shine In A Movie As Chaotic As The Multiverse",
-          "publisher": "Rotten Tomatoes",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXzLL6GA8opCTjV7T4B084rVkrvvpr_7uIq5QV79cHLKd_e6hf2DaRrjYdnjE"
-        },
-        {
-          "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
-          "title": "Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYnkhgGmORXamrslb97wSkqyLJMGBeimetZjy9WQ2EsBgpFFa57lfw7U2blNc"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/movies/movie-features/the-question-marvel-must-ask-itself-now-1236780385/",
-          "title": "The Question Marvel Must Ask Itself Now",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCuIVHBm0i6AGjDB2c3LHsxFIraK2gXsd63JdzMKYyUx1eGubSqkQ_uYMsXww"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCVBhfOXylhd8cJnnXQrrW9Ptosfq3CZSfaFi-nS43i6y8DzN-X4rXNA-hnWo"
         }
       ]
     }
