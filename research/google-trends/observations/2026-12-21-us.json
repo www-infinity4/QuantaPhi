@@ -3,17 +3,297 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-21T04:01:25.392808Z",
+  "checked_at": "2026-12-21T04:32:17.529348Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "charlie sheen",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T04:10:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/charlie-sheen-says-fantasizes-leaving-234536704.html",
+        "https://nypost.com/2026/12/20/media/charlie-sheen-eyes-escape-from-california-over-rampant-crime-and-soaring-taxes/",
+        "https://people.com/charlie-sheen-fantasizes-about-leaving-los-angeles-is-seriously-considering-moving-12396930"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShzLOJ61nOOu5PGKiDq2SX82BkqhwM4N3PqBnaPNJZwz_fJHBISW92fsIvPS8",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/charlie-sheen-says-fantasizes-leaving-234536704.html",
+          "title": "Charlie Sheen Says He Fantasizes About Leaving California and Names 3 States He’d Consider",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShzLOJ61nOOu5PGKiDq2SX82BkqhwM4N3PqBnaPNJZwz_fJHBISW92fsIvPS8"
+        },
+        {
+          "url": "https://nypost.com/2026/12/20/media/charlie-sheen-eyes-escape-from-california-over-rampant-crime-and-soaring-taxes/",
+          "title": "Charlie Sheen eyes escape from California over rampant crime and soaring taxes",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK_RYdLsHsyNtO-1-OQ9WnHkPjCvSVtLzLfSqLj-Az0i0pjTPzjoU-FbDuaN8"
+        },
+        {
+          "url": "https://people.com/charlie-sheen-fantasizes-about-leaving-los-angeles-is-seriously-considering-moving-12396930",
+          "title": "Charlie Sheen Says He Will Often ‘Fantasize’ About Leaving Los Angeles, Is ‘Seriously’ Considering a Move",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5F0meukifp9SmFqcFeXF4GKNqGF-Fj5jDIWfHMuiiBglxMaueR2eEc7UIuRc"
+        }
+      ]
+    },
+    {
+      "query": "bears record",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T04:10:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7876247/2026/12/20/bears-bills-caleb-williams-injuries-defense/",
+        "https://www.espn.com/nfl/story/_/id/50833526/bears-kyler-gordon-late-scratch-vs-bills-hamstring-injury",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-have-five-healthy-dbs-remaining-in-second-half"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHN97Kk31nsw-CeuqW1DqnVi3LSQDqEpiigJNFxWtA-SF1hZn1-dtKhGRyQ1o",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7876247/2026/12/20/bears-bills-caleb-williams-injuries-defense/",
+          "title": "Can Caleb Williams, Bears offense carry an injury-plagued defense down the stretch? - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHN97Kk31nsw-CeuqW1DqnVi3LSQDqEpiigJNFxWtA-SF1hZn1-dtKhGRyQ1o"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50833526/bears-kyler-gordon-late-scratch-vs-bills-hamstring-injury",
+          "title": "Bears lose Kyler Gordon in warmups, Dillon Thieneman to concussion against Bills",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTV619Dy_K1bxGzyf8DpyhshXM-hAEwaHc6OykPlpk9XRNJSNB0jbhRn07733E"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-have-five-healthy-dbs-remaining-in-second-half",
+          "title": "Bears have five healthy DBs remaining in second half",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvYVeGpHrypy51fyR8o8Zd3ih-zaZtamW71ZjOwbs3v4gklTCWd5bp14uHRMQ"
+        }
+      ]
+    },
+    {
+      "query": "new zealand vs australia",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-21T04:10:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates",
+        "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-2nd-test-1528712/match-report",
+        "https://www.cricket.com.au/news/4625004/live-blog-scores-video-highlights-wicket-replays-updates-latest-news-australia-new-zealand-second-test-xi-adelaide-oval"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdM2883ka4ZTVR2eLAAKWf5FKRNmoI5kP79j1WlfLyd2tmtOvxaicASxnqRKg",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates",
+          "title": "Australia v New Zealand: second men’s Test, day five – live",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdM2883ka4ZTVR2eLAAKWf5FKRNmoI5kP79j1WlfLyd2tmtOvxaicASxnqRKg"
+        },
+        {
+          "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-2nd-test-1528712/match-report",
+          "title": "Fisher fuels New Zealand belief after Head onslaught",
+          "publisher": "Cricinfo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwL13twhV7vmSLDXMAaEFjG0soOiR6tXkEMEKisq_mOCS7DYGm94zst8oSx4g"
+        },
+        {
+          "url": "https://www.cricket.com.au/news/4625004/live-blog-scores-video-highlights-wicket-replays-updates-latest-news-australia-new-zealand-second-test-xi-adelaide-oval",
+          "title": "LIVE BLOG: Fisher's two poles hinder Aussies' pursuit of 351",
+          "publisher": "cricket.com.au",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKgHZkfsXp0yDE9pmTy7NQkrBofQuuZlWEoJGdySazVci8EbCGObiZBokucy4"
+        }
+      ]
+    },
+    {
+      "query": "frankie valli",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-21T04:00:00Z",
+      "related_news_urls": [
+        "https://people.com/frankie-valli-four-seasons-singer-dead-age-92-7502383",
+        "https://www.usatoday.com/story/entertainment/music/2026/12/20/frankie-valli-dies-four-seasons-singer/93232642007/",
+        "https://www.kcra.com/article/frankie-valli-iconic-four-seasons-frontman-dead-at-92/74754978"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-CkGC3meEoKXNny0cXP4RxS9wVrPSHKniv3s8qdr9p1vZ4kC9ySkXqTA-lz4",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/frankie-valli-four-seasons-singer-dead-age-92-7502383",
+          "title": "Frankie Valli, Lead Singer of The Four Seasons and Inspiration Behind Jersey Boys , Dies at 92",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-CkGC3meEoKXNny0cXP4RxS9wVrPSHKniv3s8qdr9p1vZ4kC9ySkXqTA-lz4"
+        },
+        {
+          "url": "https://www.usatoday.com/story/entertainment/music/2026/12/20/frankie-valli-dies-four-seasons-singer/93232642007/",
+          "title": "Frankie Valli, Four Seasons singer who defined an era, dies",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3yxVRdmcMI7FGm8mC2ZNfJ_Yd4W-FhbktoBflBgIVO5u4J8kVEs42kxbhGWc"
+        },
+        {
+          "url": "https://www.kcra.com/article/frankie-valli-iconic-four-seasons-frontman-dead-at-92/74754978",
+          "title": "Frankie Valli, iconic Four Seasons' frontman, dead at 92",
+          "publisher": "KCRA",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQELIWmb48CsrrknfZ3tPkieMDuw7CpNDmXr2SjV4RaIC7lrjo7qAWVrzhD"
+        }
+      ]
+    },
+    {
+      "query": "uc irvine basketball",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-21T03:50:00Z",
+      "related_news_urls": [
+        "https://hawaiiathletics.com/news/2026/12/16/mens-basketball-clashes-with-former-big-west-rival-uc-irvine.aspx",
+        "https://www.sportsgambler.com/betting-tips/basketball/uc-irvine-anteaters-vs-hawaii-rainbow-warriors-prediction-odds-2026-12-20/",
+        "https://athlonsports.com/college-basketball/uc-irvine-anteaters-at-hawaii-rainbow-warriors-ncaab-prediction-picks-odds-dec20-2026"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7AwxhqTqtq8F8hrkqSuHUsTs96-ajDdRhfov6dhT_3_h1Vv8Z3RQd7HMEzrI",
+      "image_credit": "Hawaii athletics",
+      "news": [
+        {
+          "url": "https://hawaiiathletics.com/news/2026/12/16/mens-basketball-clashes-with-former-big-west-rival-uc-irvine.aspx",
+          "title": "Men's Basketball Clashes With Former Big West Rival UC Irvine On Sunday",
+          "publisher": "Hawaii athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7AwxhqTqtq8F8hrkqSuHUsTs96-ajDdRhfov6dhT_3_h1Vv8Z3RQd7HMEzrI"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/uc-irvine-anteaters-vs-hawaii-rainbow-warriors-prediction-odds-2026-12-20/",
+          "title": "UC Irvine vs Hawaii Prediction, Picks & Odds | 20 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVoFIzuwYVdIUp8rPuEEdXTpoKrvUh2FfH4Ugs0vagYDF51P3fqfy4vAQs1_w"
+        },
+        {
+          "url": "https://athlonsports.com/college-basketball/uc-irvine-anteaters-at-hawaii-rainbow-warriors-ncaab-prediction-picks-odds-dec20-2026",
+          "title": "Hawai’i vs. UC Irvine Preview: Two Win Streaks on the Line Tonight",
+          "publisher": "Athlon Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQE1uBqLKbKcoLgLHpOV9aMMpz-y0OFuj9FXN5sP7E4OMs-p0CWq4tx4CVgSzo"
+        }
+      ]
+    },
+    {
+      "query": "robert eggers",
+      "approx_searches": "500+",
+      "published_at": "2026-12-21T03:50:00Z",
+      "related_news_urls": [
+        "https://gizmodo.com/robert-eggers-might-not-scare-up-a-christmas-carol-movie-anymore-2000854487",
+        "https://bloody-disgusting.com/movie/3978984/a-christmas-carol-robert-eggers-willem-dafoe-canceled/",
+        "https://www.worldofreel.com/blog/2026/12/18/robert-eggers-a-christmas-carol-scrapped-by-warner-bros"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMDkuirSKaD16kA4gadPPDTfmMpMTn0DFrttCFu6asGab7VmgnVqcVa9TPA3A",
+      "image_credit": "Gizmodo",
+      "news": [
+        {
+          "url": "https://gizmodo.com/robert-eggers-might-not-scare-up-a-christmas-carol-movie-anymore-2000854487",
+          "title": "Robert Eggers Might Not Scare Up a ‘Christmas Carol’ Movie Anymore",
+          "publisher": "Gizmodo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMDkuirSKaD16kA4gadPPDTfmMpMTn0DFrttCFu6asGab7VmgnVqcVa9TPA3A"
+        },
+        {
+          "url": "https://bloody-disgusting.com/movie/3978984/a-christmas-carol-robert-eggers-willem-dafoe-canceled/",
+          "title": "Robert Eggers Finally Gives an Official Update on His Long-Awaited 'A Christmas Carol' With Willem Dafoe",
+          "publisher": "Bloody Disgusting",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShUfUOrJgho1ZIoel6dcMrd6L-suKofP26gh6U2v82SrVFMKsowaEE56O9_GA"
+        },
+        {
+          "url": "https://www.worldofreel.com/blog/2026/12/18/robert-eggers-a-christmas-carol-scrapped-by-warner-bros",
+          "title": "Robert Eggers' ‘A Christmas Carol’ Scrapped by Warner Bros.",
+          "publisher": "World of Reel",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHoHBnlzY-8r9yfeqE4zn153ohGejGM3dWu1DI3-yE8gdrzxgUMMhTuaRicKA"
+        }
+      ]
+    },
+    {
+      "query": "lions defensive coordinator",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T03:50:00Z",
+      "related_news_urls": [
+        "https://www.detroitlions.com/news/notebook-sunday-presents-opportunity-for-joseph-s-ball-hawk-instincts-gibbs-williams",
+        "https://www.freep.com/story/sports/nfl/lions/2026/12/17/detroit-lions-kerby-joseph-injury-larry-borom/93280958007/",
+        "https://www.prideofdetroit.com/detroit-lions-news/185574/detroit-lions-coordinator-recap-kerby-joseph-minnesota-vikings-ol-injuries"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkWaDr4X1gcdUDfi6j69ydYOhtwWHhNT_rj6sCzB0eIAlDIAWob4r8RI4wsok",
+      "image_credit": "Detroit Lions",
+      "news": [
+        {
+          "url": "https://www.detroitlions.com/news/notebook-sunday-presents-opportunity-for-joseph-s-ball-hawk-instincts-gibbs-williams",
+          "title": "NOTEBOOK: Sunday presents opportunity for Joseph's ball hawk instincts",
+          "publisher": "Detroit Lions",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkWaDr4X1gcdUDfi6j69ydYOhtwWHhNT_rj6sCzB0eIAlDIAWob4r8RI4wsok"
+        },
+        {
+          "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/17/detroit-lions-kerby-joseph-injury-larry-borom/93280958007/",
+          "title": "Kerby Joseph's return to Detroit Lions 'a miracle' − and he wants more work",
+          "publisher": "Detroit Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvLLLj3BcmSXxyMiRY-_60Rai0XR-H_SCBRKVi4MYj-zf73B2J8lDOe57A7MA"
+        },
+        {
+          "url": "https://www.prideofdetroit.com/detroit-lions-news/185574/detroit-lions-coordinator-recap-kerby-joseph-minnesota-vikings-ol-injuries",
+          "title": "Lions coordinator recap: Kerby Joseph’s miracle recovery, adjusting to OL injuries",
+          "publisher": "Pride Of Detroit",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1stXUGoTBsC-1PWZz_pyJ50ILMrAmF3PKEe-WOBisr8fV51PXGNIYKt46SSg"
+        }
+      ]
+    },
+    {
+      "query": "duke women's basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T03:50:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/womens-college-basketball/articles/usc-womens-basketball-vs-duke-010521733.html",
+        "https://www.vavel.com/en-us/ncaa/college-basketball/2026/12/20/1284668-duke-vs-usc-live-blue-devils-and-trojans-score-updates-in-women-s-college-basketball.html",
+        "https://www.365scores.com/basketball/match/ncaaw-7930/duke-(w)-usc-(w)-78653-78871-7930"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1ymRPPy_DKqQj84NdChV5JCyBz8SUx24YXmxGhQfcBP0xEbPuEl2GcaXee1g",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/usc-womens-basketball-vs-duke-010521733.html",
+          "title": "USC women's basketball vs Duke live updates and analysis",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1ymRPPy_DKqQj84NdChV5JCyBz8SUx24YXmxGhQfcBP0xEbPuEl2GcaXee1g"
+        },
+        {
+          "url": "https://www.vavel.com/en-us/ncaa/college-basketball/2026/12/20/1284668-duke-vs-usc-live-blue-devils-and-trojans-score-updates-in-women-s-college-basketball.html",
+          "title": "Duke vs USC LIVE, Blue Devils and Trojans Score Updates in Women's College Basketball (59-56)",
+          "publisher": "VAVEL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRaMCioySOJ8H8MhIpCLmeMTK1ujSa6QAgyss9Xwskrg7CruC01KU7fC-OFz24"
+        },
+        {
+          "url": "https://www.365scores.com/basketball/match/ncaaw-7930/duke-(w)-usc-(w)-78653-78871-7930",
+          "title": "USC (W) VS Duke (W): Live Scores, Lineups, H2H & Odds",
+          "publisher": "365Scores",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6ouQGxZn8pm-PYDV717JH8bgbYLiikrAY3lOd8FEX9ZtBqvaCE3Q1uXIKsA0"
+        }
+      ]
+    },
     {
       "query": "colorado avalanche",
       "approx_searches": "2000+",
       "published_at": "2026-12-21T03:40:00Z",
       "related_news_urls": [
         "https://www.espn.com/nhl/story/_/id/50843163/mackinnon-back-avalanc-lineup-rapid-recovery",
-        "https://www.nhl.com/news/colorado-avalanche-nathan-mackinnon-injury-status-update-december-19-2026",
-        "https://www.denverpost.com/2026/12/20/avalanche-mackinnon-return-injury/"
+        "https://www.nhl.com/kraken/news/final-buzzer-seattle-kraken-at-colorado-avalanche-game-recap-122026",
+        "https://www.nytimes.com/athletic/7856655/2026/12/20/nathan-mackinnon-avalanche-injury-return/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBj-JggNQxh8gC2acwJ7zf6n-hEXC2oWfrLGyJrOKQpq5MQv82kwktzeQHk7o",
       "image_credit": "ESPN",
@@ -26,18 +306,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBj-JggNQxh8gC2acwJ7zf6n-hEXC2oWfrLGyJrOKQpq5MQv82kwktzeQHk7o"
         },
         {
-          "url": "https://www.nhl.com/news/colorado-avalanche-nathan-mackinnon-injury-status-update-december-19-2026",
-          "title": "MacKinnon will return from injury for Avalanche against Kraken",
+          "url": "https://www.nhl.com/kraken/news/final-buzzer-seattle-kraken-at-colorado-avalanche-game-recap-122026",
+          "title": "Kraken Hang Tough, But Lose In OT In Colorado | Seattle Kraken",
           "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSWvh8s_1S2mq8qRz-JNduCYLu-vg9TdVPs_3Ofq5LsUkTVRSojCDQiucNUWI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQshi9fAeMGNLPD465BrsirC478Ru1c9hlfU0eIqAyiw_eodth7Vnc9B95_YI"
         },
         {
-          "url": "https://www.denverpost.com/2026/12/20/avalanche-mackinnon-return-injury/",
-          "title": "Avalanche superstar Nathan MacKinnon returns against Kraken, scores opening goal",
-          "publisher": "The Denver Post",
+          "url": "https://www.nytimes.com/athletic/7856655/2026/12/20/nathan-mackinnon-avalanche-injury-return/",
+          "title": "Nathan MacKinnon makes surprisingly early Avalanche return after injury",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7Z18KlvfLwK2YxhkBO4qOAKnfK716TQn5knjCbIV5aSP3mu-tZ-OasUHI51Y"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTT0BI8zLAPoHZEm8eiDq2OU5xMmeRyTNgVR8DZth-J-Z5Ry3z7XKkEJf1keq8"
         }
       ]
     },
@@ -46,13 +326,20 @@
       "approx_searches": "500+",
       "published_at": "2026-12-21T03:40:00Z",
       "related_news_urls": [
+        "https://www.detroitlions.com/news/you-can-never-have-enough-depth-how-lions-are-built-for-stretch-run-white-mccreary-wonnum",
         "https://www.prideofdetroit.com/detroit-lions-analysis/185382/3-thoughts-nfc-north-drew-petzing-kelvin-sheppard-minnesota-vikings",
-        "https://www.detroitfootball.net/p/deep-dive-how-detroit-lions-injury",
-        "https://sports.yahoo.com/nfl/articles/lions-unexpected-nfc-contender-verdict-200711205.html"
+        "https://www.detroitfootball.net/p/deep-dive-how-detroit-lions-injury"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNUtcXlbj56Dr4WPQuBWuBOv6cbbZ0zivf1Lm3Eu4u9-25vb6rJUfpnwNXk6I",
-      "image_credit": "Pride Of Detroit",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_acYK7oe4mYYyyJgamCLJoqOl58_YSMtyg5YboBKFR9ozNS0duhQA5fPMt7k",
+      "image_credit": "Detroit Lions",
       "news": [
+        {
+          "url": "https://www.detroitlions.com/news/you-can-never-have-enough-depth-how-lions-are-built-for-stretch-run-white-mccreary-wonnum",
+          "title": "‘You can never have enough depth': How Lions are built for stretch run",
+          "publisher": "Detroit Lions",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_acYK7oe4mYYyyJgamCLJoqOl58_YSMtyg5YboBKFR9ozNS0duhQA5fPMt7k"
+        },
         {
           "url": "https://www.prideofdetroit.com/detroit-lions-analysis/185382/3-thoughts-nfc-north-drew-petzing-kelvin-sheppard-minnesota-vikings",
           "title": "3 thoughts: The NFC North race, Kelvin Sheppard, Drew Petzing",
@@ -66,293 +353,6 @@
           "publisher": "Detroit Football Network",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3DP-g67gbEXsjcpkb_1Lo3P5ghNgxQwNBU73-JLNs1r6Ku-EGHfxPNQWZDbQ"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/lions-unexpected-nfc-contender-verdict-200711205.html",
-          "title": "Lions Get Unexpected NFC Contender Verdict Amid Aidan Hutchinson Injury",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSTsYoPmFJUsfUHQzHZHddJsATR3MCJHbfo-ZitDStj3e6Z4Hi3UnGR_hH7R0"
-        }
-      ]
-    },
-    {
-      "query": "prince",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-21T03:40:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/news/articles/cwp99rzv8p3ro",
-        "https://people.com/kate-middleton-prince-william-christmas-card-with-3-kids-features-new-detail-their-dogs-12399260",
-        "https://wwd.com/footwear-news/shoe-trends/princess-charlotte-hunter-rain-boots-christmas-card-1239507317/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9Ck3ul4chzFE-2k5LQ9xbOuXXJ-Pco0H1-Ha8CQeobdksX4a7Nws-7GM7zQQ",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/news/articles/cwp99rzv8p3ro",
-          "title": "William drags Christmas tree as family laugh in festive photos",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9Ck3ul4chzFE-2k5LQ9xbOuXXJ-Pco0H1-Ha8CQeobdksX4a7Nws-7GM7zQQ"
-        },
-        {
-          "url": "https://people.com/kate-middleton-prince-william-christmas-card-with-3-kids-features-new-detail-their-dogs-12399260",
-          "title": "Kate Middleton and Prince William’s Christmas Card with Their 3 Kids Features a New Detail for the First Time Ever",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSh71MmDOrk3Yu4wqknOMKoFKoyaYC0DWOlmYHd0XAAnU14mLRlp8h4SOVZpmU"
-        },
-        {
-          "url": "https://wwd.com/footwear-news/shoe-trends/princess-charlotte-hunter-rain-boots-christmas-card-1239507317/",
-          "title": "Princess Charlotte Wears Classic Hunter Rain Boots for Family Christmas Card",
-          "publisher": "WWD",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuEoQoi_krFSDnZdOzl7vMA8JmDNoYY3jfa3DhQX0RC50SSzOlbFLtzVHcA9c"
-        }
-      ]
-    },
-    {
-      "query": "nevada basketball",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T03:40:00Z",
-      "related_news_urls": [
-        "https://www.sportsgambler.com/betting-tips/basketball/nevada-wolf-pack-vs-loyola-chicago-ramblers-prediction-odds-2026-12-20/",
-        "https://pickdawgz.com/college-basketball-picks/nevada-vs-loyola-chicago-prediction-12-20-2026-todays-college-basketball-picks/",
-        "https://loyolaramblers.com/news/2026/12/19/mens-basketball-loyola-nevada-meet-in-texas-legends-college-classic.aspx"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-hYvvU8Fdyaub-QnNAgEZZ9H540kcmu5JWauguvOqcRhcDKqJwPmT09FP62Q",
-      "image_credit": "Sportsgambler",
-      "news": [
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/nevada-wolf-pack-vs-loyola-chicago-ramblers-prediction-odds-2026-12-20/",
-          "title": "Nevada vs Loyola Chicago Prediction, Picks & Odds | 20 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-hYvvU8Fdyaub-QnNAgEZZ9H540kcmu5JWauguvOqcRhcDKqJwPmT09FP62Q"
-        },
-        {
-          "url": "https://pickdawgz.com/college-basketball-picks/nevada-vs-loyola-chicago-prediction-12-20-2026-todays-college-basketball-picks/",
-          "title": "Nevada vs Loyola Chicago Prediction 12/20/2026 Today’s College Basketball Picks",
-          "publisher": "PickDawgz",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRq2OVlbquYOaVsANW3qiyMRGy3VTouiAAW-6HaXEwI5903qhSkgNXEjalFeUA"
-        },
-        {
-          "url": "https://loyolaramblers.com/news/2026/12/19/mens-basketball-loyola-nevada-meet-in-texas-legends-college-classic.aspx",
-          "title": "Loyola, Nevada Meet In Texas Legends College Classic",
-          "publisher": "Loyola University Chicago Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwytMKobpXOsp8oommfCmNV9zTkLW-RPE9mcf796ebTgozxnvh0DaTt_Zf4Dw"
-        }
-      ]
-    },
-    {
-      "query": "beyoncé",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T03:40:00Z",
-      "related_news_urls": [
-        "https://www.billboard.com/music/pop/beyonce-surprises-fans-rare-vinyls-collectors-boxes-1236410619/",
-        "https://www.rollingstone.com/music/music-features/beyonce-fan-reacts-948-collectors-box-vinyl-interview-1235679645/",
-        "https://thegrio.com/2026/12/19/beyonce-collectors-box-rare-vinyl-records/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFQSFU7urHrRNKArjhdJZwUm1Y70DuMyQ6aVhJlzheuq2oR6eUcyUO1yonhUE",
-      "image_credit": "Billboard",
-      "news": [
-        {
-          "url": "https://www.billboard.com/music/pop/beyonce-surprises-fans-rare-vinyls-collectors-boxes-1236410619/",
-          "title": "Ring the Alarm! Beyoncé Surprises Fans With Rare Vinyls Inside Those $948 Collector’s Boxes",
-          "publisher": "Billboard",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFQSFU7urHrRNKArjhdJZwUm1Y70DuMyQ6aVhJlzheuq2oR6eUcyUO1yonhUE"
-        },
-        {
-          "url": "https://www.rollingstone.com/music/music-features/beyonce-fan-reacts-948-collectors-box-vinyl-interview-1235679645/",
-          "title": "This BeyHive Devotee Bought an Empty Wooden Box From Beyoncé and Got a Vinyl Gold Mine Instead",
-          "publisher": "Rolling Stone",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHEHa4alc8A3jGCyT2m2WXatGCTmnUJvscs0etrMHLPsvOtMNVwb9XDCSfBZk"
-        },
-        {
-          "url": "https://thegrio.com/2026/12/19/beyonce-collectors-box-rare-vinyl-records/",
-          "title": "Beyoncé surprises fans who bought her $948 collector’s box with rare vinyl records",
-          "publisher": "TheGrio",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzCFw82q9FfMm_LvoStT7mYXHShqj7MG-TlLx0Z_t9Se9_SfE76VgOmrGClko"
-        }
-      ]
-    },
-    {
-      "query": "byron murphy",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T03:40:00Z",
-      "related_news_urls": [
-        "https://www.seahawks.com/news/defensive-tackle-byron-murphy-ii-playing-at-all-pro-level-for-seahawks",
-        "https://sports.mynorthwest.com/nfl/seattle-seahawks/seattle-seahawks-byron-murphy-ii-having-all-pro-level-season",
-        "https://12thmanrising.com/mike-macdonald-sums-up-seattle-seahawks-byron-murphy-perfectly-five-words"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTifo_1Ta8BvqGk1G2snu1I_9yObUzm2v_LrgXRv7KfTBnVay0q6D1bfjtGoAU",
-      "image_credit": "Seattle Seahawks",
-      "news": [
-        {
-          "url": "https://www.seahawks.com/news/defensive-tackle-byron-murphy-ii-playing-at-all-pro-level-for-seahawks",
-          "title": "Defensive Tackle Byron Murphy II Playing At ‘All-Pro Level' For Seahawks in Year 3",
-          "publisher": "Seattle Seahawks",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTifo_1Ta8BvqGk1G2snu1I_9yObUzm2v_LrgXRv7KfTBnVay0q6D1bfjtGoAU"
-        },
-        {
-          "url": "https://sports.mynorthwest.com/nfl/seattle-seahawks/seattle-seahawks-byron-murphy-ii-having-all-pro-level-season",
-          "title": "Seahawks’ Byron Murphy II having ‘All-Pro level’ season",
-          "publisher": "Seattle Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa9KB8tGhrr2YNl2NzHmzH1vPSQgK-O-sf2BLgutinhTEZNz7CZ5B4f30Msls"
-        },
-        {
-          "url": "https://12thmanrising.com/mike-macdonald-sums-up-seattle-seahawks-byron-murphy-perfectly-five-words",
-          "title": "Mike Macdonald sums up Seahawks' Byron Murphy perfectly in five words",
-          "publisher": "12th Man Rising",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnaQvxQLG2JAk4MFyY2OXkPo1FquPyyarcH1BGz4_DGCiVjDI6UqqvILeFCJM"
-        }
-      ]
-    },
-    {
-      "query": "barry sanders",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-21T03:30:00Z",
-      "related_news_urls": [
-        "https://www.ctinsider.com/sports/article/today-in-sports-barry-sanders-becomes-the-third-22590305.php",
-        "https://www.nfl.com/videos/can-t-miss-play-jamhyr-gibbs-57-yard-td-gives-lions-the-lead-on-snf-against-vikes",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-zooms-for-57-yard-touchdown-lions-lead-17-10"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRNkga2Gjp3ccW29iPSlWH38dNCxcRufYivxFD0tREezoROmstXAqYIYYm6Jw",
-      "image_credit": "CT Insider",
-      "news": [
-        {
-          "url": "https://www.ctinsider.com/sports/article/today-in-sports-barry-sanders-becomes-the-third-22590305.php",
-          "title": "Today in Sports - Barry Sanders becomes the third player to rush for 2,000 yards in a season",
-          "publisher": "CT Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRNkga2Gjp3ccW29iPSlWH38dNCxcRufYivxFD0tREezoROmstXAqYIYYm6Jw"
-        },
-        {
-          "url": "https://www.nfl.com/videos/can-t-miss-play-jamhyr-gibbs-57-yard-td-gives-lions-the-lead-on-snf-against-vikes",
-          "title": "Can't-Miss Play: Jamhyr Gibbs' 57-yard TD gives Lions the lead on 'SNF' against Vikes",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT20XeTOhPu8Ayx6XwOKQkCZUfC7UkbKlkL2iBVhG8YlEepP3pRTfRd9N2aBAc"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-zooms-for-57-yard-touchdown-lions-lead-17-10",
-          "title": "Jahmyr Gibbs zooms for 57-yard touchdown, Lions lead 17-10",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRH_p-WhVCH2_HBgT0AjUMJSR01nXX6eQoJsdDeeAOJGYMue492pnW5fix7jvA"
-        }
-      ]
-    },
-    {
-      "query": "openai bsd conjecture",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T03:30:00Z",
-      "related_news_urls": [
-        "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
-        "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-        "https://www.newyorker.com/news/q-and-a/a-mathematician-on-the-end-of-math"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrHPBTHgXGzfGrTvIeSVhxfX6Wbc4xtw67kbaSUsZwLi-Rsct3weP0h7bMgHE",
-      "image_credit": "Scientific American",
-      "news": [
-        {
-          "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
-          "title": "OpenAI solves million-dollar math problem, the Birch and Swinnerton-Dyer conjecture",
-          "publisher": "Scientific American",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrHPBTHgXGzfGrTvIeSVhxfX6Wbc4xtw67kbaSUsZwLi-Rsct3weP0h7bMgHE"
-        },
-        {
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-          "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-          "publisher": "The Verge",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk0SIUcIonPYhU9cISesKTOvpQaSFtdmUAivOpgXyTrjHSVjrg7P-0ahZXips"
-        },
-        {
-          "url": "https://www.newyorker.com/news/q-and-a/a-mathematician-on-the-end-of-math",
-          "title": "A Mathematician on “the End of Math”",
-          "publisher": "The New Yorker",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQH1FF1O8K1NF2ygsWyBYEmWT3eTLqhC3nODmpgYhjLRONT1g_81E1ACLfidUM"
-        }
-      ]
-    },
-    {
-      "query": "norwegian cruise line",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-21T03:20:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/travel/cruise-passengers-risk-losing-fare-under-strict-cancellation-deadlines-from-major-line",
-        "https://www.yahoo.com/news/videos/major-cruise-line-shakes-fares-133525258.html",
-        "https://demokratis.co.id/en/norwegian-cruise-booking-rules"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJKmwJBnzdke6qwEuKnGoTqCaG6u2OXxnmVp1xVZFU3a-sGgR_J0sHr2_0hW0",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/travel/cruise-passengers-risk-losing-fare-under-strict-cancellation-deadlines-from-major-line",
-          "title": "Cruise passengers risk losing entire fare under strict new cancellation deadlines from major line",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJKmwJBnzdke6qwEuKnGoTqCaG6u2OXxnmVp1xVZFU3a-sGgR_J0sHr2_0hW0"
-        },
-        {
-          "url": "https://www.yahoo.com/news/videos/major-cruise-line-shakes-fares-133525258.html",
-          "title": "Major cruise line shakes up fares, forcing travelers to pay extra for flexibility",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJPDaW9vy7TWay2J5RdGNkGLgC5EfGxx-MLPFrk8xec_DzormM9yvbaFd3QKE"
-        },
-        {
-          "url": "https://demokratis.co.id/en/norwegian-cruise-booking-rules",
-          "title": "Norwegian Cruise Line Tightens Booking and Cancellation Rules",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxsONkMK-5aHXBUEAzu6TZkcQUM2P18yP_EN6au6njXm3v86IWi1PdiVNORQo"
-        }
-      ]
-    },
-    {
-      "query": "taylor sheridan tulsa king spin-off",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T03:20:00Z",
-      "related_news_urls": [
-        "https://collider.com/taylor-sheridan-frisco-king-rotten-tomatoes-score-samuel-l-jackson/",
-        "https://movieweb.com/frisco-king-samuel-l-jackson-costars/",
-        "https://www.rogerebert.com/streaming/frisco-king-samuel-l-jackson-taylor-sheridan-paramount-plus-tv-review-2026"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdO50Dr6nDsqESu85nua80GOdMgiBfM-n3n1AJGm9CFeC0cFsBN5VgO0bQLaw",
-      "image_credit": "Collider",
-      "news": [
-        {
-          "url": "https://collider.com/taylor-sheridan-frisco-king-rotten-tomatoes-score-samuel-l-jackson/",
-          "title": "Taylor Sheridan’s New ‘Tulsa King’ Spin-Off Suffers a Major Setback",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdO50Dr6nDsqESu85nua80GOdMgiBfM-n3n1AJGm9CFeC0cFsBN5VgO0bQLaw"
-        },
-        {
-          "url": "https://movieweb.com/frisco-king-samuel-l-jackson-costars/",
-          "title": "Samuel L. Jackson's 'Frisco King' Co-Stars Open Up About Working With The Iconic Actor",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQj7zTD1bRmEY08N19ls9x8knOgmfLmPYmaRn_NZhC5bWILUQaLUd7kp1AKzU"
-        },
-        {
-          "url": "https://www.rogerebert.com/streaming/frisco-king-samuel-l-jackson-taylor-sheridan-paramount-plus-tv-review-2026",
-          "title": "Samuel L. Jackson Expands Taylor Sheridan’s Texan Empire with “Frisco King”",
-          "publisher": "Roger Ebert",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6UX5BPGfJ2-U408tpi0K6maV-T73zFs8GsWn1PwCnDZHkWfQxHPeQ1VEr8lU"
         }
       ]
     }
