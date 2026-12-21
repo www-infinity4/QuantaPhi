@@ -3,47 +3,187 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-21T19:00:56.399713Z",
+  "checked_at": "2026-12-21T19:30:54.851987Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "isabel may",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T18:40:00Z",
+      "query": "athletic - real betis",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-21T19:10:00Z",
       "related_news_urls": [
-        "https://www.hollywoodreporter.com/movies/movie-features/isabel-may-interview-mr-irrelevant-1236777755/",
-        "https://awardsbuzz.com/interview-mr-irrelevant-actress-isabel-may-on-the-joy-of-challenging-co-star-david-corenswet-in-their-emotional-scenes/",
-        "https://www.imdb.com/news/ni66163201/?ref_=nwc_art_perm"
+        "https://www.marca.com/futbol/laliga-ea-sports/athletic-betis/2026/12/21/01_0101_20261221_174_185-directo.html",
+        "https://as.com/futbol/un-adios-a-2026-con-goles-f202612-n/",
+        "https://www.ondavasca.com/movida-deportiva-con-jose-manuel-monje-2181226-dia-de-partido-en-san-mames-con-el-athletic-vs-betis/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHHdiHAzMRqoVlJ1tk3wk9H5TvGqAvwJd6aWd-tmyRxZ4TSaBfRNC0FYh42Rw",
-      "image_credit": "The Hollywood Reporter",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8xVL8zM_lCFVKWOcc_RVofKRxNPywWJNxEy391EoYi3uYwR04sajiT6DxbQw",
+      "image_credit": "MARCA",
       "news": [
         {
-          "url": "https://www.hollywoodreporter.com/movies/movie-features/isabel-may-interview-mr-irrelevant-1236777755/",
-          "title": "The Actress Who Scored 100 With Women",
-          "publisher": "The Hollywood Reporter",
+          "url": "https://www.marca.com/futbol/laliga-ea-sports/athletic-betis/2026/12/21/01_0101_20261221_174_185-directo.html",
+          "title": "Athletic - Betis en directo | Última hora de LALIGA EA Sports en vivo hoy",
+          "publisher": "MARCA",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHHdiHAzMRqoVlJ1tk3wk9H5TvGqAvwJd6aWd-tmyRxZ4TSaBfRNC0FYh42Rw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8xVL8zM_lCFVKWOcc_RVofKRxNPywWJNxEy391EoYi3uYwR04sajiT6DxbQw"
         },
         {
-          "url": "https://awardsbuzz.com/interview-mr-irrelevant-actress-isabel-may-on-the-joy-of-challenging-co-star-david-corenswet-in-their-emotional-scenes/",
-          "title": "Interview: Isabel May talks ‘Mr. Irrelevant’",
-          "publisher": "Awards Buzz",
+          "url": "https://as.com/futbol/un-adios-a-2026-con-goles-f202612-n/",
+          "title": "Un adiós a 2026 con goles",
+          "publisher": "Diario AS",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbHDXrn8v8LsP5OSr_dsAJwxfMsRds22vijCslEVnHj3EePizEt_HsDmFsCg0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5eiO50_fm_M8kcZY77qZ7NQxNSTra5PflH4q_SINQdudv3Im9frnLC0x06H8"
         },
         {
-          "url": "https://www.imdb.com/news/ni66163201/?ref_=nwc_art_perm",
-          "title": "The Actress Who Scored 100 With Women",
+          "url": "https://www.ondavasca.com/movida-deportiva-con-jose-manuel-monje-2181226-dia-de-partido-en-san-mames-con-el-athletic-vs-betis/",
+          "title": "Movida Deportiva con José Manuel Monje (21812/26) | Dia de partido en San Mamés con el Athletic vs Betis",
+          "publisher": "Onda Vasca",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMfHxNw7m0FVZqepd83E4s40r3U_T9u1vZ4s9yJovqOuDrcxpAJf82VesgRE8"
+        }
+      ]
+    },
+    {
+      "query": "boston college hockey",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-21T19:00:00Z",
+      "related_news_urls": [
+        "https://www.bcinterruption.com/boston-college-hockey/53150/boston-college-suspends-mens-hockey-after-hazing-investigation-cancels-stonehill-game",
+        "https://bceagles.com/news/2026/12/21/mens-hockey-boston-college-statement-regarding-mens-hockey-december-21-2026",
+        "https://www.si.com/college/bostoncollege/hockey/boston-college-hockey-program-suspended-following-hazing-investigation"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnFxY9RVM6Ur4ARsVvEFNRsMdK8j4hYjIusdaidSeeTXY6avrOPG8vjcXyvxQ",
+      "image_credit": "BC Interruption",
+      "news": [
+        {
+          "url": "https://www.bcinterruption.com/boston-college-hockey/53150/boston-college-suspends-mens-hockey-after-hazing-investigation-cancels-stonehill-game",
+          "title": "Boston College suspends men’s hockey after hazing investigation, cancels Stonehill game",
+          "publisher": "BC Interruption",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnFxY9RVM6Ur4ARsVvEFNRsMdK8j4hYjIusdaidSeeTXY6avrOPG8vjcXyvxQ"
+        },
+        {
+          "url": "https://bceagles.com/news/2026/12/21/mens-hockey-boston-college-statement-regarding-mens-hockey-december-21-2026",
+          "title": "Boston College Statement Regarding Men’s Hockey, December 21, 2026",
+          "publisher": "Boston College Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3WB6T3EnGtEFVqpNy5lkE7i4rJLwcZKbJp5pA76QAwOSAoBNdQIUvy2dx008"
+        },
+        {
+          "url": "https://www.si.com/college/bostoncollege/hockey/boston-college-hockey-program-suspended-following-hazing-investigation",
+          "title": "Boston College Men's Hockey Program Suspended Following Hazing Investigation",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTr41ZhtOde4FmqDsm510V2NhuQVdwFXH1Q7AMD4M95uKT88X_JlPtGJorcDt4"
+        }
+      ]
+    },
+    {
+      "query": "winter storm warning",
+      "approx_searches": "200000+",
+      "published_at": "2026-12-21T19:00:00Z",
+      "related_news_urls": [
+        "https://www.foxweather.com/weather-news/christmas-week-storm-travel-over-35-states-snow-severe-storms-flooding",
+        "https://www.washingtonpost.com/weather/2026/12/21/storm-bring-snow-rain-across-parts-us-amid-christmas-travel/",
+        "https://www.fox9.com/weather/minnesota-weather-forecast-winter-storm-watch-dec-21-2026"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmz08LugKfQIPiOm_2LGCg_n3DFOlLl4wrMnlvelTTDfDar8CNN46OU_65h10",
+      "image_credit": "FOX Weather",
+      "news": [
+        {
+          "url": "https://www.foxweather.com/weather-news/christmas-week-storm-travel-over-35-states-snow-severe-storms-flooding",
+          "title": "Christmas week storm to impact travel across 35+ states, triggering snow, severe storms and flooding",
+          "publisher": "FOX Weather",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmz08LugKfQIPiOm_2LGCg_n3DFOlLl4wrMnlvelTTDfDar8CNN46OU_65h10"
+        },
+        {
+          "url": "https://www.washingtonpost.com/weather/2026/12/21/storm-bring-snow-rain-across-parts-us-amid-christmas-travel/",
+          "title": "A widespread storm will bring preholiday hazards. See a region-by-region forecast.",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpl1UfXLHVu9BNAVwy2m6wnZKR8sE1PpqsA5aeAbNd0xyPHCwc7hu2qGh5rLg"
+        },
+        {
+          "url": "https://www.fox9.com/weather/minnesota-weather-forecast-winter-storm-watch-dec-21-2026",
+          "title": "Minnesota weather: Winter storm warning issued for Wednesday into Thursday",
+          "publisher": "FOX 9 Minneapolis-St. Paul",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaF8UZuQCxyzcv8besmDmMlyT28Nw69b8xbfOn7CF1W24c5BiXyUk4IMhM8-I"
+        }
+      ]
+    },
+    {
+      "query": "marshals",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-21T18:50:00Z",
+      "related_news_urls": [
+        "https://people.com/marshals-star-brecken-merrill-says-no-longer-acting-tate-dutton-playing-him-since-age-9-exclusive-12379637",
+        "https://www.yahoo.com/entertainment/tv/article/yellowstone-actor-brecken-merrill-says-hes-playing-himself-as-tate-dutton-on-marshals-152536200.html",
+        "https://www.imdb.com/news/ni66161863/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgkjidbst4S1a5oyNH1cZNzuEWaijNRGoTzPzTHO68iaPoBh6gfCEFAYfwAfo",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/marshals-star-brecken-merrill-says-no-longer-acting-tate-dutton-playing-him-since-age-9-exclusive-12379637",
+          "title": "‘Marshals’ Star Brecken Merrill Says He’s No Longer ‘Acting’ as Tate Dutton After Playing Him Since Age 9 (Exclusive)",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgkjidbst4S1a5oyNH1cZNzuEWaijNRGoTzPzTHO68iaPoBh6gfCEFAYfwAfo"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/article/yellowstone-actor-brecken-merrill-says-hes-playing-himself-as-tate-dutton-on-marshals-152536200.html",
+          "title": "‘Yellowstone’ actor Brecken Merrill says he’s playing himself as Tate Dutton on ‘Marshals’",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWHZeCUp2AE9SZkyyCwX3U6QfUC07wqqrw0NN_y-I1_-ixd3DWM2-wAvFIUGY"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66161863/",
+          "title": "‘Yellowstone’ & ‘Marshals’ Star Brecken Merrill Reveals What His Relationship With Luke Grimes Is Really Like Off Screen",
           "publisher": "IMDb",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbz_DeDZkA0EWpMRRku81rGmsnW_zS_F5CUrC9sudOIYJN8x0akrvWCtZjsNo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScCCfSm4eiPZh3zxJDXrZ5cIBcG7AoixrvEUfeMeYWlsIhwydhGqy1aTVAXFY"
+        }
+      ]
+    },
+    {
+      "query": "apple siri class action deadline",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-21T18:50:00Z",
+      "related_news_urls": [
+        "https://www.foxbusiness.com/markets/how-claim-share-apples-250m-siri-settlement",
+        "https://tech.yahoo.com/phones/breaking-news/article/today-is-the-last-day-for-iphone-owners-to-claim-up-to-95-in-the-apple-smartphone-settlement-151406283.html",
+        "https://www.usatoday.com/story/money/personal-finance/income/2026/12/20/apple-settlement-for-iphone-owners/93309785007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFI0hfGz3xkIYWKMm6LaSGv-BOBvMhBejEJTLmTrghc6_0UUFAFXAsK9HENpk",
+      "image_credit": "Fox Business",
+      "news": [
+        {
+          "url": "https://www.foxbusiness.com/markets/how-claim-share-apples-250m-siri-settlement",
+          "title": "How to claim a share of Apple’s $250M Siri settlement",
+          "publisher": "Fox Business",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFI0hfGz3xkIYWKMm6LaSGv-BOBvMhBejEJTLmTrghc6_0UUFAFXAsK9HENpk"
+        },
+        {
+          "url": "https://tech.yahoo.com/phones/breaking-news/article/today-is-the-last-day-for-iphone-owners-to-claim-up-to-95-in-the-apple-smartphone-settlement-151406283.html",
+          "title": "Today is the last day for iPhone owners to claim up to $95 in the Apple smartphone settlement",
+          "publisher": "Yahoo Tech",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn_YNUheqdzYrnvBFGAcWd2VHGiqrVveoLFVpnqM0eTEm0uDPlu_ProCSsNss"
+        },
+        {
+          "url": "https://www.usatoday.com/story/money/personal-finance/income/2026/12/20/apple-settlement-for-iphone-owners/93309785007/",
+          "title": "Own one of these iPhones? Claim your share of Apple's $250M",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi056vKDOONN70G4T6WgomumLm_j8Fr7ahenUXrb_7EkzYCDmeLahXsaVD9tM"
         }
       ]
     },
     {
       "query": "brittany mahomes",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-21T18:40:00Z",
       "related_news_urls": [
         "https://people.com/brittany-patrick-mahomes-best-time-chiefs-holiday-party-meet-santa-12401905",
@@ -78,12 +218,12 @@
     },
     {
       "query": "summer house trailer",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-21T18:40:00Z",
       "related_news_urls": [
         "https://deadline.com/gallery/summer-house-season-11-cast-photos-bravo/",
-        "https://www.usmagazine.com/entertainment/news/summer-house-season-11-trailer-ends-with-west-wilson-shocker/",
-        "https://www.bravotv.com/the-daily-dish/summer-house-season-11-trailer-lindsay-hubbard-joe-bradley-romance-first-look"
+        "https://www.bravotv.com/the-daily-dish/summer-house-season-11-trailer-lindsay-hubbard-joe-bradley-romance-first-look",
+        "https://www.yahoo.com/entertainment/tv/articles/summer-house-returns-more-spice-180000393.html"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHpis0mFk8bsSNLgqqhl-nqQbqOqGu4Jum-pCKOYdyJO4hUICsics87kaHjcw",
       "image_credit": "Deadline",
@@ -96,255 +236,123 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHpis0mFk8bsSNLgqqhl-nqQbqOqGu4Jum-pCKOYdyJO4hUICsics87kaHjcw"
         },
         {
-          "url": "https://www.usmagazine.com/entertainment/news/summer-house-season-11-trailer-ends-with-west-wilson-shocker/",
-          "title": "‘Summer House’ Season 11 Trailer Ends With Shocking Revelation About West Wilson After Scandal",
-          "publisher": "Us Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBcKwjmv1K3GcrqipZ4sNCtCz1vw01Imq7Y3eEuKEhPRLfT-5xwfX_ZGAsAWQ"
-        },
-        {
           "url": "https://www.bravotv.com/the-daily-dish/summer-house-season-11-trailer-lindsay-hubbard-joe-bradley-romance-first-look",
           "title": "Summer House Season 11 Trailer: See First Look at Lindsay & Joe Bradley — and Carl's Reaction",
           "publisher": "Bravo",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-0eoF3zNytqEFvCMO51fba5GpyN9N9RKX-qodj50d91YroiT8IWJz-S0PRTA"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/summer-house-returns-more-spice-180000393.html",
+          "title": "‘Summer House’ Returns With More Spice As Bravo Unveils Trailer & Sets Premiere For Season 11",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzmmSsqeM92wqUxgW4PXakyKP95je7K05WDepxPHsxSIv_pjQNYFbDDdjDggQ"
         }
       ]
     },
     {
-      "query": "clavicular",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T18:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/21/us/clavicular-rape-charges-arraignment.html",
-        "https://www.cbsnews.com/boston/video/clavicular-influencer-known-for-looksmaxxing-back-in-court-on-2-rape-charges/",
-        "https://www.wvnews.com/newsfeed/world/us-looksmaxxer-rape-charge/image_72925bce-7b94-5724-9479-23f2a0ad2545.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIAKzthb4FcwsXYm8lcjdqOSeVnO8CS6jdcJR-8Q1st2hT6Pq6I9UiauxVZjk",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/21/us/clavicular-rape-charges-arraignment.html",
-          "title": "Male Beauty Influencer Clavicular Pleads Not Guilty to a New Rape Charge",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIAKzthb4FcwsXYm8lcjdqOSeVnO8CS6jdcJR-8Q1st2hT6Pq6I9UiauxVZjk"
-        },
-        {
-          "url": "https://www.cbsnews.com/boston/video/clavicular-influencer-known-for-looksmaxxing-back-in-court-on-2-rape-charges/",
-          "title": "Clavicular, influencer known for \"Looksmaxxing,\" back in court on 2 rape charges",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRO33_wdRVmuRk6jCQfJY2OsvL10blBLF9F5PeBBECL1pwu7AURdVYkUjfuKxE"
-        },
-        {
-          "url": "https://www.wvnews.com/newsfeed/world/us-looksmaxxer-rape-charge/image_72925bce-7b94-5724-9479-23f2a0ad2545.html",
-          "title": "US Looksmaxxer Rape Charge",
-          "publisher": "WV News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5pyrVRhg9ZD2YwiSfB9KUYM8Yeibwc7OVucBVsxIpHoaHJUO8H-cRLHzjf7Y"
-        }
-      ]
-    },
-    {
-      "query": "usc upstate vs miami fl",
+      "query": "hannah brown",
       "approx_searches": "200+",
-      "published_at": "2026-12-21T18:30:00Z",
+      "published_at": "2026-12-21T18:40:00Z",
       "related_news_urls": [
-        "https://www.actionnetwork.com/ncaab/usc-upstate-spartans-vs-miami-hurricanes-prediction-pick-odds-college-basketball-monday-december-21",
-        "https://athlonsports.com/college-basketball/usc-upstate-spartans-at-miami-hurricanes-ncaab-prediction-picks-odds-dec21-2026",
-        "https://www.accuscore.com/game/cmxwk6s9px47ipn01os10a37y"
+        "https://www.yahoo.com/news/videos/hannah-brown-celebrates-winning-hulus-130321629.html",
+        "https://deadline.com/2026/12/the-circle-season-8-winner-hulu-1237254770/",
+        "https://cwibc.co.id/en/circle-us-season-winners"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT03BBPo3zkExT2wJ-_-2WGcEu8u2ZfAzpafwqtFBAHzGAb39JtMN1NaUMuEzU",
-      "image_credit": "Action Network",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzs1l1IhWW4Ycw9IIjKtYeJLNFNAWxsArKYuBTpY4CInz5FaHIswWkin7jKsQ",
+      "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.actionnetwork.com/ncaab/usc-upstate-spartans-vs-miami-hurricanes-prediction-pick-odds-college-basketball-monday-december-21",
-          "title": "USC Upstate vs Miami Prediction, Odds, Start Time: Expert College Basketball Odds for Monday, Dec. 21",
-          "publisher": "Action Network",
+          "url": "https://www.yahoo.com/news/videos/hannah-brown-celebrates-winning-hulus-130321629.html",
+          "title": "Hannah Brown celebrates winning Hulu's 'The Circle'",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT03BBPo3zkExT2wJ-_-2WGcEu8u2ZfAzpafwqtFBAHzGAb39JtMN1NaUMuEzU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzs1l1IhWW4Ycw9IIjKtYeJLNFNAWxsArKYuBTpY4CInz5FaHIswWkin7jKsQ"
         },
         {
-          "url": "https://athlonsports.com/college-basketball/usc-upstate-spartans-at-miami-hurricanes-ncaab-prediction-picks-odds-dec21-2026",
-          "title": "Miami vs. USC Upstate Preview: Miami Looks to Extend Eight-Game Home Winning Streak Against USC Upstate",
-          "publisher": "Athlon Sports",
+          "url": "https://deadline.com/2026/12/the-circle-season-8-winner-hulu-1237254770/",
+          "title": "‘The Circle’ Season 8 Crowns Winner On Hulu",
+          "publisher": "Deadline",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNbJN8OZyYqBuf5mDz2LnD2CRmcYAhQSk2_GhZ_NNapgtAEYItir34bwiqZmM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6EnhpvS8G22PvniaSNkg-qEhAyNwgSXFGLH7FQRqHtYIctG8sqZZOqfcvz78"
         },
         {
-          "url": "https://www.accuscore.com/game/cmxwk6s9px47ipn01os10a37y",
-          "title": "South Carolina Upstate vs Miami Prediction (Dec 21): Miami 100% — Odds, TV Channel & Live Score",
-          "publisher": "AccuScore",
+          "url": "https://cwibc.co.id/en/circle-us-season-winners",
+          "title": "The Circle US Crowns Seven Winners Across Netflix Seasons",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2hWQPJXuwAK2xfkYNySsZaofNiB39-I8jvkEGsgoBteIBkRrBgfCsPcwnrpI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtUcnUFg1vu-N6184WPhHJxsXnTi6kGEjspGpHh5fCsvA7_3ur04AgrRxRrsk"
+        }
+      ]
+    },
+    {
+      "query": "isabel may",
+      "approx_searches": "500+",
+      "published_at": "2026-12-21T18:40:00Z",
+      "related_news_urls": [
+        "https://www.seattletimes.com/entertainment/movies/mr-irrelevant-review-david-corenswet-charms-in-so-so-biopic/",
+        "https://www.cbssports.com/nfl/news/story-of-giants-underdog-john-tuggle-hits-the-big-screen-in-new-film-mr-irrelevant/",
+        "https://www.hollywoodreporter.com/movies/movie-reviews/mr-irrelevant-review-david-corenswet-1236780252/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6PrIMiJ_G610ryYGj8ta-CrX1IvTg06ZsqVmUb42G04rZ66jenLSFjvgUGq0",
+      "image_credit": "The Seattle Times",
+      "news": [
+        {
+          "url": "https://www.seattletimes.com/entertainment/movies/mr-irrelevant-review-david-corenswet-charms-in-so-so-biopic/",
+          "title": "‘Mr. Irrelevant’ is exactly what you’d expect — for better or worse | Review",
+          "publisher": "The Seattle Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6PrIMiJ_G610ryYGj8ta-CrX1IvTg06ZsqVmUb42G04rZ66jenLSFjvgUGq0"
+        },
+        {
+          "url": "https://www.cbssports.com/nfl/news/story-of-giants-underdog-john-tuggle-hits-the-big-screen-in-new-film-mr-irrelevant/",
+          "title": "Story of Giants underdog John Tuggle hits the big screen in new film 'Mr. Irrelevant'",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1pMBQZzdyFmJr2KBsLPiIdGEr1qe66oMPXnMev7CX3fLoe3ryisKj4hbqdz0"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/movies/movie-reviews/mr-irrelevant-review-david-corenswet-1236780252/",
+          "title": "‘Mr. Irrelevant’ Review: A Winning David Corenswet Makes Football Tearjerker More Than the Sum of Its Disease-of-the-Week Parts",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2irT8l4e6tJniaIEt0JlAFb51iJz94EtK0YY9vXh8jTLRli6zzOXKhHy0wv4"
         }
       ]
     },
     {
       "query": "opus 5.6",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T18:30:00Z",
-      "related_news_urls": [
-        "https://cryptobriefing.com/claude-opus-sonnet-5-6-spotted-claude-code/",
-        "https://emergent.sh/news/claude-sonnet-5-6-release-date"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5Uhd61iMquCcePdaGvdjAOHEzvhT8za1dM6smes-OFcCb5W-uhXUAJHDyGPM",
-      "image_credit": "Crypto Briefing",
-      "news": [
-        {
-          "url": "https://cryptobriefing.com/claude-opus-sonnet-5-6-spotted-claude-code/",
-          "title": "Claude Opus 5.6 and Sonnet 5.6 model IDs spotted in Claude Code build, TestingCatalog reports",
-          "publisher": "Crypto Briefing",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5Uhd61iMquCcePdaGvdjAOHEzvhT8za1dM6smes-OFcCb5W-uhXUAJHDyGPM"
-        },
-        {
-          "url": "https://emergent.sh/news/claude-sonnet-5-6-release-date",
-          "title": "Claude Sonnet 5.6 Release Date: Latest Leaks and What Anthropic Has Said",
-          "publisher": "Emergent",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmAVio1ERyM0MqTLH2H52taEDCMG8fwrFcrz8nQ7dki8r7fPqSyZxUD20JCp0"
-        }
-      ]
-    },
-    {
-      "query": "dungeon crawler carl production update",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T18:30:00Z",
-      "related_news_urls": [
-        "https://screenrant.com/dungeon-crawler-carl-tv-series-filming-window-change-jeff-hays/",
-        "https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378/",
-        "https://www.thewrap.com/creative-content/movies/dungeon-crawler-carl-film-taika-waititi-to-direct-universal/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_wnaIMm0xv1GMY1KZyTeNf-3mam-nmyME72GfNZ-v75f7w9mleeW3fSlQqoU",
-      "image_credit": "ScreenRant",
-      "news": [
-        {
-          "url": "https://screenrant.com/dungeon-crawler-carl-tv-series-filming-window-change-jeff-hays/",
-          "title": "Seth MacFarlane's Dungeon Crawler Carl TV Series Gets Disappointing New Production Update From Star",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_wnaIMm0xv1GMY1KZyTeNf-3mam-nmyME72GfNZ-v75f7w9mleeW3fSlQqoU"
-        },
-        {
-          "url": "https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378/",
-          "title": "‘Dungeon Crawler Carl’ Movie in the Works From Taika Waititi, Joining Peacock’s TV Series as Franchise Expands (EXCLUSIVE)",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEwyp7q8Nb3HLjv6gyczEaTdMm5dxGBEH_WAlxp8GgpOJ0jtlgNfJ50uvVy7Q"
-        },
-        {
-          "url": "https://www.thewrap.com/creative-content/movies/dungeon-crawler-carl-film-taika-waititi-to-direct-universal/",
-          "title": "‘Dungeon Crawler Carl’ Film in the Works From Taika Waititi at Universal",
-          "publisher": "TheWrap",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMMtBxVgv6lQ8sPlQKTpkvq_D9wPfyJ-v39INkWmGNu1ENkbRefkBROkS0WgY"
-        }
-      ]
-    },
-    {
-      "query": "jeff probst",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T18:20:00Z",
-      "related_news_urls": [
-        "https://ew.com/jeff-probst-explains-2-hour-episodes-survivor-52-exclusive-12378273",
-        "https://www.yahoo.com/entertainment/tv/articles/survivor-52-cast-feature-jeopardy-153901724.html",
-        "https://deadline.com/2026/12/survivor-52-first-look-video-cbs-1237252896/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMOFnryZKGGX5GnvjMFLcYGrkbgZi_ULM7WC8XSlCrcAoUYiFu4Aywlhf5gsU",
-      "image_credit": "Entertainment Weekly",
-      "news": [
-        {
-          "url": "https://ew.com/jeff-probst-explains-2-hour-episodes-survivor-52-exclusive-12378273",
-          "title": "Jeff Probst explains how 2-hour episodes will impact ‘Survivor 52’ (exclusive)",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMOFnryZKGGX5GnvjMFLcYGrkbgZi_ULM7WC8XSlCrcAoUYiFu4Aywlhf5gsU"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/survivor-52-cast-feature-jeopardy-153901724.html",
-          "title": "Survivor 52 cast to feature Jeopardy champion Drew Goins",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHWsKQV_HajjUdchtAwDPHw82T_eRM74eX8bc2xVviKIgQedS5QFNWv58diEk"
-        },
-        {
-          "url": "https://deadline.com/2026/12/survivor-52-first-look-video-cbs-1237252896/",
-          "title": "‘Survivor 52’ First Look Revealed Following Season 51 Finale On CBS",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-1U1HZgoGw2QvposE0p_AGQWmhVt03gshrigKNoJuGoLgF12PWuW5VAtiF7c"
-        }
-      ]
-    },
-    {
-      "query": "capitals vs maple leafs",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-21T18:10:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/news/washington-capitals-toronto-maple-leafs-game-preview-december-21-2026",
-        "https://russianmachineneverbreaks.com/2026/12/21/capitals-lineup-tweak-maple-leafs-last-game-christmas-holiday-break-nhl/",
-        "https://www.sportsgambler.com/betting-tips/ice-hockey/washington-capitals-vs-toronto-maple-leafs-prediction-odds-2026-12-21/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/news/washington-capitals-toronto-maple-leafs-game-preview-december-21-2026",
-          "title": "Capitals at Maple Leafs projected lineups",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
-        },
-        {
-          "url": "https://russianmachineneverbreaks.com/2026/12/21/capitals-lineup-tweak-maple-leafs-last-game-christmas-holiday-break-nhl/",
-          "title": "Capitals to make slight lineup tweak against Maple Leafs in last game before Christmas holiday break",
-          "publisher": "RMNB",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvTPhro6iYhyaSq0_66yh_Nr2yPrUljIfyGLvg0cKb8EfwIgr0L0jxLq7Bpw4"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/washington-capitals-vs-toronto-maple-leafs-prediction-odds-2026-12-21/",
-          "title": "Washington Capitals vs Toronto Maple Leafs Prediction, Picks & Odds | 21 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZhUmFn3KnVpp109WB-xjRfLGumPFX-7p9iquh9bdDwxDa6XwiP4MH0omLHlc"
-        }
-      ]
-    },
-    {
-      "query": "taika waititi",
       "approx_searches": "1000+",
-      "published_at": "2026-12-21T18:10:00Z",
+      "published_at": "2026-12-21T18:30:00Z",
       "related_news_urls": [
-        "https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378/",
-        "https://www.thewrap.com/creative-content/movies/dungeon-crawler-carl-film-taika-waititi-to-direct-universal/",
-        "https://gizmodo.com/dungeon-crawler-carl-will-now-be-a-taika-waititi-movie-too-2000854798"
+        "https://www.anthropic.com/news/updating-claudes-constitution",
+        "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+        "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEwyp7q8Nb3HLjv6gyczEaTdMm5dxGBEH_WAlxp8GgpOJ0jtlgNfJ50uvVy7Q",
-      "image_credit": "Variety",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDaaDoPTRyx9B8zFmT2rpF8aVhGqCRtQP4MK5n9m4hlKe_1adKfADn_qJUcPA",
+      "image_credit": "Anthropic",
       "news": [
         {
-          "url": "https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378/",
-          "title": "‘Dungeon Crawler Carl’ Movie in the Works From Taika Waititi, Joining Peacock’s TV Series as Franchise Expands (EXCLUSIVE)",
-          "publisher": "Variety",
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "title": "Updating Claude’s constitution",
+          "publisher": "Anthropic",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEwyp7q8Nb3HLjv6gyczEaTdMm5dxGBEH_WAlxp8GgpOJ0jtlgNfJ50uvVy7Q"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDaaDoPTRyx9B8zFmT2rpF8aVhGqCRtQP4MK5n9m4hlKe_1adKfADn_qJUcPA"
         },
         {
-          "url": "https://www.thewrap.com/creative-content/movies/dungeon-crawler-carl-film-taika-waititi-to-direct-universal/",
-          "title": "‘Dungeon Crawler Carl’ Film in the Works From Taika Waititi at Universal",
-          "publisher": "TheWrap",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "publisher": "The Verge",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMMtBxVgv6lQ8sPlQKTpkvq_D9wPfyJ-v39INkWmGNu1ENkbRefkBROkS0WgY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgFyn-Ut-RW4D1GI0vo1UdNJSKte_iKxRtfwlELPOnuvsOnY4jbh6hn4PiO_o"
         },
         {
-          "url": "https://gizmodo.com/dungeon-crawler-carl-will-now-be-a-taika-waititi-movie-too-2000854798",
-          "title": "‘Dungeon Crawler Carl’ Will Now Be a Taika Waititi Movie, Too",
-          "publisher": "Gizmodo",
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "title": "Anthropic to block Claude from being used to pretrain new AI models",
+          "publisher": "CNBC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOVKUIFNQk2cwvCdpR0YjNg42s_Ceo_ekIAaRqD7D6HrJ_MhCuMqS0Bq9BQ5A"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_vY8SIjH6w6xYGNvClbHHdvEleSISODdTMjf47craVcqsolojBBXFe6Ne1-w"
         }
       ]
     }
