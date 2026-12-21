@@ -3,27 +3,244 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-21T13:01:00.774475Z",
+  "checked_at": "2026-12-21T13:30:54.263504Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "senate confirms trump nominees",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T12:40:00Z",
+      "query": "dead ringers",
+      "approx_searches": "100+",
+      "published_at": "2026-12-21T13:10:00Z",
       "related_news_urls": [
-        "https://apnews.com/article/trump-senate-executive-branch-nominees-republicans-majority-3c43dd84ffb4c0ce7cc5305f3f347cad",
-        "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
-        "https://www.washingtonpost.com/politics/2026/12/20/senate-punts-defense-bill-passes-college-sports-measure-it-wraps-up-work/"
+        "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
+        "https://www.theguardian.com/film/2026/dec/20/genevieve-bujold-obituary",
+        "https://www.hollywoodreporter.com/movies/movie-news/genevieve-bujold-dead-anne-of-thousand-days-obsession-coma-1236780191/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfozrXDjXLgGCwxASXxX9SLg7vxdZy20hEtm_FmcwK7ffbymx3tcxWMeRKhrM",
-      "image_credit": "AP News",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYQ67G5kN8ANbq4ER5ZgepexmljV-PwjBm_tOCZ8op58H3BCD_S1N4WgVZUFY",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://apnews.com/article/trump-senate-executive-branch-nominees-republicans-majority-3c43dd84ffb4c0ce7cc5305f3f347cad",
-          "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+          "url": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
+          "title": "Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYQ67G5kN8ANbq4ER5ZgepexmljV-PwjBm_tOCZ8op58H3BCD_S1N4WgVZUFY"
+        },
+        {
+          "url": "https://www.theguardian.com/film/2026/dec/20/genevieve-bujold-obituary",
+          "title": "Geneviève Bujold obituary",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJ98BUw9dMD5JmFmiO7-8lr_yApP7z8ekoNGTuYjQZuZ1OZvhWTYeDs985NJI"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/genevieve-bujold-dead-anne-of-thousand-days-obsession-coma-1236780191/",
+          "title": "Geneviève Bujold, Star of ‘Anne of the Thousand Days,’ ‘Obsession’ and ‘Coma,’ Dies at 84",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxjWRmeo7FoBn1seVK2sV8jLVHEpmP5lBxA9xnHJ79TjcJb66dIdBMk_lnE4M"
+        }
+      ]
+    },
+    {
+      "query": "heather kovich",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-21T13:00:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/20/health/heather-kovich-dead.html",
+        "https://www.santafenewmexican.com/news/local_news/autopsy-report-confirms-dogs-killed-navajo-nation-doctor/article_d82c4c89-8c60-462c-bed9-045cb1b82d65.html",
+        "https://www.nacionale.com/en/articles/what-to-do-if-a-pack-of-dogs-attacks-you-while-running-heather-kovich"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7x3rwVxp3vPLf449LXE1WwXQpXCje8VUbgD14S3BWgBqftrZhc7Qb2wfgd0w",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/20/health/heather-kovich-dead.html",
+          "title": "Heather Kovich, Family Doctor to the Navajo Nation, Has Died at 49",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7x3rwVxp3vPLf449LXE1WwXQpXCje8VUbgD14S3BWgBqftrZhc7Qb2wfgd0w"
+        },
+        {
+          "url": "https://www.santafenewmexican.com/news/local_news/autopsy-report-confirms-dogs-killed-navajo-nation-doctor/article_d82c4c89-8c60-462c-bed9-045cb1b82d65.html",
+          "title": "Autopsy report confirms dogs killed Navajo Nation doctor",
+          "publisher": "Santa Fe New Mexican",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiBYW9B2JGf4v08AW6QNFN_IDglkuN0kPIh8C_e86ldu24U01c7fUQodqTCzg"
+        },
+        {
+          "url": "https://www.nacionale.com/en/articles/what-to-do-if-a-pack-of-dogs-attacks-you-while-running-heather-kovich",
+          "title": "What should you do if a pack of dogs attacks you while running? Advice after Dr. Heather Kovich's death",
+          "publisher": "Nacionale",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkqhbJttzfFJUwHA6paKP-Fnee1b291sEi4wUy6zJnQkpTAnxynb9ukCc1qGE"
+        }
+      ]
+    },
+    {
+      "query": "royal caribbean",
+      "approx_searches": "500+",
+      "published_at": "2026-12-21T13:00:00Z",
+      "related_news_urls": [
+        "https://www.bloomberg.com/news/features/2026-12-21/royal-caribbean-adding-river-cruises-sandals-resorts-stake-in-growth-plan",
+        "https://tradersunion.com/news/companies/show/4802903-royal-caribbean-river-cruises-sandals-stake/",
+        "https://www.bloomberg.com/news/videos/2026-12-21/royal-caribbean-looks-to-conquer-land-after-wins-at-sea"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRevUrFVvzBSEpBN87LzSjZWaV2Wp72HDshYvak9v-MjHYKT5k98nKn2S_ZEXI",
+      "image_credit": "Bloomberg.com",
+      "news": [
+        {
+          "url": "https://www.bloomberg.com/news/features/2026-12-21/royal-caribbean-adding-river-cruises-sandals-resorts-stake-in-growth-plan",
+          "title": "Royal Caribbean CEO Wants to Conquer Land After Winning at Sea",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRevUrFVvzBSEpBN87LzSjZWaV2Wp72HDshYvak9v-MjHYKT5k98nKn2S_ZEXI"
+        },
+        {
+          "url": "https://tradersunion.com/news/companies/show/4802903-royal-caribbean-river-cruises-sandals-stake/",
+          "title": "Royal Caribbean expands with river cruises and a 50% Sandals stake",
+          "publisher": "Traders Union",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7DHi7AWFZSRoy5VbKBG9AKnB1GvTTrR4hTx828H7D_z1GsCV_AyIskwo3ZvI"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/videos/2026-12-21/royal-caribbean-looks-to-conquer-land-after-wins-at-sea",
+          "title": "Watch Royal Caribbean Looks To Conquer Land After Wins At Sea",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlDIGtEP9cKqzihAVNHZlLhDFqhQGquvL_kOvR7VdnKolY4sB7W0D23iJQmmQ"
+        }
+      ]
+    },
+    {
+      "query": "meta stock price",
+      "approx_searches": "100+",
+      "published_at": "2026-12-21T13:00:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/500-million-reasons-buy-meta-183004603.html",
+        "https://seekingalpha.com/article/4979211-metas-ai-business-is-taking-shape-im-still-waiting-for-a-better-price",
+        "https://blockchain.news/news/20261221-price-prediction-meta-shares-hold-above-723-pivot-as"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSparQyVXFtBZ5ixrrfiOhl2U3opV9W1LvGkY_xDLS8QulB_x3ZHlPgjkPWVwI",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/500-million-reasons-buy-meta-183004603.html",
+          "title": "500 Million Reasons to Buy Meta Platforms Stock Today",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSparQyVXFtBZ5ixrrfiOhl2U3opV9W1LvGkY_xDLS8QulB_x3ZHlPgjkPWVwI"
+        },
+        {
+          "url": "https://seekingalpha.com/article/4979211-metas-ai-business-is-taking-shape-im-still-waiting-for-a-better-price",
+          "title": "Meta's AI Business Is Taking Shape. I'm Still Waiting For A Better Price",
+          "publisher": "Seeking Alpha",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8z_YqAh080NyItd3V_lntjt5BOFhihAuRD8Ly_cP7gJzle5bw9jn4V1zVm7s"
+        },
+        {
+          "url": "https://blockchain.news/news/20261221-price-prediction-meta-shares-hold-above-723-pivot-as",
+          "title": "Meta Platforms (META) Stock Price Prediction: Shares hold above $723 pivot as analysts stay bullish and momentum stretches toward resistance",
+          "publisher": "Blockchain News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtIwdtS2a74vlgahKTBlUqU4GrqA7ZPXKolLUaa4qWaGMAFD2_Uvsfdn3i010"
+        }
+      ]
+    },
+    {
+      "query": "us embassy eu immigration survey",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T12:50:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
+        "https://www.rawstory.com/trump-its-a-bit-strange/",
+        "https://peradaban.id/en/trump-administration-eu-migration-pressure"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcYOwJfzUlw0eF6zDEiwt3tfwT6lYGtLB0i0s21r1FG5Ra8Gs7_1dSZOyW200",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
+          "title": "Trump Administration Pressures Europe on Migration in Unusual Questionnaire",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcYOwJfzUlw0eF6zDEiwt3tfwT6lYGtLB0i0s21r1FG5Ra8Gs7_1dSZOyW200"
+        },
+        {
+          "url": "https://www.rawstory.com/trump-its-a-bit-strange/",
+          "title": "'It's a bit strange': US allies unsettled by Trump admin's new homework assignment",
+          "publisher": "Raw Story",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTQl61BV8lc5pkoN3AZ__DKFLPTXxSkopB9ure63Ho0x1JZMWllLl4PukYbTI"
+        },
+        {
+          "url": "https://peradaban.id/en/trump-administration-eu-migration-pressure",
+          "title": "Trump Administration Pressures EU Over Migration Policies",
+          "publisher": "Peradaban.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtLn18HCfwb-quyUkXSQGs9Ijf3ZrIq7FaEitIH9vytYiDHUvoFixitdfMayM"
+        }
+      ]
+    },
+    {
+      "query": "dow futures now",
+      "approx_searches": "100+",
+      "published_at": "2026-12-21T12:50:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+        "https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2",
+        "https://finance.yahoo.com/markets/article/stock-market-today-dow-sp-500-nasdaq-edge-higher-to-kick-off-shortened-christmas-trading-week-090000428.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0wC4dZfCsj1-kyl8BDmi31veOYdfdO_BgE_HIaQLMEUmUi1ico2XpMgUjbmw",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+          "title": "Stock futures climb on Monday, extending last week's 3-day Wall Street rally: Live updates",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0wC4dZfCsj1-kyl8BDmi31veOYdfdO_BgE_HIaQLMEUmUi1ico2XpMgUjbmw"
+        },
+        {
+          "url": "https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2",
+          "title": "US futures climb following last week’s blistering pace",
           "publisher": "AP News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfozrXDjXLgGCwxASXxX9SLg7vxdZy20hEtm_FmcwK7ffbymx3tcxWMeRKhrM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjzWPf4bI0zu1hZKTNdQTcWT08hGLJVxSa35Iwm-HqSvGKpb8x78HRMmZeevE"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/article/stock-market-today-dow-sp-500-nasdaq-edge-higher-to-kick-off-shortened-christmas-trading-week-090000428.html",
+          "title": "Stock market today: Dow, S&P 500, Nasdaq edge higher to kick off shortened Christmas trading week",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5rlAT9wDu2yPubMASwAG7fElCGKq5azmBM6B3dCvZM9Z93IM4A77irqKEWrc"
+        }
+      ]
+    },
+    {
+      "query": "senate confirms trump nominees",
+      "approx_searches": "500+",
+      "published_at": "2026-12-21T12:40:00Z",
+      "related_news_urls": [
+        "https://thehill.com/homenews/6293119-senate-wraps-marathon-votes-trump-priorities/",
+        "https://www.twincities.com/2026/12/21/senate-confirms-trump-nominees/",
+        "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRwkLiI3HvxBbpBbAMSjSQcX1b9etDJsoNPbg2BUvUd_5oRyjqpo6jvt9CPY8",
+      "image_credit": "The Hill",
+      "news": [
+        {
+          "url": "https://thehill.com/homenews/6293119-senate-wraps-marathon-votes-trump-priorities/",
+          "title": "Senate wraps up 2026 session with late-night votes to pass remaining Trump priorities",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRwkLiI3HvxBbpBbAMSjSQcX1b9etDJsoNPbg2BUvUd_5oRyjqpo6jvt9CPY8"
+        },
+        {
+          "url": "https://www.twincities.com/2026/12/21/senate-confirms-trump-nominees/",
+          "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority’s final acts",
+          "publisher": "Pioneer Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMvEq9_-8Fl7ZzLtIZj2XMqgl5inrF8Fx9DUaN2QCO9LDncUa-wTN0rKSwCIs"
         },
         {
           "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
@@ -31,48 +248,6 @@
           "publisher": "NPR",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf-kWdKkwp-KLzYob1A2EN9poFY4p8WFOpuji2MiIZq51hNdtre0TKHhggL6U"
-        },
-        {
-          "url": "https://www.washingtonpost.com/politics/2026/12/20/senate-punts-defense-bill-passes-college-sports-measure-it-wraps-up-work/",
-          "title": "Senate punts defense bill, passes college sports measure as it wraps up work",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9igWHsfFBMSvAqi3pZ0dqXsBZL-NjzNox7pbSz5Acb5Zil8bGtVSc2K1_UO4"
-        }
-      ]
-    },
-    {
-      "query": "nws",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T12:40:00Z",
-      "related_news_urls": [
-        "https://www.times-standard.com/2026/12/20/sunday-windstorm-results-in-downed-trees-and-power-lines-and-widespread-outages/",
-        "https://www.2news.com/townnews/meteorology/high-wind-causes-flight-delays-and-cancellations-at-rno/article_9160a652-1bd0-4a12-830a-0bc2e14ad169.html",
-        "https://www.kolotv.com/2026/12/19/national-weather-service-forecasts-damaging-winds-weekend/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQgPJaMi-kVc5DBPoXOoFWfM5c28cPJ97PqZ5oWYrWZwKF0n_oT_OzxnhVVU8",
-      "image_credit": "Times-Standard",
-      "news": [
-        {
-          "url": "https://www.times-standard.com/2026/12/20/sunday-windstorm-results-in-downed-trees-and-power-lines-and-widespread-outages/",
-          "title": "Sunday windstorm results in downed trees and power lines and widespread outages",
-          "publisher": "Times-Standard",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQgPJaMi-kVc5DBPoXOoFWfM5c28cPJ97PqZ5oWYrWZwKF0n_oT_OzxnhVVU8"
-        },
-        {
-          "url": "https://www.2news.com/townnews/meteorology/high-wind-causes-flight-delays-and-cancellations-at-rno/article_9160a652-1bd0-4a12-830a-0bc2e14ad169.html",
-          "title": "High wind causes flight delays and cancellations at RNO | Meteorology | 2news.com",
-          "publisher": "KTVN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-Swl4thqehhyfvw9sHLFuBzwJM76zE7SXl0q4H5EfMCWEAKi2tSJAZ2quoYs"
-        },
-        {
-          "url": "https://www.kolotv.com/2026/12/19/national-weather-service-forecasts-damaging-winds-weekend/",
-          "title": "National Weather Service forecasts damaging winds for the weekend",
-          "publisher": "KOLO | 8 News Now",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXPPZ9Mu1qUW_zFHuw3lhD5Y2nUg7GNjIOF6jsMTmN9GvoV55c0OUkQAk0Bxs"
         }
       ]
     },
@@ -132,211 +307,36 @@
     },
     {
       "query": "national weather service",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T12:20:00Z",
-      "related_news_urls": [
-        "https://www.newsleader.com/story/weather/2026/12/21/national-weather-service-changes-ice-forecasts-for-winter-2026-27/93249151007/",
-        "https://cbs2iowa.com/news/local/what-we-know-for-tuesday-night-wednesdays-winter-system",
-        "https://www.kcci.com/article/iowa-weather-warming-trend-continues-before-rain-and-snow-midweek/74751971"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPVZ3zSon7K3YoUhGAshWsiKDgRJ9lJrZe79KO0qzNgXESs5joOudzyIYXww4",
-      "image_credit": "The News Leader | Staunton, VA",
-      "news": [
-        {
-          "url": "https://www.newsleader.com/story/weather/2026/12/21/national-weather-service-changes-ice-forecasts-for-winter-2026-27/93249151007/",
-          "title": "Virginia ice forecasts may look less severe, but danger remains",
-          "publisher": "The News Leader | Staunton, VA",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPVZ3zSon7K3YoUhGAshWsiKDgRJ9lJrZe79KO0qzNgXESs5joOudzyIYXww4"
-        },
-        {
-          "url": "https://cbs2iowa.com/news/local/what-we-know-for-tuesday-night-wednesdays-winter-system",
-          "title": "What we know for Tuesday Night - Wednesday's Winter System",
-          "publisher": "KGAN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHd68j15Mf5TFy5AXN1P8oygrBGfQaBoJ1LbgMZzF3eUOBKEONZFUf5T4EeMc"
-        },
-        {
-          "url": "https://www.kcci.com/article/iowa-weather-warming-trend-continues-before-rain-and-snow-midweek/74751971",
-          "title": "Iowa weather: Warm to start the week, winter storm possible Wednesday",
-          "publisher": "KCCI",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtzfVM7zIW8CTJeX-TDpXubfOMNgOXPoDE6i6MnGbL9rArxOI2t5c7rEguPww"
-        }
-      ]
-    },
-    {
-      "query": "luongo",
-      "approx_searches": "100+",
-      "published_at": "2026-12-21T12:20:00Z",
-      "related_news_urls": [
-        "https://www.radioamica.it/palermo-i-carabinieri-del-radiomobile-portano-doni-ai-piccoli-delloncoematologia-pediatrica-e-regalano-un-monitor-al-reparto/",
-        "https://www.100torri.it/2026/12/20/torino-cirie-e-chivasso-torna-liniziativa-di-babbo-natale-con-i-carabinieri-nei-reparti-pediatrici/",
-        "https://www.costaviolanews.it/locri-i-carabinieri-in-visita-ai-piccoli-pazienti-del-reparto-di-pediatria-un-gesto-di-vicinanza-e-solidarieta/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjGZ6W5kjwpB-Klp6WhkdPgro2Cp495N27mA-CFhL_c8e9QePkH9YgtfP31Z8",
-      "image_credit": "- Amica News",
-      "news": [
-        {
-          "url": "https://www.radioamica.it/palermo-i-carabinieri-del-radiomobile-portano-doni-ai-piccoli-delloncoematologia-pediatrica-e-regalano-un-monitor-al-reparto/",
-          "title": "Palermo, i Carabinieri del Radiomobile portano doni ai piccoli dell’Oncoematologia Pediatrica e regalano un monitor al reparto",
-          "publisher": "- Amica News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjGZ6W5kjwpB-Klp6WhkdPgro2Cp495N27mA-CFhL_c8e9QePkH9YgtfP31Z8"
-        },
-        {
-          "url": "https://www.100torri.it/2026/12/20/torino-cirie-e-chivasso-torna-liniziativa-di-babbo-natale-con-i-carabinieri-nei-reparti-pediatrici/",
-          "title": "TORINO, CIRIÈ E CHIVASSO. TORNA L’INIZIATIVA DI BABBO NATALE CON I CARABINIERI NEI REPARTI PEDIATRICI",
-          "publisher": "CentoTorri",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSurSHZ-piqlzhi6UalA4AWPqgrzZVsaNPenaSPTOc7AHyhULAHNZ_x4qL8G8I"
-        },
-        {
-          "url": "https://www.costaviolanews.it/locri-i-carabinieri-in-visita-ai-piccoli-pazienti-del-reparto-di-pediatria-un-gesto-di-vicinanza-e-solidarieta/",
-          "title": "Locri, i Carabinieri in visita ai piccoli pazienti del reparto di pediatria: un gesto di vicinanza e solidarietà",
-          "publisher": "Costa Viola News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQStaFudOZTcEvT_pQ81MEJ6MOG9Lif0nooSgidK-1xfEZ4rJAWCdcelcX-KvE"
-        }
-      ]
-    },
-    {
-      "query": "wcax",
-      "approx_searches": "100+",
-      "published_at": "2026-12-21T12:20:00Z",
-      "related_news_urls": [
-        "https://www.wcax.com/2026/12/19/landmark-cheese-knocked-off-its-block/",
-        "https://www.nbcboston.com/news/local/vermont-cheese-maple-syrup-crime/4066449/",
-        "https://www.mynbc5.com/article/photos-damage-dakin-farm-ferrisburgh/74750767"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLzu7Qgbx7snqD_QuMgsBjIuQHlOFi6EA0n_I6_BkdiSkEJ1nXnv6kU4IGw5g",
-      "image_credit": "WCAX",
-      "news": [
-        {
-          "url": "https://www.wcax.com/2026/12/19/landmark-cheese-knocked-off-its-block/",
-          "title": "Landmark cheese knocked off its block",
-          "publisher": "WCAX",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLzu7Qgbx7snqD_QuMgsBjIuQHlOFi6EA0n_I6_BkdiSkEJ1nXnv6kU4IGw5g"
-        },
-        {
-          "url": "https://www.nbcboston.com/news/local/vermont-cheese-maple-syrup-crime/4066449/",
-          "title": "Large cheese, maple syrup displays damaged outside Vermont farm",
-          "publisher": "NBC Boston",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbRbcsKxx--ciyc3abODkEZU6rsVmGsxsl-K3B3sArwUAFt7jlGFq4xTWjdr4"
-        },
-        {
-          "url": "https://www.mynbc5.com/article/photos-damage-dakin-farm-ferrisburgh/74750767",
-          "title": "Photos: Damage to maple syrup, cheese displays at Dakin Farms",
-          "publisher": "WPTZ",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-vzQGpwBoZ4DPsvZX7NCdmOnveA_cY6ayWU2Trp9siy-w1un7rgM0ydFCR2M"
-        }
-      ]
-    },
-    {
-      "query": "sony playstation",
       "approx_searches": "1000+",
-      "published_at": "2026-12-21T12:10:00Z",
+      "published_at": "2026-12-21T12:20:00Z",
       "related_news_urls": [
-        "https://www.notebookcheck.net/PlayStation-celebrates-physical-games-in-deleted-post-despite-ending-PS5-disc-sales.1484644.0.html",
-        "https://kotaku.com/physical-disc-sales-are-surging-all-over-except-for-gaming-2001011422",
-        "https://www.thegamer.com/playstation-christmas-tweet-backlash-deleted-physical-games-memories/"
+        "https://www.yahoo.com/news/weather-news/articles/winter-storm-warnings-issued-3-101500922.html",
+        "https://www.kiro7.com/news/local/team-coverage-snowstorm-affects-travel-across-western-wa/27ef022c-ad82-459b-9d3b-f87bf7cece2b/",
+        "https://www.the-sun.com/news/17472102/snow-forecast-california-oregon-washington-wyoming-idaho-nevada-montana/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcmKJpncFKTvMrkKYP2-NfXRGz0SPjxeJphvDktjsHyqOlTGP1F2CXK3sqXv4",
-      "image_credit": "Notebookcheck",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjL3q_wx03Tvbku-0TfDcqgWW_-ox0q8ppHZdQ1-oQjN9xuz_2yTuAKcDIUpU",
+      "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.notebookcheck.net/PlayStation-celebrates-physical-games-in-deleted-post-despite-ending-PS5-disc-sales.1484644.0.html",
-          "title": "PlayStation celebrates physical games in deleted post despite ending PS5 disc sales",
-          "publisher": "Notebookcheck",
+          "url": "https://www.yahoo.com/news/weather-news/articles/winter-storm-warnings-issued-3-101500922.html",
+          "title": "New Winter Storm Warnings Issued for 3 Feet of Snow and 70 mph Wind Gusts",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcmKJpncFKTvMrkKYP2-NfXRGz0SPjxeJphvDktjsHyqOlTGP1F2CXK3sqXv4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjL3q_wx03Tvbku-0TfDcqgWW_-ox0q8ppHZdQ1-oQjN9xuz_2yTuAKcDIUpU"
         },
         {
-          "url": "https://kotaku.com/physical-disc-sales-are-surging-all-over-except-for-gaming-2001011422",
-          "title": "Physical Disc Sales Are Surging All Over… Except For Gaming",
-          "publisher": "Kotaku",
+          "url": "https://www.kiro7.com/news/local/team-coverage-snowstorm-affects-travel-across-western-wa/27ef022c-ad82-459b-9d3b-f87bf7cece2b/",
+          "title": "TEAM COVERAGE: Snowstorm affects travel across Western WA",
+          "publisher": "KIRO 7 News Seattle",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwhaG2TbyWFddPwSe02oioA4niVJDZrvZyKjoZc2dFQopWspgPK9OzelTV2Y0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdOzEGG-3XKYF8qP7RNTi_-cMyrasjhXzN7xUerjb42y6IdiDQoPBmTlAcYGU"
         },
         {
-          "url": "https://www.thegamer.com/playstation-christmas-tweet-backlash-deleted-physical-games-memories/",
-          "title": "PlayStation Briefly Forgets It’s Killing Physical Games With Awkward Tweet",
-          "publisher": "TheGamer",
+          "url": "https://www.the-sun.com/news/17472102/snow-forecast-california-oregon-washington-wyoming-idaho-nevada-montana/",
+          "title": "Millions face whiteout conditions & travel chaos as storms threaten 7 states with travelers told to pack emergency kits",
+          "publisher": "The Sun",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuvMMJWGAeG6B-Zl9Dt9ppVKV3NnoqHpQDjy651GfXfzA6hHjmk3dEEo1_BXg"
-        }
-      ]
-    },
-    {
-      "query": "winter storm",
-      "approx_searches": "200000+",
-      "published_at": "2026-12-21T12:10:00Z",
-      "related_news_urls": [
-        "https://www.foxweather.com/weather-news/christmas-week-storm-travel-over-35-states-snow-severe-storms-flooding",
-        "https://www.nbcnews.com/weather/winter-weather/christmas-travel-chaos-powerful-snow-storms-hail-tornadoes-rcna615751",
-        "https://www.accuweather.com/en/winter-weather/colder-air-to-expand-for-much-of-us-christmas-eve-to-christmas-day/1977268"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmz08LugKfQIPiOm_2LGCg_n3DFOlLl4wrMnlvelTTDfDar8CNN46OU_65h10",
-      "image_credit": "FOX Weather",
-      "news": [
-        {
-          "url": "https://www.foxweather.com/weather-news/christmas-week-storm-travel-over-35-states-snow-severe-storms-flooding",
-          "title": "Christmas week storm to impact travel across 35+ states, triggering snow, severe storms and flooding",
-          "publisher": "FOX Weather",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmz08LugKfQIPiOm_2LGCg_n3DFOlLl4wrMnlvelTTDfDar8CNN46OU_65h10"
-        },
-        {
-          "url": "https://www.nbcnews.com/weather/winter-weather/christmas-travel-chaos-powerful-snow-storms-hail-tornadoes-rcna615751",
-          "title": "Millions face Christmas travel chaos as powerful snow storms, hail and tornadoes sweep the U.S.",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-haJGzXE98_y94FTd2vu7Sji76ph8f-pR50UBvgzLD8ej5nFYaJ6I3Z_ebx4"
-        },
-        {
-          "url": "https://www.accuweather.com/en/winter-weather/colder-air-to-expand-for-much-of-us-christmas-eve-to-christmas-day/1977268",
-          "title": "Colder air to expand for much of US Christmas Eve to Christmas Day",
-          "publisher": "AccuWeather",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEUv_TgTThx3d_950EeLVBmj-crr994smnGtUBmaYC8HAdxw_ZOdmnkHaPGcc"
-        }
-      ]
-    },
-    {
-      "query": "mrvl stock",
-      "approx_searches": "100+",
-      "published_at": "2026-12-21T12:10:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/technology/ai/articles/biggest-ai-opportunity-2027-might-180342682.html",
-        "https://seekingalpha.com/article/4979263-marvell-and-lumentum-why-the-plunge-opened-up-40-percent-plus-upside-potential",
-        "https://www.barchart.com/story/news/9339743/down-39-in-the-past-6-months-bank-of-america-says-its-time-to-buy-the-dip-in-marvell-stock"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-ET2QWx-0_zliNPu3bvvxWDFMIMzs8qa50X7lmmMN99-uJjOuSwRG8R7qX0Q",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/technology/ai/articles/biggest-ai-opportunity-2027-might-180342682.html",
-          "title": "The Biggest AI Opportunity of 2027 Might Not Be Where You Think",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-ET2QWx-0_zliNPu3bvvxWDFMIMzs8qa50X7lmmMN99-uJjOuSwRG8R7qX0Q"
-        },
-        {
-          "url": "https://seekingalpha.com/article/4979263-marvell-and-lumentum-why-the-plunge-opened-up-40-percent-plus-upside-potential",
-          "title": "Marvell And Lumentum: Why The Plunge Opened Up 40%+ Upside Potential (NASDAQ:MRVL)",
-          "publisher": "Seeking Alpha",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR7z61G-CAIaBcBu7WWSXLrP3sT9SzpicBWjqVlY_h5aa6LtpsAOzvcQ51R4U"
-        },
-        {
-          "url": "https://www.barchart.com/story/news/9339743/down-39-in-the-past-6-months-bank-of-america-says-its-time-to-buy-the-dip-in-marvell-stock",
-          "title": "Down 39% in the Past 6 Months, Bank of America Says It’s Time to Buy the Dip in Marvell Stock",
-          "publisher": "Barchart.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmvO_aaWn_oe9mo0Xy72mzmhjOysku2HBK5Bk1ek0nBf0o5wuLG0t4OydtXxw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJzq-6eLUCodAOaR8EV-ChOp7TQ2IgM3Km-KEsZvVAudtmtioXggTWtPUXqCQ"
         }
       ]
     }
