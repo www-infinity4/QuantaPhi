@@ -2,7 +2,7 @@
 
 Read [README](README.md) and root [AGENTS.md](../../AGENTS.md) before editing code. Entries below are routing pointers, **not** verified current percent-complete estimates. Each ticket's issue comments and latest exact-head PR/CI are authoritative. Agents must verify and update after each work session.
 | Project | Canonical issue | Linked source | Dot | Progress | Sessions spent / remaining | Next verified action |
-| Element Discovery Tree | [#2343](https://github.com/www-infinity4/QuantaPhi/issues/2343) | [TICKET-2343](TICKET-2343.md) | 🟡 | 75% estimated | 1 / 0–1 | Verify PR and public lesson |
+| Element Discovery Tree | [#2343](https://github.com/www-infinity4/QuantaPhi/issues/2343) | [TICKET-2343](TICKET-2343.md) | 🟡 | 75% estimated | 2 / 0–1 | Verify public vanadium comparison |
 | Creator feed | [#2274](https://github.com/www-infinity4/QuantaPhi/issues/2274) | [TICKET-2274](TICKET-2274.md) | 🟠 | 50% estimated | 3 / 2–4 | Verify saved channel coverage |
 | Bubbles / Robot Brain research evidence server | [#1489](https://github.com/www-infinity4/QuantaPhi/issues/1489) | [TICKET-1489](TICKET-1489.md) · isolated live D1 / Worker | 🟡 | 55% estimated; 8 curated entries, 11 categories, read API live | 1 / 2–4 estimate | Exact-head CI/review; verify first cron ingest; then wire read-only tool into Bubbles and Robot Brain |
 | Digital Mall | [#993](https://github.com/www-infinity4/QuantaPhi/issues/993) | [TICKET-993](TICKET-993.md) | 🟡 | 50% | 1 / unknown | Verify merchant checkout integration |
