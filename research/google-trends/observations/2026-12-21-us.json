@@ -3,9 +3,184 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-21T11:01:08.411116Z",
+  "checked_at": "2026-12-21T11:31:01.813336Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "indiana fever",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T11:10:00Z",
+      "related_news_urls": [
+        "https://www.indystar.com/story/sports/basketball/wnba/fever/2026/12/21/who-could-indiana-fever-target-in-wnba-free-agency/92384831007/",
+        "https://bleacherreport.com/articles/25546410-potential-landing-spots-kelsey-mitchell",
+        "https://sports.yahoo.com/wnba/articles/kelsey-mitchell-responds-personal-decision-024231790.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT01FoCinVWR36hiRFU30pUyhB_eSu8SDCst9xqJLdT1P-HWgUOCkk3bsqwjIw",
+      "image_credit": "IndyStar",
+      "news": [
+        {
+          "url": "https://www.indystar.com/story/sports/basketball/wnba/fever/2026/12/21/who-could-indiana-fever-target-in-wnba-free-agency/92384831007/",
+          "title": "Who could the Indiana Fever target in free agency? MVP candidates, hometown favorites",
+          "publisher": "IndyStar",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT01FoCinVWR36hiRFU30pUyhB_eSu8SDCst9xqJLdT1P-HWgUOCkk3bsqwjIw"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25546410-potential-landing-spots-kelsey-mitchell",
+          "title": "Potential Landing Spots for Kelsey Mitchell",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFJSWSfQFHCs4fXGI3L27e01Z6Z5aeTVvwC0EN3skJx3Uja6X8MwsmKe_a66s"
+        },
+        {
+          "url": "https://sports.yahoo.com/wnba/articles/kelsey-mitchell-responds-personal-decision-024231790.html",
+          "title": "Kelsey Mitchell Responds to Personal Decision by Indiana Fever Assistant Coach",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-_9UAEjANU-Bc5yxs3_f-KojGWBZ0xrOeS6LVr4jLfh94aDo8ZuxnSWZPt_s"
+        }
+      ]
+    },
+    {
+      "query": "buffalo bills news",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-21T11:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50835505/buffalo-bills-hold-outlast-chicago-bears-get-12-2",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-defends-onside-kick-decision-gave-us-the-opportunity-to-control-the-game",
+        "https://www.nfl.com/news/bills-clinch-afc-east-playoff-berth-win-bears"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSSXSrs0VAG2AWorjSRQ8O5oUmiHYJ1ZsOdPoFSuoxtN6Z9VbZ4B4W7gWElNE",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50835505/buffalo-bills-hold-outlast-chicago-bears-get-12-2",
+          "title": "Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSSXSrs0VAG2AWorjSRQ8O5oUmiHYJ1ZsOdPoFSuoxtN6Z9VbZ4B4W7gWElNE"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-defends-onside-kick-decision-gave-us-the-opportunity-to-control-the-game",
+          "title": "Ben Johnson defends onside kick decision: Gave us the opportunity to control the game",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLKuqMQ0LCJaHX90hRcBoq2MD2vNiGz0_g8lD5jdQt87LCxI02Wb_R6XXAslg"
+        },
+        {
+          "url": "https://www.nfl.com/news/bills-clinch-afc-east-playoff-berth-win-bears",
+          "title": "Bills clinch sixth AFC East title in seven years, are first AFC team to secure playoff berth",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSy0__K1yL56oUzR0NGvnZ4FpgcsL5EVxOdjw50do2bQT4Nn4P5hkXtz2ZH1ZE"
+        }
+      ]
+    },
+    {
+      "query": "ukraine news",
+      "approx_searches": "500+",
+      "published_at": "2026-12-21T11:00:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/articles/cxnvvyqjeldzo",
+        "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again",
+        "https://www.reuters.com/world/europe/russia-says-it-will-ferry-passengers-to-crimea-by-boat-after-ukrainian-bridge-2026-12-21/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCuJ3LBqF3Hk3pGDzkbf5BN6b9jWxs0LuNO1dQBUEmZFokQo2d04fwYzo07aQ",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/news/articles/cxnvvyqjeldzo",
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCuJ3LBqF3Hk3pGDzkbf5BN6b9jWxs0LuNO1dQBUEmZFokQo2d04fwYzo07aQ"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again",
+          "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMockzgDh2XVK4QvpXIkJinSqnn_Nd1eNPEhG_Xfnj-86h-MyOOJdJYeHsqxk"
+        },
+        {
+          "url": "https://www.reuters.com/world/europe/russia-says-it-will-ferry-passengers-to-crimea-by-boat-after-ukrainian-bridge-2026-12-21/",
+          "title": "Russia says it will ferry passengers to and from Crimea by boat after Ukrainian bridge strike",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSr8NLscGT2ifloGIFdfneTtBvB5Am4sE8kmZrz6GlwmZEEczi2q-flmfE9WQY"
+        }
+      ]
+    },
+    {
+      "query": "ted lasso",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T10:50:00Z",
+      "related_news_urls": [
+        "https://slate.com/culture/2026/12/bad-monkey-season-2-apple-tv-show-vince-vaughn.html",
+        "https://movieweb.com/bad-monkey-mobland-comparison/",
+        "https://www.yahoo.com/entertainment/tv/articles/ted-lasso-shrinking-great-creators-212908942.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZHuig_TMjaU5b3b6ioLBm4PncQTnqYOsLW9bG77NQaBMeRs_6LYCJGki5KBs",
+      "image_credit": "Slate",
+      "news": [
+        {
+          "url": "https://slate.com/culture/2026/12/bad-monkey-season-2-apple-tv-show-vince-vaughn.html",
+          "title": "Apple TV Has Plenty of Buzzy Shows. But I Find Myself Reaching For One Underrated Gem.",
+          "publisher": "Slate",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZHuig_TMjaU5b3b6ioLBm4PncQTnqYOsLW9bG77NQaBMeRs_6LYCJGki5KBs"
+        },
+        {
+          "url": "https://movieweb.com/bad-monkey-mobland-comparison/",
+          "title": "Vince Vaughn’s Near-Perfect Apple TV Crime Thriller Makes ‘MobLand’ Feel Small",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDpYO1Pyl5xH8HlBb-NNZRT-xKZY60xW5mXCeHnZzFp52O91k8yxvTCz1N_a0"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/ted-lasso-shrinking-great-creators-212908942.html",
+          "title": "'Ted Lasso' & 'Shrinking' Are Great, But Their Creator's New Crime Hit Is Already Beating Both on Apple TV",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhDqku1qL788NJnisuG8166IrxG4dQC_vBBxuCU-QpSyS9P4YnGTSPGIE3oVo"
+        }
+      ]
+    },
+    {
+      "query": "school closings and delays",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T10:50:00Z",
+      "related_news_urls": [
+        "https://www.wbir.com/article/weather/closings/school-closings-and-delays-in-east-tennessee-and-kentucky/51-d1393135-cb85-4a03-9c90-63fa649f8b8d",
+        "https://www.wlwt.com/article/greater-cincinnati-snow-showers-school-delay-list/74718348",
+        "https://www.kentucky.com/news/local/education/article318581454.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTxNNT8sTl88X4OKbq8N20delnhWeHiJFp6aFZhJbFqWof1LAdIlawHAofd2s",
+      "image_credit": "WBIR",
+      "news": [
+        {
+          "url": "https://www.wbir.com/article/weather/closings/school-closings-and-delays-in-east-tennessee-and-kentucky/51-d1393135-cb85-4a03-9c90-63fa649f8b8d",
+          "title": "List: School closings and delays in East Tennessee and Kentucky",
+          "publisher": "WBIR",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTxNNT8sTl88X4OKbq8N20delnhWeHiJFp6aFZhJbFqWof1LAdIlawHAofd2s"
+        },
+        {
+          "url": "https://www.wlwt.com/article/greater-cincinnati-snow-showers-school-delay-list/74718348",
+          "title": "CLOSINGS & DELAYS: Several districts delaying start due to early morning snow showers",
+          "publisher": "WLWT",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYtlHlLVcDZd9jsqgSEzBShJL45LVlZxguN8anEb4KzqYtdPgA5wBfnyoq4cM"
+        },
+        {
+          "url": "https://www.kentucky.com/news/local/education/article318581454.html",
+          "title": "These school districts closed, delayed in Central KY after a round of black ice",
+          "publisher": "Lexington Herald Leader",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiPaGzvgrmLtUsv7i2xWxX88eF3B5B7b8BnD6WqltQj2U6PrNYUx1j2Mz4iqg"
+        }
+      ]
+    },
     {
       "query": "易炼红",
       "approx_searches": "200+",
@@ -77,6 +252,41 @@
       ]
     },
     {
+      "query": "yemen",
+      "approx_searches": "100+",
+      "published_at": "2026-12-21T10:30:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions",
+        "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvwooDejreF5UB2z5_XuqSBmLxd9s1i4VXFADV53LyF-F5tomc6edhEoARgYk",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+          "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvwooDejreF5UB2z5_XuqSBmLxd9s1i4VXFADV53LyF-F5tomc6edhEoARgYk"
+        },
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions",
+          "title": "Saudi-led coalition releases video of Houthi missile interceptions",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRyEQtR6E_LmzQyZKvShZJlgdtK3h5ewEaliWdnXTiHMquX07fkj95GNaxZXw"
+        },
+        {
+          "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/",
+          "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSO9HlvfbqZeKCUVecoZioZQbdY4GbBOG-xVnqhiNVVu7TUXmdcart0e7lgKDs"
+        }
+      ]
+    },
+    {
       "query": "president trump",
       "approx_searches": "500+",
       "published_at": "2026-12-21T10:20:00Z",
@@ -118,7 +328,7 @@
       "related_news_urls": [
         "https://www.cnn.com/2026/12/20/weather/a-storm-sweeping-the-country-could-disrupt-christmas-travel-climate",
         "https://bringmethenews.com/minnesota-weather/winter-storm-watch-issued-for-twin-cities-greater-minnesota-with-6-inches-of-snow-possible",
-        "https://abcnews.com/US/cross-country-storm-expected-affect-holiday-travel-millions/story?id=139071949"
+        "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTixvjWExGGBVpzs6CQoBo_VCETi85ujDLYPdIiISophA6YsqyQepp06ezcUTU",
       "image_credit": "CNN",
@@ -138,221 +348,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTk6jvNM-Xbv8f5Ob7HxlWXwUPzEfc0s7BDzXoNjDziMj1dpydkU7_bwJqM7k"
         },
         {
-          "url": "https://abcnews.com/US/cross-country-storm-expected-affect-holiday-travel-millions/story?id=139071949",
-          "title": "Cross-country storm expected to affect holiday travel for millions this week",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+          "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+          "publisher": "NPR",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAp2L33sUtfll3ZdXi6-hrfNjDWczw6u17Ru4sc4TjmdJHeO_vm_WyfcAv30k"
-        }
-      ]
-    },
-    {
-      "query": "michael strahan",
-      "approx_searches": "100+",
-      "published_at": "2026-12-21T10:20:00Z",
-      "related_news_urls": [
-        "https://www.si.com/sportsperson-of-the-year/michael-strahan-2026-muhammad-ali-legacy-award-digital-cover",
-        "https://www.goodhousekeeping.com/entertainment/celebrity-news/a74708854/gma-michael-strahan-clio-sports-awards-2026-instagram-update/",
-        "https://beritajejaring.co.id/en/strahan-garrett-sack-record"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEmZ4QiNFV8v_DbCSANCJU3yeRWrbDPwakTC8ADgr40o_oSwxDGkKsEwSIdYU",
-      "image_credit": "Sports Illustrated",
-      "news": [
-        {
-          "url": "https://www.si.com/sportsperson-of-the-year/michael-strahan-2026-muhammad-ali-legacy-award-digital-cover",
-          "title": "Michael Strahan Honored with SI’s 2026 Muhammad Ali Legacy Award",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEmZ4QiNFV8v_DbCSANCJU3yeRWrbDPwakTC8ADgr40o_oSwxDGkKsEwSIdYU"
-        },
-        {
-          "url": "https://www.goodhousekeeping.com/entertainment/celebrity-news/a74708854/gma-michael-strahan-clio-sports-awards-2026-instagram-update/",
-          "title": "‘GMA’ Fans Rally Around Michael Strahan After Seeing His Major Career News",
-          "publisher": "Good Housekeeping",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOyeseZ6HEhyKXAHFpH8gH1ME64G8A2g0IWXZMzlMi858YvpQHRVpb3XBZn-8"
-        },
-        {
-          "url": "https://beritajejaring.co.id/en/strahan-garrett-sack-record",
-          "title": "Strahan Defends 16-Game Sack Record After Garrett Breaks Mark",
-          "publisher": "BeritaJejaring.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQocbFQ821HZHXZvnT5dpcdRbf-5SDZd6aoAoCPc8YJyEWC6j8hED_VLZwadCs"
-        }
-      ]
-    },
-    {
-      "query": "nick frost",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T10:00:00Z",
-      "related_news_urls": [
-        "https://comicbook.com/movies/list/5-things-that-happen-in-every-edgar-wright-simon-pegg-movie-ahead-of-the-fourth-film/",
-        "https://peradaban.id/en/cornetto-trilogy-repeated-elements",
-        "https://demokratis.co.id/en/wright-pegg-cornetto-sequel"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAT_b80CEqrHqlbKT8XNIZfiRoM1NjZpi-1G_y3Lx4rRXxNtAUsKPLhrAZ47A",
-      "image_credit": "ComicBook.com",
-      "news": [
-        {
-          "url": "https://comicbook.com/movies/list/5-things-that-happen-in-every-edgar-wright-simon-pegg-movie-ahead-of-the-fourth-film/",
-          "title": "5 Things That Happen In Every Edgar Wright & Simon Pegg Movie Ahead of the Fourth Film",
-          "publisher": "ComicBook.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAT_b80CEqrHqlbKT8XNIZfiRoM1NjZpi-1G_y3Lx4rRXxNtAUsKPLhrAZ47A"
-        },
-        {
-          "url": "https://peradaban.id/en/cornetto-trilogy-repeated-elements",
-          "title": "Edgar Wright and Simon Pegg Repeat Five Elements Across Cornetto Films",
-          "publisher": "Peradaban.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgwOhofsyoMPlZsK3DBObaFgSBwOx4io924h0dFpXUtgvMgMcefEieNtkfmLY"
-        },
-        {
-          "url": "https://demokratis.co.id/en/wright-pegg-cornetto-sequel",
-          "title": "Edgar Wright and Simon Pegg Develop Potential Cornetto Sequel",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGc-2jzb0nhgsiOeKD4q20LgrLR3poMbV5q3CFuf_wTbqc1uXGPA618uOk8ZI"
-        }
-      ]
-    },
-    {
-      "query": "xmen",
-      "approx_searches": "100+",
-      "published_at": "2026-12-21T09:40:00Z",
-      "related_news_urls": [
-        "https://www.slashfilm.com/2349184/x-men-character-deaths-avengers-doomsday-explained/",
-        "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-easter-egg-proves-170935240.html",
-        "https://www.polygon.com/avengers-doomsday-best-x-men-cameos-ranked/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpDw7e2wBWXo7WGHSHoL2_udFUbF0Ly_hyleUPR3B_6DV48Qmnow-58RiH-_o",
-      "image_credit": "SlashFilm",
-      "news": [
-        {
-          "url": "https://www.slashfilm.com/2349184/x-men-character-deaths-avengers-doomsday-explained/",
-          "title": "The Fate Of Every X-Men Character In Avengers: Doomsday, Explained",
-          "publisher": "SlashFilm",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpDw7e2wBWXo7WGHSHoL2_udFUbF0Ly_hyleUPR3B_6DV48Qmnow-58RiH-_o"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-easter-egg-proves-170935240.html",
-          "title": "Avengers: Doomsday Easter Egg Proves Reed Richards Isn’t the Smartest Man Alive",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs7Kft5SWnYgF2jpTQMhDtAb2jccDHMZ6hRS17fbWzEB1VgXUm1YMuo-dGWMo"
-        },
-        {
-          "url": "https://www.polygon.com/avengers-doomsday-best-x-men-cameos-ranked/",
-          "title": "9 Returning X-Men Movie Characters in 'Avengers: Doomsday,' Ranked From Wasted to Worth the Wait",
-          "publisher": "Polygon.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnd9rUwL-ssFmKl8yvqVG2wLUkGFB85GVSc2Q--dbdMSB8138xTEhts8Uejuc"
-        }
-      ]
-    },
-    {
-      "query": "donald trump cuba",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-21T09:20:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/20/politics/democrats-trump-congress-military-cuba",
-        "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
-        "https://www.wsj.com/politics/national-security/trump-cuba-marines-guantanamo-948ffdcd"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRs-URe7zfkA3h3-xXnhDAamF17X3t-bt2w9hAowU6tgdNNU9du2YCgJekRwoY",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/20/politics/democrats-trump-congress-military-cuba",
-          "title": "Incoming Senate Armed Services chair says Trump must consult Congress before any military action in Cuba",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRs-URe7zfkA3h3-xXnhDAamF17X3t-bt2w9hAowU6tgdNNU9du2YCgJekRwoY"
-        },
-        {
-          "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
-          "title": "Escalating US threats against Cuba raise fears of surprise attack",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTosvwVFUaoEj0PLEbHttLt1asOQ4jDkzmo7zBrmT-Sf6B5kUm6qkKYhvTq1hs"
-        },
-        {
-          "url": "https://www.wsj.com/politics/national-security/trump-cuba-marines-guantanamo-948ffdcd",
-          "title": "U.S. Sending Marines to Guantanamo Bay as Trump Hangs Military Threat Over Havana",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSitFT45AwRwahiFJtvU4n3lcJBJqakd0KHHQpwx-vrlvHv_H3aCWhJGLQbgsY"
-        }
-      ]
-    },
-    {
-      "query": "jonah hill",
-      "approx_searches": "100+",
-      "published_at": "2026-12-21T09:20:00Z",
-      "related_news_urls": [
-        "https://consequence.net/2026/12/lil-wayne-biopic/",
-        "https://www.darkhorizons.com/quick-news-wayne-greyhound-play-piece/",
-        "https://www.complex.com/music/a/treyalston/lil-wayne-biopic-a24-jonah-hill"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQ7XU247tAwW1UODL5_nk71D-uibuFORg0nydkIe2a5uxrm5BUr3NOfOCABS0",
-      "image_credit": "Consequence of Sound",
-      "news": [
-        {
-          "url": "https://consequence.net/2026/12/lil-wayne-biopic/",
-          "title": "A Lil Wayne Biopic by A24 Is Being Produced by Jonah Hill",
-          "publisher": "Consequence of Sound",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQ7XU247tAwW1UODL5_nk71D-uibuFORg0nydkIe2a5uxrm5BUr3NOfOCABS0"
-        },
-        {
-          "url": "https://www.darkhorizons.com/quick-news-wayne-greyhound-play-piece/",
-          "title": "Quick News: Wayne, Greyhound, Play, Piece",
-          "publisher": "Dark Horizons",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAk-9PxgBu8sv8fhWGKZOOR_7BOCrBgdtQ9TzoJP9JKmM6f-GJyckY0BJEHws"
-        },
-        {
-          "url": "https://www.complex.com/music/a/treyalston/lil-wayne-biopic-a24-jonah-hill",
-          "title": "Lil Wayne A24 Biopic on the Way Produced by Jonah Hill",
-          "publisher": "Complex",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRosNs20MGqYCPqAeMP7nZCvwoc7I3vjVqrgtsnBdscEaQowvYjzH38cQ4MNDo"
-        }
-      ]
-    },
-    {
-      "query": "adam sandler",
-      "approx_searches": "100+",
-      "published_at": "2026-12-21T09:10:00Z",
-      "related_news_urls": [
-        "https://adigitalboom.com/culture/adam-sandler-movies-and-tv-shows/",
-        "https://demokratis.co.id/en/netflix-filming-grown-ups-three",
-        "https://cwibc.co.id/en/netflix-grown-ups-three-filming"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGViLwURJYnosSk-2MRe7tCAy25YE1kAxjFcxi2isL9o_IxRe1alvs3jUmoHw",
-      "image_credit": "Digital Boom",
-      "news": [
-        {
-          "url": "https://adigitalboom.com/culture/adam-sandler-movies-and-tv-shows/",
-          "title": "Adam Sandler Movies and TV Shows, Newest First",
-          "publisher": "Digital Boom",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGViLwURJYnosSk-2MRe7tCAy25YE1kAxjFcxi2isL9o_IxRe1alvs3jUmoHw"
-        },
-        {
-          "url": "https://demokratis.co.id/en/netflix-filming-grown-ups-three",
-          "title": "Netflix Starts Filming Grown Ups 3 With Adam Sandler",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3ufpwOTynvRrEKTJWzBMVosAqk2HiPAjDODTmlM21Dnm06r9nIcUHHIKpc1Q"
-        },
-        {
-          "url": "https://cwibc.co.id/en/netflix-grown-ups-three-filming",
-          "title": "Netflix Starts Filming Grown Ups 3 in New Jersey",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3ufpwOTynvRrEKTJWzBMVosAqk2HiPAjDODTmlM21Dnm06r9nIcUHHIKpc1Q"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNZKvXCYSjR23uyNyHIBrVzV3r_coKWOw2TBxyf57hF19nyEntg57lIQahCjA"
         }
       ]
     }
