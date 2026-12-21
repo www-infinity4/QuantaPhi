@@ -3,9 +3,106 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-21T08:01:43.392778Z",
+  "checked_at": "2026-12-21T08:33:02.740941Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "kelsey mitchell",
+      "approx_searches": "100+",
+      "published_at": "2026-12-21T08:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/wnba/articles/caitlin-clark-sophie-cunningham-others-025927257.html",
+        "https://www.essentiallysports.com/wnba-basketball-news-caitlin-clark-sophie-cunningham-others-react-after-kelsey-mitchell-makes-emotional-admission-over-her-activity-outside-wnba/",
+        "https://www.newsbreak.com/essentially-sports-363861119/5082325619551-caitlin-clark-sophie-cunningham-others-react-after-kelsey-mitchell-makes-emotional-admission-over-her-activity-outside-wnba"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaTU9e0cGuHwPtgRkzgY0pS2YYxtZut8zWpD0aRg0pdh7gBgx65N8wyGiFXrg",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/wnba/articles/caitlin-clark-sophie-cunningham-others-025927257.html",
+          "title": "Caitlin Clark, Sophie Cunningham & Others React After Kelsey Mitchell Makes Emotional Admission Over Her Activity Outside WNBA",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaTU9e0cGuHwPtgRkzgY0pS2YYxtZut8zWpD0aRg0pdh7gBgx65N8wyGiFXrg"
+        },
+        {
+          "url": "https://www.essentiallysports.com/wnba-basketball-news-caitlin-clark-sophie-cunningham-others-react-after-kelsey-mitchell-makes-emotional-admission-over-her-activity-outside-wnba/",
+          "title": "Caitlin Clark, Sophie Cunningham & Others React After Kelsey Mitchell Makes Emotional Admission Over Her Activity Outside WNBA",
+          "publisher": "EssentiallySports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6NYgQVo4CGYkbdn2tvUA5yhJuUsmrRMsjgjuKAP8mVVgU9QxaGOekx2HsEpY"
+        },
+        {
+          "url": "https://www.newsbreak.com/essentially-sports-363861119/5082325619551-caitlin-clark-sophie-cunningham-others-react-after-kelsey-mitchell-makes-emotional-admission-over-her-activity-outside-wnba",
+          "title": "Caitlin Clark, Sophie Cunningham & Others React After Kelsey Mitchell Makes Emotional Admission Over Her Activity Outside WNBA",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSExrjnDbc9vvBblNfwtyHm6v2rwJY7bQAznL6ZbCOJFreZh6gWgJhv0LiK6BY"
+        }
+      ]
+    },
+    {
+      "query": "christian bale",
+      "approx_searches": "100+",
+      "published_at": "2026-12-21T08:00:00Z",
+      "related_news_urls": [
+        "https://collider.com/thriller-movies-defined-2000s/",
+        "https://collider.com/best-thrillers-early-2000s-ranked/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUP47hyMWUUsDRUb2VdW9V6ma8LvrwXaF5su5rEsQaF2HDOEFumOYlkc_DOFA",
+      "image_credit": "Collider",
+      "news": [
+        {
+          "url": "https://collider.com/thriller-movies-defined-2000s/",
+          "title": "6 Elite Thriller Movies That Defined the 2000s",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUP47hyMWUUsDRUb2VdW9V6ma8LvrwXaF5su5rEsQaF2HDOEFumOYlkc_DOFA"
+        },
+        {
+          "url": "https://collider.com/best-thrillers-early-2000s-ranked/",
+          "title": "The 10 Greatest Thrillers of the Early 2000s, Ranked",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_gptPIgXKAzRXMnIkQn_FwM57KWEPbgWc4rg0HDE6YHPuSDxiEXl71HD8tcc"
+        }
+      ]
+    },
+    {
+      "query": "influenza a",
+      "approx_searches": "100+",
+      "published_at": "2026-12-21T07:50:00Z",
+      "related_news_urls": [
+        "https://www.scmp.com/news/asia/southeast-asia/article/3378734/malaysia-says-bts-concerts-not-direct-source-flu-covid-19-infections",
+        "https://www.malaysiakini.com/news/916375-health-expert-urges-vigilance-amid-infectious-disease-concerns-at-big-gatherings",
+        "https://themalaysianreserve.com/2026/12/19/influenza-covid-19-infections-cannot-be-linked-directly-to-concert-moh/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQB8_DsE-zSQkABWkdedj_LdbF0xyL3Gwls3fsjdTmvXSZVNMmIVHA5c2wDE18",
+      "image_credit": "South China Morning Post",
+      "news": [
+        {
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378734/malaysia-says-bts-concerts-not-direct-source-flu-covid-19-infections",
+          "title": "Malaysia says BTS concerts not direct source of flu, Covid infections",
+          "publisher": "South China Morning Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQB8_DsE-zSQkABWkdedj_LdbF0xyL3Gwls3fsjdTmvXSZVNMmIVHA5c2wDE18"
+        },
+        {
+          "url": "https://www.malaysiakini.com/news/916375-health-expert-urges-vigilance-amid-infectious-disease-concerns-at-big-gatherings",
+          "title": "Health expert urges vigilance amid infectious disease concerns at big gatherings",
+          "publisher": "Malaysiakini",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOqhtQJlfgUaDu7KmaHVGc0FE5JgPI0BBeWY4d2-fVISmMGBoxEShQ9xYumRo"
+        },
+        {
+          "url": "https://themalaysianreserve.com/2026/12/19/influenza-covid-19-infections-cannot-be-linked-directly-to-concert-moh/",
+          "title": "Influenza, COVID-19 infections cannot be linked directly to concert – MOH",
+          "publisher": "The Malaysian Reserve",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4epBfLWH2VNSGQT42PKgKuDSD25RfbcxPUyUEt5sjbmftxtmlVBJfCd_Bw3I"
+        }
+      ]
+    },
     {
       "query": "nvidia stock unusual market trend",
       "approx_searches": "200+",
@@ -81,33 +178,33 @@
       "approx_searches": "100+",
       "published_at": "2026-12-21T07:20:00Z",
       "related_news_urls": [
-        "https://www.inverse.com/entertainment/avengers-doomsday-ms-marvel-iman-vellani",
-        "https://screenrant.com/avengers-doomsday-iman-vellani-ms-marvel-return-young-avengers-disney-plus-show/",
-        "https://www.imdb.com/news/ni66149034/?ref_=nmnw_art_perm"
+        "https://www.cbc.ca/arts/iman-vellani-in-avengers-doomsday-and-mouse-in-one-weekend-9.7468088",
+        "https://beritajejaring.co.id/en/vellani-avengers-doomsday-mouse",
+        "https://tribune.com.pk/story/2645948/pakistani-origin-ms-marvel-returns-in-superhero-garb"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2VGlZ63Ih-3sz6MDvOa_SZP_N-ykUBHvLU7v4QwhS-MDPBA2Ukjmo-dJu4MI",
-      "image_credit": "Inverse",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_NFCJ_pDF5Wh18OqdNaWY4OpG8HZLjAuUIRf9z68j0U-3EX2V3z8U36gA94Q",
+      "image_credit": "CBC",
       "news": [
         {
-          "url": "https://www.inverse.com/entertainment/avengers-doomsday-ms-marvel-iman-vellani",
-          "title": "'Avengers: Doomsday' Just Added Another Young Avenger To Its Lineup",
-          "publisher": "Inverse",
+          "url": "https://www.cbc.ca/arts/iman-vellani-in-avengers-doomsday-and-mouse-in-one-weekend-9.7468088",
+          "title": "Iman Vellani goes from Ms. Marvel to indie darling in one wild box office weekend",
+          "publisher": "CBC",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2VGlZ63Ih-3sz6MDvOa_SZP_N-ykUBHvLU7v4QwhS-MDPBA2Ukjmo-dJu4MI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_NFCJ_pDF5Wh18OqdNaWY4OpG8HZLjAuUIRf9z68j0U-3EX2V3z8U36gA94Q"
         },
         {
-          "url": "https://screenrant.com/avengers-doomsday-iman-vellani-ms-marvel-return-young-avengers-disney-plus-show/",
-          "title": "Marvel Officially Confirms Major Doomsday Return That Sets Up The Perfect Avengers TV Show",
-          "publisher": "ScreenRant",
+          "url": "https://beritajejaring.co.id/en/vellani-avengers-doomsday-mouse",
+          "title": "Iman Vellani Balances Avengers Doomsday and Indie Drama Mouse",
+          "publisher": "BeritaJejaring.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdqrpRzNGI4g6xx_nCm-VmWEIMxz5Li2Ya-rriyVzhRLJLrqL76bd8H6u7abQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLiQUCl1hyfcXujB5vOcnUpC1Ptvn7Dp14GqF8UoutyBjMDBnEZUdAcSQN3m0"
         },
         {
-          "url": "https://www.imdb.com/news/ni66149034/?ref_=nmnw_art_perm",
-          "title": "Iman Vellani is Added to the Cast of Avengers: Doomsday",
-          "publisher": "IMDb",
+          "url": "https://tribune.com.pk/story/2645948/pakistani-origin-ms-marvel-returns-in-superhero-garb",
+          "title": "Pakistani-origin Ms Marvel returns in superhero garb",
+          "publisher": "The Express Tribune",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXecjRpe8OdEL6U_HDGMZZ6spgklQ4fAISnBzcg4uHkpBQyt34mF92p90doVk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5bDlj_13ztcCnxyT-etWab-Od13THXj3r_LYqPZqdwqsJvbvbFXkHc9IJ89M"
         }
       ]
     },
@@ -118,7 +215,7 @@
       "related_news_urls": [
         "https://editorial.rottentomatoes.com/article/avengers-doomsday-audience-reviews/",
         "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
-        "https://variety.com/2026/film/news/avengers-doomsday-marvel-fans-rotten-tomatoes-reactions-1236980603/"
+        "https://www.hollywoodreporter.com/movies/movie-features/the-question-marvel-must-ask-itself-now-1236780385/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXzLL6GA8opCTjV7T4B084rVkrvvpr_7uIq5QV79cHLKd_e6hf2DaRrjYdnjE",
       "image_credit": "Rotten Tomatoes",
@@ -138,11 +235,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYnkhgGmORXamrslb97wSkqyLJMGBeimetZjy9WQ2EsBgpFFa57lfw7U2blNc"
         },
         {
-          "url": "https://variety.com/2026/film/news/avengers-doomsday-marvel-fans-rotten-tomatoes-reactions-1236980603/",
-          "title": "'Avengers: Doomsday' Fans React to MCU's Lowest Rotten Tomatoes Score",
-          "publisher": "Variety",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/the-question-marvel-must-ask-itself-now-1236780385/",
+          "title": "The Question Marvel Must Ask Itself Now",
+          "publisher": "The Hollywood Reporter",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqKvVSAz3eSmjnhQ4iT1W7nOc8EX5zAZJBkSr-zHzFVkCTsUCoGzBJMFMKkts"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCuIVHBm0i6AGjDB2c3LHsxFIraK2gXsd63JdzMKYyUx1eGubSqkQ_uYMsXww"
         }
       ]
     },
@@ -213,13 +310,20 @@
       "approx_searches": "100+",
       "published_at": "2026-12-21T06:50:00Z",
       "related_news_urls": [
+        "https://www.bgr.com/2349362/avengers-marvel-movies-ranked-worst-best/",
         "https://www.esquire.com/entertainment/movies/a74709681/marvel-cinematic-universe-movies-ranked/",
-        "https://www.usatoday.com/story/entertainment/movies/2026/12/19/marvel-movie-rankings/93272577007/",
-        "https://www.looper.com/2351128/avengers-marvel-movies-ranked/"
+        "https://www.goodhousekeeping.com/entertainment/movies/a74677159/how-to-watch-marvel-movies-in-order/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKXE4B6HXaKChQZLYIAQ6ZXdFwsgn1xAOA7Ke2SozB_hHO78yfObJxoIPgiE0",
-      "image_credit": "Esquire",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4qsGNkKjX4guU1v6i8dACHLMIjT4v3gYXQK1uwLPCnFuFWoUkkVEWXvrs8Mc",
+      "image_credit": "BGR",
       "news": [
+        {
+          "url": "https://www.bgr.com/2349362/avengers-marvel-movies-ranked-worst-best/",
+          "title": "Every Avengers Movie, Ranked (Including Doomsday)",
+          "publisher": "BGR",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4qsGNkKjX4guU1v6i8dACHLMIjT4v3gYXQK1uwLPCnFuFWoUkkVEWXvrs8Mc"
+        },
         {
           "url": "https://www.esquire.com/entertainment/movies/a74709681/marvel-cinematic-universe-movies-ranked/",
           "title": "All 39 Marvel Cinematic Universe Movies, Ranked",
@@ -228,123 +332,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKXE4B6HXaKChQZLYIAQ6ZXdFwsgn1xAOA7Ke2SozB_hHO78yfObJxoIPgiE0"
         },
         {
-          "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/19/marvel-movie-rankings/93272577007/",
-          "title": "We rank every Marvel movie, including 'Avengers: Doomsday'",
-          "publisher": "USA Today",
+          "url": "https://www.goodhousekeeping.com/entertainment/movies/a74677159/how-to-watch-marvel-movies-in-order/",
+          "title": "Ready for 'Doomsday'? Here’s How to Watch All the Marvel Movies and TV Shows in Order",
+          "publisher": "Good Housekeeping",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSq3mtYocqI7_vF1c_4WD5mxey7i0a3d3PsmQiXc1t7iQm6d5Qo9tOImKZYDtM"
-        },
-        {
-          "url": "https://www.looper.com/2351128/avengers-marvel-movies-ranked/",
-          "title": "All 5 Avengers Movies Ranked (Including Doomsday)",
-          "publisher": "Looper",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQeJSlGsaPGcWEfaoqAUHlx_3Pm_Nu2BtFB7qfhrfSXnQwGGZfjkpWAmAGcLCg"
-        }
-      ]
-    },
-    {
-      "query": "fresno weather",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T06:40:00Z",
-      "related_news_urls": [
-        "https://www.sacbee.com/news/weather-news/article318540658.html",
-        "https://hoodline.com/2026/12/foggy-fresno-faces-sunday-soaker-before-deep-freeze/",
-        "https://www.mercedsunstar.com/news/weather-news/article318649357.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSeRdO1dHotvogwe2F6_2_mVWQO_fMQUuOFs-EI25csx0GBcRkdb0-BK803_E",
-      "image_credit": "Sacramento Bee",
-      "news": [
-        {
-          "url": "https://www.sacbee.com/news/weather-news/article318540658.html",
-          "title": "Tule fog returns for another week. Here’s where to expect it in the Central Valley",
-          "publisher": "Sacramento Bee",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSeRdO1dHotvogwe2F6_2_mVWQO_fMQUuOFs-EI25csx0GBcRkdb0-BK803_E"
-        },
-        {
-          "url": "https://hoodline.com/2026/12/foggy-fresno-faces-sunday-soaker-before-deep-freeze/",
-          "title": "Fresno Weather Forecast: Fog, Rain And A Deep Freeze",
-          "publisher": "Hoodline",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTr3AdwDoR9rr8Gh3ZPlqo6od4kHMY4UxyVgDFywwe2fFi0WH9Fi6SQRFjjF4M"
-        },
-        {
-          "url": "https://www.mercedsunstar.com/news/weather-news/article318649357.html",
-          "title": "Dense fog advisory active for Northern California until Sunday morning",
-          "publisher": "Merced Sun-Star",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_jkL5M564dKkQwUit3Ch2jzJqZ8du2VsXUfHpamy9802EBYG_6EI1mn9F4B8"
-        }
-      ]
-    },
-    {
-      "query": "prisoners",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T06:30:00Z",
-      "related_news_urls": [
-        "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-        "https://www.vaticannews.va/en/pope/news/2026-12/pope-angelus-christmas-truce-ukraine-russia-cuba-detainees-peace.html",
-        "https://www.foxnews.com/world/pope-welcomes-christmas-ceasefire-ukraine-cuba-prisoner-release-pre-holiday-address"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpWUM20hd8pVHMchMeod6VYc2ccZkilzWkeTHf3xZbFbXXz9iFsrq9s_A6J54",
-      "image_credit": "NPR",
-      "news": [
-        {
-          "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-          "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-          "publisher": "NPR",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpWUM20hd8pVHMchMeod6VYc2ccZkilzWkeTHf3xZbFbXXz9iFsrq9s_A6J54"
-        },
-        {
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-angelus-christmas-truce-ukraine-russia-cuba-detainees-peace.html",
-          "title": "Pope welcomes Russia-Ukraine Christmas truce and urges lasting peace",
-          "publisher": "Vatican News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcST63sT-rxK7ecnB9tvbV481IloK9_mVf82L92r0I8jgE2OUHRohQoUR32OAlc"
-        },
-        {
-          "url": "https://www.foxnews.com/world/pope-welcomes-christmas-ceasefire-ukraine-cuba-prisoner-release-pre-holiday-address",
-          "title": "Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDBGT_Wu2fXlC0Am9q1GCvTz1bNHyoqfUBCQNOFaladIKXCvVgXTytO9PjlD4"
-        }
-      ]
-    },
-    {
-      "query": "openai agents",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-21T06:20:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk",
-        "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-        "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWbqXqyMEppyl80GAOhptWMp1k5-KSpJ9g2Oqg8S-ZhZJVnEl5vOas_20puXw",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk",
-          "title": "OpenAI says it cut off an experimental AI model after agents held virtual wedding",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWbqXqyMEppyl80GAOhptWMp1k5-KSpJ9g2Oqg8S-ZhZJVnEl5vOas_20puXw"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-          "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSko-sYyOjujQa-cr9A8nMJn6ynHNbQoejqaD3F4QYKAxLcLmWbOG8bVZwdN2w"
-        },
-        {
-          "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-          "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPlvoHpRkC5lK_zXJAHo1ogYiEUlPxuux74-CmwK17fsY2IFaiIv3mAblBHMA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfTYUOl_pfaBVbX3iHImQENSTfd5INhClIRJ-nvaf1Eycjvl8MtlflGcEKDKY"
         }
       ]
     }
