@@ -3,9 +3,149 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-21T11:31:01.813336Z",
+  "checked_at": "2026-12-21T12:01:09.937793Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "weather forecast",
+      "approx_searches": "100+",
+      "published_at": "2026-12-21T11:40:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/news/videos/wpri-12-weather-now-12-091000397.html",
+        "https://www.newsbreak.com/13-on-your-side-524574/5082752295269-13-on-your-side-forecast-quiet-monday-travel-impacts-ahead-for-christmas-eve",
+        "https://www.aol.com/articles/heavy-rain-strong-winds-expected-022944000.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1eBWRSgJotjFQOAwLzVoYOZnI6kdpv0NmukY5VhlnXu-OM42UTA3YuF07r3s",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/news/videos/wpri-12-weather-now-12-091000397.html",
+          "title": "WPRI 12 Weather Now 12/21/26: Early showers to sun today, gusty",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1eBWRSgJotjFQOAwLzVoYOZnI6kdpv0NmukY5VhlnXu-OM42UTA3YuF07r3s"
+        },
+        {
+          "url": "https://www.newsbreak.com/13-on-your-side-524574/5082752295269-13-on-your-side-forecast-quiet-monday-travel-impacts-ahead-for-christmas-eve",
+          "title": "13 ON YOUR SIDE Forecast: Quiet Monday, travel impacts ahead for Christmas Eve",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQAqCFT-taK1mMKs6bKbjX8XPvR6lwFqMI2fF6phqIPHdETMrKOTEQqGUpE9Q"
+        },
+        {
+          "url": "https://www.aol.com/articles/heavy-rain-strong-winds-expected-022944000.html",
+          "title": "Heavy rain, strong winds to continue overnight Monday",
+          "publisher": "AOL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT44VBVmzveTL3hCFe_pWY8WHZAOfgIUUe5RQBO77qg4PpT6BNNTkl_2ACHqvo"
+        }
+      ]
+    },
+    {
+      "query": "dallas weather",
+      "approx_searches": "100+",
+      "published_at": "2026-12-21T11:40:00Z",
+      "related_news_urls": [
+        "https://www.fox4news.com/weather/dallas-weather-severe-storms-could-impact-christmas-travel-ahead-arctic-blast",
+        "https://www.ksat.com/weather/2026/12/20/from-the-80s-to-feezing-a-big-christmas-cooldown-is-coming/",
+        "https://www.kwtx.com/2026/12/20/first-alert-weather-day-tuesday-december-22nd/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRn2M6RmbSlmxoQqFocyXbKOtITCtpbpuMkkrvl7PwHm7q09e_dwHGxryPiLCA",
+      "image_credit": "FOX 4 News Dallas-Fort Worth",
+      "news": [
+        {
+          "url": "https://www.fox4news.com/weather/dallas-weather-severe-storms-could-impact-christmas-travel-ahead-arctic-blast",
+          "title": "Dallas weather: Severe storms could impact Christmas travel ahead of Arctic blast",
+          "publisher": "FOX 4 News Dallas-Fort Worth",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRn2M6RmbSlmxoQqFocyXbKOtITCtpbpuMkkrvl7PwHm7q09e_dwHGxryPiLCA"
+        },
+        {
+          "url": "https://www.ksat.com/weather/2026/12/20/from-the-80s-to-feezing-a-big-christmas-cooldown-is-coming/",
+          "title": "Few showers today, before a storm risk Tuesday",
+          "publisher": "KSAT",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzzLA9rTje3AghRZ8CRnyG20_pIX6wB77Npx_1jGNI_Bl6KaKHWLuDGtzMHcc"
+        },
+        {
+          "url": "https://www.kwtx.com/2026/12/20/first-alert-weather-day-tuesday-december-22nd/",
+          "title": "FIRST ALERT WEATHER DAY: Tuesday, December 22nd",
+          "publisher": "KWTX",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRa0XOz5thsNitckwb4n6YMwNOFJN2qlMvLvJSzZ_HDepgPtMZcBPIgBYuybcQ"
+        }
+      ]
+    },
+    {
+      "query": "pick 3",
+      "approx_searches": "100+",
+      "published_at": "2026-12-21T11:30:00Z",
+      "related_news_urls": [
+        "https://www.kitsapsun.com/story/news/local/2026/12/21/washington-lottery-results-sunday-december-20-2026/93329192007/",
+        "https://www.theunionstar.com/hit-5-jackpot-survives-washington-lottery-winning-numbers-for-december-19-2026-pick-3-9-2-8-hit-5-10-27-31-37-39-did-you-win/",
+        "https://www.mcgoo.com.au/check-your-ticket-now-washington-lottery-winning-numbers-for-december-20-2026-pick-3-1-1-8-hit-5-4-6-10-11-39-did-you-win/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZj0XxLqorM9WGbJcmGfWrf0yzZqoTMRyJtN1Q9hLwVlILM0V6MsDdRR8vCw0",
+      "image_credit": "Kitsap Sun",
+      "news": [
+        {
+          "url": "https://www.kitsapsun.com/story/news/local/2026/12/21/washington-lottery-results-sunday-december-20-2026/93329192007/",
+          "title": "Washington Lottery Cash Pop, Pick 3 results for Dec. 20, 2026",
+          "publisher": "Kitsap Sun",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZj0XxLqorM9WGbJcmGfWrf0yzZqoTMRyJtN1Q9hLwVlILM0V6MsDdRR8vCw0"
+        },
+        {
+          "url": "https://www.theunionstar.com/hit-5-jackpot-survives-washington-lottery-winning-numbers-for-december-19-2026-pick-3-9-2-8-hit-5-10-27-31-37-39-did-you-win/",
+          "title": "Hit 5 Jackpot Survives — Washington Lottery Winning Numbers for December 19, 2026: Pick 3 9-2-8, Hit 5 10-27-31-37-39 — Did You Win?",
+          "publisher": "The Union Star",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSb3BtM2VATB4_4X8On3MZ7TY2mbekjFT5JAMpdbvZapZPOi4l7fRmrAkKO1Fk"
+        },
+        {
+          "url": "https://www.mcgoo.com.au/check-your-ticket-now-washington-lottery-winning-numbers-for-december-20-2026-pick-3-1-1-8-hit-5-4-6-10-11-39-did-you-win/",
+          "title": "Check Your Ticket Now — Washington Lottery Winning Numbers for December 20, 2026: Pick 3 1-1-8, Hit 5 4-6-10-11-39 — Did You Win?",
+          "publisher": "www.mcgoo.com.au",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYYTCoJZoVCpFTslwwRxI5z2LGF6XVmDQ8Zd2_7GjCpJuCAdOXFHw-tEc4m8E"
+        }
+      ]
+    },
+    {
+      "query": "wnba",
+      "approx_searches": "100+",
+      "published_at": "2026-12-21T11:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/wnba/articles/jemele-hill-says-angel-reese-113155031.html",
+        "https://www.newsbreak.com/essentially-sports-363861119/5082418503709-beyond-caitlin-clark-there-is-a-hunger-veteran-espn-host-breaks-down-angel-reese-s-one-advantage-fever-star-can-t-match-outside-wnba",
+        "https://www.sportskeeda.com/us/wnba/news-she-wasn-t-lying-jemele-hill-backs-angel-reese-s-infamous-remarks-about-deserving-credit-wnba-growth"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcacvHdGGftByIIVH8DAjn-7eFdBtRoNFotDS2B7JgKbHqXEtAkpaUl6qKYss",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/wnba/articles/jemele-hill-says-angel-reese-113155031.html",
+          "title": "Jemele Hill says Angel Reese proved there’s ‘hunger and thirst’ beyond Caitlin Clark in WNBA",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcacvHdGGftByIIVH8DAjn-7eFdBtRoNFotDS2B7JgKbHqXEtAkpaUl6qKYss"
+        },
+        {
+          "url": "https://www.newsbreak.com/essentially-sports-363861119/5082418503709-beyond-caitlin-clark-there-is-a-hunger-veteran-espn-host-breaks-down-angel-reese-s-one-advantage-fever-star-can-t-match-outside-wnba",
+          "title": "“Beyond Caitlin Clark, There is a Hunger”: Veteran ESPN Host Breaks Down Angel Reese’s One Advantage Fever Star Can’t Match Outside WNBA",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzuJwS6uh91KWHmISvAuscd1sO__Ss5EXXMs8SOun-HYluRN9rOB6wt9HqTWs"
+        },
+        {
+          "url": "https://www.sportskeeda.com/us/wnba/news-she-wasn-t-lying-jemele-hill-backs-angel-reese-s-infamous-remarks-about-deserving-credit-wnba-growth",
+          "title": "\"She Wasn't Lying\" - Jemele Hill Backs Angel Reese's Infamous Remarks About Deserving Credit for WNBA Growth",
+          "publisher": "Sportskeeda",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4yXTVv7C9xkpFH_jQnT0lU-N0RLtbAFZh10KKpi8Eynyd5Xf6m7R_G2wDu1k"
+        }
+      ]
+    },
     {
       "query": "indiana fever",
       "approx_searches": "200+",
@@ -77,13 +217,118 @@
       ]
     },
     {
+      "query": "kim mulkey",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-21T11:00:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/lsu/longformarticle/lsu-tigers-womens-basketball-everything-kim-mulkey-said-after-beating-geno-auriemma-uconn-huskies-294681548/",
+        "https://www.espn.com/womens-college-basketball/story/_/id/50842989/auriemma-again-points-discipline-uconn-falls-lsu",
+        "https://www.ctinsider.com/sports/uconn-womens-basketball/article/lsu-nashville-score-uconn-vs-lsu-22590446.php"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNMXQuP2AKen6KESQN5pRXtEBGKR9x3mJRXLO_LdMWzuLSBi73ZoIT8L2twaU",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/lsu/longformarticle/lsu-tigers-womens-basketball-everything-kim-mulkey-said-after-beating-geno-auriemma-uconn-huskies-294681548/",
+          "title": "Everything Kim Mulkey said after No. 7 LSU’s statement win over Geno Auriemma and UConn",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNMXQuP2AKen6KESQN5pRXtEBGKR9x3mJRXLO_LdMWzuLSBi73ZoIT8L2twaU"
+        },
+        {
+          "url": "https://www.espn.com/womens-college-basketball/story/_/id/50842989/auriemma-again-points-discipline-uconn-falls-lsu",
+          "title": "Auriemma again points to discipline as UConn falls to LSU",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTF2i--RVoPsaP5wXDW_mVpHkTGNT_sz2sK9rXeQNzK17a3zkXs4XqQCNbTN8A"
+        },
+        {
+          "url": "https://www.ctinsider.com/sports/uconn-womens-basketball/article/lsu-nashville-score-uconn-vs-lsu-22590446.php",
+          "title": "UConn women's basketball drops to 9-5 with loss to LSU",
+          "publisher": "CT Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-srdjEawvmpGU8QeKTwD9a-xxQ4Ca0TMXnpDYZHbDR2QVcOtz7PpIichTSjE"
+        }
+      ]
+    },
+    {
+      "query": "is christmas eve a federal holiday",
+      "approx_searches": "100+",
+      "published_at": "2026-12-21T11:00:00Z",
+      "related_news_urls": [
+        "https://www.fastcompany.com/91657830/is-christmas-eve-2026-federal-holiday-trump-executive-order-gives-some-workers-time-off",
+        "https://www.newsobserver.com/news/local/article318604526.html",
+        "https://www.fedweek.com/issue-briefs/opm-addresses-pay-and-leave-issues-for-christmas-eve-day-off/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSAJPNkEWBDW7xphkEbfHDzcFHYRlF1uMJdO83Rmj2kblfEd5wffyMqf1D9nLU",
+      "image_credit": "Fast Company",
+      "news": [
+        {
+          "url": "https://www.fastcompany.com/91657830/is-christmas-eve-2026-federal-holiday-trump-executive-order-gives-some-workers-time-off",
+          "title": "Is Christmas Eve a federal holiday? Trump 2026 executive order gives some workers time off",
+          "publisher": "Fast Company",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSAJPNkEWBDW7xphkEbfHDzcFHYRlF1uMJdO83Rmj2kblfEd5wffyMqf1D9nLU"
+        },
+        {
+          "url": "https://www.newsobserver.com/news/local/article318604526.html",
+          "title": "Trump made Christmas Eve a federal holiday. Which workers get a day off in NC?",
+          "publisher": "Raleigh News & Observer",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPurL2kHWUFcdLtDBK2LFnNfHh-GmzqmCM7nFnYhaupfX5AEUnZ1BZJKANSbI"
+        },
+        {
+          "url": "https://www.fedweek.com/issue-briefs/opm-addresses-pay-and-leave-issues-for-christmas-eve-day-off/",
+          "title": "OPM Addresses Pay and Leave Issues for Christmas Eve Day Off",
+          "publisher": "FEDweek",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRU-SxBPDv6TysDq-iGXKPU0YHeXI1NDfObWu9a5406p2x5UxvzBInTjIHVlsA"
+        }
+      ]
+    },
+    {
+      "query": "weekend box office",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-21T11:00:00Z",
+      "related_news_urls": [
+        "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-1/",
+        "https://www.yahoo.com/entertainment/movies/article/avengers-doomsday-nears-1-billion-as-dunesday-makes-box-office-history-095702924.html",
+        "https://www.boxofficepro.com/early-weekend-estimates-domestic-box-office-on-pace-for-record-weekend-as-avengers-doomsday-tracks-to-377m-dune-part-three-to-79m-debuts/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSl-BM8zrDW_3PPh6oT4FH5mRVvPNaXg9cAYBeiFcdllvpimQOLmPT3zjecQbI",
+      "image_credit": "Rotten Tomatoes",
+      "news": [
+        {
+          "url": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-1/",
+          "title": "Weekend Box Office: Avengers: Doomsday Scores the Biggest Opening Weekend of All Time",
+          "publisher": "Rotten Tomatoes",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSl-BM8zrDW_3PPh6oT4FH5mRVvPNaXg9cAYBeiFcdllvpimQOLmPT3zjecQbI"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/article/avengers-doomsday-nears-1-billion-as-dunesday-makes-box-office-history-095702924.html",
+          "title": "'Avengers: Doomsday' nears $1 billion as 'Dunesday' makes box office history",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBhQ7C6DV3qlR7unHMXKbUogNa1vHOKxJehgbGV6VBoqj5h8iZ3iG0QpmpwBQ"
+        },
+        {
+          "url": "https://www.boxofficepro.com/early-weekend-estimates-domestic-box-office-on-pace-for-record-weekend-as-avengers-doomsday-tracks-to-377m-dune-part-three-to-79m-debuts/",
+          "title": "Early Weekend Estimates: Domestic Box Office on Pace for Record Weekend as AVENGERS: DOOMSDAY Track to $377M, DUNE: PART THREE to $79M Debuts",
+          "publisher": "Boxoffice Pro",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNAfl8o7qMFuMYCqhHU4UjNcoHibexZI4egQyinFYI53VpcAfkU8aRzssd888"
+        }
+      ]
+    },
+    {
       "query": "ukraine news",
-      "approx_searches": "500+",
+      "approx_searches": "200+",
       "published_at": "2026-12-21T11:00:00Z",
       "related_news_urls": [
         "https://www.bbc.com/news/articles/cxnvvyqjeldzo",
         "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again",
-        "https://www.reuters.com/world/europe/russia-says-it-will-ferry-passengers-to-crimea-by-boat-after-ukrainian-bridge-2026-12-21/"
+        "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCuJ3LBqF3Hk3pGDzkbf5BN6b9jWxs0LuNO1dQBUEmZFokQo2d04fwYzo07aQ",
       "image_credit": "BBC",
@@ -103,256 +348,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMockzgDh2XVK4QvpXIkJinSqnn_Nd1eNPEhG_Xfnj-86h-MyOOJdJYeHsqxk"
         },
         {
-          "url": "https://www.reuters.com/world/europe/russia-says-it-will-ferry-passengers-to-crimea-by-boat-after-ukrainian-bridge-2026-12-21/",
-          "title": "Russia says it will ferry passengers to and from Crimea by boat after Ukrainian bridge strike",
-          "publisher": "Reuters",
+          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+          "publisher": "The Guardian",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSr8NLscGT2ifloGIFdfneTtBvB5Am4sE8kmZrz6GlwmZEEczi2q-flmfE9WQY"
-        }
-      ]
-    },
-    {
-      "query": "ted lasso",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T10:50:00Z",
-      "related_news_urls": [
-        "https://slate.com/culture/2026/12/bad-monkey-season-2-apple-tv-show-vince-vaughn.html",
-        "https://movieweb.com/bad-monkey-mobland-comparison/",
-        "https://www.yahoo.com/entertainment/tv/articles/ted-lasso-shrinking-great-creators-212908942.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZHuig_TMjaU5b3b6ioLBm4PncQTnqYOsLW9bG77NQaBMeRs_6LYCJGki5KBs",
-      "image_credit": "Slate",
-      "news": [
-        {
-          "url": "https://slate.com/culture/2026/12/bad-monkey-season-2-apple-tv-show-vince-vaughn.html",
-          "title": "Apple TV Has Plenty of Buzzy Shows. But I Find Myself Reaching For One Underrated Gem.",
-          "publisher": "Slate",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZHuig_TMjaU5b3b6ioLBm4PncQTnqYOsLW9bG77NQaBMeRs_6LYCJGki5KBs"
-        },
-        {
-          "url": "https://movieweb.com/bad-monkey-mobland-comparison/",
-          "title": "Vince Vaughn’s Near-Perfect Apple TV Crime Thriller Makes ‘MobLand’ Feel Small",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDpYO1Pyl5xH8HlBb-NNZRT-xKZY60xW5mXCeHnZzFp52O91k8yxvTCz1N_a0"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/ted-lasso-shrinking-great-creators-212908942.html",
-          "title": "'Ted Lasso' & 'Shrinking' Are Great, But Their Creator's New Crime Hit Is Already Beating Both on Apple TV",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhDqku1qL788NJnisuG8166IrxG4dQC_vBBxuCU-QpSyS9P4YnGTSPGIE3oVo"
-        }
-      ]
-    },
-    {
-      "query": "school closings and delays",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T10:50:00Z",
-      "related_news_urls": [
-        "https://www.wbir.com/article/weather/closings/school-closings-and-delays-in-east-tennessee-and-kentucky/51-d1393135-cb85-4a03-9c90-63fa649f8b8d",
-        "https://www.wlwt.com/article/greater-cincinnati-snow-showers-school-delay-list/74718348",
-        "https://www.kentucky.com/news/local/education/article318581454.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTxNNT8sTl88X4OKbq8N20delnhWeHiJFp6aFZhJbFqWof1LAdIlawHAofd2s",
-      "image_credit": "WBIR",
-      "news": [
-        {
-          "url": "https://www.wbir.com/article/weather/closings/school-closings-and-delays-in-east-tennessee-and-kentucky/51-d1393135-cb85-4a03-9c90-63fa649f8b8d",
-          "title": "List: School closings and delays in East Tennessee and Kentucky",
-          "publisher": "WBIR",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTxNNT8sTl88X4OKbq8N20delnhWeHiJFp6aFZhJbFqWof1LAdIlawHAofd2s"
-        },
-        {
-          "url": "https://www.wlwt.com/article/greater-cincinnati-snow-showers-school-delay-list/74718348",
-          "title": "CLOSINGS & DELAYS: Several districts delaying start due to early morning snow showers",
-          "publisher": "WLWT",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYtlHlLVcDZd9jsqgSEzBShJL45LVlZxguN8anEb4KzqYtdPgA5wBfnyoq4cM"
-        },
-        {
-          "url": "https://www.kentucky.com/news/local/education/article318581454.html",
-          "title": "These school districts closed, delayed in Central KY after a round of black ice",
-          "publisher": "Lexington Herald Leader",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiPaGzvgrmLtUsv7i2xWxX88eF3B5B7b8BnD6WqltQj2U6PrNYUx1j2Mz4iqg"
-        }
-      ]
-    },
-    {
-      "query": "易炼红",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T10:40:00Z",
-      "related_news_urls": [
-        "https://news.ifeng.com/c/8z2YTw63hJa",
-        "https://www.ntdtv.com/gb/2026/12/21/a104160973.html",
-        "https://www.dahecube.com/article/296512.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkCSBFaPqi5ehk-tXHrQEVUZ4_4syNwKyo1shk0j74ti76M5tib_vHQjUU2PY",
-      "image_credit": "凤凰网",
-      "news": [
-        {
-          "url": "https://news.ifeng.com/c/8z2YTw63hJa",
-          "title": "易炼红被“双开”：阅看有严重政治问题书籍、助长统计造假",
-          "publisher": "凤凰网",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkCSBFaPqi5ehk-tXHrQEVUZ4_4syNwKyo1shk0j74ti76M5tib_vHQjUU2PY"
-        },
-        {
-          "url": "https://www.ntdtv.com/gb/2026/12/21/a104160973.html",
-          "title": "浙江前書記易煉紅被雙開：私閱嚴重政治問題書籍",
-          "publisher": "新唐人電視台",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-onlFIidUGJ2A5_8nvKR_zRqz1yEXzN1GiONITJPICxZiiouB5J0aYpBDKG8"
-        },
-        {
-          "url": "https://www.dahecube.com/article/296512.html",
-          "title": "易炼红被开除党籍和公职",
-          "publisher": "大河财立方",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwzQ4whTh_FrlmJMh47_aBwLvT85dTUYxo-5qdoe_cozB2zvZYIdbSffas6AM"
-        }
-      ]
-    },
-    {
-      "query": "epstein files released",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T10:30:00Z",
-      "related_news_urls": [
-        "https://www.politico.com/news/2026/12/20/johnson-defends-epstein-veto-override-law-01222240",
-        "https://thehill.com/homenews/administration/6292093-epstein-files-law-trump-justice-department-constitutionality/",
-        "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhrfuTaFniKwjVAI0jwhy4e8WHVB_-eqaKCwXdQm-9jr6UL0jTgSxZctBQbuI",
-      "image_credit": "Politico",
-      "news": [
-        {
-          "url": "https://www.politico.com/news/2026/12/20/johnson-defends-epstein-veto-override-law-01222240",
-          "title": "Johnson defends Epstein veto override vote",
-          "publisher": "Politico",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhrfuTaFniKwjVAI0jwhy4e8WHVB_-eqaKCwXdQm-9jr6UL0jTgSxZctBQbuI"
-        },
-        {
-          "url": "https://thehill.com/homenews/administration/6292093-epstein-files-law-trump-justice-department-constitutionality/",
-          "title": "Trump, DOJ eye constitutional battle over Epstein law",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0hCLdUhfxbBJeSZuK2njP2mGoZLfKe209ot7ZecV-BSH15mxLm3rz2e1MMiY"
-        },
-        {
-          "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto",
-          "title": "Brooks and Capehart the political consequences of Trump's Epstein files veto",
-          "publisher": "PBS",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6ob7Oe-Ucke-NgnGxuPkQMPrQA9pPQFih9CeZoKbaBwby860oYtiB21dfcb0"
-        }
-      ]
-    },
-    {
-      "query": "yemen",
-      "approx_searches": "100+",
-      "published_at": "2026-12-21T10:30:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions",
-        "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvwooDejreF5UB2z5_XuqSBmLxd9s1i4VXFADV53LyF-F5tomc6edhEoARgYk",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
-          "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvwooDejreF5UB2z5_XuqSBmLxd9s1i4VXFADV53LyF-F5tomc6edhEoARgYk"
-        },
-        {
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions",
-          "title": "Saudi-led coalition releases video of Houthi missile interceptions",
-          "publisher": "Al Jazeera",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRyEQtR6E_LmzQyZKvShZJlgdtK3h5ewEaliWdnXTiHMquX07fkj95GNaxZXw"
-        },
-        {
-          "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/",
-          "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSO9HlvfbqZeKCUVecoZioZQbdY4GbBOG-xVnqhiNVVu7TUXmdcart0e7lgKDs"
-        }
-      ]
-    },
-    {
-      "query": "president trump",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T10:20:00Z",
-      "related_news_urls": [
-        "https://www.wsj.com/world/europe/putin-loves-trumps-latest-peace-gambit-8b63caa4",
-        "https://www.politico.com/news/2026/12/13/russia-joint-fund-ukraine-rebuild-us-01209118",
-        "https://www.reuters.com/world/europe/kremlin-says-no-reaction-us-proposed-fund-war-affected-regions-2026-12-14/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHNL1UGl5DbrFSD--y-J_gvF4rd5Yg79djwwWLB1DidCRSQw6SvyBZ9zAEpqA",
-      "image_credit": "WSJ",
-      "news": [
-        {
-          "url": "https://www.wsj.com/world/europe/putin-loves-trumps-latest-peace-gambit-8b63caa4",
-          "title": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHNL1UGl5DbrFSD--y-J_gvF4rd5Yg79djwwWLB1DidCRSQw6SvyBZ9zAEpqA"
-        },
-        {
-          "url": "https://www.politico.com/news/2026/12/13/russia-joint-fund-ukraine-rebuild-us-01209118",
-          "title": "Russia pitches joint fund for Ukraine rebuild with US",
-          "publisher": "Politico",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHSMK-TN8sLcqytmn3TWMjLJkfLP4sbmzTMGUsG-NmPT1C1pnyRjtixIt622Q"
-        },
-        {
-          "url": "https://www.reuters.com/world/europe/kremlin-says-no-reaction-us-proposed-fund-war-affected-regions-2026-12-14/",
-          "title": "Kremlin awaits reaction from US on proposed fund for war-affected regions",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgoo__lPmFqtOPLMtjKKBlOA7tLoyFBaNKEpNyvKxSWhKXhpFa6O-CHXspwMw"
-        }
-      ]
-    },
-    {
-      "query": "snow storm weather forecast",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-21T10:20:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/20/weather/a-storm-sweeping-the-country-could-disrupt-christmas-travel-climate",
-        "https://bringmethenews.com/minnesota-weather/winter-storm-watch-issued-for-twin-cities-greater-minnesota-with-6-inches-of-snow-possible",
-        "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTixvjWExGGBVpzs6CQoBo_VCETi85ujDLYPdIiISophA6YsqyQepp06ezcUTU",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/20/weather/a-storm-sweeping-the-country-could-disrupt-christmas-travel-climate",
-          "title": "A Christmas week storm threatens millions of travelers with everything from blizzard conditions to tornadoes",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTixvjWExGGBVpzs6CQoBo_VCETi85ujDLYPdIiISophA6YsqyQepp06ezcUTU"
-        },
-        {
-          "url": "https://bringmethenews.com/minnesota-weather/winter-storm-watch-issued-for-twin-cities-greater-minnesota-with-6-inches-of-snow-possible",
-          "title": "Winter storm watch issued for Twin Cities, Greater Minnesota with 6+ inches of snow possible",
-          "publisher": "Bring Me The News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTk6jvNM-Xbv8f5Ob7HxlWXwUPzEfc0s7BDzXoNjDziMj1dpydkU7_bwJqM7k"
-        },
-        {
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
-          "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
-          "publisher": "NPR",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNZKvXCYSjR23uyNyHIBrVzV3r_coKWOw2TBxyf57hF19nyEntg57lIQahCjA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlnMD0idMH741beBXu5oDcD_252HuS2ZJnMNZlc8y2eywI0wH7hBj-cbODjGg"
         }
       ]
     }
