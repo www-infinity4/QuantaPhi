@@ -3,17 +3,192 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-21T10:30:59.743934Z",
+  "checked_at": "2026-12-21T11:01:08.411116Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "nick frost",
+      "query": "易炼红",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T10:40:00Z",
+      "related_news_urls": [
+        "https://news.ifeng.com/c/8z2YTw63hJa",
+        "https://www.ntdtv.com/gb/2026/12/21/a104160973.html",
+        "https://www.dahecube.com/article/296512.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkCSBFaPqi5ehk-tXHrQEVUZ4_4syNwKyo1shk0j74ti76M5tib_vHQjUU2PY",
+      "image_credit": "凤凰网",
+      "news": [
+        {
+          "url": "https://news.ifeng.com/c/8z2YTw63hJa",
+          "title": "易炼红被“双开”：阅看有严重政治问题书籍、助长统计造假",
+          "publisher": "凤凰网",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkCSBFaPqi5ehk-tXHrQEVUZ4_4syNwKyo1shk0j74ti76M5tib_vHQjUU2PY"
+        },
+        {
+          "url": "https://www.ntdtv.com/gb/2026/12/21/a104160973.html",
+          "title": "浙江前書記易煉紅被雙開：私閱嚴重政治問題書籍",
+          "publisher": "新唐人電視台",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-onlFIidUGJ2A5_8nvKR_zRqz1yEXzN1GiONITJPICxZiiouB5J0aYpBDKG8"
+        },
+        {
+          "url": "https://www.dahecube.com/article/296512.html",
+          "title": "易炼红被开除党籍和公职",
+          "publisher": "大河财立方",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwzQ4whTh_FrlmJMh47_aBwLvT85dTUYxo-5qdoe_cozB2zvZYIdbSffas6AM"
+        }
+      ]
+    },
+    {
+      "query": "epstein files released",
+      "approx_searches": "500+",
+      "published_at": "2026-12-21T10:30:00Z",
+      "related_news_urls": [
+        "https://www.politico.com/news/2026/12/20/johnson-defends-epstein-veto-override-law-01222240",
+        "https://thehill.com/homenews/administration/6292093-epstein-files-law-trump-justice-department-constitutionality/",
+        "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhrfuTaFniKwjVAI0jwhy4e8WHVB_-eqaKCwXdQm-9jr6UL0jTgSxZctBQbuI",
+      "image_credit": "Politico",
+      "news": [
+        {
+          "url": "https://www.politico.com/news/2026/12/20/johnson-defends-epstein-veto-override-law-01222240",
+          "title": "Johnson defends Epstein veto override vote",
+          "publisher": "Politico",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhrfuTaFniKwjVAI0jwhy4e8WHVB_-eqaKCwXdQm-9jr6UL0jTgSxZctBQbuI"
+        },
+        {
+          "url": "https://thehill.com/homenews/administration/6292093-epstein-files-law-trump-justice-department-constitutionality/",
+          "title": "Trump, DOJ eye constitutional battle over Epstein law",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0hCLdUhfxbBJeSZuK2njP2mGoZLfKe209ot7ZecV-BSH15mxLm3rz2e1MMiY"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto",
+          "title": "Brooks and Capehart the political consequences of Trump's Epstein files veto",
+          "publisher": "PBS",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6ob7Oe-Ucke-NgnGxuPkQMPrQA9pPQFih9CeZoKbaBwby860oYtiB21dfcb0"
+        }
+      ]
+    },
+    {
+      "query": "president trump",
+      "approx_searches": "500+",
+      "published_at": "2026-12-21T10:20:00Z",
+      "related_news_urls": [
+        "https://www.wsj.com/world/europe/putin-loves-trumps-latest-peace-gambit-8b63caa4",
+        "https://www.politico.com/news/2026/12/13/russia-joint-fund-ukraine-rebuild-us-01209118",
+        "https://www.reuters.com/world/europe/kremlin-says-no-reaction-us-proposed-fund-war-affected-regions-2026-12-14/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHNL1UGl5DbrFSD--y-J_gvF4rd5Yg79djwwWLB1DidCRSQw6SvyBZ9zAEpqA",
+      "image_credit": "WSJ",
+      "news": [
+        {
+          "url": "https://www.wsj.com/world/europe/putin-loves-trumps-latest-peace-gambit-8b63caa4",
+          "title": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHNL1UGl5DbrFSD--y-J_gvF4rd5Yg79djwwWLB1DidCRSQw6SvyBZ9zAEpqA"
+        },
+        {
+          "url": "https://www.politico.com/news/2026/12/13/russia-joint-fund-ukraine-rebuild-us-01209118",
+          "title": "Russia pitches joint fund for Ukraine rebuild with US",
+          "publisher": "Politico",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHSMK-TN8sLcqytmn3TWMjLJkfLP4sbmzTMGUsG-NmPT1C1pnyRjtixIt622Q"
+        },
+        {
+          "url": "https://www.reuters.com/world/europe/kremlin-says-no-reaction-us-proposed-fund-war-affected-regions-2026-12-14/",
+          "title": "Kremlin awaits reaction from US on proposed fund for war-affected regions",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgoo__lPmFqtOPLMtjKKBlOA7tLoyFBaNKEpNyvKxSWhKXhpFa6O-CHXspwMw"
+        }
+      ]
+    },
+    {
+      "query": "snow storm weather forecast",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-21T10:20:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/20/weather/a-storm-sweeping-the-country-could-disrupt-christmas-travel-climate",
+        "https://bringmethenews.com/minnesota-weather/winter-storm-watch-issued-for-twin-cities-greater-minnesota-with-6-inches-of-snow-possible",
+        "https://abcnews.com/US/cross-country-storm-expected-affect-holiday-travel-millions/story?id=139071949"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTixvjWExGGBVpzs6CQoBo_VCETi85ujDLYPdIiISophA6YsqyQepp06ezcUTU",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/20/weather/a-storm-sweeping-the-country-could-disrupt-christmas-travel-climate",
+          "title": "A Christmas week storm threatens millions of travelers with everything from blizzard conditions to tornadoes",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTixvjWExGGBVpzs6CQoBo_VCETi85ujDLYPdIiISophA6YsqyQepp06ezcUTU"
+        },
+        {
+          "url": "https://bringmethenews.com/minnesota-weather/winter-storm-watch-issued-for-twin-cities-greater-minnesota-with-6-inches-of-snow-possible",
+          "title": "Winter storm watch issued for Twin Cities, Greater Minnesota with 6+ inches of snow possible",
+          "publisher": "Bring Me The News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTk6jvNM-Xbv8f5Ob7HxlWXwUPzEfc0s7BDzXoNjDziMj1dpydkU7_bwJqM7k"
+        },
+        {
+          "url": "https://abcnews.com/US/cross-country-storm-expected-affect-holiday-travel-millions/story?id=139071949",
+          "title": "Cross-country storm expected to affect holiday travel for millions this week",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAp2L33sUtfll3ZdXi6-hrfNjDWczw6u17Ru4sc4TjmdJHeO_vm_WyfcAv30k"
+        }
+      ]
+    },
+    {
+      "query": "michael strahan",
       "approx_searches": "100+",
+      "published_at": "2026-12-21T10:20:00Z",
+      "related_news_urls": [
+        "https://www.si.com/sportsperson-of-the-year/michael-strahan-2026-muhammad-ali-legacy-award-digital-cover",
+        "https://www.goodhousekeeping.com/entertainment/celebrity-news/a74708854/gma-michael-strahan-clio-sports-awards-2026-instagram-update/",
+        "https://beritajejaring.co.id/en/strahan-garrett-sack-record"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEmZ4QiNFV8v_DbCSANCJU3yeRWrbDPwakTC8ADgr40o_oSwxDGkKsEwSIdYU",
+      "image_credit": "Sports Illustrated",
+      "news": [
+        {
+          "url": "https://www.si.com/sportsperson-of-the-year/michael-strahan-2026-muhammad-ali-legacy-award-digital-cover",
+          "title": "Michael Strahan Honored with SI’s 2026 Muhammad Ali Legacy Award",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEmZ4QiNFV8v_DbCSANCJU3yeRWrbDPwakTC8ADgr40o_oSwxDGkKsEwSIdYU"
+        },
+        {
+          "url": "https://www.goodhousekeeping.com/entertainment/celebrity-news/a74708854/gma-michael-strahan-clio-sports-awards-2026-instagram-update/",
+          "title": "‘GMA’ Fans Rally Around Michael Strahan After Seeing His Major Career News",
+          "publisher": "Good Housekeeping",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOyeseZ6HEhyKXAHFpH8gH1ME64G8A2g0IWXZMzlMi858YvpQHRVpb3XBZn-8"
+        },
+        {
+          "url": "https://beritajejaring.co.id/en/strahan-garrett-sack-record",
+          "title": "Strahan Defends 16-Game Sack Record After Garrett Breaks Mark",
+          "publisher": "BeritaJejaring.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQocbFQ821HZHXZvnT5dpcdRbf-5SDZd6aoAoCPc8YJyEWC6j8hED_VLZwadCs"
+        }
+      ]
+    },
+    {
+      "query": "nick frost",
+      "approx_searches": "200+",
       "published_at": "2026-12-21T10:00:00Z",
       "related_news_urls": [
         "https://comicbook.com/movies/list/5-things-that-happen-in-every-edgar-wright-simon-pegg-movie-ahead-of-the-fourth-film/",
-        "https://www.theguardian.com/culture/2026/dec/12/nick-frost-interview-harry-potter-hbo-hagrid",
-        "https://deadline.com/2026/12/nick-frost-harry-potter-hbo-dominic-mclaughlin-1237226588/"
+        "https://peradaban.id/en/cornetto-trilogy-repeated-elements",
+        "https://demokratis.co.id/en/wright-pegg-cornetto-sequel"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAT_b80CEqrHqlbKT8XNIZfiRoM1NjZpi-1G_y3Lx4rRXxNtAUsKPLhrAZ47A",
       "image_credit": "ComicBook.com",
@@ -26,18 +201,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAT_b80CEqrHqlbKT8XNIZfiRoM1NjZpi-1G_y3Lx4rRXxNtAUsKPLhrAZ47A"
         },
         {
-          "url": "https://www.theguardian.com/culture/2026/dec/12/nick-frost-interview-harry-potter-hbo-hagrid",
-          "title": "‘I needed to work out why I was so unhappy and lost’: Nick Frost on defeating his demons to become Harry Potter’s new Hagrid",
-          "publisher": "The Guardian",
+          "url": "https://peradaban.id/en/cornetto-trilogy-repeated-elements",
+          "title": "Edgar Wright and Simon Pegg Repeat Five Elements Across Cornetto Films",
+          "publisher": "Peradaban.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmqh2-lL_lQ3RoDCSXVtrtVTmoiVvbm18sQYmCt95VB2Cqiak1JCIdSYTVmv4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgwOhofsyoMPlZsK3DBObaFgSBwOx4io924h0dFpXUtgvMgMcefEieNtkfmLY"
         },
         {
-          "url": "https://deadline.com/2026/12/nick-frost-harry-potter-hbo-dominic-mclaughlin-1237226588/",
-          "title": "Nick Frost Reveals Moment He First Thought “That’s Harry Potter” When Watching Dominic McLaughlin",
-          "publisher": "Deadline",
+          "url": "https://demokratis.co.id/en/wright-pegg-cornetto-sequel",
+          "title": "Edgar Wright and Simon Pegg Develop Potential Cornetto Sequel",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCyhIMkPBfk8RqYh0jyUrND_Na9OHX_Agx_m7YqJpWY2ITZKV7vv5JN64mpp4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGc-2jzb0nhgsiOeKD4q20LgrLR3poMbV5q3CFuf_wTbqc1uXGPA618uOk8ZI"
         }
       ]
     },
@@ -78,7 +253,7 @@
     },
     {
       "query": "donald trump cuba",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-21T09:20:00Z",
       "related_news_urls": [
         "https://www.cnn.com/2026/12/20/politics/democrats-trump-congress-military-cuba",
@@ -147,41 +322,6 @@
       ]
     },
     {
-      "query": "charlie kirk",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-21T09:20:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/news/articles/c933g3k08dd7o",
-        "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html",
-        "https://www.economist.com/united-states/2026/12/20/young-republicans-arent-sold-on-jd-vance"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBOP_0LEmAJ9Q9aR0l3DL1gscUpyLwX5gMFwBDf59GZhFVtb7kiqFO9tiKE7s",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/news/articles/c933g3k08dd7o",
-          "title": "Vance calls out hecklers as he's booed at conservative conference",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBOP_0LEmAJ9Q9aR0l3DL1gscUpyLwX5gMFwBDf59GZhFVtb7kiqFO9tiKE7s"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html",
-          "title": "John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShpgH_WZIVhYr_0LRISsEYbsPthMpsEoq9Z7zhSh5kBEMdt-nDWlYEq_rwMnE"
-        },
-        {
-          "url": "https://www.economist.com/united-states/2026/12/20/young-republicans-arent-sold-on-jd-vance",
-          "title": "Young Republicans aren’t sold on J.D. Vance",
-          "publisher": "The Economist",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScA3yZlimXrwhifrQcjtfaPgKPt4IfMYvARd-YeO30yTEUiUP0D8j6cBjyLCw"
-        }
-      ]
-    },
-    {
       "query": "adam sandler",
       "approx_searches": "100+",
       "published_at": "2026-12-21T09:10:00Z",
@@ -213,146 +353,6 @@
           "publisher": "cwibc.co.id",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3ufpwOTynvRrEKTJWzBMVosAqk2HiPAjDODTmlM21Dnm06r9nIcUHHIKpc1Q"
-        }
-      ]
-    },
-    {
-      "query": "adhd",
-      "approx_searches": "100+",
-      "published_at": "2026-12-21T08:50:00Z",
-      "related_news_urls": [
-        "https://medicalxpress.com/news/2026-12-kids-adhd.html",
-        "https://www.vice.com/en/article/is-vyvanse-really-a-divorce-drug-the-viral-nickname-explained/",
-        "https://www.nacionale.com/en/articles/can-vyvanse-change-your-personality-adhd-medication-relationships"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRauq5jWo6krU6up25pEP5wlTNiHghtfFbZ0OOXd5DD2O38PNQJK9s9IolvmBQ",
-      "image_credit": "Medical Xpress",
-      "news": [
-        {
-          "url": "https://medicalxpress.com/news/2026-12-kids-adhd.html",
-          "title": "Why kids with ADHD are more likely to get injured, and what to do about it",
-          "publisher": "Medical Xpress",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRauq5jWo6krU6up25pEP5wlTNiHghtfFbZ0OOXd5DD2O38PNQJK9s9IolvmBQ"
-        },
-        {
-          "url": "https://www.vice.com/en/article/is-vyvanse-really-a-divorce-drug-the-viral-nickname-explained/",
-          "title": "Is Vyvanse Really a ‘Divorce Drug’? The Viral Nickname Explained.",
-          "publisher": "VICE",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp5tXGGgXRCFMJ6A8Gkb0pmWUogx7hqiIedFJroE1ikyIG0iQfoIru99SJt4c"
-        },
-        {
-          "url": "https://www.nacionale.com/en/articles/can-vyvanse-change-your-personality-adhd-medication-relationships",
-          "title": "Can Vyvanse change your personality? What doctors say about feeling flat or irritable on it",
-          "publisher": "Nacionale",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtGFtp59sMFELe0SfLq8mnlJrq0HBS2yz2GAuHbpYJyTkM1cQ5ZiWXzidDpjg"
-        }
-      ]
-    },
-    {
-      "query": "on",
-      "approx_searches": "100+",
-      "published_at": "2026-12-21T08:40:00Z",
-      "related_news_urls": [
-        "https://www.reuters.com/business/aerospace-defense/ukraine-regains-another-100-sq-km-east-front-senior-commander-says-2026-12-21/",
-        "https://www.kyivpost.com/post/93540",
-        "https://nashaniva.com/en/412094"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEPfcwGRbVt32GoKsuiFs6AXN2CzJd5vtXWjJartYXS1rIJLNPW88Gf8L3Geg",
-      "image_credit": "Reuters",
-      "news": [
-        {
-          "url": "https://www.reuters.com/business/aerospace-defense/ukraine-regains-another-100-sq-km-east-front-senior-commander-says-2026-12-21/",
-          "title": "Ukraine regains another 100 sq km on east front, senior commander says",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEPfcwGRbVt32GoKsuiFs6AXN2CzJd5vtXWjJartYXS1rIJLNPW88Gf8L3Geg"
-        },
-        {
-          "url": "https://www.kyivpost.com/post/93540",
-          "title": "‘Vivaldi’ Gets a Fifth Season: Ukraine Retakes 100 Sq. Km and Kills Over 5,000 Russian Troops",
-          "publisher": "Kyiv Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEbCTMxLku4rmV3ocMolGsUa1t3gSVP0wTsJ8UHs6Cwy6FyhN-qC6XU7AWg1Q"
-        },
-        {
-          "url": "https://nashaniva.com/en/412094",
-          "title": "Ukrainian Military Announces Liberation of Three More Villages and 100 Square Kilometers — Result of Op",
-          "publisher": "Наша Ніва",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCM6fFrf62X2KLdx5EmhaN5LZELkGmDD3s7W0KI-E2PN1d3JOz8hpPt8Xp5uE"
-        }
-      ]
-    },
-    {
-      "query": "trump immigration",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T08:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/21/us/trump-immigration-doj-justice-department.html",
-        "https://www.reuters.com/legal/government/texas-democrats-inherit-trumps-deportation-machine-can-they-rein-it-2026-12-20/",
-        "https://apnews.com/article/border-security-immigration-midterms-texas-ice-e827084728968f5631b990f8f160152c"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqPKTwv5ronO4NphsXcs94DTp-Rx-Z59ow17Qjwh7ah5-9BgMaDVTHitt43j8",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/21/us/trump-immigration-doj-justice-department.html",
-          "title": "Trump’s Immigration Push Is ‘Crushing’ U.S. Attorney’s Offices",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqPKTwv5ronO4NphsXcs94DTp-Rx-Z59ow17Qjwh7ah5-9BgMaDVTHitt43j8"
-        },
-        {
-          "url": "https://www.reuters.com/legal/government/texas-democrats-inherit-trumps-deportation-machine-can-they-rein-it-2026-12-20/",
-          "title": "Texas Democrats inherit Trump's deportation machine. Can they rein it in?",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSJlieolE3wyPaB9bWoHNnpUB8W1yvYrMwnHAwQlA4AtnHVkpzD2Qs6zs0fzQ"
-        },
-        {
-          "url": "https://apnews.com/article/border-security-immigration-midterms-texas-ice-e827084728968f5631b990f8f160152c",
-          "title": "Incoming Democrats could shake up state support for Trump’s mass deportation push",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjtxz2OCo456Qs13o0wFjGsxAuTUrnGcXtgX6FTWas-DEQCbc2-J55CKYZWC8"
-        }
-      ]
-    },
-    {
-      "query": "kelsey mitchell",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T08:20:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/wnba/articles/caitlin-clark-sophie-cunningham-others-025927257.html",
-        "https://lindyssports.com/other-sports/kelsey-mitchell-mark-mitchell-classic-taft-cincinnati",
-        "https://demokratis.co.id/en/kelsey-mitchell-cincinnati-holiday-giving"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaTU9e0cGuHwPtgRkzgY0pS2YYxtZut8zWpD0aRg0pdh7gBgx65N8wyGiFXrg",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/wnba/articles/caitlin-clark-sophie-cunningham-others-025927257.html",
-          "title": "Caitlin Clark, Sophie Cunningham & Others React After Kelsey Mitchell Makes Emotional Admission Over Her Activity Outside WNBA",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaTU9e0cGuHwPtgRkzgY0pS2YYxtZut8zWpD0aRg0pdh7gBgx65N8wyGiFXrg"
-        },
-        {
-          "url": "https://lindyssports.com/other-sports/kelsey-mitchell-mark-mitchell-classic-taft-cincinnati",
-          "title": "Fever free agent Kelsey Mitchell shares tribute to her late father",
-          "publisher": "Lyndy's Sports Annuals",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxVlAqjdnS0rr6_ZK2miie4afRBOS6CkWPRa0S-Tiu06355aD8gd70KmQR5S4"
-        },
-        {
-          "url": "https://demokratis.co.id/en/kelsey-mitchell-cincinnati-holiday-giving",
-          "title": "Kelsey Mitchell Leads Cincinnati Holiday Giving Efforts",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLOGskVMBih6as7pEvHZtVXyPO04fac8mJSLhaB36eW-9_tM734Fp1mQYDQpc"
         }
       ]
     }
