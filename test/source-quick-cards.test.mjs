@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {Script} from 'node:vm';
-import {QUICK_CARD_SOURCES,findSourceCard,validSourceCard,PUBLIC_SOURCE_IDS,isPublicSourceCard} from '../source-quick-cards.mjs';
+import {QUICK_CARD_SOURCES,ACTIVE_SOURCE_CARDS,findSourceCard,validSourceCard,PUBLIC_SOURCE_IDS,isPublicSourceCard} from '../source-quick-cards.mjs';
 import {AI_VENTURES} from '../infinity-ai-ventures.mjs';
 import {CREATOR_SOURCES} from '../creator-post-catalog.mjs';
 import {YOUTUBE_CREATOR_SOURCES} from '../youtube-creator-catalog.mjs';
@@ -133,7 +133,8 @@ test('functional source cards enter Public while link-only integrations remain s
   ...JULIE_DERU_SOURCES.map(c=>c.id),
   CREATOR_MIX_SOURCE.id,
   LANDING_AUTISM_SOURCE.id,
-  AGORA_SOU_MAE_SOURCE.id,
+ 'cryptocyberia-japanese-keyboards',
+ AGORA_SOU_MAE_SOURCE.id,
  AUTISM_OUT_LOUD_SOURCE.id,
   DEKRET_SOURCE.id,
   ...REVIEWED_OWNER_VIDEO_CARDS.map(c=>c.id),
@@ -143,6 +144,11 @@ test('functional source cards enter Public while link-only integrations remain s
  ]);
  assert.equal(PUBLIC_SOURCE_IDS.length,32+CREATOR_SOURCES.length+YOUTUBE_CREATOR_SOURCES.length+JULIE_DERU_SOURCES.length+REVIEWED_OWNER_VIDEO_CARDS.length+AI_VENTURES.length);
  assert.equal(new Set(PUBLIC_SOURCE_IDS).size,PUBLIC_SOURCE_IDS.length);
+ for(const card of [findSourceCard('cryptocyberia-japanese-keyboards'),AGORA_SOU_MAE_SOURCE,AUTISM_OUT_LOUD_SOURCE]){
+  assert.ok(card);
+  assert.equal(ACTIVE_SOURCE_CARDS.find(active=>active.id===card.id),card);
+  assert.ok(isPublicSourceCard(card));
+ }
  assert.equal(isPublicSourceCard(findSourceCard('chatgpt')),true);
  for(const card of QUICK_CARD_SOURCES)assert.equal(isPublicSourceCard(card),PUBLIC_SOURCE_IDS.includes(card.id));
  assert.match(launcher,/ACTIVE_SOURCE_CARDS\.filter\(isPublicSourceCard\)/);
@@ -193,4 +199,26 @@ test('Infinity business cards register in the one Oracle source viewer and reuse
  assert.match(launcher,/Use the existing Bubbles brain/);
  assert.match(launcher,/Ask Bubbles about this card/);
  assert.match(deck,/registerSourceCards/);
+});
+
+test('CryptoCyberia vintage Japanese keyboards X post becomes a source-checked, click-to-load technology Quick Card',async()=>{
+ const {departmentFor}=await import('../quanta-context-placement.mjs');
+ const card=findSourceCard('cryptocyberia-japanese-keyboards');
+ assert.ok(card,'Source card should be indexed');
+ assert.ok(validSourceCard(card));
+ assert.ok(isPublicSourceCard(card));
+ assert.equal(departmentFor(card),'developers');
+ assert.equal(card.official,'https://x.com/CryptoCyberia');
+ assert.equal(card.featureUrl,'https://x.com/CryptoCyberia/status/2123913224965988533');
+ assert.equal(card.xOriginalPostId,'2123913224965988533');
+ assert.equal(card.xOriginalHandle,'CryptoCyberia');
+ assert.equal(card.publishedAt,'2026-11-20T22:55:47.000Z');
+ assert.match(card.details,/kana|kanji/i);
+ assert.match(card.details,/independent|source/i);
+ const ui=readFileSync(new URL('../creator-post-cards.mjs',import.meta.url),'utf8');
+ assert.match(ui,/mountReviewedSingleXPost/);
+ assert.match(ui,/Load original X post/);
+ assert.match(ui,/createTweet/);
+ assert.match(tools,/mountReviewedSingleXPost\(root,card\)/);
+ assert.doesNotMatch(ui,/autoplay=1/);
 });
