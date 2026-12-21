@@ -3,27 +3,334 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-21T19:30:54.851987Z",
+  "checked_at": "2026-12-21T20:01:11.836017Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "athletic - real betis",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-21T19:10:00Z",
+      "query": "spcx",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-21T19:40:00Z",
       "related_news_urls": [
-        "https://www.marca.com/futbol/laliga-ea-sports/athletic-betis/2026/12/21/01_0101_20261221_174_185-directo.html",
-        "https://as.com/futbol/un-adios-a-2026-con-goles-f202612-n/",
-        "https://www.ondavasca.com/movida-deportiva-con-jose-manuel-monje-2181226-dia-de-partido-en-san-mames-con-el-athletic-vs-betis/"
+        "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+        "https://finance.yahoo.com/markets/stocks/articles/elon-musk-pushed-back-starship-145132802.html",
+        "https://www.valleycentral.com/news/local-news/starship-launch-set-for-monday-afternoon/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8xVL8zM_lCFVKWOcc_RVofKRxNPywWJNxEy391EoYi3uYwR04sajiT6DxbQw",
-      "image_credit": "MARCA",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvlryi5tHgyhg5K_lDBgwu7umhXCwdY-4Ttog1bCEjj-iF25WoP6Wslt5XiRA",
+      "image_credit": "Space",
       "news": [
         {
-          "url": "https://www.marca.com/futbol/laliga-ea-sports/athletic-betis/2026/12/21/01_0101_20261221_174_185-directo.html",
-          "title": "Athletic - Betis en directo | Última hora de LALIGA EA Sports en vivo hoy",
-          "publisher": "MARCA",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+          "title": "Watch SpaceX launch its Starship Flight 16 megarocket test today after a pad abort (livestream schedule)",
+          "publisher": "Space",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8xVL8zM_lCFVKWOcc_RVofKRxNPywWJNxEy391EoYi3uYwR04sajiT6DxbQw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvlryi5tHgyhg5K_lDBgwu7umhXCwdY-4Ttog1bCEjj-iF25WoP6Wslt5XiRA"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-pushed-back-starship-145132802.html",
+          "title": "Elon Musk Pushed Back Starship’s Double-Catch Flight, Citing Weather and Launchpad Glitches. SpaceX Stock Has Jumped 8% in a Week Anyway",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSULFP1rCFgpXNGMUX1wzMp2JDRwrHOndllnhSzzWpjz0UJsD9t39EBy28UetE"
+        },
+        {
+          "url": "https://www.valleycentral.com/news/local-news/starship-launch-set-for-monday-afternoon/",
+          "title": "Starship launch set for Monday afternoon",
+          "publisher": "ValleyCentral.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkeiGmjfJ1PzdS-4WbHOr-krK3hkyGN8k5FWkVVtfIrlZyu_S98BOFqodoX-g"
+        }
+      ]
+    },
+    {
+      "query": "gj kinne",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T19:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/college-football/articles/pete-golding-said-ole-miss-100127073.html",
+        "https://heavy.com/sports/college-football/ole-miss-mississippi-rebels/ole-miss-coach-hiring-transfer-qb/",
+        "https://www.newsbreak.com/ball-exclusives-359366719/5072021584877-ole-miss-transfer-portal-wishlist-3-needs-for-the-rebels-in-2027"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFQ5WnMuMgsLcSmZ41mBW2G1XzGYmKnMF8skhubkWsQ7lzfyqz1GanprQRJP0",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/pete-golding-said-ole-miss-100127073.html",
+          "title": "What Pete Golding said about Ole Miss' QB portal search, Deuce Knight's status for 2027",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFQ5WnMuMgsLcSmZ41mBW2G1XzGYmKnMF8skhubkWsQ7lzfyqz1GanprQRJP0"
+        },
+        {
+          "url": "https://heavy.com/sports/college-football/ole-miss-mississippi-rebels/ole-miss-coach-hiring-transfer-qb/",
+          "title": "Ole Miss Coach Hiring Could Bring Transfer QB, Too",
+          "publisher": "Heavy.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTylpIgT3Hr2Z_nu-3L5O-qGeX0MzwTzWfRM543MU1CHNzr30kgGDLDi7kMGF8"
+        },
+        {
+          "url": "https://www.newsbreak.com/ball-exclusives-359366719/5072021584877-ole-miss-transfer-portal-wishlist-3-needs-for-the-rebels-in-2027",
+          "title": "Ole Miss transfer portal wishlist: 3 needs for the Rebels in 2027",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpVv1SjYyDNFx4ysN83pmPdKWEKmHx5p4ViHTtNlShUbcod94v0pW2E5nYfSk"
+        }
+      ]
+    },
+    {
+      "query": "costco tariff refunds lower prices",
+      "approx_searches": "500+",
+      "published_at": "2026-12-21T19:30:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/economy/policy/articles/costco-slashing-prices-popular-items-155556650.html",
+        "https://www.consumeraffairs.com/news/costco-is-cutting-prices-on-popular-items-after-receiving-489-million-in-tariff-refunds-122126.html",
+        "https://www.azfamily.com/2026/12/21/costco-ceo-says-company-is-passing-tariff-refunds-customers-here-are-some-discounted-products/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWgu1ure8Bexy_TBXvz0osKnZmfpNuMkH2zT64lEz6WkuOSi2-3E-3TQ7s3-4",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/economy/policy/articles/costco-slashing-prices-popular-items-155556650.html",
+          "title": "Costco is slashing prices on these popular items thanks to a massive tariff windfall",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWgu1ure8Bexy_TBXvz0osKnZmfpNuMkH2zT64lEz6WkuOSi2-3E-3TQ7s3-4"
+        },
+        {
+          "url": "https://www.consumeraffairs.com/news/costco-is-cutting-prices-on-popular-items-after-receiving-489-million-in-tariff-refunds-122126.html",
+          "title": "Costco is cutting prices on popular items after receiving $489 million in tariff refunds",
+          "publisher": "ConsumerAffairs",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsbn7Kq6FdA38xhWoJjdsphJafs1PuZ6a82ysiqUqM9YFOp7XVpM3AsBrYvJU"
+        },
+        {
+          "url": "https://www.azfamily.com/2026/12/21/costco-ceo-says-company-is-passing-tariff-refunds-customers-here-are-some-discounted-products/",
+          "title": "Costco CEO says company is passing tariff refunds to customers. Here are some discounted products",
+          "publisher": "AZ Family",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROcui-xcDdzzDFxyS5woBb2o9fODU31hnbDDDHdIfWk7IGQg42gcYfmkaCEIo"
+        }
+      ]
+    },
+    {
+      "query": "survivor 52",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-21T19:30:00Z",
+      "related_news_urls": [
+        "https://ew.com/jeff-probst-explains-2-hour-episodes-survivor-52-exclusive-12378273",
+        "https://people.com/all-about-survivor-season-52-12368526",
+        "https://www.yahoo.com/entertainment/tv/articles/survivor-52-cast-feature-jeopardy-153901724.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMOFnryZKGGX5GnvjMFLcYGrkbgZi_ULM7WC8XSlCrcAoUYiFu4Aywlhf5gsU",
+      "image_credit": "Entertainment Weekly",
+      "news": [
+        {
+          "url": "https://ew.com/jeff-probst-explains-2-hour-episodes-survivor-52-exclusive-12378273",
+          "title": "Jeff Probst explains how 2-hour episodes will impact ‘Survivor 52’ (exclusive)",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMOFnryZKGGX5GnvjMFLcYGrkbgZi_ULM7WC8XSlCrcAoUYiFu4Aywlhf5gsU"
+        },
+        {
+          "url": "https://people.com/all-about-survivor-season-52-12368526",
+          "title": "All About ‘Survivor’ Season 52, Including 1 Major Change to the Show’s Format",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT05nRz9CHXjpVxtXskC0nKVmw-BZNAYxRtaXR3m5U09Rqj9JcNIZbV5w7NNS0"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/survivor-52-cast-feature-jeopardy-153901724.html",
+          "title": "Survivor 52 cast to feature Jeopardy champion Drew Goins",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHWsKQV_HajjUdchtAwDPHw82T_eRM74eX8bc2xVviKIgQedS5QFNWv58diEk"
+        }
+      ]
+    },
+    {
+      "query": "travis hunter historic nfl stat",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T19:30:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/videos/can-t-miss-play-travis-hunter-s-fourth-int-of-2026-comes-against-rudolph-on-mnf",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-4-interceptions-and-12-catches-travis-hunter-has-a-stat-line-not-seen-in-65-years"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQN7EAPPx-0Xle0MZrBSCWX8By-7qlt5IPIG8mhl99AZLEGRLhkLLqprWS6GDA",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.nfl.com/videos/can-t-miss-play-travis-hunter-s-fourth-int-of-2026-comes-against-rudolph-on-mnf",
+          "title": "Can't-Miss Play: Travis Hunter's fourth INT of 2026 comes against Rudolph on 'MNF'",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8enp17hOLHaD8WcpbzWEWadVChnqyNJTE45RE6Gas5N8HZpc_NeNvkGBhp44"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-4-interceptions-and-12-catches-travis-hunter-has-a-stat-line-not-seen-in-65-years",
+          "title": "With 4 interceptions and 12 catches, Travis Hunter has a stat line not seen in 65 years",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtsZQjNm1UUXZCMeC_NjK3yncieuHy1R0mrPLPBkUSdzriDZD6q-Fax4z8q_E"
+        }
+      ]
+    },
+    {
+      "query": "what is a trump account",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-21T19:20:00Z",
+      "related_news_urls": [
+        "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+        "https://www.c-span.org/event/white-house-event/president-trump-on-trump-investment-accounts-for-kids/450619",
+        "https://thehill.com/business/6295122-watch-live-donald-trump-announcement-trump-accounts/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdh8xgXFAAa_acNVTz_iCCE22weeYAneeuecrZdxeyl8pKhrOcMn9yySsUKPU",
+      "image_credit": "NPR",
+      "news": [
+        {
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+          "title": "What to know about Trump Accounts — and their $1,000 gift",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdh8xgXFAAa_acNVTz_iCCE22weeYAneeuecrZdxeyl8pKhrOcMn9yySsUKPU"
+        },
+        {
+          "url": "https://www.c-span.org/event/white-house-event/president-trump-on-trump-investment-accounts-for-kids/450619",
+          "title": "President Trump on Trump Investment Accounts for Kids",
+          "publisher": "C-SPAN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSiDPHwqW0saI-ERECPb50BVD0B6fG6Mgn38-vj4h4dAsMUzatCNKQ-eeJB_A"
+        },
+        {
+          "url": "https://thehill.com/business/6295122-watch-live-donald-trump-announcement-trump-accounts/",
+          "title": "Watch live: Trump makes new push for child investment accounts",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTToXU5Wo7kjUsVWNm0iP5OzKq2xJx07BcCQ_q9BadbxPd114MC12bAEy0N71I"
+        }
+      ]
+    },
+    {
+      "query": "toddler",
+      "approx_searches": "500+",
+      "published_at": "2026-12-21T19:20:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/audio/play/w1730c6shcthr63",
+        "https://www.upi.com/Top_News/World-News/2026/12/21/australia-William-Tyrrell-is-dead/1231797828719/",
+        "https://www.newser.com/story/402026/inquest-finds-likely-human-involvement-in-toddlers-death.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9FZCtlR7zhaiTVvAh0pzQ1HLFq9b2b-Bd2atqcPMcRKpP87mivygeJ7WmXJc",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/audio/play/w1730c6shcthr63",
+          "title": "Outside Source | Coroner rules missing Australian toddler is dead",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9FZCtlR7zhaiTVvAh0pzQ1HLFq9b2b-Bd2atqcPMcRKpP87mivygeJ7WmXJc"
+        },
+        {
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/21/australia-William-Tyrrell-is-dead/1231797828719/",
+          "title": "Australian boy William Tyrrell declared dead 12 years after vanishing",
+          "publisher": "upi",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLAG0PHgaIk0g41WyiM6ytS_bI6M_06uIhU0hZ_UgRCaxYRQXm-k9ARKfbiH4"
+        },
+        {
+          "url": "https://www.newser.com/story/402026/inquest-finds-likely-human-involvement-in-toddlers-death.html",
+          "title": "Inquest Finds Likely Human Involvement in Toddler's Death",
+          "publisher": "Newser",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9qPdhOwIdL_fejzWjbTPWLdQDR3YKdAR6kQMuiLTFoUjTp_4oF7xolSCk10Y"
+        }
+      ]
+    },
+    {
+      "query": "north florida vs texas a&m",
+      "approx_searches": "500+",
+      "published_at": "2026-12-21T19:20:00Z",
+      "related_news_urls": [
+        "https://pickdawgz.com/college-basketball-picks/north-florida-vs-texas-am-prediction-12-21-2026-todays-college-basketball-picks/",
+        "https://sports.yahoo.com/mens-college-basketball/articles/no-23-aggies-look-stay-130004578.html",
+        "https://www.foxsports.com/articles/cbk/no-23-texas-am-hosts-north-florida-after-mgbakos-30point-game"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXD2TSuWPjGVNyHACbtGIHIS0uPtKtkBZlisP9bnFOvAMy8IMBYi0gzGVNzak",
+      "image_credit": "PickDawgz",
+      "news": [
+        {
+          "url": "https://pickdawgz.com/college-basketball-picks/north-florida-vs-texas-am-prediction-12-21-2026-todays-college-basketball-picks/",
+          "title": "North Florida vs Texas A&M Prediction 12/21/2026 Today’s College Basketball Picks",
+          "publisher": "PickDawgz",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXD2TSuWPjGVNyHACbtGIHIS0uPtKtkBZlisP9bnFOvAMy8IMBYi0gzGVNzak"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/no-23-aggies-look-stay-130004578.html",
+          "title": "No. 23 Aggies Look to Stay Hot Against Surging North Florida",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTR6WVzyg0cUdRgcvB-rcMIKJ9poqo_3560HFLhe42nE-HSuty4m2qEBbg99bo"
+        },
+        {
+          "url": "https://www.foxsports.com/articles/cbk/no-23-texas-am-hosts-north-florida-after-mgbakos-30point-game",
+          "title": "No. 23 Texas A&M hosts North Florida after Mgbako's 30-point game",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZbMDYyeJQpeciPrvCnbboR9O0J49FLr4Mwf6F2WyEgGvcuYLtPUOQwqclDs"
+        }
+      ]
+    },
+    {
+      "query": "le moyne vs notre dame",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T19:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/mens-college-basketball/articles/notre-dame-hosts-le-moyne-092518046.html",
+        "https://irishsportsdaily.com/s/28800/game-thread-le-moyne-at-notre-dame",
+        "https://pickdawgz.com/college-basketball-picks/le-moyne-vs-notre-dame-prediction-12-21-2026-todays-college-basketball-picks/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH96fC13SxGfJipBEFsLYfjSpJylM08GFDEMrIp1z7z_XAIWoB21yVO4qStx0",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/notre-dame-hosts-le-moyne-092518046.html",
+          "title": "Notre Dame hosts Le Moyne after Shrewsberry's 31-point game",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH96fC13SxGfJipBEFsLYfjSpJylM08GFDEMrIp1z7z_XAIWoB21yVO4qStx0"
+        },
+        {
+          "url": "https://irishsportsdaily.com/s/28800/game-thread-le-moyne-at-notre-dame",
+          "title": "Game Thread | Le Moyne at Notre Dame",
+          "publisher": "Irish Sports Daily",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8-ddlHu0dLH_e82Be6m5Ea6z4nY7VURjhtd9opOOZ61N_LBoHyGBosuikXDE"
+        },
+        {
+          "url": "https://pickdawgz.com/college-basketball-picks/le-moyne-vs-notre-dame-prediction-12-21-2026-todays-college-basketball-picks/",
+          "title": "Le Moyne vs Notre Dame Prediction 12/21/2026 Today’s College Basketball Picks",
+          "publisher": "PickDawgz",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLTvHvYckuPCio2VgailFXdH4VyTWs8HomxxoP7lpwzpmqYwesGoTASQnGHC8"
+        }
+      ]
+    },
+    {
+      "query": "athletic - real betis",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-21T19:10:00Z",
+      "related_news_urls": [
+        "https://espndeportes.espn.com/futbol/espana/nota/_/id/17664869/athletic-vs-betis-en-vivo-laliga",
+        "https://as.com/futbol/un-adios-a-2026-con-goles-f202612-n/",
+        "https://www.marca.com/futbol/laliga-ea-sports/athletic-betis/2026/12/21/01_0101_20261221_174_185-directo.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNiMlrdBVfqMwQ1G1v5UgINHSXxDPOHeSxIjpiIoqHPuSfPf-QU4ZLHxWpvl4",
+      "image_credit": "ESPN Deportes",
+      "news": [
+        {
+          "url": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17664869/athletic-vs-betis-en-vivo-laliga",
+          "title": "¡EN VIVO! Betis debe vencer a Athletic para seguir en puestos de Champions",
+          "publisher": "ESPN Deportes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNiMlrdBVfqMwQ1G1v5UgINHSXxDPOHeSxIjpiIoqHPuSfPf-QU4ZLHxWpvl4"
         },
         {
           "url": "https://as.com/futbol/un-adios-a-2026-con-goles-f202612-n/",
@@ -33,326 +340,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5eiO50_fm_M8kcZY77qZ7NQxNSTra5PflH4q_SINQdudv3Im9frnLC0x06H8"
         },
         {
-          "url": "https://www.ondavasca.com/movida-deportiva-con-jose-manuel-monje-2181226-dia-de-partido-en-san-mames-con-el-athletic-vs-betis/",
-          "title": "Movida Deportiva con José Manuel Monje (21812/26) | Dia de partido en San Mamés con el Athletic vs Betis",
-          "publisher": "Onda Vasca",
+          "url": "https://www.marca.com/futbol/laliga-ea-sports/athletic-betis/2026/12/21/01_0101_20261221_174_185-directo.html",
+          "title": "Athletic - Betis en directo | Última hora de LALIGA EA Sports en vivo hoy",
+          "publisher": "MARCA",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMfHxNw7m0FVZqepd83E4s40r3U_T9u1vZ4s9yJovqOuDrcxpAJf82VesgRE8"
-        }
-      ]
-    },
-    {
-      "query": "boston college hockey",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-21T19:00:00Z",
-      "related_news_urls": [
-        "https://www.bcinterruption.com/boston-college-hockey/53150/boston-college-suspends-mens-hockey-after-hazing-investigation-cancels-stonehill-game",
-        "https://bceagles.com/news/2026/12/21/mens-hockey-boston-college-statement-regarding-mens-hockey-december-21-2026",
-        "https://www.si.com/college/bostoncollege/hockey/boston-college-hockey-program-suspended-following-hazing-investigation"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnFxY9RVM6Ur4ARsVvEFNRsMdK8j4hYjIusdaidSeeTXY6avrOPG8vjcXyvxQ",
-      "image_credit": "BC Interruption",
-      "news": [
-        {
-          "url": "https://www.bcinterruption.com/boston-college-hockey/53150/boston-college-suspends-mens-hockey-after-hazing-investigation-cancels-stonehill-game",
-          "title": "Boston College suspends men’s hockey after hazing investigation, cancels Stonehill game",
-          "publisher": "BC Interruption",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnFxY9RVM6Ur4ARsVvEFNRsMdK8j4hYjIusdaidSeeTXY6avrOPG8vjcXyvxQ"
-        },
-        {
-          "url": "https://bceagles.com/news/2026/12/21/mens-hockey-boston-college-statement-regarding-mens-hockey-december-21-2026",
-          "title": "Boston College Statement Regarding Men’s Hockey, December 21, 2026",
-          "publisher": "Boston College Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3WB6T3EnGtEFVqpNy5lkE7i4rJLwcZKbJp5pA76QAwOSAoBNdQIUvy2dx008"
-        },
-        {
-          "url": "https://www.si.com/college/bostoncollege/hockey/boston-college-hockey-program-suspended-following-hazing-investigation",
-          "title": "Boston College Men's Hockey Program Suspended Following Hazing Investigation",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTr41ZhtOde4FmqDsm510V2NhuQVdwFXH1Q7AMD4M95uKT88X_JlPtGJorcDt4"
-        }
-      ]
-    },
-    {
-      "query": "winter storm warning",
-      "approx_searches": "200000+",
-      "published_at": "2026-12-21T19:00:00Z",
-      "related_news_urls": [
-        "https://www.foxweather.com/weather-news/christmas-week-storm-travel-over-35-states-snow-severe-storms-flooding",
-        "https://www.washingtonpost.com/weather/2026/12/21/storm-bring-snow-rain-across-parts-us-amid-christmas-travel/",
-        "https://www.fox9.com/weather/minnesota-weather-forecast-winter-storm-watch-dec-21-2026"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmz08LugKfQIPiOm_2LGCg_n3DFOlLl4wrMnlvelTTDfDar8CNN46OU_65h10",
-      "image_credit": "FOX Weather",
-      "news": [
-        {
-          "url": "https://www.foxweather.com/weather-news/christmas-week-storm-travel-over-35-states-snow-severe-storms-flooding",
-          "title": "Christmas week storm to impact travel across 35+ states, triggering snow, severe storms and flooding",
-          "publisher": "FOX Weather",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmz08LugKfQIPiOm_2LGCg_n3DFOlLl4wrMnlvelTTDfDar8CNN46OU_65h10"
-        },
-        {
-          "url": "https://www.washingtonpost.com/weather/2026/12/21/storm-bring-snow-rain-across-parts-us-amid-christmas-travel/",
-          "title": "A widespread storm will bring preholiday hazards. See a region-by-region forecast.",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpl1UfXLHVu9BNAVwy2m6wnZKR8sE1PpqsA5aeAbNd0xyPHCwc7hu2qGh5rLg"
-        },
-        {
-          "url": "https://www.fox9.com/weather/minnesota-weather-forecast-winter-storm-watch-dec-21-2026",
-          "title": "Minnesota weather: Winter storm warning issued for Wednesday into Thursday",
-          "publisher": "FOX 9 Minneapolis-St. Paul",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaF8UZuQCxyzcv8besmDmMlyT28Nw69b8xbfOn7CF1W24c5BiXyUk4IMhM8-I"
-        }
-      ]
-    },
-    {
-      "query": "marshals",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-21T18:50:00Z",
-      "related_news_urls": [
-        "https://people.com/marshals-star-brecken-merrill-says-no-longer-acting-tate-dutton-playing-him-since-age-9-exclusive-12379637",
-        "https://www.yahoo.com/entertainment/tv/article/yellowstone-actor-brecken-merrill-says-hes-playing-himself-as-tate-dutton-on-marshals-152536200.html",
-        "https://www.imdb.com/news/ni66161863/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgkjidbst4S1a5oyNH1cZNzuEWaijNRGoTzPzTHO68iaPoBh6gfCEFAYfwAfo",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/marshals-star-brecken-merrill-says-no-longer-acting-tate-dutton-playing-him-since-age-9-exclusive-12379637",
-          "title": "‘Marshals’ Star Brecken Merrill Says He’s No Longer ‘Acting’ as Tate Dutton After Playing Him Since Age 9 (Exclusive)",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgkjidbst4S1a5oyNH1cZNzuEWaijNRGoTzPzTHO68iaPoBh6gfCEFAYfwAfo"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/article/yellowstone-actor-brecken-merrill-says-hes-playing-himself-as-tate-dutton-on-marshals-152536200.html",
-          "title": "‘Yellowstone’ actor Brecken Merrill says he’s playing himself as Tate Dutton on ‘Marshals’",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWHZeCUp2AE9SZkyyCwX3U6QfUC07wqqrw0NN_y-I1_-ixd3DWM2-wAvFIUGY"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66161863/",
-          "title": "‘Yellowstone’ & ‘Marshals’ Star Brecken Merrill Reveals What His Relationship With Luke Grimes Is Really Like Off Screen",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScCCfSm4eiPZh3zxJDXrZ5cIBcG7AoixrvEUfeMeYWlsIhwydhGqy1aTVAXFY"
-        }
-      ]
-    },
-    {
-      "query": "apple siri class action deadline",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-21T18:50:00Z",
-      "related_news_urls": [
-        "https://www.foxbusiness.com/markets/how-claim-share-apples-250m-siri-settlement",
-        "https://tech.yahoo.com/phones/breaking-news/article/today-is-the-last-day-for-iphone-owners-to-claim-up-to-95-in-the-apple-smartphone-settlement-151406283.html",
-        "https://www.usatoday.com/story/money/personal-finance/income/2026/12/20/apple-settlement-for-iphone-owners/93309785007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFI0hfGz3xkIYWKMm6LaSGv-BOBvMhBejEJTLmTrghc6_0UUFAFXAsK9HENpk",
-      "image_credit": "Fox Business",
-      "news": [
-        {
-          "url": "https://www.foxbusiness.com/markets/how-claim-share-apples-250m-siri-settlement",
-          "title": "How to claim a share of Apple’s $250M Siri settlement",
-          "publisher": "Fox Business",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFI0hfGz3xkIYWKMm6LaSGv-BOBvMhBejEJTLmTrghc6_0UUFAFXAsK9HENpk"
-        },
-        {
-          "url": "https://tech.yahoo.com/phones/breaking-news/article/today-is-the-last-day-for-iphone-owners-to-claim-up-to-95-in-the-apple-smartphone-settlement-151406283.html",
-          "title": "Today is the last day for iPhone owners to claim up to $95 in the Apple smartphone settlement",
-          "publisher": "Yahoo Tech",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn_YNUheqdzYrnvBFGAcWd2VHGiqrVveoLFVpnqM0eTEm0uDPlu_ProCSsNss"
-        },
-        {
-          "url": "https://www.usatoday.com/story/money/personal-finance/income/2026/12/20/apple-settlement-for-iphone-owners/93309785007/",
-          "title": "Own one of these iPhones? Claim your share of Apple's $250M",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi056vKDOONN70G4T6WgomumLm_j8Fr7ahenUXrb_7EkzYCDmeLahXsaVD9tM"
-        }
-      ]
-    },
-    {
-      "query": "brittany mahomes",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T18:40:00Z",
-      "related_news_urls": [
-        "https://people.com/brittany-patrick-mahomes-best-time-chiefs-holiday-party-meet-santa-12401905",
-        "https://www.kansascity.com/sports/spt-columns-blogs/for-petes-sake/article318645427.html",
-        "https://sports.yahoo.com/nfl/articles/mahomes-finds-family-focus-bengals-173125245.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTh_ByysUTG3lnWSmujeayisq_oIFJiDPBPhlorWE9OD9E4EV5x_93_SF290vw",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/brittany-patrick-mahomes-best-time-chiefs-holiday-party-meet-santa-12401905",
-          "title": "Brittany and Patrick Mahomes’ 3 Kids Have the ‘Best Time’ Meeting Santa at the Kansas City Chiefs’ Holiday Party",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTh_ByysUTG3lnWSmujeayisq_oIFJiDPBPhlorWE9OD9E4EV5x_93_SF290vw"
-        },
-        {
-          "url": "https://www.kansascity.com/sports/spt-columns-blogs/for-petes-sake/article318645427.html",
-          "title": "The Chiefs' team Christmas party included silly photos, ugly sweaters and Santa",
-          "publisher": "Kansas City Star",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSFDXspY_VP1oGyF2hFmuUZzT3Jn2E-8Fy0-vJ-jkLlpm5A68npyl3xTnUM80"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/mahomes-finds-family-focus-bengals-173125245.html",
-          "title": "Mahomes Finds Family Focus After Bengals Loss",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdxafzDnlhe8cl9j-WbwDweQfqtoQFBDvjWneYYe40j767g6KBdoEUpcqIBwI"
-        }
-      ]
-    },
-    {
-      "query": "summer house trailer",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T18:40:00Z",
-      "related_news_urls": [
-        "https://deadline.com/gallery/summer-house-season-11-cast-photos-bravo/",
-        "https://www.bravotv.com/the-daily-dish/summer-house-season-11-trailer-lindsay-hubbard-joe-bradley-romance-first-look",
-        "https://www.yahoo.com/entertainment/tv/articles/summer-house-returns-more-spice-180000393.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHpis0mFk8bsSNLgqqhl-nqQbqOqGu4Jum-pCKOYdyJO4hUICsics87kaHjcw",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/gallery/summer-house-season-11-cast-photos-bravo/",
-          "title": "‘Summer House’ Season 11 Cast Photos, Trailer & Premiere Date Set At Bravo",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHpis0mFk8bsSNLgqqhl-nqQbqOqGu4Jum-pCKOYdyJO4hUICsics87kaHjcw"
-        },
-        {
-          "url": "https://www.bravotv.com/the-daily-dish/summer-house-season-11-trailer-lindsay-hubbard-joe-bradley-romance-first-look",
-          "title": "Summer House Season 11 Trailer: See First Look at Lindsay & Joe Bradley — and Carl's Reaction",
-          "publisher": "Bravo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-0eoF3zNytqEFvCMO51fba5GpyN9N9RKX-qodj50d91YroiT8IWJz-S0PRTA"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/summer-house-returns-more-spice-180000393.html",
-          "title": "‘Summer House’ Returns With More Spice As Bravo Unveils Trailer & Sets Premiere For Season 11",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzmmSsqeM92wqUxgW4PXakyKP95je7K05WDepxPHsxSIv_pjQNYFbDDdjDggQ"
-        }
-      ]
-    },
-    {
-      "query": "hannah brown",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T18:40:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/news/videos/hannah-brown-celebrates-winning-hulus-130321629.html",
-        "https://deadline.com/2026/12/the-circle-season-8-winner-hulu-1237254770/",
-        "https://cwibc.co.id/en/circle-us-season-winners"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzs1l1IhWW4Ycw9IIjKtYeJLNFNAWxsArKYuBTpY4CInz5FaHIswWkin7jKsQ",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/news/videos/hannah-brown-celebrates-winning-hulus-130321629.html",
-          "title": "Hannah Brown celebrates winning Hulu's 'The Circle'",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzs1l1IhWW4Ycw9IIjKtYeJLNFNAWxsArKYuBTpY4CInz5FaHIswWkin7jKsQ"
-        },
-        {
-          "url": "https://deadline.com/2026/12/the-circle-season-8-winner-hulu-1237254770/",
-          "title": "‘The Circle’ Season 8 Crowns Winner On Hulu",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6EnhpvS8G22PvniaSNkg-qEhAyNwgSXFGLH7FQRqHtYIctG8sqZZOqfcvz78"
-        },
-        {
-          "url": "https://cwibc.co.id/en/circle-us-season-winners",
-          "title": "The Circle US Crowns Seven Winners Across Netflix Seasons",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtUcnUFg1vu-N6184WPhHJxsXnTi6kGEjspGpHh5fCsvA7_3ur04AgrRxRrsk"
-        }
-      ]
-    },
-    {
-      "query": "isabel may",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T18:40:00Z",
-      "related_news_urls": [
-        "https://www.seattletimes.com/entertainment/movies/mr-irrelevant-review-david-corenswet-charms-in-so-so-biopic/",
-        "https://www.cbssports.com/nfl/news/story-of-giants-underdog-john-tuggle-hits-the-big-screen-in-new-film-mr-irrelevant/",
-        "https://www.hollywoodreporter.com/movies/movie-reviews/mr-irrelevant-review-david-corenswet-1236780252/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6PrIMiJ_G610ryYGj8ta-CrX1IvTg06ZsqVmUb42G04rZ66jenLSFjvgUGq0",
-      "image_credit": "The Seattle Times",
-      "news": [
-        {
-          "url": "https://www.seattletimes.com/entertainment/movies/mr-irrelevant-review-david-corenswet-charms-in-so-so-biopic/",
-          "title": "‘Mr. Irrelevant’ is exactly what you’d expect — for better or worse | Review",
-          "publisher": "The Seattle Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6PrIMiJ_G610ryYGj8ta-CrX1IvTg06ZsqVmUb42G04rZ66jenLSFjvgUGq0"
-        },
-        {
-          "url": "https://www.cbssports.com/nfl/news/story-of-giants-underdog-john-tuggle-hits-the-big-screen-in-new-film-mr-irrelevant/",
-          "title": "Story of Giants underdog John Tuggle hits the big screen in new film 'Mr. Irrelevant'",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1pMBQZzdyFmJr2KBsLPiIdGEr1qe66oMPXnMev7CX3fLoe3ryisKj4hbqdz0"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/movies/movie-reviews/mr-irrelevant-review-david-corenswet-1236780252/",
-          "title": "‘Mr. Irrelevant’ Review: A Winning David Corenswet Makes Football Tearjerker More Than the Sum of Its Disease-of-the-Week Parts",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2irT8l4e6tJniaIEt0JlAFb51iJz94EtK0YY9vXh8jTLRli6zzOXKhHy0wv4"
-        }
-      ]
-    },
-    {
-      "query": "opus 5.6",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-21T18:30:00Z",
-      "related_news_urls": [
-        "https://www.anthropic.com/news/updating-claudes-constitution",
-        "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-        "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDaaDoPTRyx9B8zFmT2rpF8aVhGqCRtQP4MK5n9m4hlKe_1adKfADn_qJUcPA",
-      "image_credit": "Anthropic",
-      "news": [
-        {
-          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-          "title": "Updating Claude’s constitution",
-          "publisher": "Anthropic",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDaaDoPTRyx9B8zFmT2rpF8aVhGqCRtQP4MK5n9m4hlKe_1adKfADn_qJUcPA"
-        },
-        {
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-          "title": "Anthropic debuts new models with controversial restrictions on AI research",
-          "publisher": "The Verge",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgFyn-Ut-RW4D1GI0vo1UdNJSKte_iKxRtfwlELPOnuvsOnY4jbh6hn4PiO_o"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "title": "Anthropic to block Claude from being used to pretrain new AI models",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_vY8SIjH6w6xYGNvClbHHdvEleSISODdTMjf47craVcqsolojBBXFe6Ne1-w"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8xVL8zM_lCFVKWOcc_RVofKRxNPywWJNxEy391EoYi3uYwR04sajiT6DxbQw"
         }
       ]
     }
