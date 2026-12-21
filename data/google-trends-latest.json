@@ -3,9 +3,254 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-21T00:49:54.721688Z",
+  "checked_at": "2026-12-21T01:05:02.923285Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "nfl standings cowboys",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-21T00:50:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50841379/pickens-benched-1st-series-disciplinary-reasons",
+        "https://www.dallasnews.com/sports/cowboys/article/cowboys-wr-george-pickens-benched-opening-series-22590585.php",
+        "https://sports.yahoo.com/nfl/breaking-news/article/cowboys-bench-george-pickens-for-opening-drive-vs-rams-over-discipline-issue-as-playoff-hopes-dwindle-221214111.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_HNGqbn83NMAWYiJvFcpa3BEkDW9xlrHqF9gE6Cik_ZOq5nDk3qA2zF1u-uU",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50841379/pickens-benched-1st-series-disciplinary-reasons",
+          "title": "Source: Cowboys' George Pickens benched for 1st series for disciplinary reasons",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_HNGqbn83NMAWYiJvFcpa3BEkDW9xlrHqF9gE6Cik_ZOq5nDk3qA2zF1u-uU"
+        },
+        {
+          "url": "https://www.dallasnews.com/sports/cowboys/article/cowboys-wr-george-pickens-benched-opening-series-22590585.php",
+          "title": "Cowboys WR George Pickens benched for opening series vs. Rams",
+          "publisher": "Dallas News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGjU4hDlfvma4xyjVkJOcuyiIEy22fxFKzIgcusADvFiUuBQUGXO_NSVZKiWA"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/breaking-news/article/cowboys-bench-george-pickens-for-opening-drive-vs-rams-over-discipline-issue-as-playoff-hopes-dwindle-221214111.html",
+          "title": "Cowboys bench George Pickens for opening drive vs. Rams over discipline issue as playoff hopes dwindle",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyC45_KodU3fX_ZsB3DxTSnJyYadUUEQSXsR_90FB4TD_48mw9trGfy9FDoFE"
+        }
+      ]
+    },
+    {
+      "query": "broncos nfl standings",
+      "approx_searches": "200000+",
+      "published_at": "2026-12-21T00:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
+        "https://www.cbssports.com/nfl/news/nfl-week-15-winners-losers-panthers-jaguars-hot-seat-coaches-reach-new-lows/",
+        "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm7NPeIbGooTnJtsOoi6fI_bakEpHQs2gta-ohai-J0pcE1vkQc_x1dypfxcc",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
+          "title": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm7NPeIbGooTnJtsOoi6fI_bakEpHQs2gta-ohai-J0pcE1vkQc_x1dypfxcc"
+        },
+        {
+          "url": "https://www.cbssports.com/nfl/news/nfl-week-15-winners-losers-panthers-jaguars-hot-seat-coaches-reach-new-lows/",
+          "title": "NFL Week 15 winners and losers: Panthers, Jaguars clinch divisions while hot-seat coaches reach new lows",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1Ww3jDL3zQ3LfgD_jQ7xiMbRXsQ_eZXqwO0r1TizkFK9FNHnyR5fctcphrxE"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games",
+          "title": "2026 NFL season, Week 15: What We Learned from Sunday's games",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpnTUvnUZjRnKsQx8b8qp7d0jdJ7-uSX16SnSDfRSWs7bckl85WVAtvQmoyG4"
+        }
+      ]
+    },
+    {
+      "query": "nfl standings rams",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-21T00:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/where-rams-nfc-wild-card-003117457.html",
+        "https://www.turfshowtimes.com/los-angeles-rams-nfl-playoffs/157238/nfc-playoff-picture-rams-wild-card-standings-week-15",
+        "https://www.usatoday.com/story/sports/nfl/rams/2026/12/20/rams-nfl-playoff-picture-week-15/93322241007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPO32p87QM64jpm_cbIBifcCaQwgG_nfItuFp3dssGoHManmZRqoLP54gu1mA",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/where-rams-nfc-wild-card-003117457.html",
+          "title": "Where are the Rams in the NFC Wild Card standings after Week 15?",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPO32p87QM64jpm_cbIBifcCaQwgG_nfItuFp3dssGoHManmZRqoLP54gu1mA"
+        },
+        {
+          "url": "https://www.turfshowtimes.com/los-angeles-rams-nfl-playoffs/157238/nfc-playoff-picture-rams-wild-card-standings-week-15",
+          "title": "NFC playoff picture: Where the Rams are in the NFC Wild Card standings right now",
+          "publisher": "Turf Show Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ64wv6taM2xhqmF-yfwEhlR9LtV_98f-yInw6rJ4BkNI4ce52kGPNi6w1A8cw"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/nfl/rams/2026/12/20/rams-nfl-playoff-picture-week-15/93322241007/",
+          "title": "Can the Rams still make the playoffs? Week 15 playoff picture for LA",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwXG2SyQOvRp6F9YBOI1NbVzahbfb7U7DRQNlHOL6_GwKhZshpKUh7PtZKIHo"
+        }
+      ]
+    },
+    {
+      "query": "netflix thriller streaming charts",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-21T00:40:00Z",
+      "related_news_urls": [
+        "https://movieweb.com/the-body-netflix-nielsen-ratings-december-2026/",
+        "https://www.osvnews.com/netflix-drama-series-the-body-draws-protests/",
+        "https://theconversation.com/a-century-before-netflixs-the-body-pentecostal-women-were-among-serpent-handlings-fiercest-defenders-even-as-church-leaders-turned-against-it-298693"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbqZM3MyPHvK8LSlHG4nAC7w0srbhphUXCeCbqzUjelSviNEnGudCloT05vEc",
+      "image_credit": "MovieWeb",
+      "news": [
+        {
+          "url": "https://movieweb.com/the-body-netflix-nielsen-ratings-december-2026/",
+          "title": "Netflix's (Very) R-Rated 8-Part Thriller Remains One of the Biggest Shows on Streaming",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbqZM3MyPHvK8LSlHG4nAC7w0srbhphUXCeCbqzUjelSviNEnGudCloT05vEc"
+        },
+        {
+          "url": "https://www.osvnews.com/netflix-drama-series-the-body-draws-protests/",
+          "title": "Netflix drama series ‘The Body’ draws protests",
+          "publisher": "OSV News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWAh6VZB2KLph4yPLEu006wDQ4wG1gu0ZtG1f8ETiyUh87djD4FPwKHBSCako"
+        },
+        {
+          "url": "https://theconversation.com/a-century-before-netflixs-the-body-pentecostal-women-were-among-serpent-handlings-fiercest-defenders-even-as-church-leaders-turned-against-it-298693",
+          "title": "A century before Netflix’s ‘The Body,’ Pentecostal women were among serpent handling’s fiercest defenders, even as church leaders turned against it",
+          "publisher": "The Conversation",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT8eEMCF8hQ4_iDEDePu1pKAb0xJHlj0JbRjpyfP8BBjkgu1-a0vyzboP3Lig"
+        }
+      ]
+    },
+    {
+      "query": "lions schedule",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-21T00:40:00Z",
+      "related_news_urls": [
+        "https://www.detroitlions.com/news/inactives-lions-at-vikings-vaki-pacheco-miller",
+        "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/20/lions-vikings-inactives-rookie-keith-abney-active/93325457007/",
+        "https://www.freep.com/story/sports/nfl/lions/2026/12/20/detroit-lions-inactives-minnesota-vikings/93324048007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTpRVa7DRfIhTzO0XVzK4v1O1icOVu1SAwlHKINp23Vfx_9Dg3h5Eyo0vs2O4",
+      "image_credit": "Detroit Lions",
+      "news": [
+        {
+          "url": "https://www.detroitlions.com/news/inactives-lions-at-vikings-vaki-pacheco-miller",
+          "title": "INACTIVES: Lions at Vikings",
+          "publisher": "Detroit Lions",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTpRVa7DRfIhTzO0XVzK4v1O1icOVu1SAwlHKINp23Vfx_9Dg3h5Eyo0vs2O4"
+        },
+        {
+          "url": "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/20/lions-vikings-inactives-rookie-keith-abney-active/93325457007/",
+          "title": "Lions rookie Keith Abney active against Vikings",
+          "publisher": "The Detroit News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVjMWjjyFSe6Na82VcYz2znHTJZGpQ2_MgQ4yOpY42grvj_7FEvWQRFmESlp8"
+        },
+        {
+          "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/20/detroit-lions-inactives-minnesota-vikings/93324048007/",
+          "title": "Lions inactives as Detroit is down two running backs vs Vikings",
+          "publisher": "Detroit Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7e6VBuJp-gDuP-sdWa7OxQenkcPGUPzQjJyO9fF5cJMomUoTGWF5JoF6ph6k"
+        }
+      ]
+    },
+    {
+      "query": "franklin arias",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T00:40:00Z",
+      "related_news_urls": [
+        "https://nesn.com/boston-red-sox/news/how-red-soxs-franklin-arias-could-change-plans-boston/5a6e38c515cd88fb2c393c92",
+        "https://sports.yahoo.com/mlb/articles/red-soxs-franklin-arias-hype-131123380.html",
+        "https://www.si.com/mlb/red-sox/onsi/red-sox-s-franklin-arias-hype-getting-louder-and-louder-after-2026-breakout-pat3"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3ESuugmTml4IRYGrQP3r1UJasdlmrQtjxU7EQEyQZ5Yu8-7C94MIEoej83Xc",
+      "image_credit": "NESN",
+      "news": [
+        {
+          "url": "https://nesn.com/boston-red-sox/news/how-red-soxs-franklin-arias-could-change-plans-boston/5a6e38c515cd88fb2c393c92",
+          "title": "How Red Sox's Franklin Arias Could Change Plans for Boston",
+          "publisher": "NESN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3ESuugmTml4IRYGrQP3r1UJasdlmrQtjxU7EQEyQZ5Yu8-7C94MIEoej83Xc"
+        },
+        {
+          "url": "https://sports.yahoo.com/mlb/articles/red-soxs-franklin-arias-hype-131123380.html",
+          "title": "Red Sox's Franklin Arias Hype Just Got a Major Boost",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjqBgAAFx5DlIHtLK9FAfwsSMXq7-UBUMmf99sa4vtrIthsewP5fMsvYHHPk8"
+        },
+        {
+          "url": "https://www.si.com/mlb/red-sox/onsi/red-sox-s-franklin-arias-hype-getting-louder-and-louder-after-2026-breakout-pat3",
+          "title": "Red Sox's Franklin Arias Hype Getting Louder and Louder After 2026 Breakout",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfcYFDf0mtrjn6Gre5X4NFhyCGvXOftcsF0_-sr-i2kHH7SWc0fg4vjbE42Ss"
+        }
+      ]
+    },
+    {
+      "query": "skip bayless",
+      "approx_searches": "200+",
+      "published_at": "2026-12-21T00:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50831941/indiana-hoosiers-curt-cignetti-cfp",
+        "https://sports.yahoo.com/college-football/articles/totally-bounds-joel-klatt-bashes-000018647.html",
+        "https://247sports.com/college/indiana/article/postgame-curt-cignetti-press-conference-indiana-iu-football-loss-at-byu-college-football-playoff-294584777/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTASJf0N7h3t408QfnaEt3pOffDowDjE3rCc02A7aVPD5PV7CxoULRJ1qnUiZg",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50831941/indiana-hoosiers-curt-cignetti-cfp",
+          "title": "Despite loss, Curt Cignetti and Indiana are here to stay",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTASJf0N7h3t408QfnaEt3pOffDowDjE3rCc02A7aVPD5PV7CxoULRJ1qnUiZg"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/totally-bounds-joel-klatt-bashes-000018647.html",
+          "title": "'Totally out of bounds': Joel Klatt bashes Paul Finebaum over Indiana take",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtE_YExtIw6hymtbYqLLNHbplQZ6SoFga8Ijqi-xd2jGkBbhUCE0-scAGq5ig"
+        },
+        {
+          "url": "https://247sports.com/college/indiana/article/postgame-curt-cignetti-press-conference-indiana-iu-football-loss-at-byu-college-football-playoff-294584777/",
+          "title": "Postgame: Curt Cignetti's press conference after Indiana's loss at BYU",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0SLXH9PWKCGtqyuI6C0IIjegC-G41kDVeln29StB-VE-W8VCcfltjJxHr9yk"
+        }
+      ]
+    },
     {
       "query": "south carolina vs notre dame",
       "approx_searches": "20000+",
@@ -42,13 +287,48 @@
       ]
     },
     {
+      "query": "nfl games tonight",
+      "approx_searches": "50000+",
+      "published_at": "2026-12-21T00:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
+        "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games",
+        "https://www.nytimes.com/athletic/live-blogs/nfl-week-15-scores-live-updates-standings-injuries-highlights/1UG42uaNzIx0/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsszndyLQih9M_9PPcNruatV_OBfKARo0s5_hQnGzOojhiZy3dEDDbmBv2Mx0",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
+          "title": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsszndyLQih9M_9PPcNruatV_OBfKARo0s5_hQnGzOojhiZy3dEDDbmBv2Mx0"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games",
+          "title": "2026 NFL season, Week 15: What We Learned from Sunday's games",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpnTUvnUZjRnKsQx8b8qp7d0jdJ7-uSX16SnSDfRSWs7bckl85WVAtvQmoyG4"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/live-blogs/nfl-week-15-scores-live-updates-standings-injuries-highlights/1UG42uaNzIx0/",
+          "title": "NFL Week 15 live scores and updates: Latest injury news, standings and highlights from today’s games - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXKL6-jfnuJtiYSZSVl-lk018kIV7o7iEIs_kHp7FswjM5HhcXFU_UR5Alp6U"
+        }
+      ]
+    },
+    {
       "query": "russo brothers",
       "approx_searches": "500+",
       "published_at": "2026-12-21T00:30:00Z",
       "related_news_urls": [
         "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/",
-        "https://ew.com/avengers-doomsday-stars-got-opposite-directions-from-russo-brothers-12400571",
-        "https://www.ign.com/articles/avengers-doomsdays-russo-brothers-would-contradict-each-other-while-directing-stars-say"
+        "https://www.thewrap.com/creative-content/movies/russo-brothers-opposing-directions-sebastian-stan-letitia-wright/",
+        "https://ew.com/avengers-doomsday-stars-got-opposite-directions-from-russo-brothers-12400571"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQWGwN-yiyFeyBpWjH_Y8M8AXx9N1eLZ_pMkcBmI3xE2Rrx-WjiK-aCAyfT0M",
       "image_credit": "Variety",
@@ -61,298 +341,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQWGwN-yiyFeyBpWjH_Y8M8AXx9N1eLZ_pMkcBmI3xE2Rrx-WjiK-aCAyfT0M"
         },
         {
+          "url": "https://www.thewrap.com/creative-content/movies/russo-brothers-opposing-directions-sebastian-stan-letitia-wright/",
+          "title": "Sebastian Stan, Letitia Wright Say Russo Brothers Gave Them Conflicting Directions",
+          "publisher": "TheWrap",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8lNOAnzIQ70FnIZ4iuNHjWrnxQ7-SOJooONoE33airtw58zikp2MT4MgI0h4"
+        },
+        {
           "url": "https://ew.com/avengers-doomsday-stars-got-opposite-directions-from-russo-brothers-12400571",
           "title": "‘Avengers: Doomsday’ stars recall getting conflicting directions from the Russo brothers",
           "publisher": "Entertainment Weekly",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlLe_zQwqCvTXSvuqkuTgm4GboDjiOMytYYW1ttduL124izKnwP6QNWNr8JkQ"
-        },
-        {
-          "url": "https://www.ign.com/articles/avengers-doomsdays-russo-brothers-would-contradict-each-other-while-directing-stars-say",
-          "title": "'Don't Listen to Him' — Avengers: Doomsday Stars Describe Contradictory Direction From the Russo Brothers, Say One Would Ask to 'Do One Thing' and the Other Would Request 'the Oppo",
-          "publisher": "IGN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJxmlCCjGa1arxaUjm06J83Ab60EhpKUJ5vnLhqXbZXTRmYjat9VBvoy2QeMc"
-        }
-      ]
-    },
-    {
-      "query": "cardinals standings nfl",
-      "approx_searches": "200000+",
-      "published_at": "2026-12-21T00:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
-        "https://www.cbssports.com/nfl/news/nfl-week-15-grades-2026-bengals-panthers-steelers/",
-        "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm7NPeIbGooTnJtsOoi6fI_bakEpHQs2gta-ohai-J0pcE1vkQc_x1dypfxcc",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
-          "title": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm7NPeIbGooTnJtsOoi6fI_bakEpHQs2gta-ohai-J0pcE1vkQc_x1dypfxcc"
-        },
-        {
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-15-grades-2026-bengals-panthers-steelers/",
-          "title": "NFL Week 15 grades for every team: Bengals fail badly against Panthers, Steelers struggle in ugly tie with",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0VHguiCAObliHeJuRapiCWceKp2s8hU4gFtv44Hb3olrMOtf82N1srTfHtD0"
-        },
-        {
-          "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games",
-          "title": "2026 NFL season, Week 15: What We Learned from Sunday's games",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpnTUvnUZjRnKsQx8b8qp7d0jdJ7-uSX16SnSDfRSWs7bckl85WVAtvQmoyG4"
-        }
-      ]
-    },
-    {
-      "query": "jets standings nfl",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-21T00:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50821272/new-york-jets-aaron-glenn-future",
-        "https://www.profootballrumors.com/2026/12/aaron-glenn-not-certain-to-be-fired-at-seasons-end",
-        "https://bleacherreport.com/articles/25546928-new-nfl-rumors-aaron-glenns-jets-hot-seat-potential-impact-respectable-finish-season"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTr0qwjCjBdnFQL_RZQ8GgwDIz6qG7-el7KGSSn5wc6FydtZg_SiDFcwTTD0aQ",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50821272/new-york-jets-aaron-glenn-future",
-          "title": "Will Aaron Glenn's record overshadow Jets' recent progress, cost him his job?",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTr0qwjCjBdnFQL_RZQ8GgwDIz6qG7-el7KGSSn5wc6FydtZg_SiDFcwTTD0aQ"
-        },
-        {
-          "url": "https://www.profootballrumors.com/2026/12/aaron-glenn-not-certain-to-be-fired-at-seasons-end",
-          "title": "Aaron Glenn Not Certain To Be Fired At Season’s End",
-          "publisher": "NFL Rumors - ProFootballRumors.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBlMOekbSsTSVVZ7PhBPzhFR9MMHUuq1P4ZHnLH9lG13BcLNyCHXUveKej1Tc"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25546928-new-nfl-rumors-aaron-glenns-jets-hot-seat-potential-impact-respectable-finish-season",
-          "title": "New NFL Rumors on Aaron Glenn's Jets Hot Seat, Potential Impact of 'Respectable' Finish to Season",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4zEAPrDkcFD9c_RGX6CSQIDCP5ksu03-B2x15FYl6Qs6hVvr1E-XZjoh0978"
-        }
-      ]
-    },
-    {
-      "query": "troy franklin",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T00:20:00Z",
-      "related_news_urls": [
-        "https://www.denverbroncos.com/news/he-made-the-most-important-play-of-the-game-wr-troy-franklin-stays-ready-for-opportunity-hauls-in-key-catch-to-help-earn-win-vs-jets",
-        "https://www.nfl.com/news/how-the-broncos-extended-an-nfl-record-by-hitting-an-unlikely-target",
-        "https://www.denverpost.com/2026/12/13/troy-franklin-bo-nix-broncos-jets-score-nfl-week-14/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUlkPlSHZI9w9loot1vzc06Jyr9HvKfpKXuOmBzLYwmFzvJ_n1ou8kWsVYlSE",
-      "image_credit": "Denver Broncos",
-      "news": [
-        {
-          "url": "https://www.denverbroncos.com/news/he-made-the-most-important-play-of-the-game-wr-troy-franklin-stays-ready-for-opportunity-hauls-in-key-catch-to-help-earn-win-vs-jets",
-          "title": "'He made the most important play of the game': WR Troy Franklin stays ready for opportunity, hauls in key catch to help earn win vs. Jets",
-          "publisher": "Denver Broncos",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUlkPlSHZI9w9loot1vzc06Jyr9HvKfpKXuOmBzLYwmFzvJ_n1ou8kWsVYlSE"
-        },
-        {
-          "url": "https://www.nfl.com/news/how-the-broncos-extended-an-nfl-record-by-hitting-an-unlikely-target",
-          "title": "How the Broncos extended an NFL record by hitting an unlikely target",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0Iv5XhvIrkFfdoFR8YBYiVNkja9DtJzGosEFIovPKKcAmGtygutio0yuE0CE"
-        },
-        {
-          "url": "https://www.denverpost.com/2026/12/13/troy-franklin-bo-nix-broncos-jets-score-nfl-week-14/",
-          "title": "Renck: Broncos’ unselfish Troy Franklin becomes a star after becoming a meme with pass off helmet",
-          "publisher": "The Denver Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzIBwX7qqvVzn49JD0vGldB4fFci6wOuxi5nw1J2RlfU_-LUfJ5kzl2HYNsw0"
-        }
-      ]
-    },
-    {
-      "query": "kirk cousins stats",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-21T00:20:00Z",
-      "related_news_urls": [
-        "https://www.detroitlions.com/news/lions-at-vikings-how-to-watch-listen-and-follow-2026",
-        "https://www.cbssports.com/betting/news/nfl-dfs-vikings-lions-daily-fantasy-picks-lineup-advice-sunday-night-football-strategy/",
-        "https://www.elpasotimes.com/story/sports/football/nfl/2026/12/20/who-plays-on-sunday-night-football-tonight-vikings-vs-lions-rivalry-new-uniforrms/93321398007/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbADn0SENwPtmMxYYqbBC3JdLvFbMharocN_MhN-GcG5uZNIShVTnaqp-Czfk",
-      "image_credit": "Detroit Lions",
-      "news": [
-        {
-          "url": "https://www.detroitlions.com/news/lions-at-vikings-how-to-watch-listen-and-follow-2026",
-          "title": "Lions at Vikings: How to watch, listen and follow",
-          "publisher": "Detroit Lions",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbADn0SENwPtmMxYYqbBC3JdLvFbMharocN_MhN-GcG5uZNIShVTnaqp-Czfk"
-        },
-        {
-          "url": "https://www.cbssports.com/betting/news/nfl-dfs-vikings-lions-daily-fantasy-picks-lineup-advice-sunday-night-football-strategy/",
-          "title": "NFL DFS, Vikings vs. Lions: Top daily Fantasy picks, lineup advice for 'Sunday Night Football'",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0sSrJzwK9XcjmZmxyyBsipwHwNil5R5ittnN1NLF8oZrNNomhbwk8jx-Joe0"
-        },
-        {
-          "url": "https://www.elpasotimes.com/story/sports/football/nfl/2026/12/20/who-plays-on-sunday-night-football-tonight-vikings-vs-lions-rivalry-new-uniforrms/93321398007/",
-          "title": "Sunday Night Football tonight: Lions, Vikings in NFC North showdown",
-          "publisher": "El Paso Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-TGwafSmDNeaMPrW24fsDdwpbtFrMr-HjJ5WYqpt1AvuhRzgRNVoXA9P0GW8"
-        }
-      ]
-    },
-    {
-      "query": "detroit lions schedule",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T00:20:00Z",
-      "related_news_urls": [
-        "https://www.prideofdetroit.com/detroit-lions-news/185943/detroit-lions-week-15-inactives-minnesota-vikings",
-        "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/20/lions-vikings-inactives-rookie-keith-abney-active/93325457007/",
-        "https://www.freep.com/story/sports/nfl/lions/2026/12/20/detroit-lions-inactives-minnesota-vikings/93324048007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-tuMgAuy8a8dSI57N3ReWQ9L6kB5EFE9G0kNVFQkYesjk2fmMAgPWdLNjep4",
-      "image_credit": "Pride Of Detroit",
-      "news": [
-        {
-          "url": "https://www.prideofdetroit.com/detroit-lions-news/185943/detroit-lions-week-15-inactives-minnesota-vikings",
-          "title": "Lions inactives: Who’s in, who’s out vs. Vikings",
-          "publisher": "Pride Of Detroit",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-tuMgAuy8a8dSI57N3ReWQ9L6kB5EFE9G0kNVFQkYesjk2fmMAgPWdLNjep4"
-        },
-        {
-          "url": "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/20/lions-vikings-inactives-rookie-keith-abney-active/93325457007/",
-          "title": "Lions rookie Keith Abney active against Vikings",
-          "publisher": "The Detroit News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVjMWjjyFSe6Na82VcYz2znHTJZGpQ2_MgQ4yOpY42grvj_7FEvWQRFmESlp8"
-        },
-        {
-          "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/20/detroit-lions-inactives-minnesota-vikings/93324048007/",
-          "title": "Lions inactives as Detroit is down two running backs vs Vikings",
-          "publisher": "Detroit Free Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7e6VBuJp-gDuP-sdWa7OxQenkcPGUPzQjJyO9fF5cJMomUoTGWF5JoF6ph6k"
-        }
-      ]
-    },
-    {
-      "query": "are the cowboys eliminated from the playoffs",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-21T00:20:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/cowboys-eliminated-playoff-contention-week-170000366.html",
-        "https://www.dallascowboys.com/news/dak-prescott-keeping-focus-on-beating-the-rams-with-playoff-chances-on-the-line",
-        "https://www.usatoday.com/story/sports/nfl/cowboys/2026/12/20/cowboys-playoff-picture-eliminated/93322453007/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlGZVoT593xdsXZ3LI4ExgPcWKH1wK8qcMpjakW-nWflkDEAhcss5v7oEUhtk",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/cowboys-eliminated-playoff-contention-week-170000366.html",
-          "title": "How the Cowboys can be eliminated from playoff contention in Week 15",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlGZVoT593xdsXZ3LI4ExgPcWKH1wK8qcMpjakW-nWflkDEAhcss5v7oEUhtk"
-        },
-        {
-          "url": "https://www.dallascowboys.com/news/dak-prescott-keeping-focus-on-beating-the-rams-with-playoff-chances-on-the-line",
-          "title": "Dak Prescott keeping focus on beating the Rams with playoff chances on the line",
-          "publisher": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtjY2zlFbM76F6gdJ1ig2RX3teC_w9_eDvO3-ewn-6lWu64uFM7wGlX1G5Iho"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/nfl/cowboys/2026/12/20/cowboys-playoff-picture-eliminated/93322453007/",
-          "title": "Cowboys playoff hopes crushed as Dallas officially eliminated after Week 15",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShka7Y9_XrBKY-Ub_xZOTnfuRX6aoVbTPsY_zfVaw_Lmlv4ysfVAMKwNUTHcM"
-        }
-      ]
-    },
-    {
-      "query": "denver broncos game today",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T00:20:00Z",
-      "related_news_urls": [
-        "https://www.denverbroncos.com/news/broncos-announce-inactive-players-for-week-15-game-vs-raiders",
-        "https://www.milehighreport.com/denver-broncos-injuries/196184/broncos-vs-raiders-injury-report-week-15",
-        "https://denversports.com/nfl/denver-broncos/broncos-cooper-raiders"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0-tgoaEo_Sq2duAsDnYs2lWsJ8aF_1dKDcpGVEHJqakLMgU32Su_dhJHpseg",
-      "image_credit": "Denver Broncos",
-      "news": [
-        {
-          "url": "https://www.denverbroncos.com/news/broncos-announce-inactive-players-for-week-15-game-vs-raiders",
-          "title": "Broncos announce inactive players for Week 15 game vs. Raiders",
-          "publisher": "Denver Broncos",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0-tgoaEo_Sq2duAsDnYs2lWsJ8aF_1dKDcpGVEHJqakLMgU32Su_dhJHpseg"
-        },
-        {
-          "url": "https://www.milehighreport.com/denver-broncos-injuries/196184/broncos-vs-raiders-injury-report-week-15",
-          "title": "Broncos vs. Raiders practice participation report: Friday",
-          "publisher": "Mile High Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoLpSbGRckvmaVgh0Lu-NEUrMYJOn5t8PCElahqu0HgPozzTRyWkVBjVhNy3I"
-        },
-        {
-          "url": "https://denversports.com/nfl/denver-broncos/broncos-cooper-raiders",
-          "title": "Broncos won't have Jonathon Cooper against Raiders – Denver Sports",
-          "publisher": "Denver Sports 104.3 The Fan",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTM-zWMc24CwuL0vfnNI0Q-KM3XMXZHLyU7k1471AlDPNoOAYWCEKP6opFsWw"
-        }
-      ]
-    },
-    {
-      "query": "warriors vs bucks",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-21T00:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/bucks-try-snap-six-game-235436436.html",
-        "https://www.si.com/nba/bucks/onsi/curry-jaquez-ament-s-status-for-bucks-warriors-injuries-odds-how-to-watch-starters-01maakzn4j67",
-        "https://pickdawgz.com/nba-picks/warriors-vs-bucks-prediction-12-20-2026-nba-picks-today/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNMC-lQvLiZUoFHJ8Ou8KCFg9rr9cjcR316nC_P-h6SsVfsaEEOzUJYjRgKNA",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/bucks-try-snap-six-game-235436436.html",
-          "title": "Bucks try to snap six-game losing streak vs. Warriors",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNMC-lQvLiZUoFHJ8Ou8KCFg9rr9cjcR316nC_P-h6SsVfsaEEOzUJYjRgKNA"
-        },
-        {
-          "url": "https://www.si.com/nba/bucks/onsi/curry-jaquez-ament-s-status-for-bucks-warriors-injuries-odds-how-to-watch-starters-01maakzn4j67",
-          "title": "Curry, Jaquez & Ament's status for Bucks-Warriors: Injuries, Odds, How to Watch & Starters",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWt9oKmDKNdCJQZJt-5dVjM40bCYdOhZogkapzn5HRJtw_CXSSCFfl3Juvddg"
-        },
-        {
-          "url": "https://pickdawgz.com/nba-picks/warriors-vs-bucks-prediction-12-20-2026-nba-picks-today/",
-          "title": "Warriors vs Bucks Prediction 12/20/2026 NBA Picks Today",
-          "publisher": "PickDawgz",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgtXliGQyAVUFXNBO_dxlEm_FgmbWR65lbgK8Qnf582uEZDlBBUKqEdOelpyM"
         }
       ]
     }
