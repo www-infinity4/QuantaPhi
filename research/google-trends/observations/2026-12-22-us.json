@@ -3,356 +3,340 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-22T17:44:47.491023Z",
+  "checked_at": "2026-12-22T22:32:42.258733Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "fenerbahçe - 24 erzincanspor",
+      "query": "nasdaq composite",
       "approx_searches": "500+",
-      "published_at": "2026-12-22T17:20:00Z",
+      "published_at": "2026-12-22T22:10:00Z",
       "related_news_urls": [
-        "https://www.fanatik.com.tr/fenerbahce/live-fenerbahce-erzincanspor-maci-canli-anlatim-fb-erz-maci-kadrolari-skoru-ve-istatistikleri-turkiye-2649086",
-        "https://www.ntvspor.net/futbol/galeri-fenerbahcede-erzincanspor-macina-saatler-kala-8-futbolcu-icin-flas-karar-hicbiri-oynayamayacak-435225",
-        "https://www.aspor.com.tr/turkiye-kupasi/kupatv/turkiye-kupasi/emre-belozogludan-izinli-oyuncular-icin-aciklama-izle"
+        "https://finance.yahoo.com/markets/stocks/articles/nasdaq-composite-today-investors-know-142002784.html",
+        "https://www.marketscreener.com/news/markets-at-a-glance-nasdaq-composite-index-rose-1-5-percent-on-wednesday-ce7850dcde88f02c",
+        "https://thedefiant.io/frontier/markets/nasdaq-composite-erases-2026-gains-as-nvidia-falls"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6KRz6F-Kt2t-l2If9gpy4Ui9ZqnX-5aEC1eXDh4v-28T_bbfq2lMXQ-yvPvw",
-      "image_credit": "Fanatik",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_VOiaxO-WkfRcKVfiBKiXKviz4azuciYe3GRG9lTNH6mhsiY2A-nuhfTK7pU",
+      "image_credit": "Yahoo Finance",
       "news": [
         {
-          "url": "https://www.fanatik.com.tr/fenerbahce/live-fenerbahce-erzincanspor-maci-canli-anlatim-fb-erz-maci-kadrolari-skoru-ve-istatistikleri-turkiye-2649086",
-          "title": "CANLI | Fenerbahçe - Erzincanspor maçı Canlı Anlatım - FB ERZ maçı kadroları, skoru ve istatistikleri (Türkiye Kupası 5. tur maçı)",
-          "publisher": "Fanatik",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-composite-today-investors-know-142002784.html",
+          "title": "Nasdaq Composite Today: What Investors Need to Know Before the Opening Bell",
+          "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6KRz6F-Kt2t-l2If9gpy4Ui9ZqnX-5aEC1eXDh4v-28T_bbfq2lMXQ-yvPvw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_VOiaxO-WkfRcKVfiBKiXKviz4azuciYe3GRG9lTNH6mhsiY2A-nuhfTK7pU"
         },
         {
-          "url": "https://www.ntvspor.net/futbol/galeri-fenerbahcede-erzincanspor-macina-saatler-kala-8-futbolcu-icin-flas-karar-hicbiri-oynayamayacak-435225",
-          "title": "Fenerbahçe'de Erzincanspor maçına saatler kala 8 futbolcu için flaş karar! Hiçbiri oynayamayacak",
-          "publisher": "NTVSpor",
+          "url": "https://www.marketscreener.com/news/markets-at-a-glance-nasdaq-composite-index-rose-1-5-percent-on-wednesday-ce7850dcde88f02c",
+          "title": "Markets at a glance - Nasdaq Composite index rose 1.5 percent on Wednesday",
+          "publisher": "www.marketscreener.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8wSD7V3DPMS_GygJn4eT2QavSg6fo8dF9wkG6yst_-Agw3BXb4QygGuv-n_k"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMBFzb_nHj1EoF5GunfSPwwM1gZYz9dd9HI87EXfx1tEjyDm6GVJP2HvzCggw"
         },
         {
-          "url": "https://www.aspor.com.tr/turkiye-kupasi/kupatv/turkiye-kupasi/emre-belozogludan-izinli-oyuncular-icin-aciklama-izle",
-          "title": "Emre Belözoğlu'dan izinli oyuncular için açıklama! | İZLE",
-          "publisher": "A Spor",
+          "url": "https://thedefiant.io/frontier/markets/nasdaq-composite-erases-2026-gains-as-nvidia-falls",
+          "title": "Nasdaq Composite Erases 2026 Gains as Nvidia Falls",
+          "publisher": "The Defiant",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRa83wry_YSqiDLPStaaUPO4JVPPIixHGqbzIcuPcEMKpemiohivWhsdJSvph4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ52GKxW8em1H3C_TdBU-bqBRZ2zUWmxsYTjnaGumD1Rbu0ypadzcMj7PF9g1w"
         }
       ]
     },
     {
-      "query": "coastal carolina basketball",
+      "query": "mississippi valley state delta devils men's basketball vs ohio state buckeyes men's basketball",
       "approx_searches": "200+",
-      "published_at": "2026-12-22T17:10:00Z",
+      "published_at": "2026-12-22T22:10:00Z",
       "related_news_urls": [
-        "https://www.sportsgambler.com/betting-tips/basketball/coastal-carolina-chanticleers-vs-william-mary-tribe-prediction-odds-2026-12-22/",
-        "https://www.foxsports.com/articles/cbk/cross-leads-coastal-carolina-against-william-mary",
-        "https://og.com/markets/coastal-carolina-at-william-mary-2026-12-22-rg2r6o"
+        "https://247sports.com/college/ohio-state/longformarticle/ohio-state-buckeyes-mens-basketball-hosts-mississippi-valley-state-for-holiday-matinee-294743327/",
+        "https://www.yahoo.com/news/videos/dispatch-writer-adam-jardy-previews-194524958.html",
+        "https://www.dispatch.com/story/sports/college/basketball/2026/12/22/ohio-state-mississippi-valley-state-basketball-how-to-watch-stream-game/93331972007/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVoFIzuwYVdIUp8rPuEEdXTpoKrvUh2FfH4Ugs0vagYDF51P3fqfy4vAQs1_w",
-      "image_credit": "Sportsgambler",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpqFxFhBtNipSpfQ0fMMs3jj2tFnI1MUhSzSfTDGNAxCCIEcYaM3XMUidMpRY",
+      "image_credit": "247Sports",
       "news": [
         {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/coastal-carolina-chanticleers-vs-william-mary-tribe-prediction-odds-2026-12-22/",
-          "title": "Coastal Carolina vs William & Mary Prediction, Picks & Odds | 22 Dec 2026",
-          "publisher": "Sportsgambler",
+          "url": "https://247sports.com/college/ohio-state/longformarticle/ohio-state-buckeyes-mens-basketball-hosts-mississippi-valley-state-for-holiday-matinee-294743327/",
+          "title": "What To Watch: Ohio State wraps nonleague play vs. Mississippi Valley State",
+          "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVoFIzuwYVdIUp8rPuEEdXTpoKrvUh2FfH4Ugs0vagYDF51P3fqfy4vAQs1_w"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpqFxFhBtNipSpfQ0fMMs3jj2tFnI1MUhSzSfTDGNAxCCIEcYaM3XMUidMpRY"
         },
         {
-          "url": "https://www.foxsports.com/articles/cbk/cross-leads-coastal-carolina-against-william-mary",
-          "title": "Cross leads Coastal Carolina against William & Mary",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZbMDYyeJQpeciPrvCnbboR9O0J49FLr4Mwf6F2WyEgGvcuYLtPUOQwqclDs"
-        },
-        {
-          "url": "https://og.com/markets/coastal-carolina-at-william-mary-2026-12-22-rg2r6o",
-          "title": "Coastal Carolina @ William & Mary Prediction & Odds - College Basketball M",
-          "publisher": "OG Prediction Markets",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQ36vdXvyd1llBzQFfotkUEvdh5VQsafExGba6Yyi1lIy4IjULUBylid3ngW8"
-        }
-      ]
-    },
-    {
-      "query": "sam kerr",
-      "approx_searches": "200+",
-      "published_at": "2026-12-22T17:00:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/articles/c63rrl4p4zlyo",
-        "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
-        "https://www.skysports.com/football/news/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAJX4_lMCX9fmynP42spwm_0SZ4RJZqSMCbCxe0kjV_sKaFXJSlYLL0fx5ouo",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/articles/c63rrl4p4zlyo",
-          "title": "Sam Kerr transfer: Chelsea's record scorer returns on permanent deal",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAJX4_lMCX9fmynP42spwm_0SZ4RJZqSMCbCxe0kjV_sKaFXJSlYLL0fx5ouo"
-        },
-        {
-          "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
-          "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkMw0C-u3uwv4IvlIwC2xtt3RwdBCwjbT8nqHrnE-b3H8jZq_1ixSGNjQ5zYg"
-        },
-        {
-          "url": "https://www.skysports.com/football/news/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal",
-          "title": "Sam Kerr: Chelsea's joint-record women's goalscorer rejoins on three-and-a-half-year deal",
-          "publisher": "Sky Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeScqe4nFmjXyJVdFHvUHxHlcUlh6oZM_8cTzUwTwaKRNDHaXGGNrld9SoNb4"
-        }
-      ]
-    },
-    {
-      "query": "artificial intelligence financial institution hacks",
-      "approx_searches": "200+",
-      "published_at": "2026-12-22T17:00:00Z",
-      "related_news_urls": [
-        "https://futurism.com/future-society/bank-loses-235-million-cyberattack",
-        "https://www.reuters.com/legal/government/nbull-french-prosecutors-put-credit-mutuel-arkea-cyber-heist-220-million-euros-2026-12-20/",
-        "https://www.yahoo.com/news/world/articles/hackers-hit-french-bank-massive-192113130.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-r37sNx0fHXDqZkZpskegpdZpk7uPyM7myPky3x8EO9Lr2gWGysC1OFVIQUk",
-      "image_credit": "Futurism",
-      "news": [
-        {
-          "url": "https://futurism.com/future-society/bank-loses-235-million-cyberattack",
-          "title": "Bank Loses $235 Million in Cyberattack",
-          "publisher": "Futurism",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-r37sNx0fHXDqZkZpskegpdZpk7uPyM7myPky3x8EO9Lr2gWGysC1OFVIQUk"
-        },
-        {
-          "url": "https://www.reuters.com/legal/government/nbull-french-prosecutors-put-credit-mutuel-arkea-cyber-heist-220-million-euros-2026-12-20/",
-          "title": "French prosecutors say €220 million estimate for Credit Mutuel Arkea cyber heist not final",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdqBrSgRItKbQe9H8wKsk_8070bokGK-BDacTYvvZ0GtUbiAUw5MC37_QLAss"
-        },
-        {
-          "url": "https://www.yahoo.com/news/world/articles/hackers-hit-french-bank-massive-192113130.html",
-          "title": "Hackers Hit French Bank in Massive Cyberattack, Causing €220 Million in Losses",
+          "url": "https://www.yahoo.com/news/videos/dispatch-writer-adam-jardy-previews-194524958.html",
+          "title": "Dispatch writer Adam Jardy previews Ohio State vs Mississippi Valley State",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGmY993b-9IkkWl7Yns2kK6R4lIfEIilq3qNw5yIk1RwlP9YS3oq_8wtir2R4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShODrW7iS5Sahf8u7r_WAPwL7sLP464zg8KYO_3dwyxsoadQUhgR6rInblMX4"
+        },
+        {
+          "url": "https://www.dispatch.com/story/sports/college/basketball/2026/12/22/ohio-state-mississippi-valley-state-basketball-how-to-watch-stream-game/93331972007/",
+          "title": "How to watch Ohio State vs MVSU basketball: See time, TV channel for game",
+          "publisher": "The Columbus Dispatch",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKpX05H5Fv1eF14wDx4JIoXmLGIMiZN7mH3i-JfOk9eAieTndnPfnpVqEtd8E"
         }
       ]
     },
     {
-      "query": "brad idzik",
-      "approx_searches": "200+",
-      "published_at": "2026-12-22T16:50:00Z",
+      "query": "max johnson",
+      "approx_searches": "500+",
+      "published_at": "2026-12-22T22:00:00Z",
       "related_news_urls": [
-        "https://apnews.com/article/panthers-analysis-brad-idzik-a82e19d7929d5fdbd144885b7446d010",
-        "https://sports.yahoo.com/nfl/articles/mike-tomlin-praises-panthers-going-170131324.html",
-        "https://www.nbcsports.com/watch/nfl/mike-tomlin-carolina-panthers-emerging-in-2026-is-sign-of-good-culture"
+        "https://www.ajc.com/sports/2026/12/georgia-southern-max-johnson/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzFxzEJKl-pwoOnkm4X9VZfxWkbtgtUq_XUM3jztdXd-LCU34bmc14Ay0EKIw",
-      "image_credit": "AP News",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV8J02651huRSOKOUy7MLkP5v683uwCzox3vu9uRdyYUty6ieO49vPVOF1raM",
+      "image_credit": "The Atlanta Journal-Constitution",
       "news": [
         {
-          "url": "https://apnews.com/article/panthers-analysis-brad-idzik-a82e19d7929d5fdbd144885b7446d010",
-          "title": "Panthers offensive coordinator Brad Idzik could become a sought-after NFL head coaching candidate",
-          "publisher": "AP News",
+          "url": "https://www.ajc.com/sports/2026/12/georgia-southern-max-johnson/",
+          "title": "Georgia Southern QB Max Johnson’s path from Oconee County to the Cure Bowl",
+          "publisher": "The Atlanta Journal-Constitution",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzFxzEJKl-pwoOnkm4X9VZfxWkbtgtUq_XUM3jztdXd-LCU34bmc14Ay0EKIw"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/mike-tomlin-praises-panthers-going-170131324.html",
-          "title": "Mike Tomlin praises Panthers going into Week 16 matchup with Steelers",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmRsZ07EK5xUnewzwdmixoN27nuQisfhEgULFDiT2T7T6-XjzkClTazkfogNg"
-        },
-        {
-          "url": "https://www.nbcsports.com/watch/nfl/mike-tomlin-carolina-panthers-emerging-in-2026-is-sign-of-good-culture",
-          "title": "Tomlin: Panthers' emergence is 'cultural'",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyVcl6mHCEerMS3YQn0snWVrcQtYVDN8P7PxrsY7qFa0jadgvvT05D3jOchRk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV8J02651huRSOKOUy7MLkP5v683uwCzox3vu9uRdyYUty6ieO49vPVOF1raM"
         }
       ]
     },
     {
-      "query": "james vowles",
-      "approx_searches": "200+",
-      "published_at": "2026-12-22T16:50:00Z",
+      "query": "brian burns",
+      "approx_searches": "500+",
+      "published_at": "2026-12-22T22:00:00Z",
       "related_news_urls": [
-        "https://www.f1oversteer.com/news/formula-1-team-principal-now-has-the-first-five-races-of-2027-to-save-his-job/",
-        "https://thejudge13.com/2026/12/21/james-vowles-williams-five-race-ultimatum-2027/",
-        "https://www.autoracing1.com/pl/513628/formula-1-rumor-horner-linked-with-williams-as-vowles-faces-axe/"
+        "https://www.giants.com/video/highlights-new-york-giants-21-cleveland-browns-13",
+        "https://www.espn.com/nfl/story/_/id/50799467/giants-browns-week-15-biggest-game-metlife-decade",
+        "https://sports.yahoo.com/nfl/breaking-news/live/giants-browns-score-live-updates-highlights-stats-week-15-155311742.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdW2Cwgo2rK1VrS630iYuSoMgua9FqZGixLGaj7CMKTWELW7y-jb0DBdBxVzA",
-      "image_credit": "F1 Oversteer",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFn3W355OmbNIs9Ez8JGkS5IsMhby_cE9FwYgGeLCVEIJkyGLEiDvrKcCqOyg",
+      "image_credit": "Giants.com",
       "news": [
         {
-          "url": "https://www.f1oversteer.com/news/formula-1-team-principal-now-has-the-first-five-races-of-2027-to-save-his-job/",
-          "title": "Formula 1 team principal now has the ‘first five races of 2027’ to save his job",
-          "publisher": "F1 Oversteer",
+          "url": "https://www.giants.com/video/highlights-new-york-giants-21-cleveland-browns-13",
+          "title": "🎥 Highlights: New York Giants 21, Cleveland Browns 13",
+          "publisher": "Giants.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdW2Cwgo2rK1VrS630iYuSoMgua9FqZGixLGaj7CMKTWELW7y-jb0DBdBxVzA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFn3W355OmbNIs9Ez8JGkS5IsMhby_cE9FwYgGeLCVEIJkyGLEiDvrKcCqOyg"
         },
         {
-          "url": "https://thejudge13.com/2026/12/21/james-vowles-williams-five-race-ultimatum-2027/",
-          "title": "Williams team boss faces immediate dismissal",
-          "publisher": "TheJudge13",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSp6l7iOzoVOAn7M0qIeTqVL6_kw3eoeMkHXUPMJ_xyb8GYpD8r-DUnsFMeM_g"
-        },
-        {
-          "url": "https://www.autoracing1.com/pl/513628/formula-1-rumor-horner-linked-with-williams-as-vowles-faces-axe/",
-          "title": "Formula 1 Rumor: Horner linked with Williams as Vowles faces axe",
-          "publisher": "AutoRacing1.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZwP6CuZHAPrpcI2SBHuyC5UeeYISuejR2A-w4vPWYbREaKcYgIVBCHuM4Ssc"
-        }
-      ]
-    },
-    {
-      "query": "nolan wells",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-22T16:40:00Z",
-      "related_news_urls": [
-        "https://www.wapt.com/article/pathologist-to-discuss-nolan-wells-autopsies-at-news-conference-in-atlanta/74770301",
-        "https://www.sunherald.com/news/local/counties/jackson-county/article318621752.html",
-        "https://www.vox.com/podcasts/514559/nolan-wells-mississippi-death-media-coverage"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoRAifGc5krU2ks72fgmfXtcQsLfywMuflmYL2nS7_TW8hBBwYG9flT3Di84c",
-      "image_credit": "WAPT",
-      "news": [
-        {
-          "url": "https://www.wapt.com/article/pathologist-to-discuss-nolan-wells-autopsies-at-news-conference-in-atlanta/74770301",
-          "title": "Nolan Wells autopsy findings to be discussed at Tuesday news conference",
-          "publisher": "WAPT",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoRAifGc5krU2ks72fgmfXtcQsLfywMuflmYL2nS7_TW8hBBwYG9flT3Di84c"
-        },
-        {
-          "url": "https://www.sunherald.com/news/local/counties/jackson-county/article318621752.html",
-          "title": "1.3 million people have signed petition calling for new Nolan Wells investigation",
-          "publisher": "Sun Herald",
-          "description": "",
-          "image_url": null
-        },
-        {
-          "url": "https://www.vox.com/podcasts/514559/nolan-wells-mississippi-death-media-coverage",
-          "title": "The unanswered questions in Nolan Wells’s tragic death",
-          "publisher": "Vox",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsitWGriFB8pQrJ3fiyEW0byMj-I-N7kKcGXx-HJAZLtAaGKIAfiRzMoXaMh0"
-        }
-      ]
-    },
-    {
-      "query": "naman dhir",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-22T16:40:00Z",
-      "related_news_urls": [
-        "https://www.bcci.tv/videos/s-the-trend-continues-naman-dhir-strikes-right-after-a-six-y0vqaq",
-        "https://www.newsbytesapp.com/news/sports/kamindu-mendis-slams-his-fifth-t20i-half-century/story",
-        "https://www.freepressjournal.in/sports/naman-dhirs-six-t20i-wickets-have-one-incredible-thing-in-common"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTShH7ySCH77v5sfnaKt2dCKA1c_LpJSX39GIOYpF-K58J5_AsUpnbqXc44Db4",
-      "image_credit": "BCCI",
-      "news": [
-        {
-          "url": "https://www.bcci.tv/videos/s-the-trend-continues-naman-dhir-strikes-right-after-a-six-y0vqaq",
-          "title": "The trend continues! Naman Dhir strikes right after a six",
-          "publisher": "BCCI",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTShH7ySCH77v5sfnaKt2dCKA1c_LpJSX39GIOYpF-K58J5_AsUpnbqXc44Db4"
-        },
-        {
-          "url": "https://www.newsbytesapp.com/news/sports/kamindu-mendis-slams-his-fifth-t20i-half-century/story",
-          "title": "Rajkot T20I: Kamindu Mendis hammers 24-ball half-century against India",
-          "publisher": "NewsBytes",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPBeuUQyzIZNGO11ScT35u7fY2D1PO8TkMBtzmOZdY4YDm3ShDTyJCCE_UV7E"
-        },
-        {
-          "url": "https://www.freepressjournal.in/sports/naman-dhirs-six-t20i-wickets-have-one-incredible-thing-in-common",
-          "title": "Naman Dhirs Six T20I Wickets Have One Incredible Thing In Common",
-          "publisher": "Free Press Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTejPiGX0K8PUinEIpyXn87_q0EZSEkjesIC1XG4WLLMrsMfwLE6SmcBf9Mr6k"
-        }
-      ]
-    },
-    {
-      "query": "mario craver",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-22T16:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50859119/agents-texas-top-receiver-mario-craver-enter-portal",
-        "https://sports.yahoo.com/college-football/articles/potential-fsu-wr-target-enter-170316179.html",
-        "https://www.cbssports.com/college-football/news/texas-a-m-wr-mario-craver-transfer-portal/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKk2RAUZ-q3FxLa6fj2AVvS749Mxle7RiAMN70CpPuHIVw6t9DYoljjMA4lug",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50859119/agents-texas-top-receiver-mario-craver-enter-portal",
-          "title": "Texas A&M's Mario Craver latest Aggie to enter portal after 4-8 season",
+          "url": "https://www.espn.com/nfl/story/_/id/50799467/giants-browns-week-15-biggest-game-metlife-decade",
+          "title": "Is Browns vs. Giants the biggest game at MetLife Stadium in a decade?",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKk2RAUZ-q3FxLa6fj2AVvS749Mxle7RiAMN70CpPuHIVw6t9DYoljjMA4lug"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpsyOOY8XQa16W4SBsutGqceOl5FzBzu9slSepKHBOjE-HMrymVEWsZP6oADY"
         },
         {
-          "url": "https://sports.yahoo.com/college-football/articles/potential-fsu-wr-target-enter-170316179.html",
-          "title": "Potential FSU WR target to enter transfer portal",
+          "url": "https://sports.yahoo.com/nfl/breaking-news/live/giants-browns-score-live-updates-highlights-stats-week-15-155311742.html",
+          "title": "Shedeur Sanders commits 3 turnovers as Giants rally past Browns to maintain control of NFC East",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHqD58lqbYGbGtyCc6508APwQw7SRYamHH4srmwr_v5eCqPO-J_llfP5VT0RM"
-        },
-        {
-          "url": "https://www.cbssports.com/college-football/news/texas-a-m-wr-mario-craver-transfer-portal/",
-          "title": "Texas A&M WR Mario Craver to enter transfer portal: Dynamic pass-catcher will be one of top players on market",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1lt3LvKf5RVJPdVwvdWO_v-xUBkv6w9bCQTGXOqnWW-FQmpqAVTPAzJi41YU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbpGHhY9oGyPp7Xk-6SPt1-UpXNBl_n0jfuhjAUfU60EBHOfDqaKJilCEFv1I"
         }
       ]
     },
     {
-      "query": "daniel jones",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-22T16:30:00Z",
+      "query": "school closings mn",
+      "approx_searches": "200+",
+      "published_at": "2026-12-22T22:00:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50859032/falcons-start-daniel-jones-vs-bucs-sources-say",
-        "https://www.nfl.com/news/report-falcons-plan-to-start-daniel-jones-at-quarterback-vs-buccaneers-in-week-16",
-        "https://www.cbssports.com/nfl/news/daniel-jones-falcons-starting-qb-switch-2026/"
+        "https://www.fox9.com/news/minnesota-school-closings-wednesday-dec-23-2026",
+        "https://www.cbsnews.com/minnesota/news/minnesota-wisconsin-school-closures-winter-storm-dec-23/",
+        "https://www.wdio.com/top-stories/closures-and-cancellations-due-to-christmas-week-storm/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuS5HIKI4jVgMhmPbWwDf7IyNjDNiZyXLp9BKbNq5fCRhgv3YfE0NfCYb_3CE",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSl4O9cQ8tLMm21bdANq4-0VRPnyrS4Jau4Q0n3YZpVG748mAqzw7pK7m6bOyE",
+      "image_credit": "FOX 9 Minneapolis-St. Paul",
       "news": [
         {
-          "url": "https://www.espn.com/nfl/story/_/id/50859032/falcons-start-daniel-jones-vs-bucs-sources-say",
-          "title": "Sources: Falcons to start Daniel Jones vs. Bucs",
-          "publisher": "ESPN",
+          "url": "https://www.fox9.com/news/minnesota-school-closings-wednesday-dec-23-2026",
+          "title": "Minnesota school closings for Wednesday, Dec. 23, 2026",
+          "publisher": "FOX 9 Minneapolis-St. Paul",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuS5HIKI4jVgMhmPbWwDf7IyNjDNiZyXLp9BKbNq5fCRhgv3YfE0NfCYb_3CE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSl4O9cQ8tLMm21bdANq4-0VRPnyrS4Jau4Q0n3YZpVG748mAqzw7pK7m6bOyE"
         },
         {
-          "url": "https://www.nfl.com/news/report-falcons-plan-to-start-daniel-jones-at-quarterback-vs-buccaneers-in-week-16",
-          "title": "Report: Falcons plan to start Daniel Jones at quarterback vs. Buccaneers in Week 16",
-          "publisher": "NFL.com",
+          "url": "https://www.cbsnews.com/minnesota/news/minnesota-wisconsin-school-closures-winter-storm-dec-23/",
+          "title": "Minnesota, western Wisconsin schools announce closures due to Wednesday snowstorm",
+          "publisher": "CBS News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAow2g9H_pDuIdUgpXARWxM5b_sYWuSbpBKqE88MivaFk-ICoNoFatR_cqT28"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlzARsgHSOcmfrxQGV66Ep7xgcfIvHr3IiND-EM2_8oDzIyefyAJwlZ62PNzg"
         },
         {
-          "url": "https://www.cbssports.com/nfl/news/daniel-jones-falcons-starting-qb-switch-2026/",
-          "title": "Daniel Jones gets another NFL chance as Falcons make surprising QB switch",
-          "publisher": "CBS Sports",
+          "url": "https://www.wdio.com/top-stories/closures-and-cancellations-due-to-christmas-week-storm/",
+          "title": "Closures and cancellations due to Christmas week storm",
+          "publisher": "WDIO News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyRXZ0tfQScY4aYvCEaoDBEIE-oZT42GlYIb6jt1LclSOlzdmPVj4DDtq8kjg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROV5gG7KY4ZVMIqoX_kNKKC48rkHKd0ANU7H5cgV6gCIvXjHcDTLOFBDhCsN4"
+        }
+      ]
+    },
+    {
+      "query": "social security benefit cuts forecast",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-22T21:50:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/news/social-security-insolvency-2032-penn-wharton-forecast/",
+        "https://www.al.com/news/2026/12/steep-social-security-cuts-may-come-sooner-than-predicted-what-retirees-in-each-state-could-lose.html",
+        "https://www.wsj.com/opinion/the-next-president-cant-escape-social-security-reform-26e7506c"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTdh_Mnc__AMoDxxr41r4yDMribCju4qhsNJsNvS9R4S0bkkQk0lWYFWCW6l0",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/news/social-security-insolvency-2032-penn-wharton-forecast/",
+          "title": "Social Security's retirement fund could run dry earlier than expected, researchers warn",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTdh_Mnc__AMoDxxr41r4yDMribCju4qhsNJsNvS9R4S0bkkQk0lWYFWCW6l0"
+        },
+        {
+          "url": "https://www.al.com/news/2026/12/steep-social-security-cuts-may-come-sooner-than-predicted-what-retirees-in-each-state-could-lose.html",
+          "title": "Steep Social Security cuts may come sooner than predicted: What retirees in each state could lose",
+          "publisher": "AL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQx39NnuPXqBJBtauudL-mG4NBZ9rljqC_jjyLh1gEW0sCIQGxhe1z9v2UW7v8"
+        },
+        {
+          "url": "https://www.wsj.com/opinion/the-next-president-cant-escape-social-security-reform-26e7506c",
+          "title": "Opinion | The Next President Can’t Escape Social Security Reform",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN6QRJ0Iv10OdPMaDBcnvLbVRhzaulSN85gFgtnzl7Cy9jIIQsxCxTaGQ8huA"
+        }
+      ]
+    },
+    {
+      "query": "full moon december",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-22T21:50:00Z",
+      "related_news_urls": [
+        "https://www.travelandleisure.com/how-to-see-the-christmas-eve-supermoon-in-2026-12392773",
+        "https://mashable.com/science/december-full-moon-2026-cold-moon-supermoon",
+        "https://www.theguardian.com/science/2026/dec/21/christmas-eve-supermoon-starwatch"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm3FQr_H-Ti9OHpl_C-VJRnSBt9FyYD_R-hzUfh_m9daSTMGRL9TwvwFSh54k",
+      "image_credit": "Travel + Leisure",
+      "news": [
+        {
+          "url": "https://www.travelandleisure.com/how-to-see-the-christmas-eve-supermoon-in-2026-12392773",
+          "title": "This Week’s Christmas Eve Supermoon Will Be the Closest Dec. 24 Full Moon to Earth in Nearly 240 Years—What to Know",
+          "publisher": "Travel + Leisure",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm3FQr_H-Ti9OHpl_C-VJRnSBt9FyYD_R-hzUfh_m9daSTMGRL9TwvwFSh54k"
+        },
+        {
+          "url": "https://mashable.com/science/december-full-moon-2026-cold-moon-supermoon",
+          "title": "Full Moon December 2026: When to see the supermoon, what it's called",
+          "publisher": "Mashable",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRR8PJlWYnhTDl4sU0UIHO-hyPq9YVSGOaEoeNpFLoCpjtTdOS5vNCQH9vRvls"
+        },
+        {
+          "url": "https://www.theguardian.com/science/2026/dec/21/christmas-eve-supermoon-starwatch",
+          "title": "Starwatch: Christmas Eve will bring the gift of a ‘super-supermoon’",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyO3A2TawyKtpMwEuJ_sU3vMIDW_5HWnb1zZukbSR10WVrwFEvRg4A7rMgJRM"
+        }
+      ]
+    },
+    {
+      "query": "roberto clemente",
+      "approx_searches": "200+",
+      "published_at": "2026-12-22T21:50:00Z",
+      "related_news_urls": [
+        "https://www.mississippivalleypublishing.com/daily_gate/ham-christmas-in-july/image_d548720a-af7c-46e8-b01b-94ae28c7f78e.html",
+        "https://www.shipnc.com/community/article_68c0bca3-84b7-481e-a925-0bb5c3da8d5f.html",
+        "https://www.mississippivalleypublishing.com/daily_gate/lozano-wins-photography-award/article_4220fa09-7ff3-4d6e-81e7-b86f0cfc9dad.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOSmvnmRx2HlEVAdpl-HmE0tAX_MZoI8F1br314dO0SKSnqSZtVPSeaHeFw8U",
+      "image_credit": "Daily Gate City",
+      "news": [
+        {
+          "url": "https://www.mississippivalleypublishing.com/daily_gate/ham-christmas-in-july/image_d548720a-af7c-46e8-b01b-94ae28c7f78e.html",
+          "title": "HAM Christmas in July | Daily Gate City - Keokuk, Iowa",
+          "publisher": "Daily Gate City",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOSmvnmRx2HlEVAdpl-HmE0tAX_MZoI8F1br314dO0SKSnqSZtVPSeaHeFw8U"
+        },
+        {
+          "url": "https://www.shipnc.com/community/article_68c0bca3-84b7-481e-a925-0bb5c3da8d5f.html",
+          "title": "Founders & Guardians",
+          "publisher": "The Shippensburg News-Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyt5qJk-Kpca0EZHlcNiFjrehP57MEOf4lV9fWbTZPaowQmB4JqS8y-K3KLLU"
+        },
+        {
+          "url": "https://www.mississippivalleypublishing.com/daily_gate/lozano-wins-photography-award/article_4220fa09-7ff3-4d6e-81e7-b86f0cfc9dad.html",
+          "title": "Lozano wins photography award | Daily Gate City - Keokuk, Iowa",
+          "publisher": "Daily Gate City",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9KRVqUm2xXuQ3uAxpe4H-GUf73V6tU5tfKf51PGtDKJz5TcTKPCf34BVrj2Q"
+        }
+      ]
+    },
+    {
+      "query": "bam margera",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-22T21:40:00Z",
+      "related_news_urls": [
+        "https://www.tmz.com/2026/12/22/bam-margera-arrested-in-florida/",
+        "https://ktla.com/entertainment/bam-margera-arrested-in-florida/",
+        "https://www.complex.com/pop-culture/a/treyalston/bam-margera-arrested-florida"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBObVmtWxC86KWd10whTPNptqmfBMhFnTw5Cc7m7Bq-45ehtCldg79AQwfXI4",
+      "image_credit": "TMZ",
+      "news": [
+        {
+          "url": "https://www.tmz.com/2026/12/22/bam-margera-arrested-in-florida/",
+          "title": "Bam Margera Arrested At Florida Gas Station",
+          "publisher": "TMZ",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBObVmtWxC86KWd10whTPNptqmfBMhFnTw5Cc7m7Bq-45ehtCldg79AQwfXI4"
+        },
+        {
+          "url": "https://ktla.com/entertainment/bam-margera-arrested-in-florida/",
+          "title": "Bam Margera arrested in Florida",
+          "publisher": "KTLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8lhScydVvF4mGErxzGoCFL5epB5R3haoE8mJcmxnLY32E38N2LVJd4wxtknQ"
+        },
+        {
+          "url": "https://www.complex.com/pop-culture/a/treyalston/bam-margera-arrested-florida",
+          "title": "Bam Margera Arrested at Florida Gas Station",
+          "publisher": "Complex",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN7GELGd3HbUQYNRrA3IeOPw552KU2j-9TiJyc1IkjlCYD_MeGnWLG__cGe6o"
+        }
+      ]
+    },
+    {
+      "query": "andy cohen",
+      "approx_searches": "200+",
+      "published_at": "2026-12-22T21:40:00Z",
+      "related_news_urls": [
+        "https://www.latimes.com/entertainment-arts/story/2026-12-21/rhobh-star-bozoma-saint-john-still-hospitalized-21-days-after-honeymoon-fall",
+        "https://people.com/andy-cohen-says-bozoma-saint-john-long-road-recovery-honeymoon-fall-12403999",
+        "https://www.nbcnews.com/pop-culture/pop-culture-news/real-housewives-beverly-hills-star-suffers-fall-honeymoon-rcna615668"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMOtvdMhyQS4i3ifgLI3eQ-oCjt1exhokB9_rdkD8QESf622-ay86H_iqbuDM",
+      "image_credit": "Los Angeles Times",
+      "news": [
+        {
+          "url": "https://www.latimes.com/entertainment-arts/story/2026-12-21/rhobh-star-bozoma-saint-john-still-hospitalized-21-days-after-honeymoon-fall",
+          "title": "‘RHOBH’ star Bozoma Saint John still hospitalized 21 days after devastating honeymoon fall",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMOtvdMhyQS4i3ifgLI3eQ-oCjt1exhokB9_rdkD8QESf622-ay86H_iqbuDM"
+        },
+        {
+          "url": "https://people.com/andy-cohen-says-bozoma-saint-john-long-road-recovery-honeymoon-fall-12403999",
+          "title": "Andy Cohen Shares Bozoma Saint John Has ‘Long Road of Recovery’ Ahead After Fall",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGKN6veSQUYxedhgtmjJjTnE-uWIQGkUGNCh-M4SCciaMrfY8lBhW6RAJTUD0"
+        },
+        {
+          "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/real-housewives-beverly-hills-star-suffers-fall-honeymoon-rcna615668",
+          "title": "‘Real Housewives of Beverly Hills’ star suffers three-story fall during honeymoon",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWYU675d0oEbnN95pstYdgpbQ0xgqMXarkmZ65leBk4OYtqUeWu4hEhCl4DME"
         }
       ]
     }
