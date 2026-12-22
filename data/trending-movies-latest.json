@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-22T09:18:47.887498Z",
+  "checked_at": "2026-12-22T17:02:01.263622Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -84,6 +84,18 @@
       "trend_checked_at": "2026-12-08T23:01:20.692010Z",
       "trend_published_at": "2026-12-08T22:40:00Z",
       "approx_searches": "200+"
+    },
+    {
+      "id": "N6hTtK7ROmM",
+      "title": "The Legend of Zelda",
+      "video_id": "N6hTtK7ROmM",
+      "video_title": "The Legend of Zelda Trailer #1 (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-22T14:51:59Z",
+      "source_url": "https://www.youtube.com/watch?v=N6hTtK7ROmM",
+      "poster": "https://i.ytimg.com/vi/N6hTtK7ROmM/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "ru6fXSib6Ws",
@@ -731,18 +743,6 @@
       "published_at": "2026-11-30T20:03:15Z",
       "source_url": "https://www.youtube.com/watch?v=CEtSYZC37Eg",
       "poster": "https://i.ytimg.com/vi/CEtSYZC37Eg/hqdefault.jpg",
-      "google_trending": false
-    },
-    {
-      "id": "lgchJrHfIDw",
-      "title": "Lords of War",
-      "video_id": "lgchJrHfIDw",
-      "video_title": "Lords of War Trailer #2 (2027)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-11-25T16:39:13Z",
-      "source_url": "https://www.youtube.com/watch?v=lgchJrHfIDw",
-      "poster": "https://i.ytimg.com/vi/lgchJrHfIDw/hqdefault.jpg",
       "google_trending": false
     }
   ]
