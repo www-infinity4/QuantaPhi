@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "source": "Google Trends Trending Now RSS",
+  "source_url": "https://trends.google.com/trending/rss?geo=US",
+  "region": "US",
+  "checked_at": "2026-12-22T03:23:20.982402Z",
+  "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
+  "topics": [
+    {
+      "query": "sacramento kings vs orlando magic",
+      "approx_searches": "500+",
+      "published_at": "2026-12-22T03:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/game/_/gameId/401910135/knicks-wizards",
+        "https://www.espn.com/nba/game/_/gameId/401910145/trail-blazers-hornets",
+        "https://www.espn.com/nba/game/_/gameId/401910148/lakers-nuggets"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqchS9SfBbDZIzQaZA_YkKG5Mjt5b1smvLf2GrJ_7H66YUHri9URLnrHvkP54",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/game/_/gameId/401910135/knicks-wizards",
+          "title": "Wizards 108-105 Knicks (Dec 18, 2026) Final Score",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqchS9SfBbDZIzQaZA_YkKG5Mjt5b1smvLf2GrJ_7H66YUHri9URLnrHvkP54"
+        },
+        {
+          "url": "https://www.espn.com/nba/game/_/gameId/401910145/trail-blazers-hornets",
+          "title": "Trail Blazers 119-108 Hornets (Dec 19, 2026) Final Score",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWdjpG9XeLVrgD2VkDHoNNrJCDwriLfjq-07zKHnSJSutKdvVwQrlKuqqGvpk"
+        },
+        {
+          "url": "https://www.espn.com/nba/game/_/gameId/401910148/lakers-nuggets",
+          "title": "Lakers 114-106 Nuggets (Dec 19, 2026) Final Score",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFcvLsWJYeD-0Q1PvzrcTdPKD-wX6wnwRDicyYWWxwMoDXb75FrZA963ALjmQ"
+        }
+      ]
+    },
+    {
+      "query": "shaq",
+      "approx_searches": "200+",
+      "published_at": "2026-12-22T03:10:00Z",
+      "related_news_urls": [
+        "https://www.wsbtv.com/news/local/henry-county/shaquille-oneal-surprises-more-than-500-georgia-students-with-christmas-gifts/RLGVIFPEINEQXLJFYKXHGOU4HA/",
+        "https://www.broadwayworld.com/bwwtv/article/Shaq-Plays-Shaq-A-Claus-for-500-Georgia-Elementary-Students-20261217",
+        "https://fadeawayworld.net/nba-media/shaquille-oneal-brings-christmas-joy-600-children-25th-annual-shaq-a-claus-giveaway"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR30076lKx3KwerdDmh2ahI_mFT-VFKL5q-UB1KmUPZYmJQ1q97P8jEOunjGmI",
+      "image_credit": "WSB-TV",
+      "news": [
+        {
+          "url": "https://www.wsbtv.com/news/local/henry-county/shaquille-oneal-surprises-more-than-500-georgia-students-with-christmas-gifts/RLGVIFPEINEQXLJFYKXHGOU4HA/",
+          "title": "Shaquille O’Neal surprises more than 500 Georgia students with Christmas gifts",
+          "publisher": "WSB-TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR30076lKx3KwerdDmh2ahI_mFT-VFKL5q-UB1KmUPZYmJQ1q97P8jEOunjGmI"
+        },
+        {
+          "url": "https://www.broadwayworld.com/bwwtv/article/Shaq-Plays-Shaq-A-Claus-for-500-Georgia-Elementary-Students-20261217",
+          "title": "Shaq Plays 'Shaq-A-Claus' for 500 Georgia Elementary Students",
+          "publisher": "BroadwayWorld",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3j2erwrLaH4R17LlU-dpjfr3G5CgzuIRI6eIbhzFl4LYVJjhOx4YGRcubl8I"
+        },
+        {
+          "url": "https://fadeawayworld.net/nba-media/shaquille-oneal-brings-christmas-joy-600-children-25th-annual-shaq-a-claus-giveaway",
+          "title": "Shaquille O'Neal Brings Christmas Joy To 600 Children With 25th Annual \"Shaq-A-Claus\" Giveaway",
+          "publisher": "Fadeaway World",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmISnI_hdmwZVOiEMaTTYkxy0CShRghyuOiYn-pHTKK0ymW-NyaDLZ6dcCUEs"
+        }
+      ]
+    },
+    {
+      "query": "eric bieniemy",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-22T03:00:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7873722/2026/12/18/chiefs-travis-kelce-sideline-outburst-bieniemy-reid/",
+        "https://people.com/chiefs-eric-bieniemy-addresses-travis-kelce-outburst-12393479",
+        "https://www.cbssports.com/nfl/news/travis-kelce-erupts-andy-reid-coaches-chiefs-vs-bengals/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT63bI0diDmyMA4gTEiOPt0bgLAeB2lAdRPnNmmbeqjg6AGNrDcqfiXTIXisMs",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7873722/2026/12/18/chiefs-travis-kelce-sideline-outburst-bieniemy-reid/",
+          "title": "Chiefs’ Eric Bieniemy says Travis Kelce must show ‘captain behavior’ after sideline incident - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT63bI0diDmyMA4gTEiOPt0bgLAeB2lAdRPnNmmbeqjg6AGNrDcqfiXTIXisMs"
+        },
+        {
+          "url": "https://people.com/chiefs-eric-bieniemy-addresses-travis-kelce-outburst-12393479",
+          "title": "Chiefs Coach Eric Bieniemy on Where He and Travis Kelce Stand After Star Tight End’s Fiery Outburst",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9h2EGpV8urg0vN4uP66X5XIBOag1CvAo3JTYsAAolbdFZfYplLzF7yd9wW2A"
+        },
+        {
+          "url": "https://www.cbssports.com/nfl/news/travis-kelce-erupts-andy-reid-coaches-chiefs-vs-bengals/",
+          "title": "Travis Kelce erupts at Andy Reid, coaches on sideline during Chiefs loss to Bengals",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSD4wAdp9k2oLc5UHNHq9YB82HFCQXyYzcGK0A6dUjw90KHwmzZilDfRxvIyA"
+        }
+      ]
+    },
+    {
+      "query": "creed humphrey",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-22T03:00:00Z",
+      "related_news_urls": [
+        "https://www.kctv5.com/2026/12/22/chiefs-center-creed-humphrey-exits-with-apparent-leg-injury/",
+        "https://arrowheadaddict.com/travis-kelce-leads-trio-chiefs-getting-plenty-pro-bowl-love",
+        "https://www.kansascity.com/sports/nfl/kansas-city-chiefs/article318570088.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSg1bXUktUpjjNdgrPeozGl4nutYZWifFHbbrBULHPe_3K4Bwtvv1u03Dspis",
+      "image_credit": "KCTV",
+      "news": [
+        {
+          "url": "https://www.kctv5.com/2026/12/22/chiefs-center-creed-humphrey-exits-with-apparent-leg-injury/",
+          "title": "Chiefs center Creed Humphrey exits with apparent leg injury",
+          "publisher": "KCTV",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSg1bXUktUpjjNdgrPeozGl4nutYZWifFHbbrBULHPe_3K4Bwtvv1u03Dspis"
+        },
+        {
+          "url": "https://arrowheadaddict.com/travis-kelce-leads-trio-chiefs-getting-plenty-pro-bowl-love",
+          "title": "Travis Kelce leads a trio of Chiefs getting plenty of Pro Bowl love",
+          "publisher": "Arrowhead Addict",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVN8LgfOabKIOTrM-7zIIi2nJwMcfy6HOX5FapnufZlkrfPlOInEtbyH6JLF8"
+        },
+        {
+          "url": "https://www.kansascity.com/sports/nfl/kansas-city-chiefs/article318570088.html",
+          "title": "How the Kansas City Chiefs rank in early Pro Bowl voting — even without the game",
+          "publisher": "Kansas City Star",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkc5xzXOo5NxCyNBlTS4WFCW4xVcMtFktDL_qUGbM65zkdsWfAgNBbXEroAWk"
+        }
+      ]
+    },
+    {
+      "query": "boomer esiason",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-22T03:00:00Z",
+      "related_news_urls": [
+        "https://nypost.com/2026/12/21/sports/boomer-esiason-sees-something-different-with-kayvon-thibodeaux-since-explosive-feud/",
+        "https://www.profootballnetwork.com/ryan-clark-connects-kayvon-thibodeaux-sack-shedeur-sanders-boomer-esiason-feud/",
+        "https://sports.yahoo.com/nfl/articles/had-moment-boomer-esiason-changes-190142911.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLY79glBwwuH138Qf29C3Q2j-z8KisPbI4zkRiJzGv8vJl9JHNnLPLAkWMyOU",
+      "image_credit": "New York Post",
+      "news": [
+        {
+          "url": "https://nypost.com/2026/12/21/sports/boomer-esiason-sees-something-different-with-kayvon-thibodeaux-since-explosive-feud/",
+          "title": "Boomer Esiason sees something different with Kayvon Thibodeaux since explosive feud",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLY79glBwwuH138Qf29C3Q2j-z8KisPbI4zkRiJzGv8vJl9JHNnLPLAkWMyOU"
+        },
+        {
+          "url": "https://www.profootballnetwork.com/ryan-clark-connects-kayvon-thibodeaux-sack-shedeur-sanders-boomer-esiason-feud/",
+          "title": "Ryan Clark Connects Kayvon Thibodeaux's Sack on Shedeur Sanders to Boomer Esiason Feud",
+          "publisher": "Pro Football Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGWEvRuVKscYlwvpjis7DhSgCL_aB0fK8Ra8unS9UAbiTx1Yhdjwy5nRZLPu0"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/had-moment-boomer-esiason-changes-190142911.html",
+          "title": "‘He Had His Moment’ — Boomer Esiason Changes Tune About Kayvon Thibodeaux After Giants LB’s ‘Huge Play’ on Shedeur Sanders",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQh9OFGeobgHgeTZGNsOT-vyTessghFDUZju0WN-NMiHOs4G87g92ArRRgaWo"
+        }
+      ]
+    },
+    {
+      "query": "candice bergen",
+      "approx_searches": "200+",
+      "published_at": "2026-12-22T03:00:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/21/realestate/candice-bergen-celebrity-home-sales-listings.html",
+        "https://cwibc.co.id/en/bergen-manhattan-apartment-sale",
+        "https://www.limapagi.id/en/candice-bergen-fifth-avenue-apartment"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSz52yR3V9zufIx-mdXTuowKbdoGrl_gTLvhMhajEDSwKgQQPLwxAsWi54EHfU",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/21/realestate/candice-bergen-celebrity-home-sales-listings.html",
+          "title": "Candice Bergen Bids Farewell to Her Central Park-Facing Home",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSz52yR3V9zufIx-mdXTuowKbdoGrl_gTLvhMhajEDSwKgQQPLwxAsWi54EHfU"
+        },
+        {
+          "url": "https://cwibc.co.id/en/bergen-manhattan-apartment-sale",
+          "title": "Candice Bergen Puts Manhattan Apartment Under Contract",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSn2f2gZuYHbimnn91vYaeWk_2hEa5PjzGUbw7UyyK5ebLHRaZXk8YJxqBHyLI"
+        },
+        {
+          "url": "https://www.limapagi.id/en/candice-bergen-fifth-avenue-apartment",
+          "title": "Candice Bergen Finds Buyer for Fifth Avenue Apartment",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSn2f2gZuYHbimnn91vYaeWk_2hEa5PjzGUbw7UyyK5ebLHRaZXk8YJxqBHyLI"
+        }
+      ]
+    },
+    {
+      "query": "utep basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-22T03:00:00Z",
+      "related_news_urls": [
+        "https://kfoxtv.com/news/local/utep-faces-off-against-kent-state-in-sun-bowl-invitational-title-game",
+        "https://www.actionnetwork.com/ncaab-game/kent-state-golden-flashes-utep-miners/310721",
+        "https://www.foxsports.com/articles/cbk/kent-state-golden-flashes-face-the-utep-miners-aim-for-9th-straight-win"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCAn4wrP-gWnWsaIuUWtbAw4C3cP7hTQh80wxJ40mQmCF0Qfrvtm5YPecDAis",
+      "image_credit": "KFOX",
+      "news": [
+        {
+          "url": "https://kfoxtv.com/news/local/utep-faces-off-against-kent-state-in-sun-bowl-invitational-title-game",
+          "title": "UTEP faces off against Kent State in Sun Bowl Invitational title game",
+          "publisher": "KFOX",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCAn4wrP-gWnWsaIuUWtbAw4C3cP7hTQh80wxJ40mQmCF0Qfrvtm5YPecDAis"
+        },
+        {
+          "url": "https://www.actionnetwork.com/ncaab-game/kent-state-golden-flashes-utep-miners/310721",
+          "title": "Kent State vs. UTEP Odds & Betting Predictions December 22, 2026",
+          "publisher": "Action Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQ4jaNiz_58QYF0T5L5CXQxtWNLk-E8MJWwNYjuWUgfCFe9oFZSZgkz_yB30s"
+        },
+        {
+          "url": "https://www.foxsports.com/articles/cbk/kent-state-golden-flashes-face-the-utep-miners-aim-for-9th-straight-win",
+          "title": "Kent State Golden Flashes face the UTEP Miners, aim for 9th straight win",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk"
+        }
+      ]
+    },
+    {
+      "query": "norman powell",
+      "approx_searches": "500+",
+      "published_at": "2026-12-22T02:50:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/bulls-sending-message-now-trade-221052075.html",
+        "https://basketnews.com/news-261659-lakers-knicks-get-bad-news-on-mutual-trade-target.html",
+        "https://www.si.com/nba/bulls/onsi/bulls-tiago-splitter-talks-all-the-jalen-smith-trade-chatter-and-he-s-got-jokes-20"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNs99Rc73-CZAo-LwzQxpxl_PzaQ7dDCZfB6r8KB5-nm3eRGauMtZSqcOmvts",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/bulls-sending-message-now-trade-221052075.html",
+          "title": "Bulls Sending the Right Message (For Now) as Trade Rumors Begin to Soar",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNs99Rc73-CZAo-LwzQxpxl_PzaQ7dDCZfB6r8KB5-nm3eRGauMtZSqcOmvts"
+        },
+        {
+          "url": "https://basketnews.com/news-261659-lakers-knicks-get-bad-news-on-mutual-trade-target.html",
+          "title": "Lakers, Knicks get bad news on mutual trade target",
+          "publisher": "BasketNews.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9-7tcBoJWOaCV3q6k7pc5_KUP8-N6DrWaWwAgceG5f0K3KcIU3O4BgSDoFtg"
+        },
+        {
+          "url": "https://www.si.com/nba/bulls/onsi/bulls-tiago-splitter-talks-all-the-jalen-smith-trade-chatter-and-he-s-got-jokes-20",
+          "title": "Bulls' Tiago Splitter Talks All the Jalen Smith Trade Chatter (And He's Got Jokes)",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSP9pxIBCyNCi_JUqkhtvV1F5NUuey50eepXfgfhuOd5aYV_wdrnB3KSg8oKso"
+        }
+      ]
+    },
+    {
+      "query": "kenya wade",
+      "approx_searches": "500+",
+      "published_at": "2026-12-22T02:50:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/politics/kentucky-democrat-who-campaigned-public-safety-lands-behind-bars-weeks-before-taking-office",
+        "https://www.wlky.com/article/louisville-representative-arrested-warrant-kenya-wade/74751280",
+        "https://www.courier-journal.com/story/news/politics/elections/2026/12/19/kentucky-representative-kenya-wade-arrested/93312266007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRa22svPb4AwRdhGJebgsxAoWcbZAlLQ2XA0XfmiqhXkJr9s6inysUT4CFYNT4",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/politics/kentucky-democrat-who-campaigned-public-safety-lands-behind-bars-weeks-before-taking-office",
+          "title": "Kentucky Democrat who campaigned on public safety lands behind bars weeks before taking office",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRa22svPb4AwRdhGJebgsxAoWcbZAlLQ2XA0XfmiqhXkJr9s6inysUT4CFYNT4"
+        },
+        {
+          "url": "https://www.wlky.com/article/louisville-representative-arrested-warrant-kenya-wade/74751280",
+          "title": "Newly elected lawmaker from Louisville arrested on failure to appear warrant",
+          "publisher": "WLKY",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSelP5U6gtXnS3dZrj-pVr76nx3aUEgwe3ZJdZjDAvuVQ3TjjMCP6j97J84-dk"
+        },
+        {
+          "url": "https://www.courier-journal.com/story/news/politics/elections/2026/12/19/kentucky-representative-kenya-wade-arrested/93312266007/",
+          "title": "New Kentucky representative arrested weeks before taking office",
+          "publisher": "The Courier-Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnw1QckMCYcaGeelzLw8zMJLcukRAQAcxi2oakViKKPGPpXe2PuCb5mtzp1Yg"
+        }
+      ]
+    },
+    {
+      "query": "unaccustomed earth netflix",
+      "approx_searches": "200+",
+      "published_at": "2026-12-22T02:50:00Z",
+      "related_news_urls": [
+        "https://www.hollywoodreporter.com/tv/tv-reviews/unaccustomed-earth-review-freida-pinto-sarayu-blue-netflix-1236775775/",
+        "https://screenrant.com/unaccustomed-earth-netflix-streaming-success-december-2026/",
+        "https://www.netflix.com/tudum/articles/unaccustomed-earth-ending-explained"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJLt7DE2Okn9-Mop0RwvFz9BU-W81kPct67MAtFpoydYfxz0tf35HydOe263s",
+      "image_credit": "The Hollywood Reporter",
+      "news": [
+        {
+          "url": "https://www.hollywoodreporter.com/tv/tv-reviews/unaccustomed-earth-review-freida-pinto-sarayu-blue-netflix-1236775775/",
+          "title": "'Unaccustomed Earth' Review: Freida Pinto, Sarayu Blue Netflix Drama",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJLt7DE2Okn9-Mop0RwvFz9BU-W81kPct67MAtFpoydYfxz0tf35HydOe263s"
+        },
+        {
+          "url": "https://screenrant.com/unaccustomed-earth-netflix-streaming-success-december-2026/",
+          "title": "Netflix’s New 8-Part #1 Bestselling Book Adaptation With Strong RT Score Is Instantly A Global Streaming Hit",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzPJhulgFH75IVlWxlg1DfhApmpJVJsjkRRSKTm0jixH9EJX0SNUNtPFhMHKY"
+        },
+        {
+          "url": "https://www.netflix.com/tudum/articles/unaccustomed-earth-ending-explained",
+          "title": "Unaccustomed Earth Ending Explained: Where Do Parul and Amit Go from Here?",
+          "publisher": "Netflix",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj9ypOC-opJz0sT8Q4iTxDTwOxxmS_nuEADFoj3BERWo_yqlWDEvABrvMnWeE"
+        }
+      ]
+    }
+  ]
+}

@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-21T22:01:10.284790Z",
+  "checked_at": "2026-12-22T03:23:20.982402Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "kevin durant",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-21T21:40:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/kevin-durant-wants-whole-game-210511534.html",
-        "https://sports.yahoo.com/nba/articles/rockets-kevin-durant-pushes-back-193047882.html",
-        "https://athlonsports.com/nba/houston-rockets/kevin-durant-sounds-off-after-rockets-loss-to-raptors"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqaZ-3U1OI5KB-xuPXv5_kamGUnx8aVNbjQNHVkQzE84MP_1GU3v2O86N19kw",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/kevin-durant-wants-whole-game-210511534.html",
-          "title": "Kevin Durant Wants The Whole Game On The Table After Toronto Loss",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqaZ-3U1OI5KB-xuPXv5_kamGUnx8aVNbjQNHVkQzE84MP_1GU3v2O86N19kw"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/rockets-kevin-durant-pushes-back-193047882.html",
-          "title": "Rockets’ Kevin Durant Pushes Back After Question About His Fourth-Quarter Role",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO65JvotdAdx6ZziNvMOfC0V6ShGnIoa8E4XT6MeP_aIQiagTlILgMwkDUjhM"
-        },
-        {
-          "url": "https://athlonsports.com/nba/houston-rockets/kevin-durant-sounds-off-after-rockets-loss-to-raptors",
-          "title": "Kevin Durant Sounds Off After Rockets’ Loss to Raptors",
-          "publisher": "Athlon Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4z0hPPUakcXfFIOeVsEMLnfypWcuUNTZRmsz1Z_xit3Aisyl9VB4OoT25uA4"
-        }
-      ]
-    },
-    {
-      "query": "rashod bateman",
+      "query": "sacramento kings vs orlando magic",
       "approx_searches": "500+",
-      "published_at": "2026-12-21T21:40:00Z",
+      "published_at": "2026-12-22T03:10:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/ravens-issue-statement-rashod-bateman-214332737.html",
-        "https://www.thebanner.com/community/criminal-justice/rashod-bateman-ravens-georgia-domestic-violence-case-HWMK5GESV5A7RBGH462XWIBKXM/",
-        "https://www.cbssports.com/fantasy/football/news/ravens-rashod-bateman-drops-behind-lane-in-receiver-pecking-order/"
+        "https://www.espn.com/nba/game/_/gameId/401910135/knicks-wizards",
+        "https://www.espn.com/nba/game/_/gameId/401910145/trail-blazers-hornets",
+        "https://www.espn.com/nba/game/_/gameId/401910148/lakers-nuggets"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcST0LGWwdLDnHD5zJIJykgg9KMCpI9lUVkX5AwckgGNIUmb15SSAxy7r7lRTYI",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/ravens-issue-statement-rashod-bateman-214332737.html",
-          "title": "Ravens issue statement after Rashod Bateman is indicted in Georgia",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcST0LGWwdLDnHD5zJIJykgg9KMCpI9lUVkX5AwckgGNIUmb15SSAxy7r7lRTYI"
-        },
-        {
-          "url": "https://www.thebanner.com/community/criminal-justice/rashod-bateman-ravens-georgia-domestic-violence-case-HWMK5GESV5A7RBGH462XWIBKXM/",
-          "title": "Ravens’ Rashod Bateman indicted by grand jury in Georgia domestic violence case",
-          "publisher": "The Baltimore Banner",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7AejZXmHJJFARzoQf0esImSMf3gdmc-24pKmnJ1fT_5L3NnLBob9Z2VWoSBM"
-        },
-        {
-          "url": "https://www.cbssports.com/fantasy/football/news/ravens-rashod-bateman-drops-behind-lane-in-receiver-pecking-order/",
-          "title": "Ravens' Rashod Bateman: Drops behind Lane in receiver pecking order",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQexRa8Hx2pyBcRXQyiO9IuI3sXxcQNc-vdCL5C--eX5-DsojU8VR8G9OHo9oo"
-        }
-      ]
-    },
-    {
-      "query": "kirby smart",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T21:30:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/georgia/article/the-story-behind-georgia-coach-kirby-smart-and-byu-coach-kalani-sitakes-unlikely-friendship-294708108/",
-        "https://sports.yahoo.com/college-football/articles/away-game-kalani-sitake-confronts-203142871.html",
-        "https://www.dawgnation.com/football/around-the-dawghouse/georgia-has-show-its-an-improved-team-against-byu-qb-bear-bachmeier/GJQPMSIW5FF3JIAFJBGMRH6GP4/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPTgHwesBCyl5EBgIC7AsBi5DP6BLKxKEAJQpbWfsyVMnq82szYXBFJp9nS08",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/georgia/article/the-story-behind-georgia-coach-kirby-smart-and-byu-coach-kalani-sitakes-unlikely-friendship-294708108/",
-          "title": "The story behind Georgia coach Kirby Smart and BYU coach Kalani Sitake's unlikely friendship",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPTgHwesBCyl5EBgIC7AsBi5DP6BLKxKEAJQpbWfsyVMnq82szYXBFJp9nS08"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/away-game-kalani-sitake-confronts-203142871.html",
-          "title": "“Away Game”: Kalani Sitake Confronts Harsh CFP Reality as Kirby Smart’s Georgia Poses Double Threat to BYU",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQE0ryvSyr7jcHuBAxYOk4uc0QdHO-NSzjIoBsicqJg9SZ_u1inXAqfEbSC09I"
-        },
-        {
-          "url": "https://www.dawgnation.com/football/around-the-dawghouse/georgia-has-show-its-an-improved-team-against-byu-qb-bear-bachmeier/GJQPMSIW5FF3JIAFJBGMRH6GP4/",
-          "title": "Georgia has to show it’s an improved team against BYU QB Bear Bachmeier",
-          "publisher": "DawgNation",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ4cnwTPl4y-LtfAc-27pL_6Ie5CJD4xfMGG6MFEW9eG_42f5NbVi-_p5rIkM"
-        }
-      ]
-    },
-    {
-      "query": "cliff bleszinski",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T21:20:00Z",
-      "related_news_urls": [
-        "https://www.gamesindustry.biz/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-are-using-ai-though-nobodys-willing-to-admit-theyre-doing-it",
-        "https://wccftech.com/cliff-bleszinski-ai-developers-tim-sweeney-2027-new-gaming-era/",
-        "https://www.invenglobal.com/articles/30307/gears-of-war-creator-cliff-bleszinski-says-most-developers-he-knows-use-ai"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc8c3nJlY-azS3UIpodAIRefGVWmErZ_SXjWQvOkazyMoWJZSzg_hRAJ4pvWk",
-      "image_credit": "GamesIndustry.biz",
-      "news": [
-        {
-          "url": "https://www.gamesindustry.biz/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-are-using-ai-though-nobodys-willing-to-admit-theyre-doing-it",
-          "title": "Gears of War creator Cliff Bleszinski says \"vast majority\" of devs are using AI, though \"nobody's willing to admit they're doing it\"",
-          "publisher": "GamesIndustry.biz",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc8c3nJlY-azS3UIpodAIRefGVWmErZ_SXjWQvOkazyMoWJZSzg_hRAJ4pvWk"
-        },
-        {
-          "url": "https://wccftech.com/cliff-bleszinski-ai-developers-tim-sweeney-2027-new-gaming-era/",
-          "title": "Cliff Bleszinski: “AI Is Used by Almost Everyone I Know, but Nobody Wants to Admit It”, as Epic’s Tim Sweeney Says 2027 Marks New Gaming Era",
-          "publisher": "Wccftech",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS81qDGkPkogJ_YqooOIVb6tvRfwpk09h4ivHC8Vvegj3ivGnN12BPva_G7Dy8"
-        },
-        {
-          "url": "https://www.invenglobal.com/articles/30307/gears-of-war-creator-cliff-bleszinski-says-most-developers-he-knows-use-ai",
-          "title": "Gears of War creator Cliff Bleszinski says most developers he knows use AI",
-          "publisher": "Inven Global",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTc-o9Hb3XCotj1VyE2rhLwGa1GuJKLg193FcS3K4-HSWdnMsND7VlUt4di0sM"
-        }
-      ]
-    },
-    {
-      "query": "jim hiller",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T21:20:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/mapleleafs/video/jim-hiller-pre-game-december-21-2026-6410000168112",
-        "https://www.nytimes.com/athletic/7875986/2026/12/19/maple-leafs-coach-jim-hiller-fire-chants/",
-        "https://sports.yahoo.com/nhl/articles/john-tavares-sends-strong-jim-154500005.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-hgF1I8hFaBPJcuPYc3GJ4BbTeHVml3s4Dvid6XA-M79IxyU8kUMfvW0GpGc",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/mapleleafs/video/jim-hiller-pre-game-december-21-2026-6410000168112",
-          "title": "Jim Hiller | Pre Game vs Washington Capitals | December 21, 2026",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-hgF1I8hFaBPJcuPYc3GJ4BbTeHVml3s4Dvid6XA-M79IxyU8kUMfvW0GpGc"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7875986/2026/12/19/maple-leafs-coach-jim-hiller-fire-chants/",
-          "title": "Maple Leafs coach Jim Hiller ‘not surprised’ by ‘Fire Hiller’ chants from fans - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiXBFyR8x48xI9nKS6BLt4SBehu8Mu3cs1pL-jwCYkEbBG_4zhBvDYCMgvFak"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/john-tavares-sends-strong-jim-154500005.html",
-          "title": "John Tavares Sends Strong Jim Hiller Message After Maple Leafs Fans’ Chants",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwsr-LM_VL_JJgdwswoo5Pa7kjEpy33VGp1PmK7zU-QhQOZmZeyxBnTAAFB3I"
-        }
-      ]
-    },
-    {
-      "query": "tulsa basketball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T21:10:00Z",
-      "related_news_urls": [
-        "https://www.sportsgambler.com/betting-tips/basketball/tulsa-golden-hurricane-vs-san-francisco-dons-prediction-odds-2026-12-21/",
-        "https://www.actionnetwork.com/ncaab/tulsa-golden-hurricane-vs-san-francisco-dons-prediction-pick-odds-college-basketball-monday-december-21",
-        "https://pickdawgz.com/college-basketball-picks/tulsa-vs-san-francisco-prediction-12-21-2026-todays-college-basketball-picks/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdL5CltRpJtMnW1mBgWhGBDOYJPsZVqIx0pSEXY7nmxg3NJRl1f9y9NZqd0Kk",
-      "image_credit": "Sportsgambler",
-      "news": [
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/tulsa-golden-hurricane-vs-san-francisco-dons-prediction-odds-2026-12-21/",
-          "title": "Tulsa vs San Francisco Prediction, Picks & Odds | 21 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdL5CltRpJtMnW1mBgWhGBDOYJPsZVqIx0pSEXY7nmxg3NJRl1f9y9NZqd0Kk"
-        },
-        {
-          "url": "https://www.actionnetwork.com/ncaab/tulsa-golden-hurricane-vs-san-francisco-dons-prediction-pick-odds-college-basketball-monday-december-21",
-          "title": "Tulsa vs San Francisco Prediction, Odds, Start Time: Expert College Basketball Picks for Monday, Dec. 21",
-          "publisher": "Action Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkMzlWoCklGCrRMuKNcBFR6jDzZsSvnAxex0yjpHDPxJoKhz9Xuczl0hh-QQY"
-        },
-        {
-          "url": "https://pickdawgz.com/college-basketball-picks/tulsa-vs-san-francisco-prediction-12-21-2026-todays-college-basketball-picks/",
-          "title": "Tulsa vs San Francisco Prediction 12/21/2026 Today’s College Basketball Picks",
-          "publisher": "PickDawgz",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHMGrvCJ7m_QNIak9s3V8iQhX3aBThXyAlmJUiR9rHXMBLwz_LijvtKKLISqc"
-        }
-      ]
-    },
-    {
-      "query": "porto fc",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T21:10:00Z",
-      "related_news_urls": [
-        "https://www.reutersconnect.com/item/spacex-launches-the-16th-flight-of-its-starship-spacecraft-at-their-launch-complex-in-starbase/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkxDUEFZS1JPTg%3D%3D?utm_medium=rcom-article-media&utm_campaign=rcom-rcp-lead",
-        "https://www.reutersconnect.com/item/starship-43-and-super-heavy-v3-booster-23-at-pad-2-before-the-second-attempt-to-launch-the-spacecraft-on-its-16th-test-flight-from-the-spacex-launch-complex-in-starbase/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkRDUEFQQk9YWg%3D%3D?utm_medium=rcom-article-media&utm_campaign=rcom-rcp-lead",
-        "https://www.reutersconnect.com/item/fis-alpine-ski-world-cup-mens-slalom/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0wxQVJWREM"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRjJA5K7tB4pu67n54Q6RgxOPrDPW5Z4dtmc8VrAAfA3SVL9AZNG4Nii-NocE",
-      "image_credit": "Reuters Connect",
-      "news": [
-        {
-          "url": "https://www.reutersconnect.com/item/spacex-launches-the-16th-flight-of-its-starship-spacecraft-at-their-launch-complex-in-starbase/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkxDUEFZS1JPTg%3D%3D?utm_medium=rcom-article-media&utm_campaign=rcom-rcp-lead",
-          "title": "Licensable picture: SpaceX launches the 16th flight of its Starship spacecraft at their launch complex in Starbase",
-          "publisher": "Reuters Connect",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRjJA5K7tB4pu67n54Q6RgxOPrDPW5Z4dtmc8VrAAfA3SVL9AZNG4Nii-NocE"
-        },
-        {
-          "url": "https://www.reutersconnect.com/item/starship-43-and-super-heavy-v3-booster-23-at-pad-2-before-the-second-attempt-to-launch-the-spacecraft-on-its-16th-test-flight-from-the-spacex-launch-complex-in-starbase/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkRDUEFQQk9YWg%3D%3D?utm_medium=rcom-article-media&utm_campaign=rcom-rcp-lead",
-          "title": "Licensable picture: Starship 43 and Super Heavy v3 Booster 23 at pad 2 before the second attempt to launch the spacecraft on its 16th test flight from the SpaceX launch complex in ",
-          "publisher": "Reuters Connect",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXFh53SN2JkVE04Qot1t01KSnvJzWI8qeLgVxT8DJU8HQ8y8po_N4TLVM0RL0"
-        },
-        {
-          "url": "https://www.reutersconnect.com/item/fis-alpine-ski-world-cup-mens-slalom/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0wxQVJWREM",
-          "title": "FIS Alpine Ski World Cup - Men's Slalom",
-          "publisher": "Reuters Connect",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiTN0djBeF6rgxvIoB2KcbFY37_1JW8jR8BSvVItWSHtPImDa03GWoz0-zd-8"
-        }
-      ]
-    },
-    {
-      "query": "nvidia spacex anthropic stock outlook",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T21:10:00Z",
-      "related_news_urls": [
-        "https://seekingalpha.com/news/4685463-morgan-stanley-sees-spacex-launch-surge-robotaxi-boom-robot-disappointment-in-2027",
-        "https://www.thestreet.com/investing/stocks/morgan-stanley-sends-a-strong-signal-to-spacex-investors",
-        "https://www.investing.com/news/stock-market-news/spacex-is-rewriting-the-rules-of-the-space-industry-which-stocks-could-benefit-5096755"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2fcoD1t9FwuDHeGgywmq_Bx4qBzS6q5qq0GbGHfPLxhLwr3dAQKy2Le8_q5o",
-      "image_credit": "Seeking Alpha",
-      "news": [
-        {
-          "url": "https://seekingalpha.com/news/4685463-morgan-stanley-sees-spacex-launch-surge-robotaxi-boom-robot-disappointment-in-2027",
-          "title": "Morgan Stanley sees SpaceX launch surge, robotaxi boom, robot disappointment in 2027 (SPCX)",
-          "publisher": "Seeking Alpha",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2fcoD1t9FwuDHeGgywmq_Bx4qBzS6q5qq0GbGHfPLxhLwr3dAQKy2Le8_q5o"
-        },
-        {
-          "url": "https://www.thestreet.com/investing/stocks/morgan-stanley-sends-a-strong-signal-to-spacex-investors",
-          "title": "Morgan Stanley sends a strong signal to SpaceX investors",
-          "publisher": "TheStreet",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJ-RqOdwkKksd66nqo65t-bKPLuRJn6eM8iBb1fWDnq3Os4ZLtXxtYSbnxBis"
-        },
-        {
-          "url": "https://www.investing.com/news/stock-market-news/spacex-is-rewriting-the-rules-of-the-space-industry-which-stocks-could-benefit-5096755",
-          "title": "SpaceX is rewriting the rules of the space industry. Which stocks could benefit?",
-          "publisher": "Investing.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHwixUcQKtEptxMpiLIK7YgE8Ql4lCAI0eS_XCqprZutMSzTj-79hJjGxysCE"
-        }
-      ]
-    },
-    {
-      "query": "rio ave f.c. vs benfica standings",
-      "approx_searches": "200+",
-      "published_at": "2026-12-21T21:00:00Z",
-      "related_news_urls": [
-        "https://www.sportsmole.co.uk/football/rio-ave/news/rio-ave-vs-benfica-prediction-team-news-lineups_611543.html",
-        "https://www.tufutbolero.com/en/news/rio-ave-benfica-monday-benfica-won-3-of-the-last-5-meetings-0b7661",
-        "https://robinhood.com/us/en/prediction-markets/soccer/events/rio-ave-vs-sl-benfica-dec-21-2026/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1n0dJykh976baq0YS9lCUVkKkkczq9H3PLYl6QF-ifMYnZAdhWWCmo2srYPA",
-      "image_credit": "Sports Mole",
-      "news": [
-        {
-          "url": "https://www.sportsmole.co.uk/football/rio-ave/news/rio-ave-vs-benfica-prediction-team-news-lineups_611543.html",
-          "title": "Rio Ave vs Benfica - prediction, team news, lineups",
-          "publisher": "Sports Mole",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1n0dJykh976baq0YS9lCUVkKkkczq9H3PLYl6QF-ifMYnZAdhWWCmo2srYPA"
-        },
-        {
-          "url": "https://www.tufutbolero.com/en/news/rio-ave-benfica-monday-benfica-won-3-of-the-last-5-meetings-0b7661",
-          "title": "Rio Ave-Benfica, Monday: Benfica won 3 of the last 5 meetings",
-          "publisher": "Tu Futbolero",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfJC7gPrxvhg5g4VIrPURyVXmmvzJ7gKVYz0X9WjF--rqNg8hbCsRqmX8-rts"
-        },
-        {
-          "url": "https://robinhood.com/us/en/prediction-markets/soccer/events/rio-ave-vs-sl-benfica-dec-21-2026/",
-          "title": "December 21, 2026: Rio Ave vs SL Benfica Soccer Prediction Market",
-          "publisher": "Robinhood",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQXz-7zCHsUeLG22mVTqOZuqU1JcHmLT89-zKkquK0oQAi9wGXd0sBMpC7s0k"
-        }
-      ]
-    },
-    {
-      "query": "danny welbeck",
-      "approx_searches": "500+",
-      "published_at": "2026-12-21T21:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/soccer/story/_/id/50821031/chelsea-xabi-alonso-danny-welbeck-premier-league",
-        "https://sports.yahoo.com/soccer/articles/alonso-needs-bench-ineffectual-chelsea-072500009.html",
-        "https://www.yardbarker.com/soccer/articles/chelsea_fans_slam_ace_who_was_utterly_useless_vs_man_city_they_want_him_gone/s1_17898_44703280"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8YjNYipn6Ax3HhoYdNmlPCvJdyNggkoHGU0FdT-j3REKn4rl0_XRVOM--aSM",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqchS9SfBbDZIzQaZA_YkKG5Mjt5b1smvLf2GrJ_7H66YUHri9URLnrHvkP54",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/soccer/story/_/id/50821031/chelsea-xabi-alonso-danny-welbeck-premier-league",
-          "title": "Xabi Alonso happy to bank on Danny Welbeck as injuries hit Chelsea forward line",
+          "url": "https://www.espn.com/nba/game/_/gameId/401910135/knicks-wizards",
+          "title": "Wizards 108-105 Knicks (Dec 18, 2026) Final Score",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8YjNYipn6Ax3HhoYdNmlPCvJdyNggkoHGU0FdT-j3REKn4rl0_XRVOM--aSM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqchS9SfBbDZIzQaZA_YkKG5Mjt5b1smvLf2GrJ_7H66YUHri9URLnrHvkP54"
         },
         {
-          "url": "https://sports.yahoo.com/soccer/articles/alonso-needs-bench-ineffectual-chelsea-072500009.html",
-          "title": "Alonso needs to bench ineffectual Chelsea striker Welbeck; he is hindering the team",
+          "url": "https://www.espn.com/nba/game/_/gameId/401910145/trail-blazers-hornets",
+          "title": "Trail Blazers 119-108 Hornets (Dec 19, 2026) Final Score",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWdjpG9XeLVrgD2VkDHoNNrJCDwriLfjq-07zKHnSJSutKdvVwQrlKuqqGvpk"
+        },
+        {
+          "url": "https://www.espn.com/nba/game/_/gameId/401910148/lakers-nuggets",
+          "title": "Lakers 114-106 Nuggets (Dec 19, 2026) Final Score",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFcvLsWJYeD-0Q1PvzrcTdPKD-wX6wnwRDicyYWWxwMoDXb75FrZA963ALjmQ"
+        }
+      ]
+    },
+    {
+      "query": "shaq",
+      "approx_searches": "200+",
+      "published_at": "2026-12-22T03:10:00Z",
+      "related_news_urls": [
+        "https://www.wsbtv.com/news/local/henry-county/shaquille-oneal-surprises-more-than-500-georgia-students-with-christmas-gifts/RLGVIFPEINEQXLJFYKXHGOU4HA/",
+        "https://www.broadwayworld.com/bwwtv/article/Shaq-Plays-Shaq-A-Claus-for-500-Georgia-Elementary-Students-20261217",
+        "https://fadeawayworld.net/nba-media/shaquille-oneal-brings-christmas-joy-600-children-25th-annual-shaq-a-claus-giveaway"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR30076lKx3KwerdDmh2ahI_mFT-VFKL5q-UB1KmUPZYmJQ1q97P8jEOunjGmI",
+      "image_credit": "WSB-TV",
+      "news": [
+        {
+          "url": "https://www.wsbtv.com/news/local/henry-county/shaquille-oneal-surprises-more-than-500-georgia-students-with-christmas-gifts/RLGVIFPEINEQXLJFYKXHGOU4HA/",
+          "title": "Shaquille O’Neal surprises more than 500 Georgia students with Christmas gifts",
+          "publisher": "WSB-TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR30076lKx3KwerdDmh2ahI_mFT-VFKL5q-UB1KmUPZYmJQ1q97P8jEOunjGmI"
+        },
+        {
+          "url": "https://www.broadwayworld.com/bwwtv/article/Shaq-Plays-Shaq-A-Claus-for-500-Georgia-Elementary-Students-20261217",
+          "title": "Shaq Plays 'Shaq-A-Claus' for 500 Georgia Elementary Students",
+          "publisher": "BroadwayWorld",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3j2erwrLaH4R17LlU-dpjfr3G5CgzuIRI6eIbhzFl4LYVJjhOx4YGRcubl8I"
+        },
+        {
+          "url": "https://fadeawayworld.net/nba-media/shaquille-oneal-brings-christmas-joy-600-children-25th-annual-shaq-a-claus-giveaway",
+          "title": "Shaquille O'Neal Brings Christmas Joy To 600 Children With 25th Annual \"Shaq-A-Claus\" Giveaway",
+          "publisher": "Fadeaway World",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmISnI_hdmwZVOiEMaTTYkxy0CShRghyuOiYn-pHTKK0ymW-NyaDLZ6dcCUEs"
+        }
+      ]
+    },
+    {
+      "query": "eric bieniemy",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-22T03:00:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7873722/2026/12/18/chiefs-travis-kelce-sideline-outburst-bieniemy-reid/",
+        "https://people.com/chiefs-eric-bieniemy-addresses-travis-kelce-outburst-12393479",
+        "https://www.cbssports.com/nfl/news/travis-kelce-erupts-andy-reid-coaches-chiefs-vs-bengals/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT63bI0diDmyMA4gTEiOPt0bgLAeB2lAdRPnNmmbeqjg6AGNrDcqfiXTIXisMs",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7873722/2026/12/18/chiefs-travis-kelce-sideline-outburst-bieniemy-reid/",
+          "title": "Chiefs’ Eric Bieniemy says Travis Kelce must show ‘captain behavior’ after sideline incident - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT63bI0diDmyMA4gTEiOPt0bgLAeB2lAdRPnNmmbeqjg6AGNrDcqfiXTIXisMs"
+        },
+        {
+          "url": "https://people.com/chiefs-eric-bieniemy-addresses-travis-kelce-outburst-12393479",
+          "title": "Chiefs Coach Eric Bieniemy on Where He and Travis Kelce Stand After Star Tight End’s Fiery Outburst",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9h2EGpV8urg0vN4uP66X5XIBOag1CvAo3JTYsAAolbdFZfYplLzF7yd9wW2A"
+        },
+        {
+          "url": "https://www.cbssports.com/nfl/news/travis-kelce-erupts-andy-reid-coaches-chiefs-vs-bengals/",
+          "title": "Travis Kelce erupts at Andy Reid, coaches on sideline during Chiefs loss to Bengals",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSD4wAdp9k2oLc5UHNHq9YB82HFCQXyYzcGK0A6dUjw90KHwmzZilDfRxvIyA"
+        }
+      ]
+    },
+    {
+      "query": "creed humphrey",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-22T03:00:00Z",
+      "related_news_urls": [
+        "https://www.kctv5.com/2026/12/22/chiefs-center-creed-humphrey-exits-with-apparent-leg-injury/",
+        "https://arrowheadaddict.com/travis-kelce-leads-trio-chiefs-getting-plenty-pro-bowl-love",
+        "https://www.kansascity.com/sports/nfl/kansas-city-chiefs/article318570088.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSg1bXUktUpjjNdgrPeozGl4nutYZWifFHbbrBULHPe_3K4Bwtvv1u03Dspis",
+      "image_credit": "KCTV",
+      "news": [
+        {
+          "url": "https://www.kctv5.com/2026/12/22/chiefs-center-creed-humphrey-exits-with-apparent-leg-injury/",
+          "title": "Chiefs center Creed Humphrey exits with apparent leg injury",
+          "publisher": "KCTV",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSg1bXUktUpjjNdgrPeozGl4nutYZWifFHbbrBULHPe_3K4Bwtvv1u03Dspis"
+        },
+        {
+          "url": "https://arrowheadaddict.com/travis-kelce-leads-trio-chiefs-getting-plenty-pro-bowl-love",
+          "title": "Travis Kelce leads a trio of Chiefs getting plenty of Pro Bowl love",
+          "publisher": "Arrowhead Addict",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVN8LgfOabKIOTrM-7zIIi2nJwMcfy6HOX5FapnufZlkrfPlOInEtbyH6JLF8"
+        },
+        {
+          "url": "https://www.kansascity.com/sports/nfl/kansas-city-chiefs/article318570088.html",
+          "title": "How the Kansas City Chiefs rank in early Pro Bowl voting — even without the game",
+          "publisher": "Kansas City Star",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkc5xzXOo5NxCyNBlTS4WFCW4xVcMtFktDL_qUGbM65zkdsWfAgNBbXEroAWk"
+        }
+      ]
+    },
+    {
+      "query": "boomer esiason",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-22T03:00:00Z",
+      "related_news_urls": [
+        "https://nypost.com/2026/12/21/sports/boomer-esiason-sees-something-different-with-kayvon-thibodeaux-since-explosive-feud/",
+        "https://www.profootballnetwork.com/ryan-clark-connects-kayvon-thibodeaux-sack-shedeur-sanders-boomer-esiason-feud/",
+        "https://sports.yahoo.com/nfl/articles/had-moment-boomer-esiason-changes-190142911.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLY79glBwwuH138Qf29C3Q2j-z8KisPbI4zkRiJzGv8vJl9JHNnLPLAkWMyOU",
+      "image_credit": "New York Post",
+      "news": [
+        {
+          "url": "https://nypost.com/2026/12/21/sports/boomer-esiason-sees-something-different-with-kayvon-thibodeaux-since-explosive-feud/",
+          "title": "Boomer Esiason sees something different with Kayvon Thibodeaux since explosive feud",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLY79glBwwuH138Qf29C3Q2j-z8KisPbI4zkRiJzGv8vJl9JHNnLPLAkWMyOU"
+        },
+        {
+          "url": "https://www.profootballnetwork.com/ryan-clark-connects-kayvon-thibodeaux-sack-shedeur-sanders-boomer-esiason-feud/",
+          "title": "Ryan Clark Connects Kayvon Thibodeaux's Sack on Shedeur Sanders to Boomer Esiason Feud",
+          "publisher": "Pro Football Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGWEvRuVKscYlwvpjis7DhSgCL_aB0fK8Ra8unS9UAbiTx1Yhdjwy5nRZLPu0"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/had-moment-boomer-esiason-changes-190142911.html",
+          "title": "‘He Had His Moment’ — Boomer Esiason Changes Tune About Kayvon Thibodeaux After Giants LB’s ‘Huge Play’ on Shedeur Sanders",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkldKuN8tGhW-j5A-kiX2x_INMxbAiemSUZPmkL6IoczRiNcJ4I9e9bXL-2Ds"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQh9OFGeobgHgeTZGNsOT-vyTessghFDUZju0WN-NMiHOs4G87g92ArRRgaWo"
+        }
+      ]
+    },
+    {
+      "query": "candice bergen",
+      "approx_searches": "200+",
+      "published_at": "2026-12-22T03:00:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/21/realestate/candice-bergen-celebrity-home-sales-listings.html",
+        "https://cwibc.co.id/en/bergen-manhattan-apartment-sale",
+        "https://www.limapagi.id/en/candice-bergen-fifth-avenue-apartment"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSz52yR3V9zufIx-mdXTuowKbdoGrl_gTLvhMhajEDSwKgQQPLwxAsWi54EHfU",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/21/realestate/candice-bergen-celebrity-home-sales-listings.html",
+          "title": "Candice Bergen Bids Farewell to Her Central Park-Facing Home",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSz52yR3V9zufIx-mdXTuowKbdoGrl_gTLvhMhajEDSwKgQQPLwxAsWi54EHfU"
         },
         {
-          "url": "https://www.yardbarker.com/soccer/articles/chelsea_fans_slam_ace_who_was_utterly_useless_vs_man_city_they_want_him_gone/s1_17898_44703280",
-          "title": "Chelsea Fans Slam Ace Who Was ‘Utterly Useless’ vs Man City - They Want Him Gone",
-          "publisher": "Yardbarker",
+          "url": "https://cwibc.co.id/en/bergen-manhattan-apartment-sale",
+          "title": "Candice Bergen Puts Manhattan Apartment Under Contract",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVEFpzkTOhor_Kk1tOFknlBJ_mKY1w84OIPnZPgVL3o3LuBzTITKeA9fwQpmQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSn2f2gZuYHbimnn91vYaeWk_2hEa5PjzGUbw7UyyK5ebLHRaZXk8YJxqBHyLI"
+        },
+        {
+          "url": "https://www.limapagi.id/en/candice-bergen-fifth-avenue-apartment",
+          "title": "Candice Bergen Finds Buyer for Fifth Avenue Apartment",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSn2f2gZuYHbimnn91vYaeWk_2hEa5PjzGUbw7UyyK5ebLHRaZXk8YJxqBHyLI"
+        }
+      ]
+    },
+    {
+      "query": "utep basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-22T03:00:00Z",
+      "related_news_urls": [
+        "https://kfoxtv.com/news/local/utep-faces-off-against-kent-state-in-sun-bowl-invitational-title-game",
+        "https://www.actionnetwork.com/ncaab-game/kent-state-golden-flashes-utep-miners/310721",
+        "https://www.foxsports.com/articles/cbk/kent-state-golden-flashes-face-the-utep-miners-aim-for-9th-straight-win"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCAn4wrP-gWnWsaIuUWtbAw4C3cP7hTQh80wxJ40mQmCF0Qfrvtm5YPecDAis",
+      "image_credit": "KFOX",
+      "news": [
+        {
+          "url": "https://kfoxtv.com/news/local/utep-faces-off-against-kent-state-in-sun-bowl-invitational-title-game",
+          "title": "UTEP faces off against Kent State in Sun Bowl Invitational title game",
+          "publisher": "KFOX",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCAn4wrP-gWnWsaIuUWtbAw4C3cP7hTQh80wxJ40mQmCF0Qfrvtm5YPecDAis"
+        },
+        {
+          "url": "https://www.actionnetwork.com/ncaab-game/kent-state-golden-flashes-utep-miners/310721",
+          "title": "Kent State vs. UTEP Odds & Betting Predictions December 22, 2026",
+          "publisher": "Action Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQ4jaNiz_58QYF0T5L5CXQxtWNLk-E8MJWwNYjuWUgfCFe9oFZSZgkz_yB30s"
+        },
+        {
+          "url": "https://www.foxsports.com/articles/cbk/kent-state-golden-flashes-face-the-utep-miners-aim-for-9th-straight-win",
+          "title": "Kent State Golden Flashes face the UTEP Miners, aim for 9th straight win",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk"
+        }
+      ]
+    },
+    {
+      "query": "norman powell",
+      "approx_searches": "500+",
+      "published_at": "2026-12-22T02:50:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/bulls-sending-message-now-trade-221052075.html",
+        "https://basketnews.com/news-261659-lakers-knicks-get-bad-news-on-mutual-trade-target.html",
+        "https://www.si.com/nba/bulls/onsi/bulls-tiago-splitter-talks-all-the-jalen-smith-trade-chatter-and-he-s-got-jokes-20"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNs99Rc73-CZAo-LwzQxpxl_PzaQ7dDCZfB6r8KB5-nm3eRGauMtZSqcOmvts",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/bulls-sending-message-now-trade-221052075.html",
+          "title": "Bulls Sending the Right Message (For Now) as Trade Rumors Begin to Soar",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNs99Rc73-CZAo-LwzQxpxl_PzaQ7dDCZfB6r8KB5-nm3eRGauMtZSqcOmvts"
+        },
+        {
+          "url": "https://basketnews.com/news-261659-lakers-knicks-get-bad-news-on-mutual-trade-target.html",
+          "title": "Lakers, Knicks get bad news on mutual trade target",
+          "publisher": "BasketNews.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9-7tcBoJWOaCV3q6k7pc5_KUP8-N6DrWaWwAgceG5f0K3KcIU3O4BgSDoFtg"
+        },
+        {
+          "url": "https://www.si.com/nba/bulls/onsi/bulls-tiago-splitter-talks-all-the-jalen-smith-trade-chatter-and-he-s-got-jokes-20",
+          "title": "Bulls' Tiago Splitter Talks All the Jalen Smith Trade Chatter (And He's Got Jokes)",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSP9pxIBCyNCi_JUqkhtvV1F5NUuey50eepXfgfhuOd5aYV_wdrnB3KSg8oKso"
+        }
+      ]
+    },
+    {
+      "query": "kenya wade",
+      "approx_searches": "500+",
+      "published_at": "2026-12-22T02:50:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/politics/kentucky-democrat-who-campaigned-public-safety-lands-behind-bars-weeks-before-taking-office",
+        "https://www.wlky.com/article/louisville-representative-arrested-warrant-kenya-wade/74751280",
+        "https://www.courier-journal.com/story/news/politics/elections/2026/12/19/kentucky-representative-kenya-wade-arrested/93312266007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRa22svPb4AwRdhGJebgsxAoWcbZAlLQ2XA0XfmiqhXkJr9s6inysUT4CFYNT4",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/politics/kentucky-democrat-who-campaigned-public-safety-lands-behind-bars-weeks-before-taking-office",
+          "title": "Kentucky Democrat who campaigned on public safety lands behind bars weeks before taking office",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRa22svPb4AwRdhGJebgsxAoWcbZAlLQ2XA0XfmiqhXkJr9s6inysUT4CFYNT4"
+        },
+        {
+          "url": "https://www.wlky.com/article/louisville-representative-arrested-warrant-kenya-wade/74751280",
+          "title": "Newly elected lawmaker from Louisville arrested on failure to appear warrant",
+          "publisher": "WLKY",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSelP5U6gtXnS3dZrj-pVr76nx3aUEgwe3ZJdZjDAvuVQ3TjjMCP6j97J84-dk"
+        },
+        {
+          "url": "https://www.courier-journal.com/story/news/politics/elections/2026/12/19/kentucky-representative-kenya-wade-arrested/93312266007/",
+          "title": "New Kentucky representative arrested weeks before taking office",
+          "publisher": "The Courier-Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnw1QckMCYcaGeelzLw8zMJLcukRAQAcxi2oakViKKPGPpXe2PuCb5mtzp1Yg"
+        }
+      ]
+    },
+    {
+      "query": "unaccustomed earth netflix",
+      "approx_searches": "200+",
+      "published_at": "2026-12-22T02:50:00Z",
+      "related_news_urls": [
+        "https://www.hollywoodreporter.com/tv/tv-reviews/unaccustomed-earth-review-freida-pinto-sarayu-blue-netflix-1236775775/",
+        "https://screenrant.com/unaccustomed-earth-netflix-streaming-success-december-2026/",
+        "https://www.netflix.com/tudum/articles/unaccustomed-earth-ending-explained"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJLt7DE2Okn9-Mop0RwvFz9BU-W81kPct67MAtFpoydYfxz0tf35HydOe263s",
+      "image_credit": "The Hollywood Reporter",
+      "news": [
+        {
+          "url": "https://www.hollywoodreporter.com/tv/tv-reviews/unaccustomed-earth-review-freida-pinto-sarayu-blue-netflix-1236775775/",
+          "title": "'Unaccustomed Earth' Review: Freida Pinto, Sarayu Blue Netflix Drama",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJLt7DE2Okn9-Mop0RwvFz9BU-W81kPct67MAtFpoydYfxz0tf35HydOe263s"
+        },
+        {
+          "url": "https://screenrant.com/unaccustomed-earth-netflix-streaming-success-december-2026/",
+          "title": "Netflix’s New 8-Part #1 Bestselling Book Adaptation With Strong RT Score Is Instantly A Global Streaming Hit",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzPJhulgFH75IVlWxlg1DfhApmpJVJsjkRRSKTm0jixH9EJX0SNUNtPFhMHKY"
+        },
+        {
+          "url": "https://www.netflix.com/tudum/articles/unaccustomed-earth-ending-explained",
+          "title": "Unaccustomed Earth Ending Explained: Where Do Parul and Amit Go from Here?",
+          "publisher": "Netflix",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj9ypOC-opJz0sT8Q4iTxDTwOxxmS_nuEADFoj3BERWo_yqlWDEvABrvMnWeE"
         }
       ]
     }
