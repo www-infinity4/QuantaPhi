@@ -2,25 +2,9 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-23T09:26:10.129951Z",
+  "checked_at": "2026-12-23T16:47:36.499710Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
-    {
-      "id": "EVpDHKCbmlQ",
-      "title": "Avengers: Doomsday",
-      "video_id": "EVpDHKCbmlQ",
-      "video_title": "Avengers: Doomsday Final Trailer (2026)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-11-23T14:17:28Z",
-      "source_url": "https://www.youtube.com/watch?v=EVpDHKCbmlQ",
-      "poster": "https://i.ytimg.com/vi/EVpDHKCbmlQ/hqdefault.jpg",
-      "google_trending": true,
-      "trend_query": "marvel multiverse after avengers doomsday",
-      "trend_checked_at": "2026-12-20T18:01:20.736827Z",
-      "trend_published_at": "2026-12-20T17:20:00Z",
-      "approx_searches": "500+"
-    },
     {
       "id": "9Cw2CDgLW0k",
       "title": "Avengers: Doomsday",
@@ -68,6 +52,30 @@
       "trend_checked_at": "2026-12-12T06:01:52.376743Z",
       "trend_published_at": "2026-12-12T05:20:00Z",
       "approx_searches": "200+"
+    },
+    {
+      "id": "iM-EHugE1PU",
+      "title": "Moonstruck 40th Anniversary 4K Re-Release",
+      "video_id": "iM-EHugE1PU",
+      "video_title": "Moonstruck 40th Anniversary 4K Re-Release Trailer (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-23T16:00:28Z",
+      "source_url": "https://www.youtube.com/watch?v=iM-EHugE1PU",
+      "poster": "https://i.ytimg.com/vi/iM-EHugE1PU/hqdefault.jpg",
+      "google_trending": false
+    },
+    {
+      "id": "_8vJ-eJqpHQ",
+      "title": "Anything But Ghosts",
+      "video_id": "_8vJ-eJqpHQ",
+      "video_title": "Anything But Ghosts Trailer #1 (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-23T14:42:55Z",
+      "source_url": "https://www.youtube.com/watch?v=_8vJ-eJqpHQ",
+      "poster": "https://i.ytimg.com/vi/_8vJ-eJqpHQ/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "N6hTtK7ROmM",
@@ -727,18 +735,6 @@
       "published_at": "2026-11-30T20:03:15Z",
       "source_url": "https://www.youtube.com/watch?v=CEtSYZC37Eg",
       "poster": "https://i.ytimg.com/vi/CEtSYZC37Eg/hqdefault.jpg",
-      "google_trending": false
-    },
-    {
-      "id": "dszTk9fUmYA",
-      "title": "Star Wars: Starfighter",
-      "video_id": "dszTk9fUmYA",
-      "video_title": "Star Wars: Starfighter Teaser Trailer (2027)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-11-30T17:44:07Z",
-      "source_url": "https://www.youtube.com/watch?v=dszTk9fUmYA",
-      "poster": "https://i.ytimg.com/vi/dszTk9fUmYA/hqdefault.jpg",
       "google_trending": false
     }
   ]
