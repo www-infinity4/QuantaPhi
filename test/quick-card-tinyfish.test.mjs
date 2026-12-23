@@ -31,6 +31,16 @@ test('only trusted Quick Card websites and read-only actions are accepted',()=>{
  assert.match(goal,/READ-ONLY/);assert.match(goal,/STOP/);assert.match(goal,/no/i);
  assert.doesNotMatch(goal,/collect credit card/i);
 });
+test('provider-card fallbacks advertise only actions accepted by the Brain allowlist',async t=>{
+ const caps=await handleQuickCardBrowser(quickCardStorage(t),{}, {action:'capabilities'});
+ for(const id of ['levis','google','bing','gemini','claude','copilot','microsoft-copilot','ibm-watsonx','starmaker','levis-affiliate']){
+  const browser=caps.result.supported.find(card=>card.id===id);
+  assert.ok(browser,id+' must be registered by Brain');
+  assert.deepEqual([...browser.actions].sort(),[...cardActionsFor(id)].sort(),id+' frontend actions must match Brain');
+ }
+ assert.equal(planCardBrowserAction({cardId:'microsoft-copilot',action:'inspect'}).url,'https://copilot.microsoft.com/');
+ assert.throws(()=>planCardBrowserAction({cardId:'microsoft-copilot',action:'search',query:'accounts'}),/not_approved/);
+});
 test('merchant checkout is a first-party link, never payment collection or automation',()=>{
  assert.deepEqual(cardCheckoutHandoff('levis','https://www.levi.com/US/en_US/a/501').processor,'merchant_only');
  assert.throws(()=>cardCheckoutHandoff('levis','https://evil.example/checkout'),/untrusted/);
