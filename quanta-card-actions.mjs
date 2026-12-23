@@ -4,6 +4,7 @@ import {FEED_STORAGE_KEY,cleanFeedState,commitFollowing} from './quanta-feed-ran
 import {mountTinyFishCardReader} from './tinyfish-card-reader.mjs';
 import {openQuickCardPreview,safeLocalCardUrl,safePreviewImage} from './quick-card-preview.mjs';
 import {currentSpotlightCreative,spotlightCardDestination} from './card-spotlight-creative.mjs';
+import {readTinyfishCardSource} from './quanta-card-tinyfish.mjs';
 /* Shared actions for QuantaPhi quick cards. No browser sign-in implies API permission. */
 const STORE_STARS='quantaPhiCardStarsV1';
 const STORE_COLLECT='quantaPhiCollected';
@@ -146,6 +147,26 @@ export function mountCardActions(host,card,options={}){
  let original=null;
  try{const u=new URL(card.official||card.website||card.url||'');if(u.protocol==='https:'&&!u.username&&!u.password)original=u.href}catch{}
  if(original&&options.showOriginal!==false){const open=element('a','qca-button qca-source','↗ Open original website');open.href=original;open.target='_blank';open.rel='noopener noreferrer';controls.append(open)}
+ let liveSource=null;
+ try{
+  const u=new URL(card.official||card.website||card.url||'',location.origin);
+  if(u.protocol==='https:'&&u.origin!==location.origin&&!u.username&&!u.password)liveSource=u.href;
+ }catch{}
+ if(liveSource&&!card.titleQuickSearch&&options.websiteReader!==false&&options.showSearch!==false){
+  const read=b('⌕ Live card source',async()=>{
+   read.disabled=true;notify(status,'Reading this source with TinyFish…');
+   let detail=bar.querySelector('.qca-live-source');
+   if(!detail){detail=element('p','qca-live-source');detail.setAttribute('role','status');bar.append(detail);}
+   try{
+    const result=await readTinyfishCardSource(liveSource);
+    detail.textContent=result.text||'The source returned no readable text.';
+    notify(status,'TinyFish source checked at '+(result.observedAt||'verified time unavailable')+'. Read-only; no checkout or sign-in.');
+   }catch{
+    detail.textContent='Live source unavailable. You can open the original site instead.';
+    notify(status,'TinyFish did not return a verified read.');
+   }finally{read.disabled=false;}
+  },'tinyfish-source');
+ }
  const sendTitleQuery=query=>{
   const destination='/infinity-search-results.html?'+new URLSearchParams({engine:'google',q:query});
   if(typeof window.QuantaOpenSite==='function'){

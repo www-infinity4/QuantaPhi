@@ -5,7 +5,7 @@
   "compatibility_date": "2026-10-27",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "observability": {"enabled": true},
-  
+  // TINYFISH_API_KEY and TINYFISH_BRIDGE_TOKEN are externally managed secrets.
   "triggers": {"crons": ["*/5 * * * *"]},
   "d1_databases": [{
     "binding": "WORK_DB", "database_name": "rogers-consensus",

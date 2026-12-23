@@ -2,6 +2,7 @@
  * No chat/session execution adapter, work queue, credential or owner impersonation.
  */
 import {PAGE, STYLE, APP} from './view.mjs';
+import {tinyfishBroker} from './tinyfish-broker.mjs';
 import {handleCardWebsite} from './card-website.mjs';
 export const INTERVAL = 300_000;
 export const LEASE = 120_000;
@@ -337,6 +338,16 @@ export default {
   async scheduled(controller, env) {await runCycle(env, controller.scheduledTime);},
   async fetch(request, env) {
     const path = new URL(request.url).pathname;
+    if (path === '/internal/tinyfish') {
+      const websiteResponse=await handleCardWebsite(request.clone(),env);
+      if(websiteResponse){
+        if(websiteResponse.status!==400)return websiteResponse;
+        try{
+          if((await websiteResponse.clone().json()).error!=='unregistered_source')return websiteResponse;
+        }catch{return websiteResponse;}
+      }
+      return tinyfishBroker(request,env);
+    }
     const websiteResponse=await handleCardWebsite(request,env);
     if(websiteResponse)return websiteResponse;
     // Public reads never start a cycle, acquire a Work lease, dispatch or accept credentials.

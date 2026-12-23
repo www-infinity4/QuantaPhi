@@ -42,4 +42,3 @@ async function refresh(){
 }
 el('refresh').addEventListener('click',refresh);refresh();setInterval(()=>{if(!document.hidden)refresh()},60000);
 `;
-
