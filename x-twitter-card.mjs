@@ -1,3 +1,4 @@
+import {mountReader} from './social-card-reader.mjs';
 /* QuantaPhi X native Quick Card. Provider-confirmed data only; no fabricated feed or actions. */
 const API='https://media-star-following-spaces.marvaseater.workers.dev';
 const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n};
@@ -100,6 +101,7 @@ export function mountXTwitterCard(root){
   reply.addEventListener('click',()=>openComposer(p.id));
   repost.addEventListener('click',()=>void act('/v1/x/repost',{postId:p.id},'Reposted on X'));
   append(tools,like,reply,repost,original);
+  mountReader(tools,'X',()=>({supported:true,connected:state.connected,text:p.text}));
   const counts=p.metrics;
   const metrics=counts?text('small',[['Replies',counts.reply_count],['Reposts',counts.retweet_count],['Likes',counts.like_count]].filter(x=>Number.isFinite(x[1])).map(x=>x[0]+': '+x[1]).join(' · '),'xt-metrics'):null;
   append(node,heading,words,...(metrics?[metrics]:[]),tools);

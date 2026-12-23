@@ -35,7 +35,7 @@ export function parseCreatorUploads(xml,channelId){
  return found;
 }
 const response=(data,status=200)=>Response.json(data,{status,headers:{
- 'Cache-Control':status===200?'public, max-age=300':'no-store',
+ 'Cache-Control':status===200&&!data.stale?'public, max-age=300':'no-store',
  'X-Content-Type-Options':'nosniff'
 }});
 // Public Atom snapshot, 2026-12-14. Never label these entries as fresh.
@@ -74,19 +74,22 @@ const savedChannels=new Map([
  ["UCjht-pbc_924v1ovsKHZd9Q", [["VnDurY3dysA", "2023-11-16T21:14:40+00:00"], ["5vkwoZXc6Vg", "2023-11-06T23:15:56+00:00"], ["GzTixQ8PVvY", "2023-10-25T15:31:30+00:00"], ["ZqXrplTyGg0", "2023-10-16T21:20:43+00:00"], ["MNcG0UM9t4c", "2023-10-10T21:43:32+00:00"], ["97l1heMfoiE", "2023-09-21T16:14:24+00:00"]]],
  ["UCt_P3xPrrnOkYT5UQQ4vUIg", [["VHqCwPA0XAk", "2026-12-17T12:00:17+00:00"], ["kLI_ZdficQY", "2026-12-14T12:00:20+00:00"], ["2W5_cyRQ6sE", "2026-12-04T12:00:08+00:00"], ["-BCkW8tVlOk", "2026-11-29T12:00:36+00:00"], ["7XCny2YF-Yc", "2026-11-28T12:00:26+00:00"], ["3pGb6ajyBIQ", "2026-11-27T16:00:32+00:00"]]],
 ]);
-function savedUploads(channelId,data,status,error,failure){
+function savedUploads(channelId,data,status,error,failure,reason=failure){
 
- if(data)return response({...data,failure,stale:true,delivery:'saved'});
+ if(data)return response({...data,reason,failure,stale:true,delivery:'saved'});
  const extra=savedChannels.get(channelId);
- if(channelId!==snapshotChannel&&!extra)return response({ok:false,error,failure},status);
+ if(channelId!==snapshotChannel&&!extra)return response({ok:false,error,reason,failure},status);
  const rows=extra?extra.map(([id,date])=>[id,'Saved YouTube upload · '+date.slice(0,10)+' · '+id,date]):snapshotRows;
  const videos=rows.map(([videoId,title,publishedAt])=>({
   videoId,channelId,title,publishedAt,origin:'snapshot',sourceUrl:'https://www.youtube.com/watch?v='+videoId
  }));
  return response({ok:true,complete:false,stale:true,channelId,source:'YouTube public uploads RSS',delivery:'saved',
-  failure,checkedAt:extra?'2026-12-19T14:18:00Z':'2026-12-14T11:41:00Z',videos});
+  reason,failure,checkedAt:extra?'2026-12-19T14:18:00Z':'2026-12-14T11:41:00Z',videos});
 }
-export async function creatorUploadsApi(request,fetcher=fetch){
+// Only known public channels may finish one slow read after the response.
+const publishers=new Set([snapshotChannel,'UCFsg41h5GN7TAxFUK3Sl00w','UCt_P3xPrrnOkYT5UQQ4vUIg',
+ 'UCQU1zvNELO2AatGXMRQ2bSw','UCjht-pbc_924v1ovsKHZd9Q','UC4ZlERGU2sUoBP_ssCagn5g']);
+export async function creatorUploadsApi(request,fetcher=fetch,ctx){
  if(request.method!=='GET')return response({ok:false,error:'Method not allowed'},405);
  const url=new URL(request.url),channelId=url.searchParams.get('channel')||'';
  if(!CHANNEL.test(channelId))return response({ok:false,error:'Valid YouTube channel ID required'},400);
@@ -95,13 +98,25 @@ export async function creatorUploadsApi(request,fetcher=fetch){
  const age=Date.now()-Date.parse(cached?.checkedAt);
  if(cached&&!cached.stale&&age>=0&&age<300000)
   return response({...cached,delivery:'cache'});
+ const background=publishers.has(channelId)&&typeof ctx?.waitUntil==='function'&&globalThis.caches?.default?.put;
+ if(!background)return refresh(channelId,key,cached,fetcher,2500);
+ const pending=refresh(channelId,key,cached,fetcher,10000);
+ ctx.waitUntil(pending.then(()=>undefined));
+ let timer;
+ try{
+  return await Promise.race([pending,new Promise(resolve=>{
+   timer=setTimeout(()=>resolve(savedUploads(channelId,cached,503,'Refresh pending','deadline')),2500);
+  })]);
+ }finally{clearTimeout(timer)}
+}
+async function refresh(channelId,key,cached,fetcher,timeoutMs){
  const feed='https://www.youtube.com/feeds/videos.xml?channel_id='+channelId;
  let deadline;
  try{
-  deadline=AbortSignal.timeout(2500);
+  deadline=AbortSignal.timeout(timeoutMs);
   const upstream=await fetcher(feed,{method:'GET',headers:{Accept:'application/atom+xml'},redirect:'error',
    signal:deadline});
-  if(!upstream.ok)return savedUploads(channelId,cached,502,'YouTube uploads feed unavailable','upstream_http');
+  if(!upstream.ok)return savedUploads(channelId,cached,502,'YouTube uploads feed unavailable','upstream_http','upstream-'+upstream.status);
   const length=Number(upstream.headers.get('Content-Length')||0);
   if(length>300000)return response({ok:false,error:'Feed too large'},502);
   const body=await upstream.text();

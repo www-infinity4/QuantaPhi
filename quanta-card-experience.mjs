@@ -1,3 +1,4 @@
+import {mountReader} from './social-card-reader.mjs';
 import {mountCardActions} from './quanta-card-actions.mjs';
 import {mountCardSourceImage,websiteFaviconUrl} from './card-source-images.mjs';
 import {mountIntegraXTour} from './quanta-integra-x-tour.mjs';
@@ -459,6 +460,7 @@ export function mountCardTools(root,card){
  if(!root||!card)return;root.replaceChildren();
  root.classList.add('qcx-experience');root.append(node('p','qcx-eyebrow','INTERACTIVE CARD · '+String(card.category||card.kind||'Explore').toUpperCase()));
  const id=card.id;
+ if(id==='facebook')mountReader(root,'Facebook',()=>({supported:false}));
  if(card.reviewedYouTubeVideoId&&card.contentBoundary==='general-media'){
   root.append(mediaPlayer(root,'youtube',card));
   mountCardActions(root,card,{showSearch:false});return;

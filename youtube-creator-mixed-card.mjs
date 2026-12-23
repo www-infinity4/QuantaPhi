@@ -13,6 +13,25 @@ function stopPlayer(){
  if(frameStop){const hide=frameStop;frameStop=null;hide();}
 }
 if(typeof window!=='undefined')window.addEventListener('quantaphi:youtube-player-stop',stopPlayer);
+// Multiple Oracle cards share public requests, including failures, for five minutes.
+const recent=new Map();
+function uploads(channelId){
+ const prior=recent.get(channelId);
+ if(prior && performance.now()-prior.start<300000)return prior.result;
+ const result=(async()=>{
+  const url='/api/creator-uploads?channel='+encodeURIComponent(channelId);
+  try{
+   const response=await fetch(url,{credentials:'omit',cache:'no-store',headers:{Accept:'application/json'},signal:AbortSignal.timeout(6500)});
+   if(!response.ok)return null;
+   const data=await response.json();
+   if(data?.ok&&data.channelId===channelId&&data.source==='YouTube public uploads RSS'&&Array.isArray(data.videos))return data;
+  }catch{/* Reviewed links remain usable offline. */}
+  return null;
+ })();
+ if(recent.size>=32)recent.delete(recent.keys().next().value);
+ recent.set(channelId,{start:performance.now(),result});
+ return result;
+}
 const savedUrls=()=>{
  try{const data=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(data)?
   data.filter(v=>typeof v==='string'&&parseCreatorInput(v)).slice(0,80):[];}
@@ -46,7 +65,17 @@ export function mountMixedCreatorCard(root,card){
  root.append(panel);
 
  let saved=savedUrls(),visible=BATCH,filter=ownerView?'owner':dedicatedChannel?.key||'all',query='',busy=false;
- const live=new Map(), unavailable=new Set();
+ const live=new Map(),savedAt=new Map(),failed=new Set();
+ const apply=button('Show updated list and stop video',()=>paint());
+ apply.hidden=true;
+ status.after(apply);
+ function freshness(){
+  const times=[...savedAt.values()];
+  const age=Math.floor((Date.now()-Math.min(...times))/60000);
+  const elapsed=!Number.isFinite(age)||age<0?'age unknown':age<60?age+' min ago':Math.floor(age/60)+' h ago';
+  return (times.length?'Saved uploads · oldest check '+elapsed+'. ':'')+
+   (failed.size?'Recent uploads unavailable for '+failed.size+' channel(s). Reviewed links remain available. ':'');
+ }
  const channels=()=>{
   const found=[...CREATOR_CHANNELS];
   for(const raw of saved){
@@ -97,7 +126,8 @@ export function mountMixedCreatorCard(root,card){
   select.value=filter;
  }
  function paint(){
-  stopPlayer();
+  apply.hidden=true;
+  if(frame&&panel.contains(frame))stopPlayer();
   const chs=channels();setChannelFilter(chs);
   channelsBox.replaceChildren();
   for(const channel of chs)channelsBox.append(anchor('Full '+channel.name+' videos on YouTube',
@@ -109,8 +139,8 @@ export function mountMixedCreatorCard(root,card){
   }
   const rows=getRows(chs),shown=rows.slice(0,visible);
   feed.replaceChildren();
-  status.textContent='Showing '+shown.length+' of '+rows.length+' loaded videos · '+
-   (busy?'checking recent public uploads · ':unavailable.size?'Some recent uploads unavailable · ':'')+
+  status.textContent=freshness()+'Showing '+shown.length+' of '+rows.length+' loaded videos · '+
+   (busy?'checking recent public uploads · ':'')+
    'full historic channel archives remain at YouTube.';
   for(const video of shown){
    if(!validCreatorVideo(video))continue;
@@ -146,23 +176,24 @@ export function mountMixedCreatorCard(root,card){
  }
  async function fetchLatest(channel){
   if(!channel.channelId)return;
-  unavailable.add(channel.key);
-  const url='/api/creator-uploads?channel='+encodeURIComponent(channel.channelId);
-  try{
-   const response=await fetch(url,{credentials:'omit',cache:'no-store',headers:{Accept:'application/json'}});
-   if(!response.ok)return;
-   const data=await response.json();
-   if(!data?.ok||data.channelId!==channel.channelId||data.source!=='YouTube public uploads RSS'||!Array.isArray(data.videos))return;
-   const stale=data.stale===true||data.delivery==='saved';
-   const rows=data.videos.slice(0,15).map(v=>({...v,channelId:channel.key,origin:stale||v.origin==='snapshot'?'snapshot':'rss'})).filter(validCreatorVideo);
-   if(!stale&&rows.length===data.videos.slice(0,15).length)unavailable.delete(channel.key);
-   live.set(channel.key,rows);
-  }catch{/* Preserve reviewed links and report partial availability. */}
+  const data=await uploads(channel.channelId);
+  if(!data){failed.add(channel.key);return}
+  failed.delete(channel.key);
+  if(data.stale||data.delivery==='saved')savedAt.set(channel.key,Date.parse(data.checkedAt));
+  else savedAt.delete(channel.key);
+  const rows=data.videos.slice(0,15).map(v=>({...v,channelId:channel.key,origin:data.stale||v.origin==='snapshot'?'snapshot':'rss'})).filter(validCreatorVideo);
+  if(rows.length!==data.videos.slice(0,15).length)failed.add(channel.key);
+  live.set(channel.key,rows);
  }
  async function refresh(){
-  if(busy)return;busy=true;paint();
-  const list=channels();await Promise.all(list.map(fetchLatest));
-  busy=false;paint();
+  if(busy)return;
+  busy=true;
+  await Promise.all(channels().map(fetchLatest));
+  busy=false;
+  if(frame&&panel.contains(frame)){
+   status.textContent=freshness()+'List update paused during playback.';
+   apply.hidden=false;
+  }else paint();
  }
  select.addEventListener('change',()=>{filter=select.value;visible=BATCH;paint()});
  search.addEventListener('input',()=>{query=search.value.trim().toLocaleLowerCase();visible=BATCH;paint()});
@@ -188,5 +219,5 @@ export function mountMixedCreatorCard(root,card){
     parsed.type==='channel'?'Recent uploads will be checked from YouTube.':'Video link appears in the mixed feed.');
   if(parsed.type==='channel')void refresh();
  });
- paint();void refresh();return true;
+ void refresh();paint();return true;
 }
