@@ -6,6 +6,7 @@ import {YOUTUBE_CHANNEL,YOUTUBE_VIDEO_DATABASE,YOUTUBE_CREATOR_SOURCES,validateY
 import {ACTIVE_SOURCE_CARDS,findSourceCard,isPublicSourceCard,validSourceCard} from '../source-quick-cards.mjs';
 import {ALL_FEED_CARDS} from '../quanta-feed.mjs';
 import {departmentFor} from '../quanta-context-placement.mjs';
+import './youtube-owner-264Pp4Q5tM.test.mjs';
 import {readFileSync} from 'node:fs';
 
 const first=YOUTUBE_VIDEO_DATABASE.videos.find(v=>v.videoId==='cF6XusNOfjM');
