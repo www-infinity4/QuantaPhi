@@ -32,6 +32,8 @@ export class UserConnections extends DurableObject {
   async githubConnectionTest(input) {return this.service.githubRepositories({...input,test:true});}
   async starCoinBackup(input) {return this.service.starCoinBackup(input);}
   async createStarCoinRepository(input) {return this.service.createStarCoinRepository(input);}
+  async autoStarCoinBootstrap(input){return this.service.autoStarCoinBootstrap(input);}
+  async autoStarCoinStatus(input){return this.service.autoStarCoinStatus(input);}
   async registerOAuthState({state,provider,userId,expiresAt}) {
     if(typeof state!=='string'||!/^[A-Za-z0-9_-]{43}$/.test(state)||
        !['github','cloudflare','google'].includes(provider)||
