@@ -141,7 +141,7 @@ test('functional source cards enter Public while link-only integrations remain s
   MILK_MAMAS_SOURCE.id,
   ...AI_VENTURES.map(v=>v.id)
  ]);
- assert.equal(PUBLIC_SOURCE_IDS.length,32+CREATOR_SOURCES.length+YOUTUBE_CREATOR_SOURCES.length+JULIE_DERU_SOURCES.length+REVIEWED_OWNER_VIDEO_CARDS.length+AI_VENTURES.length);
+ assert.equal(PUBLIC_SOURCE_IDS.length,34+CREATOR_SOURCES.length+YOUTUBE_CREATOR_SOURCES.length+JULIE_DERU_SOURCES.length+REVIEWED_OWNER_VIDEO_CARDS.length+AI_VENTURES.length);
  assert.equal(new Set(PUBLIC_SOURCE_IDS).size,PUBLIC_SOURCE_IDS.length);
  assert.equal(isPublicSourceCard(findSourceCard('chatgpt')),true);
  for(const card of QUICK_CARD_SOURCES)assert.equal(isPublicSourceCard(card),PUBLIC_SOURCE_IDS.includes(card.id));

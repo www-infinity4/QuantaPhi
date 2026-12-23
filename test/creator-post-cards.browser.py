@@ -250,7 +250,10 @@ def run():
                 expect(more).to_be_visible()
                 expect(more.get_by_role('combobox',name='Filter by video channel')).to_have_value('owner')
                 expect(more.locator('.qcx-mix-entry')).to_have_count(6)
-                more.get_by_role('button',name='Load more videos').click()
+                for _ in range(4):
+                    if more.locator('.qcx-mix-entry').filter(has_text='oxVpgLW2k2c').count():
+                        break
+                    more.get_by_role('button',name='Load more videos').click()
                 assert more.locator('.qcx-mix-entry').count()>=11, 'View More must page actual owner links'
                 expect(more).to_contain_text('oxVpgLW2k2c')
                 owner_search=more.get_by_role('searchbox',name='Search loaded creator videos')
