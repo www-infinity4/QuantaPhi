@@ -16,7 +16,8 @@ function helper({scope='a'.repeat(64),enabled=true,cloud=true,records=[]}={}){
 test('Bubbles wallet exporter requires active verified scope and filters non-conversation notes',async()=>{
  const owner='a'.repeat(64),x=[
   {id:'a1',scope:owner,role:'user',text:'my chat message',at:1740000000000,synced:true},
-  {id:'a2',scope:owner,role:'note',text:'my private note',at:1740000001000,synced:true}
+  {id:'a2',scope:owner,role:'note',text:'my private note',at:1740000001000,synced:true},
+  {id:'clipboard-12345678',scope:owner,role:'user',text:'legacy clipboard text',at:1740000002000}
  ];
  const result=await helper({records:x}).exportCurrentScope();
  assert.equal(result.length,1);

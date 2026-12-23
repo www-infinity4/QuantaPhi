@@ -128,3 +128,17 @@ Yellow 50%, one session spent, one remaining estimate. #kivxg2. Client drops lat
 ### Codex reconciliation · PR #1824 · 2026-12-20 UTC
 
 🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with fca31d2281 and ran 4 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.
+
+## Session 8 · 2026-12-03 UTC · PR #2071 main reconciliation
+
+- Reused #1296 / #929 and draft PR #2071; no new ticket or coordinator lease was claimed. Integrated main `f52d6422ad69dd24e9a1f82572d5362ca13c96a6` with source `c14439cac18e016ae27c42914f29aff0633cabe1` in merge `e6e2c7b11e661b87767d449f98e77d0a5c3db537`. Kept main's composer and typing-assistance removal alongside the clipboard control; current-main work records are retained.
+- Independent review identified clipboard provenance and cached script revision gaps. Follow-up stores clips as notes, labels clipboard-tagged context as untrusted, excludes legacy clipboard-tagged user records from Brain and wallet history exports, and updates entrypoint asset revisions. No owner archive access, wallet credit, deployment or device acceptance was performed.
+- Local integrated runs: 34/34 memory, source and card tests; 44/44 composer, consent and WebView tests; 58/58 provenance, export and update tests; 117/117 paging, account and revision contracts; 286/286 unified-interface and 245/245 real-tool workflow test cases. These are local results, not GitHub CI or Android acceptance.
+- At merge head, GitHub shared-memory run [47221730587](https://github.com/www-infinity4/QuantaPhi/actions/runs/47221730587) and other runs returned `action_required` with no jobs. Exact follow-up head CI, independent privacy review, PR #2033 coordination, owner Android tap/deny/confirm, separately permitted merge and release remain pending. CodeQL reported no Actions/Python alerts but timed out before other languages completed.
+- Follow-up source commit `d9feeee17ab33c96c3d40179413b758101479007` prevents future clipboard exports, but independent review found a remaining legacy risk: clipboard-tagged `user` records already imported into the separately authenticated Brain archive can still be selected as instructions or work-audit sources. No such import or deployment was verified in this session. Do not treat the client-side filter as remediation of existing Brain rows; inspect and test all Brain retrieval, audit and session paths before acceptance.
+- State 🔵 `blocked` on the legacy Brain provenance finding, CI execution and external acceptance; scoped estimate 2/6 milestones (integration and local regression passed; CI, privacy review, Android acceptance and merge/release remain), not an overall #1296 completion estimate. Eight numbered sessions recorded here; sessions remaining unknown. Next action: repair and test Brain handling of previously imported clipboard-tagged rows without deleting unrelated owner history.
+
+
+### Codex reconciliation · PR #2071 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with 703e2251c2 and ran 10 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.

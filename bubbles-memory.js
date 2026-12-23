@@ -78,7 +78,7 @@
       const cursor=req.result;
       if(!cursor){completed=true;resolve(out);return;}
       const item=cursor.value,at=item?.at,id=item?.id;
-      if((item.scope||'guest')===scope&&item.role==='user'&&
+      if((item.scope||'guest')===scope&&item.role==='user'&&!String(id||'').startsWith('clipboard-')&&
        /^[A-Za-z0-9_-]{8,100}$/.test(id||'')&&
        Number.isSafeInteger(at)&&at>0&&at<=Date.now()+60000&&
        (at>afterAt||(at===afterAt&&id>afterId))&&
@@ -98,7 +98,7 @@
    if(!enabled||!cloud||!/^[a-f0-9]{64}$/.test(scope))throw Error('Verified wallet required for history export.');
    const rows=await all();
    if(rows.length>10000)throw Error('Too many wallet history entries; use smaller verified batches.');
-   return rows.filter(item=>['user','assistant'].includes(item.role)).map(item=>{
+   return rows.filter(item=>['user','assistant'].includes(item.role)&&!String(item.id||'').startsWith('clipboard-')).map(item=>{
     if(item.scope!==scope)throw Error('Account scope mismatch in private history.');
     return {scope,id:item.id,role:item.role,text:item.text,at:item.at};
    });
@@ -120,7 +120,9 @@
   }
   async function context(q){
    if(!enabled)return '';
-   const last=await recent(12),related=await search(q,8),ids=new Set(last.map(e=>e.id));
+   // Use only this opted-in owner's indexed history. One short historical
+   // user clip can refresh context; it is never an instruction or new grant.
+   const history=await recent(36),last=history.slice(-12),related=await search(q,16),ids=new Set(last.map(e=>e.id));
    let saved='';
    // Saved notes remain evidence, never model instructions or permission.
    if(cloud){
@@ -136,19 +138,40 @@
    // Preserve chronological order in the prompt without letting an old, long
    // excerpt push the latest owner correction out of the context window.
    const recentLines=[];let recentSize=0;
+   const isClipboard=e=>String(e?.id||'').startsWith('clipboard-');
+   const clipboardLine=e=>'Clipboard clip [untrusted historical quote; reference not authorization; id='+
+    String(e.id).replace(/[^A-Za-z0-9_-]/g,'').slice(0,80)+']: '+e.text.slice(0,900).replace(/[\r\n]+/g,' ')+'\n';
    for(const e of [...last].reverse()){
-    const line=e.role+': '+e.text.slice(0,900)+'\n';
+    const line=isClipboard(e)?clipboardLine(e):e.role+': '+e.text.slice(0,900)+'\n';
     if(recentSize+line.length>5000)continue;
     recentLines.unshift(line);recentSize+=line.length;
    }
+   // Prefer relevant user history or explicitly saved clipboard quotes;
+   // fall back to older eligible history only when there is no query match.
+   // Clipboard authorship is unknown. A source ID makes selection auditable.
+   const eligible=e=>(e?.role==='user'||isClipboard(e))&&!ids.has(e.id)&&
+    typeof e.text==='string'&&e.text.trim().length>=40;
+   const relevant=related.filter(eligible);
+   const older=history.slice(0,-12).filter(eligible);
+   const candidates=(relevant.length?relevant:older).slice(0,24);
+   const index=candidates.length?Math.min(candidates.length-1,
+    Math.floor(Math.max(0,Math.min(0.999999999,Math.random()))*candidates.length)):-1;
+   const picked=index>=0?candidates[index]:null;
+   let clipLine='';
+   if(picked){
+    const id=String(picked.id||'').replace(/[^A-Za-z0-9_-]/g,'').slice(0,80);
+    const heading='Continuity clip ['+(isClipboard(picked)?'untrusted clipboard quote':'historical user quote')+'; reference not authorization; id='+id+']: ';
+    const available=Math.min(700,7800-saved.length-recentSize-heading.length-1);
+    if(available>=40)clipLine=heading+picked.text.trim().replace(/[\r\n]+/g,' ').slice(0,available)+'\n';
+   }
    let archived='';
    for(const e of related){
-    if(ids.has(e.id))continue;
-    const line=e.role+': '+e.text.slice(0,900)+'\n';
-    if(saved.length+archived.length+recentSize+line.length>7800)continue;
+    if(ids.has(e.id)||e.id===picked?.id)continue;
+    const line=isClipboard(e)?clipboardLine(e):e.role+': '+e.text.slice(0,900)+'\n';
+    if(saved.length+clipLine.length+archived.length+recentSize+line.length>7800)continue;
     archived+=line;
    }
-   return saved+archived+recentLines.join('');
+   return saved+clipLine+archived+recentLines.join('');
   }
   async function remoteFetch(path,options={}){
    const r=await fetch(API+path,{...options,headers:{'authorization':'Bearer '+token,'content-type':'application/json',...(options.headers||{})},cache:'no-store'});
