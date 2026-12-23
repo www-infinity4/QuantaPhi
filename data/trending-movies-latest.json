@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-23T16:47:36.499710Z",
+  "checked_at": "2026-12-23T21:45:12.073752Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -20,22 +20,6 @@
       "trend_checked_at": "2026-12-20T18:01:20.736827Z",
       "trend_published_at": "2026-12-20T17:20:00Z",
       "approx_searches": "500+"
-    },
-    {
-      "id": "nnliYPIV8PY",
-      "title": "Mr. Irrelevant",
-      "video_id": "nnliYPIV8PY",
-      "video_title": "Mr. Irrelevant New Trailer (2026)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-11-23T18:09:09Z",
-      "source_url": "https://www.youtube.com/watch?v=nnliYPIV8PY",
-      "poster": "https://i.ytimg.com/vi/nnliYPIV8PY/hqdefault.jpg",
-      "google_trending": true,
-      "trend_query": "mr irrelevant",
-      "trend_checked_at": "2026-12-19T19:01:02.418448Z",
-      "trend_published_at": "2026-12-19T18:10:00Z",
-      "approx_searches": "2000+"
     },
     {
       "id": "7kyKxP1G46I",
