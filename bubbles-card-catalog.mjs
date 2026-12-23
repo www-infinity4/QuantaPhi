@@ -7,6 +7,7 @@ export const cards=Object.freeze([
  ...HOUSING_HELP_RESOURCES.map(r=>app('housing-help-'+r.id,r.title+' · '+r.provider,housingResourceRoute(r.id),'QuantaPhi',[r.id,r.id==='sieda'?'seida':r.id,r.provider.toLowerCase()+' housing help',r.title.toLowerCase()])),
  app('stripe-business-studio','Stripe Business Studio','/stripe-business-studio.html','QuantaPhi',['set up my stripe account','stripe business studio','stripe quick card','sell coins with stripe','start lawn care business','shop phi stripe merchant','stripe business gpt']),
  app('bubbles-workshop','Bubbles Agent Workshop','/bubbles-agent-workshop/','Bubbles-Agent-Workshop',['agent workshop','build workshop']),
+ app('isha-rulebook','ISHA Rulebook · Standards & Evidence','/isha-rulebook.html','QuantaPhi',['isha book','isha rulebook','safety rules','infinity standards','measures ledger','rulebook','bubbles policies']),
  app('infinity-radio','Infinity Radio','/infinity-radio/','Alien-Radio',['radio','alien radio'],'#play-btn'),
  local('story-writer','Story Writer','phiStoryWriter',['phi-visual-render.js','phi-story-writer.js'],['phi-story-writer.css'],['oracle story writer']),
  local('reads-realms','Reads & Realms','infiniteBook',['infinite-book-discovery.js','infinite-book.js'],['infinite-book.css'],['reads and realms','reads realms','big book']),
