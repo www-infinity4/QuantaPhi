@@ -282,6 +282,12 @@ const reviewedLinks=[{
  observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
  titleVerified:false,contentBoundary:'general-media'
 }
+ ,{
+  videoId:'dTinr4W_IhY',title:'YouTube video dTinr4W_IhY (title unverified)',
+  sourceUrl:'https://www.youtube.com/watch?v=dTinr4W_IhY',
+  observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
+  titleVerified:false,contentBoundary:'general-media'
+ }
 ,{
  videoId:'lx2C0wK2pak',title:'YouTube video lx2C0wK2pak (title unverified)',
  sourceUrl:'https://www.youtube.com/watch?v=lx2C0wK2pak',
@@ -334,7 +340,9 @@ export const REVIEWED_OWNER_VIDEO_CARDS=Object.freeze(REVIEWED_OWNER_VIDEO_LINKS
  observedAt:v.observedAt,publishedAt:null,publisherVerified:false,
  ...(v.shortsRoute?{secondUrl:'https://www.youtube.com/shorts/'+v.videoId,secondLabel:'Open Shorts link'}:{}),
  focus:'Original YouTube link and optional provider-hosted playback only. The publisher and upload date have not been independently verified; do not present this as licensed, current/trending, family education, 21+ or an advertisement.',
- details:v.titleVerified===false||v.sourceMetadataVerified===false
+ details:v.videoId==='dTinr4W_IhY'
+  ? 'Owner-supplied original YouTube watch URL; title, channel, playback availability and rights not independently verified. Bubbles capture note: manually saved still screenshots are not continuous one-second recording. Bubbles’ separate screen-sequence capture requires Android approval for each session on a compatible build, has a minimum interval of two seconds and saves at most 60 local images. A visible YouTube feed does not show why any recommendation was served.'
+  : v.titleVerified===false||v.sourceMetadataVerified===false
   ? 'Owner-supplied YouTube watch URL and syntactically valid video ID; title, channel, playback availability and rights not independently verified. No full-channel import, licensed download or paid placement.'
   : v.shortsRoute
   ? 'Owner-supplied Argo Mill tour video. Public YouTube title and source checked on '+v.observedAt+'. Its Shorts URL may redirect to the normal watch page. Publisher identity, account ownership, other Shorts and publication date are not verified; this is not a complete channel archive.'
