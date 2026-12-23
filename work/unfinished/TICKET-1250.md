@@ -145,6 +145,18 @@ This ticket is a **durable source checkpoint**, not an assertion of autonomous b
 - Tests first: four new owner-routing tests failed against the prior source. Green verification: 20/20 GIT tests pass locally, including a real SQLite two-customer run paying 4 total GIT only to the fixture executor wallet, replay protection and SQL rollback of forged customer credit. Fixtures are not production payments.
 - State YELLOW/source_tested/review_pending; overall completion and remaining sessions unknown. One additional documented source session; no coordinator lease, lease_id/fence/task_session_id null. No live migration, actual owner-wallet provisioning, existing-balance change, payout, merge or deployment is claimed.
 - Next action: exact-head CI and independent review, then reviewed setup from the existing verified executor identity and live acceptance demonstrating customers receive zero Bubbles-generated GIT.
+
+## 2026-12-03 · Oracle personal-feedback integration session
+
+- Reused issue [#1250](https://github.com/www-infinity4/QuantaPhi/issues/1250) and draft PR [#1806](https://github.com/www-infinity4/QuantaPhi/pull/1806). No coordinator lease or fence claimed. This entry does not supersede the Git-family release state above.
+- Source merge `1fdbf167fc527132feb8a0ce9f4ecb9abe2f8556` has parents `dd1e9ca165aa2a2718fffdd8c0939a5a839a7faa` and main `cb130a474eb5a0d32096d89df1d4a5cac7d5ed66`. Preserved main's confirmed preferences, category and age controls, pinned Identity Shield, and original cards; integrated per-card recovery and rejection history cleanup.
+- Old [artist-radio run 42408132960](https://github.com/www-infinity4/QuantaPhi/actions/runs/42408132960) failed four stale source/version assertions; current main already corrects them for the selected track and current assets. Local exact workflow commands passed **16/16**. Local interactive-card CI regression step passed **183/183**, additional Oracle/feed checks **34/34**, and final focused personal-feedback/persistence/movie checks **15/15**. Node `v22.23.5`.
+- Independent source review found movie IDs incompatible with preference validation and hidden spotlight reselection; both were corrected with regressions. This is not a submitted GitHub approval or Android acceptance.
+- At source merge head, 72 observed PR workflows were `action_required`, including artist-radio [47067801666](https://github.com/www-infinity4/QuantaPhi/actions/runs/47067801666) and interactive cards [47067801561](https://github.com/www-infinity4/QuantaPhi/actions/runs/47067801561); exact-head CI is not passed. This checkpoint creates a newer head and also needs CI.
+- CodeQL reported seven findings in six files unchanged from merged main (workflow permissions, two sanitization findings, and four test-only pattern findings); analysis timed out before all languages completed. They are not represented as fixed or as a clean scan.
+- **Bounded status:** 🔵 `source_tested`, progress estimate **2/5 milestones** (integration and local checks done; exact-head CI, independent approval, and production/Android acceptance outstanding), sessions spent **1 documented for this repair**, remaining estimate **unknown**. PR remains draft and unmerged; deployment and device readback are unverified. No wallet, credit, spend, or release operation performed.
+- **Next single action:** obtain authorization for the `action_required` workflows and inspect the resulting exact-head CI before independent review.
+
 ## Session · 2026-11-03 Central · Radio quick-player regression and Bubbles source recall
 - Owner reported Radio Search & Listen dropping listeners out to YouTube and Bubbles not recalling cross-session changes. This scoped source repair does NOT import private ChatGPT transcripts, claim Bubbles authored another assistant's work, or modify wallet/credentials.
 - Branch: `fix/quick-radio-search-listen-20261103`, from `main` on 2026-11-03; no coordinator lease or fence was available or claimed.
@@ -179,3 +191,8 @@ Focused feed and runtime UI tests pass 8/8, with syntax and diff checks passing.
 Exact-head hosted CI, independent review, guarded merge, deployed readback and
 physical Android acceptance remain separate; no live feed freshness or wallet
 credit is inferred. Next: verify the new head's CI and source review.
+
+
+### Codex reconciliation · PR #1806 · 2026-12-20 UTC
+
+🟡 source_tested · 50% of integration (one session spent, 1–2 estimated remaining). Merged main 2650e30f6 locally with 99f7f0436e and ran 2 Node test file(s) successfully. No lease claimed. Next check updated PR CI. Review, merge and release unverified.
