@@ -3,6 +3,8 @@ on:
   pull_request:
     paths:
       - 'robot-work-report.js'
+      - 'test/owner-audience-report.test.mjs'
+      - 'workers/infinity-brain-clock/audience-report.mjs'
       - 'robot-gpt-handoff.mjs'
       - 'test/robot-gpt-handoff.browser.mjs'
       - 'workers/unified-wallet/bot-work-credit.mjs'
@@ -39,7 +41,7 @@ jobs:
           node --check test/robot-gpt-handoff.browser.mjs
           node --check workers/unified-wallet/bot-work-credit.mjs
       - name: Test source-backed bot reports and actual SQLite mint trigger
-        run: node --test test/robot-work-report.test.cjs test/bot-work-credit.test.mjs test/bot-work-earnings-status.test.mjs test/robot-brain-owner.test.cjs
+        run: node --test test/robot-work-report.test.cjs test/owner-audience-report.test.mjs test/bot-work-credit.test.mjs test/bot-work-earnings-status.test.mjs test/robot-brain-owner.test.cjs
       - name: Install isolated Android browser runtime
         run: |
           npm install --no-save --package-lock=false playwright@1.56.1
