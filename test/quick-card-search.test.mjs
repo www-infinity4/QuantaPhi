@@ -18,3 +18,9 @@ test('a matched catalog card opens through the existing real Quick Card detail r
  assert.equal(findSourceCard('google').feature,'Search the web');
  assert.equal(findSourceCard('not-a-real-card'),null);
 });
+
+test('partial catalog terms use the local FlexSearch index without a network request',()=>{
+ const cards=searchQuickCards('trans oce');
+ assert.equal(cards[0]?.id,'radio-zenith-transoceanic');
+ assert.equal(cards[0]?.official,'https://www.radiomuseum.org/r/zenith_trans_oceanic_r_520urr.html?language_id=2');
+});
