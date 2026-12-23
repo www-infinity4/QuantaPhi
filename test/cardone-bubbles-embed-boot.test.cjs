@@ -26,7 +26,7 @@ test('named card chat keeps locally scoped history, resumes, and never auto-clea
 });
 
 test('recognized speech cannot erase an in-progress typed message',()=>{
- assert.match(ai,/const clearSentComposer=\(\)=>\{if\(!fromVoice&&input\.value\.trim\(\)===spoken\)input\.value='';\}/);
+ assert.match(ai,/const clearSentComposer=\(\)=>\{if\(!fromVoice&&input\.value\.trim\(\)===spoken\)\{input\.value='';composerCleared=true;\}\}/);
  assert.match(ai,/display\(spoken,'you'\);clearSentComposer\(\)/);
  assert.match(ai,/requireWakeEveryTurn:embedded/);
  assert.match(ai,/if\(embedded\)\{toggle\(!showing\);return\}/);
@@ -54,7 +54,7 @@ test('embedded orb canvas is transparent so the round launcher has no square bac
 
 test('Cardone questions use read-only issuer research rather than an internal search script',()=>{
  const start=ai.indexOf('const lookupPayload=()=>(cardoneResearch?{');
- const end=ai.indexOf('\n const prompt=',start);
+ const end=ai.indexOf('\n const promptSections=',start);
  assert.ok(start>=0&&end>start);
  const question='What assumptions support the projected cashflow, and how are distributions funded?';
  const data=vm.runInNewContext(ai.slice(start,end)+'\nlookupPayload()',{

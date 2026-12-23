@@ -2,3 +2,10 @@ node_modules/
 test-results/
 playwright-report/
 __pycache__/
+/android/*/.gradle/
+/android/bubbles-one/gradlew
+/android/bubbles-one/gradle/wrapper/
+/android/bubbles-overlay/gradlew
+/android/bubbles-overlay/gradle/wrapper/
+/android/infinity-platinum/gradlew
+/android/infinity-platinum/gradle/wrapper/
