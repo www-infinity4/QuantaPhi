@@ -305,7 +305,23 @@ const reviewedLinks=[{
  sourceUrl:'https://www.youtube.com/watch?v=NY6p4G9zjd8',
  observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
  titleVerified:false,contentBoundary:'general-media'
+} ,{
+ videoId:'gOULWR4h4Io',title:'The Secret Life of Machines - The Video Recorder',
+ sourceUrl:'https://www.youtube.com/watch?v=gOULWR4h4Io',
+ observedAt:'2026-12-24',publishedAt:null,publisherVerified:false,
+ titleVerified:false,contentBoundary:'general-media'
+},{
+ videoId:'dEW8QoJ-5Co',title:'The Secret Life of Machines - Television (remastered)',
+ sourceUrl:'https://www.youtube.com/watch?v=dEW8QoJ-5Co',
+ observedAt:'2026-12-24',publishedAt:null,publisherVerified:false,
+ titleVerified:false,contentBoundary:'general-media'
+},{
+ videoId:'LMxate9gegg',title:'The Secret Life of Machines - Radio (remastered)',
+ sourceUrl:'https://www.youtube.com/watch?v=LMxate9gegg',
+ observedAt:'2026-12-24',publishedAt:null,publisherVerified:false,
+ titleVerified:false,contentBoundary:'general-media'
 }
+
 ];
 export function validateOwnerYouTubeLink(row){
  if(!row||typeof row!=='object')return false;
