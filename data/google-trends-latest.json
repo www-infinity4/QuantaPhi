@@ -3,356 +3,348 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-24T08:20:25.900115Z",
+  "checked_at": "2026-12-24T15:47:23.520622Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "perth wildcats",
-      "approx_searches": "100+",
-      "published_at": "2026-12-24T07:50:00Z",
-      "related_news_urls": [
-        "https://www.adelaide36ers.com/news/match-preview-sixers-preparing-for-christmas-eve-cracker-against-wildcats",
-        "https://www.wildcats.com.au/news/wildcats-look-to-set-the-tone-early-and-control-the-boards",
-        "https://decrypt.co/predict/adelaide-36ers-vs-perth-wildcats--pxs2r"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTusHnnJeNbpumv0yHO72CYByJSj9mNz_AC69DMukVMnMGMIeM4IHrIXbLG6Ro",
-      "image_credit": "Adelaide 36ers",
-      "news": [
-        {
-          "url": "https://www.adelaide36ers.com/news/match-preview-sixers-preparing-for-christmas-eve-cracker-against-wildcats",
-          "title": "Match preview: Sixers preparing for Christmas Eve cracker against Wildcats",
-          "publisher": "Adelaide 36ers",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTusHnnJeNbpumv0yHO72CYByJSj9mNz_AC69DMukVMnMGMIeM4IHrIXbLG6Ro"
-        },
-        {
-          "url": "https://www.wildcats.com.au/news/wildcats-look-to-set-the-tone-early-and-control-the-boards",
-          "title": "Wildcats prepare to set the tone early and attack the boards",
-          "publisher": "Perth Wildcats",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOnDzZpikNvwTXYBUOvF6PaZkKLZBmnN5DklR4a7WvEw0xH0kP_TCq1LBk5mQ"
-        },
-        {
-          "url": "https://decrypt.co/predict/adelaide-36ers-vs-perth-wildcats--pxs2r",
-          "title": "Adelaide 36ers vs. Perth Wildcats",
-          "publisher": "Decrypt",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStz6pQGZoD4jIQSlAbbPeEEBH0hO8cy1kUyUfyQ799w8RmPx7Z7yUDM_TjIgM"
-        }
-      ]
-    },
-    {
-      "query": "ubisoft",
-      "approx_searches": "100+",
-      "published_at": "2026-12-24T07:30:00Z",
-      "related_news_urls": [
-        "https://twistedvoxel.com/assassin-creed-black-flag-resynced-switch-2-eshop/",
-        "https://www.ideal-investisseur.fr/en/stock-news/ubisoft-shares-rebound-as-short-positions-fall-from-21-to-8-of-share-capital/32349.html",
-        "https://www.ideal-investisseur.fr/en/stock-news/ubisoft-shares-post-a-second-gain-and-return-to-test-the-eur4-61-level/32202.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1jaPSlNptS9sCADI2_DAvWMW-pmSURKQTGyjg7LCeuYWZRKkd10kCGeJsjFs",
-      "image_credit": "TwistedVoxel",
-      "news": [
-        {
-          "url": "https://twistedvoxel.com/assassin-creed-black-flag-resynced-switch-2-eshop/",
-          "title": "Assassin’s Creed Black Flag Resynced Switch 2 Speculation Fueled by Ubisoft Brasil Post",
-          "publisher": "TwistedVoxel",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1jaPSlNptS9sCADI2_DAvWMW-pmSURKQTGyjg7LCeuYWZRKkd10kCGeJsjFs"
-        },
-        {
-          "url": "https://www.ideal-investisseur.fr/en/stock-news/ubisoft-shares-rebound-as-short-positions-fall-from-21-to-8-of-share-capital/32349.html",
-          "title": "Ubisoft shares rebound as short positions fall from 21% to 8% of share capital",
-          "publisher": "Idéal Investisseur",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLlaaiDKjB1mCeY3lQYHxg--FAcw07rrpUdtTrDjnfki_8s0tnEFKv9ORpgL8"
-        },
-        {
-          "url": "https://www.ideal-investisseur.fr/en/stock-news/ubisoft-shares-post-a-second-gain-and-return-to-test-the-eur4-61-level/32202.html",
-          "title": "Ubisoft shares post a second gain and return to test the €4.61 level",
-          "publisher": "Idéal Investisseur",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLlaaiDKjB1mCeY3lQYHxg--FAcw07rrpUdtTrDjnfki_8s0tnEFKv9ORpgL8"
-        }
-      ]
-    },
-    {
-      "query": "remodeling",
-      "approx_searches": "200+",
-      "published_at": "2026-12-24T07:10:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/real-estate/articles/remodeling-expert-ben-murphy-outlines-220400191.html",
-        "https://cwibc.co.id/en/home-remodeling-timeline-factors",
-        "https://peradaban.id/en/ben-murphy-remodeling-timeline"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQflCGPYmMuk1mdnjyTRSP1Gc1LZQDre-k5TQBJCNm5Hxg4oJm1cu61QwM5eM",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/real-estate/articles/remodeling-expert-ben-murphy-outlines-220400191.html",
-          "title": "Remodeling Expert Ben Murphy Outlines How Design & Construction Shape the Remodeling Timeline",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQflCGPYmMuk1mdnjyTRSP1Gc1LZQDre-k5TQBJCNm5Hxg4oJm1cu61QwM5eM"
-        },
-        {
-          "url": "https://cwibc.co.id/en/home-remodeling-timeline-factors",
-          "title": "Ben Murphy Explains Key Factors Behind Remodeling Timelines",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrIZpRK9HzJjOzwoVjyG3D6J7uCUGc82_9_l0n3yQytmveGOXwdF5U4_iWoFU"
-        },
-        {
-          "url": "https://peradaban.id/en/ben-murphy-remodeling-timeline",
-          "title": "Ben Murphy Explains Key Factors That Shape Remodeling Timelines",
-          "publisher": "Peradaban.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSqFPMByAlY1sW8aXSscopds4y3ZSboBp_BB_SlbO7U9MQhgf8NWdIPBEFjBg"
-        }
-      ]
-    },
-    {
-      "query": "nicki minaj",
-      "approx_searches": "100+",
-      "published_at": "2026-12-24T07:10:00Z",
-      "related_news_urls": [
-        "https://stereogum.com/2534832/the-number-ones-nicki-minajs-super-freaky-girl/columns/the-number-ones",
-        "https://www.politico.com/news/2026/12/21/alex-bruesewitz-to-join-trump-administration-as-communications-adviser-01222631",
-        "https://www.ms.now/rachel-maddow-show/maddowblog/bruesewitz-white-house-communications-trump-vance-springfield"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS58MWb7pJS-sqstS_igr16CtB6PvWEP93IPjTOsIsIqrzJ1HrFng-ee934Hf8",
-      "image_credit": "Stereogum",
-      "news": [
-        {
-          "url": "https://stereogum.com/2534832/the-number-ones-nicki-minajs-super-freaky-girl/columns/the-number-ones",
-          "title": "The Number Ones: Nicki Minaj’s “Super Freaky Girl”",
-          "publisher": "Stereogum",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS58MWb7pJS-sqstS_igr16CtB6PvWEP93IPjTOsIsIqrzJ1HrFng-ee934Hf8"
-        },
-        {
-          "url": "https://www.politico.com/news/2026/12/21/alex-bruesewitz-to-join-trump-administration-as-communications-adviser-01222631",
-          "title": "Alex Bruesewitz to join Trump administration as communications adviser",
-          "publisher": "Politico",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrF9PJKmbG2UxX0-xLWFuCkngNJkgWRrniqfkKmtAZiw__6fM2PnV45eIZgPM"
-        },
-        {
-          "url": "https://www.ms.now/rachel-maddow-show/maddowblog/bruesewitz-white-house-communications-trump-vance-springfield",
-          "title": "The latest addition to the White House team helped spearhead the Springfield, Ohio, smear",
-          "publisher": "MS NOW",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTe7PFuXBz1VA_RhAuuEq_FtCzXsQJvqdoZ7vSmV7ERMBLbIV5tI3YlSqnvjA8"
-        }
-      ]
-    },
-    {
-      "query": "isabel may",
-      "approx_searches": "200+",
-      "published_at": "2026-12-24T07:10:00Z",
-      "related_news_urls": [
-        "https://people.com/isabel-may-on-her-hollywood-rise-and-mentor-jennifer-lopez-exclusive-12382890",
-        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/isabel-may-reveals-jennifer-lopez-003051414.html",
-        "https://www.martincid.com/people/isabel-may/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3QY-gArjAfRz94INvWbZDJKKaYAxDnpTxBv7yAHRiVosE39Sod9ISHXvQIyM",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/isabel-may-on-her-hollywood-rise-and-mentor-jennifer-lopez-exclusive-12382890",
-          "title": "Isabel May on Her Hollywood Rise, Finding a Mentor in Jennifer Lopez and Embracing Her Inner Underdog (Exclusive)",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3QY-gArjAfRz94INvWbZDJKKaYAxDnpTxBv7yAHRiVosE39Sod9ISHXvQIyM"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/isabel-may-reveals-jennifer-lopez-003051414.html",
-          "title": "Isabel May Reveals How Jennifer Lopez Became a Mentor to Her After Filming ‘The Last Mrs. Parrish’ Movie",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjba8pKKje02Bew_h9Pkqtb_poQcKR1JH5El4mhdBRxL6lsPEg0aQwsnCS2Bw"
-        },
-        {
-          "url": "https://www.martincid.com/people/isabel-may/",
-          "title": "Isabel May, the actress who narrated Yellowstone and now inherits Scream",
-          "publisher": "Martin Cid Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8eeut4X-3-mFl9O0SnH-0c8RTs94fFUJLqHUPQwQHWe1G8rTRUGD8uNx0Zf4"
-        }
-      ]
-    },
-    {
-      "query": "white",
+      "query": "musician",
       "approx_searches": "1000+",
-      "published_at": "2026-12-24T06:50:00Z",
+      "published_at": "2026-12-24T15:30:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/news/articles/c50mm0gknjn0o",
-        "https://thehill.com/homenews/house/6298864-house-democrat-jared-moskowitz-donald-trump-red-cross-headquarters-sale/",
-        "https://abcnews.com/Politics/incoming-democratic-committee-chairs-call-investigation-trumps-red/story?id=139153602"
+        "https://www.pennlive.com/entertainment/2026/12/popular-rock-musician-dies-after-3-year-cancer-battle-taken-too-soon.html",
+        "https://www.bbc.com/news/articles/cm1j6e1w00pko",
+        "https://www.nytimes.com/2026/12/22/arts/music/amplifier-musicians-we-lost-in-2026.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsnxaJEIVU4ZKHOW3Wu_B6MStsE11ALrYofVCcGen5jQsf7eLTPjgPzMsWtrA",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPlRdxr_37RNlqxfE5CAj5c16JSbr21Ue7fZ_ME9Z_rdJYDYnS5AewjJw-I74",
+      "image_credit": "PennLive.com",
       "news": [
         {
-          "url": "https://www.bbc.com/news/articles/c50mm0gknjn0o",
-          "title": "What we know about the sale of Red Cross headquarters to the Trump library foundation",
+          "url": "https://www.pennlive.com/entertainment/2026/12/popular-rock-musician-dies-after-3-year-cancer-battle-taken-too-soon.html",
+          "title": "Popular rock musician dies after 3-year cancer battle: ‘Taken too soon’",
+          "publisher": "PennLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPlRdxr_37RNlqxfE5CAj5c16JSbr21Ue7fZ_ME9Z_rdJYDYnS5AewjJw-I74"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cm1j6e1w00pko",
+          "title": "Dolly Parton, Jesse Jackson, Michael Caine and more notable deaths 2026",
           "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsnxaJEIVU4ZKHOW3Wu_B6MStsE11ALrYofVCcGen5jQsf7eLTPjgPzMsWtrA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAnbCtH7mhsiB9xcSjmauvekVk1XbuF7GTkGjKvsgqHQGrR9bWF2djkgHZl2Q"
         },
         {
-          "url": "https://thehill.com/homenews/house/6298864-house-democrat-jared-moskowitz-donald-trump-red-cross-headquarters-sale/",
-          "title": "House Democrat: Trump ‘got caught’ on Red Cross headquarters deal",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlLlha8TWoXr43Y6vPN_x01v8nwGqH-mytJVIRLxep-D0EBmuFTf4_tvE4hEA"
-        },
-        {
-          "url": "https://abcnews.com/Politics/incoming-democratic-committee-chairs-call-investigation-trumps-red/story?id=139153602",
-          "title": "Incoming Democratic committee chairs call for investigation into Trump's Red Cross building deal",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXPhtYSmIjQ5vsaDH5owOeBRcOfyLYPZBA58Se_7ZilCiOZqNob7uUT4GUJ_4"
-        }
-      ]
-    },
-    {
-      "query": "elsa pataky",
-      "approx_searches": "100+",
-      "published_at": "2026-12-24T06:40:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/elsa-pataky-shares-rule-her-202406247.html",
-        "https://cwibc.co.id/en/elsa-pataky-australian-christmas-traditions",
-        "https://www.hellomagazine.com/us/942592/chris-hemsworth-sons-daredevils/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSTSgLdhDuPXd1yKV3iYhMXFiA5vkc4ZedQ77ITOeiY8cZb_27Zt9ifYH33mA",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/elsa-pataky-shares-rule-her-202406247.html",
-          "title": "Elsa Pataky shares the rule her family follows when celebrating Christmas in Australia",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSTSgLdhDuPXd1yKV3iYhMXFiA5vkc4ZedQ77ITOeiY8cZb_27Zt9ifYH33mA"
-        },
-        {
-          "url": "https://cwibc.co.id/en/elsa-pataky-australian-christmas-traditions",
-          "title": "Elsa Pataky Keeps Christmas Dress Code in Australian Home",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNHYTxte_EgvzHMuy4Wigm_NkaaSgDEy1vRxV-TUoSRcUEmBHCiGNxqGWMDFc"
-        },
-        {
-          "url": "https://www.hellomagazine.com/us/942592/chris-hemsworth-sons-daredevils/",
-          "title": "Chris Hemsworth shares glimpse into 'lunatic' kids' rural Australia life",
-          "publisher": "HELLO!",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSp0jpQwQthPTDzr0hnOWhid_AqKdK5FQ4WUj4z8Rbt7w4S_KQxcAmEE1rtyuU"
-        }
-      ]
-    },
-    {
-      "query": "costco price reductions tariff refunds",
-      "approx_searches": "200+",
-      "published_at": "2026-12-24T06:30:00Z",
-      "related_news_urls": [
-        "https://www.seattletimes.com/business/retail/costco-uses-tariff-refunds-to-discount-customer-favorites/",
-        "https://www.fastcompany.com/91662452/costcos-489-million-tariff-refund-could-make-your-next-shopping-trip-cheaper",
-        "https://www.allrecipes.com/costco-kirkland-signature-price-reductions-12404261"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPWMg-MwsjvQVbOVp-9pMayHFxuqjeIk0hDjqySfu5sYJJZjt9hBC8oE4j2AU",
-      "image_credit": "The Seattle Times",
-      "news": [
-        {
-          "url": "https://www.seattletimes.com/business/retail/costco-uses-tariff-refunds-to-discount-customer-favorites/",
-          "title": "Costco uses tariff refunds to discount customer favorites",
-          "publisher": "The Seattle Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPWMg-MwsjvQVbOVp-9pMayHFxuqjeIk0hDjqySfu5sYJJZjt9hBC8oE4j2AU"
-        },
-        {
-          "url": "https://www.fastcompany.com/91662452/costcos-489-million-tariff-refund-could-make-your-next-shopping-trip-cheaper",
-          "title": "Costco’s $489 million tariff refund could make your next shopping trip cheaper",
-          "publisher": "Fast Company",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNvcvxirzRSyYZ084V3kenbJleZh-oYU49VKw7YtuYqpSg2Wy0fASZGVzSgmo"
-        },
-        {
-          "url": "https://www.allrecipes.com/costco-kirkland-signature-price-reductions-12404261",
-          "title": "Costco’s CEO Quietly Announced Upcoming Changes to Kirkland Signature Products",
-          "publisher": "Allrecipes",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFCoczz-2YGJ1TkRXMatokSTryY62St9hxFzxA1iig-idmTrs3oXp6dvBc6RI"
-        }
-      ]
-    },
-    {
-      "query": "texans vs eagles",
-      "approx_searches": "200+",
-      "published_at": "2026-12-24T06:20:00Z",
-      "related_news_urls": [
-        "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve",
-        "https://www.nytimes.com/athletic/7886971/2026/12/24/texans-eagles-odds-picks-predictions-tnf/",
-        "https://www.inquirer.com/eagles/eagles-texans-christmas-eve-game-nfl-week-16-tanner-mckee-20261223.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX-pv3UfZ0bZ3WKPN7PTIOb65SLepPj3633eCV6mcz1o3gFa5aXuQeZzlBVRE",
-      "image_credit": "Philadelphia Eagles",
-      "news": [
-        {
-          "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve",
-          "title": "Texans vs. Eagles Injury Report",
-          "publisher": "Philadelphia Eagles",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX-pv3UfZ0bZ3WKPN7PTIOb65SLepPj3633eCV6mcz1o3gFa5aXuQeZzlBVRE"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7886971/2026/12/24/texans-eagles-odds-picks-predictions-tnf/",
-          "title": "Texans vs. Eagles odds, picks, predictions for ‘Thursday Night Football’",
+          "url": "https://www.nytimes.com/2026/12/22/arts/music/amplifier-musicians-we-lost-in-2026.html",
+          "title": "The Musicians We Lost in 2026",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMYwsj-QiuhJDUYNpDqFko7ADIG5NvyEsh-86bZy69ZZ2uls6qoc-e_9pRjLQ"
-        },
-        {
-          "url": "https://www.inquirer.com/eagles/eagles-texans-christmas-eve-game-nfl-week-16-tanner-mckee-20261223.html",
-          "title": "Tanner McKee’s ‘sneaky speed,’ and a Texan gets a holiday homecoming in Week 16 vs. the Eagles",
-          "publisher": "Inquirer.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdlaE9jJN0Iefb-v6ElpLLv_LxcspwNH7No6AgSTBdh6Qk5A64xeH-mLTmQ0o"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1jK7GCJrRnY-RZwJ6chiNMjWHW2yKzhVzamU9fS_a1SuKRy3tzx_RNprTavw"
         }
       ]
     },
     {
-      "query": "kiyan anthony",
-      "approx_searches": "100+",
-      "published_at": "2026-12-24T06:10:00Z",
+      "query": "terence crawford middleweight title offer",
+      "approx_searches": "200+",
+      "published_at": "2026-12-24T15:30:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/mens-college-basketball/articles/syracuse-coach-reveals-changed-kiyan-004515810.html",
-        "https://www.newsbreak.com/news/5086300341703-syracuse-coach-makes-telling-kiyan-anthony-admission-after-career-night",
-        "https://heavy.com/sports/mens-college-basketball/syracuse-kiyan-anthony-gerry-mcnamara-career-high/"
+        "https://boxingnewsonline.net/news/terence-crawford-world-title-fight/",
+        "https://www.boxing247.com/boxing-news/erislandy-lara-wants-terence-crawford-but-nobody-is-writing-a-50-million-check-for-it/312240",
+        "https://talksport.com/boxing/4782290/terence-crawford-world-title-shot-erislandy-lara-comeback/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9jZau_I-SWu532zFZXYi_ftPqUoxvvdox5amH5Kk3zYz4q277glxHITVo_L0",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQljoO19_q_-H-nVrKzGo6qy_hmf01p1nl5sH4xUdABmST4k8jAQ27G-2skuuQ",
+      "image_credit": "Boxing News Online",
       "news": [
         {
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/syracuse-coach-reveals-changed-kiyan-004515810.html",
-          "title": "Syracuse Coach Reveals What Has Changed With Kiyan Anthony",
-          "publisher": "Yahoo Sports",
+          "url": "https://boxingnewsonline.net/news/terence-crawford-world-title-fight/",
+          "title": "Terence Crawford offered world title fight in the one division he skipped: “I’m ready”",
+          "publisher": "Boxing News Online",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9jZau_I-SWu532zFZXYi_ftPqUoxvvdox5amH5Kk3zYz4q277glxHITVo_L0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQljoO19_q_-H-nVrKzGo6qy_hmf01p1nl5sH4xUdABmST4k8jAQ27G-2skuuQ"
         },
         {
-          "url": "https://www.newsbreak.com/news/5086300341703-syracuse-coach-makes-telling-kiyan-anthony-admission-after-career-night",
-          "title": "Syracuse Coach Makes Telling Kiyan Anthony Admission After Career Night",
+          "url": "https://www.boxing247.com/boxing-news/erislandy-lara-wants-terence-crawford-but-nobody-is-writing-a-50-million-check-for-it/312240",
+          "title": "Erislandy Lara Wants Terence Crawford, But Nobody Is Writing A $50 Million Check For It",
+          "publisher": "Boxing News 24/7",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJL77-SusZ3F_UEEHpI2mTZZpCfGl3jcb3D_c1LUIgYRCCyG4QubWRgOJiDSs"
+        },
+        {
+          "url": "https://talksport.com/boxing/4782290/terence-crawford-world-title-shot-erislandy-lara-comeback/",
+          "title": "Terence Crawford offered ideal world title shot by boxing's oldest world champion for comeback",
+          "publisher": "talkSPORT",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfp4Z7U_cH2E9EcYEvflUKDt9JbkQN9UD32oKb3YdG-SHuBfZcSPgTUzmBdeY"
+        }
+      ]
+    },
+    {
+      "query": "nfl football today",
+      "approx_searches": "200+",
+      "published_at": "2026-12-24T15:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
+        "https://www.cbssports.com/betting/news/nfl-parlay-picks-predictions-best-bets-week-16-2026/",
+        "https://www.nbcsports.com/fantasy/football/news/week-16-naughty-or-nice-list-start-jordan-love-and-emanuel-wilson-on-christmas"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMMGgFuWc5xdDcqO8MTAl7QHtRjXDOfnlD4kRNLdZkR4EOIsys3wnBSqKHil8",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
+          "title": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMMGgFuWc5xdDcqO8MTAl7QHtRjXDOfnlD4kRNLdZkR4EOIsys3wnBSqKHil8"
+        },
+        {
+          "url": "https://www.cbssports.com/betting/news/nfl-parlay-picks-predictions-best-bets-week-16-2026/",
+          "title": "Week 16 NFL picks, best bets from proven model: This 5-leg parlay returns nearly 30-1",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYhvvOg9eBmj0sh7Yn8FMR7K5ggxDM9NhCiGV4pj78mTsozBKwoQPSwXjuc1o"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/football/news/week-16-naughty-or-nice-list-start-jordan-love-and-emanuel-wilson-on-christmas",
+          "title": "Week 16 Naughty or Nice List: Start Jordan Love and Emanuel Wilson on Christmas",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjo-Zjl9VTgHLtWZ091d-DVJI-CwToBRxj4YGgfZveQUUe8ugjcSXWZ5-vzik"
+        }
+      ]
+    },
+    {
+      "query": "songwriter",
+      "approx_searches": "200+",
+      "published_at": "2026-12-24T15:20:00Z",
+      "related_news_urls": [
+        "https://www.rollingstone.com/music/music-features/hudson-westbrook-made-you-look-album-texas-1235680546/",
+        "https://celebsecrets.com/hudson-westbrook-reflects-on-his-whirlwind-year-sophomore-album-made-you-look-and-making-his-dad-proud-at-the-grand-ole-opry-exclusive/",
+        "https://www.shellhouseriversfuneralhome.com/obituaries/brooke-lundy"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMpdUNT93y-MiEihxa3dDsmIEpgZLkNZkVdNqhXWc2VGbjp8HiHZFTHOhfvxg",
+      "image_credit": "Rolling Stone",
+      "news": [
+        {
+          "url": "https://www.rollingstone.com/music/music-features/hudson-westbrook-made-you-look-album-texas-1235680546/",
+          "title": "Hudson Westbrook Wants Country Fans to ‘Believe They Can Do Anything’",
+          "publisher": "Rolling Stone",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMpdUNT93y-MiEihxa3dDsmIEpgZLkNZkVdNqhXWc2VGbjp8HiHZFTHOhfvxg"
+        },
+        {
+          "url": "https://celebsecrets.com/hudson-westbrook-reflects-on-his-whirlwind-year-sophomore-album-made-you-look-and-making-his-dad-proud-at-the-grand-ole-opry-exclusive/",
+          "title": "Hudson Westbrook Reflects on His Whirlwind Year, Sophomore Album \"Made You Look,\" and Making His Dad Proud at the Grand Ole Opry (Exclusive)",
+          "publisher": "Celeb Secrets",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQV-vx5kyQ7u1AsIEnAvYTmpg_hO_J6i9PMBRsbUSAYpn-Kpm9OAnBDjFS50F0"
+        },
+        {
+          "url": "https://www.shellhouseriversfuneralhome.com/obituaries/brooke-lundy",
+          "title": "Brooke Lundy Obituary Dec 22, 2026",
+          "publisher": "Shellhouse Funeral Home, Inc",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF-MWb7GQKxCsRAYz7Pe9U_FEYbafl_53P_z5DzPaD8bpmmQpqXATXUZvlBdY"
+        }
+      ]
+    },
+    {
+      "query": "stephanie vaquer",
+      "approx_searches": "200+",
+      "published_at": "2026-12-24T15:20:00Z",
+      "related_news_urls": [
+        "https://www.newsbreak.com/ewrestlingnews-335779906/5088605591801-stephanie-vaquer-pulled-from-wwe-msg-show-replacement-revealed",
+        "https://www.sportskeeda.com/wwe/news-breaking-stephanie-vaquer-removed-by-wwe-amid-life-threatening-rumors",
+        "https://www.ringsidenews.com/stephanie-vaquer-pulled-wwes-msg-event-amid-tv-absence/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5tj-u9EdjIssrNsylyet_XhUe7x2mInSnolUhtYLIiR3ZGBD8l1Fj0MBVxNo",
+      "image_credit": "NewsBreak: Local News & Alerts",
+      "news": [
+        {
+          "url": "https://www.newsbreak.com/ewrestlingnews-335779906/5088605591801-stephanie-vaquer-pulled-from-wwe-msg-show-replacement-revealed",
+          "title": "Stephanie Vaquer Pulled From WWE MSG Show, Replacement Revealed",
           "publisher": "NewsBreak: Local News & Alerts",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwDc-P_N9KxFE6cRcKdTThIqUoywbijOoHgse0IjJx5IyzK1MfbNEEnK4xYgs"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5tj-u9EdjIssrNsylyet_XhUe7x2mInSnolUhtYLIiR3ZGBD8l1Fj0MBVxNo"
         },
         {
-          "url": "https://heavy.com/sports/mens-college-basketball/syracuse-kiyan-anthony-gerry-mcnamara-career-high/",
-          "title": "Syracuse Coach Makes Telling Kiyan Anthony Admission After Career Night",
-          "publisher": "Heavy.com",
+          "url": "https://www.sportskeeda.com/wwe/news-breaking-stephanie-vaquer-removed-by-wwe-amid-life-threatening-rumors",
+          "title": "BREAKING: Stephanie Vaquer Removed By WWE Amid Life-Threatening Rumors",
+          "publisher": "Sportskeeda",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI-E_X_qNgBkVuc9q6AndK3azbxNgS6J92e2Ub09aRNewyWKtN9RBtxjmIKc0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2Flv-aKIxoEH6TQpBIo_m5QoEiDs85eC8b5gAv1GFsCF-l0-vwGFhFE5FmOk"
+        },
+        {
+          "url": "https://www.ringsidenews.com/stephanie-vaquer-pulled-wwes-msg-event-amid-tv-absence/",
+          "title": "Stephanie Vaquer Pulled From WWE’s MSG Event Amid TV Absence",
+          "publisher": "Ringside News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGXOlG7n2CYVX7brRQg_vRddK2DLLbBLsVp7gLcSGJ4RAAnlG31iWH7g4EQ4E"
+        }
+      ]
+    },
+    {
+      "query": "football today",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-24T15:10:00Z",
+      "related_news_urls": [
+        "https://www.ncaa.com/news/football/article/2026-12-23/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+        "https://www.cbssports.com/college-football/news/college-football-bowl-game-predictions-picks-pop-tarts-holiday-dukes-mayo/",
+        "https://www.nbcsports.com/college-football/news/what-college-football-bowl-games-are-on-today-full-schedule-info-for-wednesday-dec-23"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAil199_wjJov15EplJAfkDoYOcxZrhC6Hwctre5-4tod_wZs9PSwGm8lDOYk",
+      "image_credit": "NCAA.com",
+      "news": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/2026-12-23/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+          "title": "2026-27 college football bowl game schedule, scores, TV channels, times",
+          "publisher": "NCAA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAil199_wjJov15EplJAfkDoYOcxZrhC6Hwctre5-4tod_wZs9PSwGm8lDOYk"
+        },
+        {
+          "url": "https://www.cbssports.com/college-football/news/college-football-bowl-game-predictions-picks-pop-tarts-holiday-dukes-mayo/",
+          "title": "College football bowl game predictions: Picks for Pop-Tarts, Holiday and Duke's Mayo Bowl among others",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq3EJdFh37NNSW1CeQwYEVHT_1dfLlDVqFRLUKe3iH6s8nLeyGZ3MLkLvsbOA"
+        },
+        {
+          "url": "https://www.nbcsports.com/college-football/news/what-college-football-bowl-games-are-on-today-full-schedule-info-for-wednesday-dec-23",
+          "title": "What college football bowl games are on today? Full schedule, info for Wednesday Dec. 23",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAl3hFOK1HSenr4eEI5tNKubXdkdp6-QSEGsxSxdS-WKfUDbpTTIkK6JowP2k"
+        }
+      ]
+    },
+    {
+      "query": "kevin mccallister",
+      "approx_searches": "500+",
+      "published_at": "2026-12-24T15:10:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/news/ni66165610/?ref_=nwc_art_perm",
+        "https://www.mentalfloss.com/entertainment/movies/home-alone-cast-then-now",
+        "https://ew.com/home-alone-stars-team-up-for-a-mccallister-family-holiday-video-12410817"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShYBf6XzHu-MTCSFMX68oGGFf0xTLTuEsz-TZWFsV8ruHfNR9Jq4lNyhhG_IA",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/news/ni66165610/?ref_=nwc_art_perm",
+          "title": "‘Home Alone’ Stars Reunite for McCallister Family Video 36 Years Later",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShYBf6XzHu-MTCSFMX68oGGFf0xTLTuEsz-TZWFsV8ruHfNR9Jq4lNyhhG_IA"
+        },
+        {
+          "url": "https://www.mentalfloss.com/entertainment/movies/home-alone-cast-then-now",
+          "title": "‘Home Alone’ Cast Then and Now: Where They Are 26 Years Later",
+          "publisher": "Mental Floss",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0EuMHQM3yTyKi53AMrjuUzKdDbqbkqF2q3eIbM__liEV0G3k5z-DQ8HnT29k"
+        },
+        {
+          "url": "https://ew.com/home-alone-stars-team-up-for-a-mccallister-family-holiday-video-12410817",
+          "title": "‘Home Alone’ stars team up for a McCallister family holiday video",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmwaAq6LUxZ-t5g-WjA4Lr1wSUzO_zj_0vS1YfB38dbrABENgK3KHpfac-bXI"
+        }
+      ]
+    },
+    {
+      "query": "former raiders coach antonio pierce",
+      "approx_searches": "200+",
+      "published_at": "2026-12-24T15:10:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/outkick-sports/super-bowl-champion-former-raiders-coach-antonio-pierce-open-getting-back-coaching",
+        "https://www.foxnews.com/video/6410089924112"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScpvoDlfloTZbF7nafAi-UOsxmY0bRZdfCgm03-taNi9iQwFSkzQCV-lu73bs",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/outkick-sports/super-bowl-champion-former-raiders-coach-antonio-pierce-open-getting-back-coaching",
+          "title": "Super Bowl champion, former Raiders coach Antonio Pierce open to getting back into coaching",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScpvoDlfloTZbF7nafAi-UOsxmY0bRZdfCgm03-taNi9iQwFSkzQCV-lu73bs"
+        },
+        {
+          "url": "https://www.foxnews.com/video/6410089924112",
+          "title": "Super Bowl champion, ex-Raiders coach talks potential return to the sidelines",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJt6noPOyuePrJBmgzFwLcJeciX217KLK43LHuQw1dU-Pw9Ij842_0FYXGBkk"
+        }
+      ]
+    },
+    {
+      "query": "consejo mundial de boxeo",
+      "approx_searches": "200+",
+      "published_at": "2026-12-24T15:10:00Z",
+      "related_news_urls": [
+        "https://wbcboxing.com/round-12-2026-ano-de-grandes-batallas-2a-parte/",
+        "https://ovaciones.com/deportes/box/del-anthony-joshua-vs-tyson-fury-asi-fue-el-boxeo-en-2026/1018575",
+        "https://elmercurio.com.mx/deportes/un-ano-de-grandes-batallas-y-emociones-para-el-boxeo-mundial-primera-parte"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjYthzPA3rRsI21zPhPYQS6jPtPEAjsFZozRax4ie_vBMcdP22x_KaSwFcgyw",
+      "image_credit": "World Boxing Council",
+      "news": [
+        {
+          "url": "https://wbcboxing.com/round-12-2026-ano-de-grandes-batallas-2a-parte/",
+          "title": "Round 12: 2026, año de grandes batallas (2ª parte)",
+          "publisher": "World Boxing Council",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjYthzPA3rRsI21zPhPYQS6jPtPEAjsFZozRax4ie_vBMcdP22x_KaSwFcgyw"
+        },
+        {
+          "url": "https://ovaciones.com/deportes/box/del-anthony-joshua-vs-tyson-fury-asi-fue-el-boxeo-en-2026/1018575",
+          "title": "Del Anthony Joshua vs. Tyson Fury: así fue el boxeo en 2026",
+          "publisher": "Ovaciones",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROy9nh7OMWolhz8y166KvW9E85L9Hb9lRh_pefRLXNjfUTTI3A8DTWSd6rU8g"
+        },
+        {
+          "url": "https://elmercurio.com.mx/deportes/un-ano-de-grandes-batallas-y-emociones-para-el-boxeo-mundial-primera-parte",
+          "title": "Un año de grandes batallas y emociones para el boxeo mundial (primera parte)",
+          "publisher": "El Mercurio de Tamaulipas -",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlUSE0dZWDC_fFKw5B4UdCs2Yxiigwbl_7dae15gVl0JvmocCMRai0l0-06hs"
+        }
+      ]
+    },
+    {
+      "query": "dunkin bears tote",
+      "approx_searches": "200+",
+      "published_at": "2026-12-24T15:00:00Z",
+      "related_news_urls": [
+        "https://secretchicago.com/free-bears-dunkin-tote-bags-chicagoland-december-2026/",
+        "https://wgnradio.com/lisa-dent/da-brew-of-chicago-tote-drop-with-local-chicago-artist-lisa-mccormick/",
+        "https://peradaban.id/en/dunkin-chicago-bears-tote-giveaway"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3WJdVTxMcxWu6tXbHDyKQ-24ZneOzTeO0iTCa5sag3E54QzBf_ms-DhaZg44",
+      "image_credit": "Secret Chicago",
+      "news": [
+        {
+          "url": "https://secretchicago.com/free-bears-dunkin-tote-bags-chicagoland-december-2026/",
+          "title": "Free Bears x Dunkin’ tote bags drop tomorrow across Chicagoland",
+          "publisher": "Secret Chicago",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3WJdVTxMcxWu6tXbHDyKQ-24ZneOzTeO0iTCa5sag3E54QzBf_ms-DhaZg44"
+        },
+        {
+          "url": "https://wgnradio.com/lisa-dent/da-brew-of-chicago-tote-drop-with-local-chicago-artist-lisa-mccormick/",
+          "title": "‘Da Brew of Chicago’ tote drop with local Chicago artist Lisa McCormick",
+          "publisher": "WGN Radio 720",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyufcUEgEz3r7F4NjNcuRLo2ON0xTg-onvrj9GPa4ti0HtwXOqUwE6iVaVg64"
+        },
+        {
+          "url": "https://peradaban.id/en/dunkin-chicago-bears-tote-giveaway",
+          "title": "Dunkin Gives Away Chicago Bears Tote Bags Across Chicago",
+          "publisher": "Peradaban.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWlcAuTMSdHxtqEGc8wOusy4O2CFFMftn1tvM93u35YH7ozRZ-_5AwJT4EIzI"
         }
       ]
     }
