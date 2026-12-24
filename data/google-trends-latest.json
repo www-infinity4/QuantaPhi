@@ -3,348 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-24T15:47:23.520622Z",
+  "checked_at": "2026-12-24T20:54:51.154616Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "musician",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-24T15:30:00Z",
-      "related_news_urls": [
-        "https://www.pennlive.com/entertainment/2026/12/popular-rock-musician-dies-after-3-year-cancer-battle-taken-too-soon.html",
-        "https://www.bbc.com/news/articles/cm1j6e1w00pko",
-        "https://www.nytimes.com/2026/12/22/arts/music/amplifier-musicians-we-lost-in-2026.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPlRdxr_37RNlqxfE5CAj5c16JSbr21Ue7fZ_ME9Z_rdJYDYnS5AewjJw-I74",
-      "image_credit": "PennLive.com",
-      "news": [
-        {
-          "url": "https://www.pennlive.com/entertainment/2026/12/popular-rock-musician-dies-after-3-year-cancer-battle-taken-too-soon.html",
-          "title": "Popular rock musician dies after 3-year cancer battle: ‘Taken too soon’",
-          "publisher": "PennLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPlRdxr_37RNlqxfE5CAj5c16JSbr21Ue7fZ_ME9Z_rdJYDYnS5AewjJw-I74"
-        },
-        {
-          "url": "https://www.bbc.com/news/articles/cm1j6e1w00pko",
-          "title": "Dolly Parton, Jesse Jackson, Michael Caine and more notable deaths 2026",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAnbCtH7mhsiB9xcSjmauvekVk1XbuF7GTkGjKvsgqHQGrR9bWF2djkgHZl2Q"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/22/arts/music/amplifier-musicians-we-lost-in-2026.html",
-          "title": "The Musicians We Lost in 2026",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1jK7GCJrRnY-RZwJ6chiNMjWHW2yKzhVzamU9fS_a1SuKRy3tzx_RNprTavw"
-        }
-      ]
-    },
-    {
-      "query": "terence crawford middleweight title offer",
-      "approx_searches": "200+",
-      "published_at": "2026-12-24T15:30:00Z",
-      "related_news_urls": [
-        "https://boxingnewsonline.net/news/terence-crawford-world-title-fight/",
-        "https://www.boxing247.com/boxing-news/erislandy-lara-wants-terence-crawford-but-nobody-is-writing-a-50-million-check-for-it/312240",
-        "https://talksport.com/boxing/4782290/terence-crawford-world-title-shot-erislandy-lara-comeback/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQljoO19_q_-H-nVrKzGo6qy_hmf01p1nl5sH4xUdABmST4k8jAQ27G-2skuuQ",
-      "image_credit": "Boxing News Online",
-      "news": [
-        {
-          "url": "https://boxingnewsonline.net/news/terence-crawford-world-title-fight/",
-          "title": "Terence Crawford offered world title fight in the one division he skipped: “I’m ready”",
-          "publisher": "Boxing News Online",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQljoO19_q_-H-nVrKzGo6qy_hmf01p1nl5sH4xUdABmST4k8jAQ27G-2skuuQ"
-        },
-        {
-          "url": "https://www.boxing247.com/boxing-news/erislandy-lara-wants-terence-crawford-but-nobody-is-writing-a-50-million-check-for-it/312240",
-          "title": "Erislandy Lara Wants Terence Crawford, But Nobody Is Writing A $50 Million Check For It",
-          "publisher": "Boxing News 24/7",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJL77-SusZ3F_UEEHpI2mTZZpCfGl3jcb3D_c1LUIgYRCCyG4QubWRgOJiDSs"
-        },
-        {
-          "url": "https://talksport.com/boxing/4782290/terence-crawford-world-title-shot-erislandy-lara-comeback/",
-          "title": "Terence Crawford offered ideal world title shot by boxing's oldest world champion for comeback",
-          "publisher": "talkSPORT",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfp4Z7U_cH2E9EcYEvflUKDt9JbkQN9UD32oKb3YdG-SHuBfZcSPgTUzmBdeY"
-        }
-      ]
-    },
-    {
-      "query": "nfl football today",
-      "approx_searches": "200+",
-      "published_at": "2026-12-24T15:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
-        "https://www.cbssports.com/betting/news/nfl-parlay-picks-predictions-best-bets-week-16-2026/",
-        "https://www.nbcsports.com/fantasy/football/news/week-16-naughty-or-nice-list-start-jordan-love-and-emanuel-wilson-on-christmas"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMMGgFuWc5xdDcqO8MTAl7QHtRjXDOfnlD4kRNLdZkR4EOIsys3wnBSqKHil8",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
-          "title": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMMGgFuWc5xdDcqO8MTAl7QHtRjXDOfnlD4kRNLdZkR4EOIsys3wnBSqKHil8"
-        },
-        {
-          "url": "https://www.cbssports.com/betting/news/nfl-parlay-picks-predictions-best-bets-week-16-2026/",
-          "title": "Week 16 NFL picks, best bets from proven model: This 5-leg parlay returns nearly 30-1",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYhvvOg9eBmj0sh7Yn8FMR7K5ggxDM9NhCiGV4pj78mTsozBKwoQPSwXjuc1o"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/football/news/week-16-naughty-or-nice-list-start-jordan-love-and-emanuel-wilson-on-christmas",
-          "title": "Week 16 Naughty or Nice List: Start Jordan Love and Emanuel Wilson on Christmas",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjo-Zjl9VTgHLtWZ091d-DVJI-CwToBRxj4YGgfZveQUUe8ugjcSXWZ5-vzik"
-        }
-      ]
-    },
-    {
-      "query": "songwriter",
-      "approx_searches": "200+",
-      "published_at": "2026-12-24T15:20:00Z",
-      "related_news_urls": [
-        "https://www.rollingstone.com/music/music-features/hudson-westbrook-made-you-look-album-texas-1235680546/",
-        "https://celebsecrets.com/hudson-westbrook-reflects-on-his-whirlwind-year-sophomore-album-made-you-look-and-making-his-dad-proud-at-the-grand-ole-opry-exclusive/",
-        "https://www.shellhouseriversfuneralhome.com/obituaries/brooke-lundy"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMpdUNT93y-MiEihxa3dDsmIEpgZLkNZkVdNqhXWc2VGbjp8HiHZFTHOhfvxg",
-      "image_credit": "Rolling Stone",
-      "news": [
-        {
-          "url": "https://www.rollingstone.com/music/music-features/hudson-westbrook-made-you-look-album-texas-1235680546/",
-          "title": "Hudson Westbrook Wants Country Fans to ‘Believe They Can Do Anything’",
-          "publisher": "Rolling Stone",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMpdUNT93y-MiEihxa3dDsmIEpgZLkNZkVdNqhXWc2VGbjp8HiHZFTHOhfvxg"
-        },
-        {
-          "url": "https://celebsecrets.com/hudson-westbrook-reflects-on-his-whirlwind-year-sophomore-album-made-you-look-and-making-his-dad-proud-at-the-grand-ole-opry-exclusive/",
-          "title": "Hudson Westbrook Reflects on His Whirlwind Year, Sophomore Album \"Made You Look,\" and Making His Dad Proud at the Grand Ole Opry (Exclusive)",
-          "publisher": "Celeb Secrets",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQV-vx5kyQ7u1AsIEnAvYTmpg_hO_J6i9PMBRsbUSAYpn-Kpm9OAnBDjFS50F0"
-        },
-        {
-          "url": "https://www.shellhouseriversfuneralhome.com/obituaries/brooke-lundy",
-          "title": "Brooke Lundy Obituary Dec 22, 2026",
-          "publisher": "Shellhouse Funeral Home, Inc",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF-MWb7GQKxCsRAYz7Pe9U_FEYbafl_53P_z5DzPaD8bpmmQpqXATXUZvlBdY"
-        }
-      ]
-    },
-    {
-      "query": "stephanie vaquer",
-      "approx_searches": "200+",
-      "published_at": "2026-12-24T15:20:00Z",
-      "related_news_urls": [
-        "https://www.newsbreak.com/ewrestlingnews-335779906/5088605591801-stephanie-vaquer-pulled-from-wwe-msg-show-replacement-revealed",
-        "https://www.sportskeeda.com/wwe/news-breaking-stephanie-vaquer-removed-by-wwe-amid-life-threatening-rumors",
-        "https://www.ringsidenews.com/stephanie-vaquer-pulled-wwes-msg-event-amid-tv-absence/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5tj-u9EdjIssrNsylyet_XhUe7x2mInSnolUhtYLIiR3ZGBD8l1Fj0MBVxNo",
-      "image_credit": "NewsBreak: Local News & Alerts",
-      "news": [
-        {
-          "url": "https://www.newsbreak.com/ewrestlingnews-335779906/5088605591801-stephanie-vaquer-pulled-from-wwe-msg-show-replacement-revealed",
-          "title": "Stephanie Vaquer Pulled From WWE MSG Show, Replacement Revealed",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5tj-u9EdjIssrNsylyet_XhUe7x2mInSnolUhtYLIiR3ZGBD8l1Fj0MBVxNo"
-        },
-        {
-          "url": "https://www.sportskeeda.com/wwe/news-breaking-stephanie-vaquer-removed-by-wwe-amid-life-threatening-rumors",
-          "title": "BREAKING: Stephanie Vaquer Removed By WWE Amid Life-Threatening Rumors",
-          "publisher": "Sportskeeda",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2Flv-aKIxoEH6TQpBIo_m5QoEiDs85eC8b5gAv1GFsCF-l0-vwGFhFE5FmOk"
-        },
-        {
-          "url": "https://www.ringsidenews.com/stephanie-vaquer-pulled-wwes-msg-event-amid-tv-absence/",
-          "title": "Stephanie Vaquer Pulled From WWE’s MSG Event Amid TV Absence",
-          "publisher": "Ringside News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGXOlG7n2CYVX7brRQg_vRddK2DLLbBLsVp7gLcSGJ4RAAnlG31iWH7g4EQ4E"
-        }
-      ]
-    },
-    {
-      "query": "football today",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-24T15:10:00Z",
-      "related_news_urls": [
-        "https://www.ncaa.com/news/football/article/2026-12-23/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
-        "https://www.cbssports.com/college-football/news/college-football-bowl-game-predictions-picks-pop-tarts-holiday-dukes-mayo/",
-        "https://www.nbcsports.com/college-football/news/what-college-football-bowl-games-are-on-today-full-schedule-info-for-wednesday-dec-23"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAil199_wjJov15EplJAfkDoYOcxZrhC6Hwctre5-4tod_wZs9PSwGm8lDOYk",
-      "image_credit": "NCAA.com",
-      "news": [
-        {
-          "url": "https://www.ncaa.com/news/football/article/2026-12-23/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
-          "title": "2026-27 college football bowl game schedule, scores, TV channels, times",
-          "publisher": "NCAA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAil199_wjJov15EplJAfkDoYOcxZrhC6Hwctre5-4tod_wZs9PSwGm8lDOYk"
-        },
-        {
-          "url": "https://www.cbssports.com/college-football/news/college-football-bowl-game-predictions-picks-pop-tarts-holiday-dukes-mayo/",
-          "title": "College football bowl game predictions: Picks for Pop-Tarts, Holiday and Duke's Mayo Bowl among others",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq3EJdFh37NNSW1CeQwYEVHT_1dfLlDVqFRLUKe3iH6s8nLeyGZ3MLkLvsbOA"
-        },
-        {
-          "url": "https://www.nbcsports.com/college-football/news/what-college-football-bowl-games-are-on-today-full-schedule-info-for-wednesday-dec-23",
-          "title": "What college football bowl games are on today? Full schedule, info for Wednesday Dec. 23",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAl3hFOK1HSenr4eEI5tNKubXdkdp6-QSEGsxSxdS-WKfUDbpTTIkK6JowP2k"
-        }
-      ]
-    },
-    {
-      "query": "kevin mccallister",
+      "query": "caitlin clark",
       "approx_searches": "500+",
-      "published_at": "2026-12-24T15:10:00Z",
+      "published_at": "2026-12-24T20:30:00Z",
       "related_news_urls": [
-        "https://www.imdb.com/news/ni66165610/?ref_=nwc_art_perm",
-        "https://www.mentalfloss.com/entertainment/movies/home-alone-cast-then-now",
-        "https://ew.com/home-alone-stars-team-up-for-a-mccallister-family-holiday-video-12410817"
+        "https://athlonsports.com/wnba/indiana-fever/caitlin-clark-extension-max-supermax-2027-mvp-rule-indiana-fever",
+        "https://www.indystar.com/story/sports/basketball/wnba/fever/2026/12/22/wnba-trade-rumors-indiana-fever-monique-billings-frontcourt-depth-lexie-hull-cameron-brink/92351457007/",
+        "https://www.si.com/wnba/fever/fever-s-recruitment-strategy-far-more-important-next-coaching-hire"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShYBf6XzHu-MTCSFMX68oGGFf0xTLTuEsz-TZWFsV8ruHfNR9Jq4lNyhhG_IA",
-      "image_credit": "IMDb",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSko6HqbKTim6SszktyxEQ1ftDtLgTnUuV1qIkHjHHWLrfCky-q_1BWUMk5iIc",
+      "image_credit": "Athlon Sports",
       "news": [
         {
-          "url": "https://www.imdb.com/news/ni66165610/?ref_=nwc_art_perm",
-          "title": "‘Home Alone’ Stars Reunite for McCallister Family Video 36 Years Later",
-          "publisher": "IMDb",
+          "url": "https://athlonsports.com/wnba/indiana-fever/caitlin-clark-extension-max-supermax-2027-mvp-rule-indiana-fever",
+          "title": "Caitlin Clark Dealt Unfortunate News Ahead of Career Decision",
+          "publisher": "Athlon Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShYBf6XzHu-MTCSFMX68oGGFf0xTLTuEsz-TZWFsV8ruHfNR9Jq4lNyhhG_IA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSko6HqbKTim6SszktyxEQ1ftDtLgTnUuV1qIkHjHHWLrfCky-q_1BWUMk5iIc"
         },
         {
-          "url": "https://www.mentalfloss.com/entertainment/movies/home-alone-cast-then-now",
-          "title": "‘Home Alone’ Cast Then and Now: Where They Are 26 Years Later",
-          "publisher": "Mental Floss",
+          "url": "https://www.indystar.com/story/sports/basketball/wnba/fever/2026/12/22/wnba-trade-rumors-indiana-fever-monique-billings-frontcourt-depth-lexie-hull-cameron-brink/92351457007/",
+          "title": "Potential trade scenarios for Indiana Fever to bolster frontcourt depth",
+          "publisher": "IndyStar",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0EuMHQM3yTyKi53AMrjuUzKdDbqbkqF2q3eIbM__liEV0G3k5z-DQ8HnT29k"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPab13ArzCVuRgLGz4qJthR1ID9XksRCJLv_fNsvomyYlVA3GRQdvXR1vBwoo"
         },
         {
-          "url": "https://ew.com/home-alone-stars-team-up-for-a-mccallister-family-holiday-video-12410817",
-          "title": "‘Home Alone’ stars team up for a McCallister family holiday video",
-          "publisher": "Entertainment Weekly",
+          "url": "https://www.si.com/wnba/fever/fever-s-recruitment-strategy-far-more-important-next-coaching-hire",
+          "title": "Fever's Recruitment Strategy Is Far More Important Than Their Next Coaching Hire",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmwaAq6LUxZ-t5g-WjA4Lr1wSUzO_zj_0vS1YfB38dbrABENgK3KHpfac-bXI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBHEDwoRYB-Wwft5o6AM0BbYXSl_wMVMTZGTRw67GCr0RgDykirBVCZrW8ARA"
         }
       ]
     },
     {
-      "query": "former raiders coach antonio pierce",
-      "approx_searches": "200+",
-      "published_at": "2026-12-24T15:10:00Z",
+      "query": "dijon lee jr",
+      "approx_searches": "500+",
+      "published_at": "2026-12-24T20:30:00Z",
       "related_news_urls": [
-        "https://www.foxnews.com/outkick-sports/super-bowl-champion-former-raiders-coach-antonio-pierce-open-getting-back-coaching",
-        "https://www.foxnews.com/video/6410089924112"
+        "https://www.al.com/alabamafootball/2026/12/alabama-cb-dijon-lee-plans-to-enter-transfer-portal.html",
+        "https://tdalabamamag.com/2026/12/24/breaking-alabama-starting-cornerback-to-enter-transfer-portal-per-report/",
+        "https://247sports.com/college/alabama/article/alabama-transfer-portal-tracker-live-updates-on-whos-coming-and-going-294770367/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScpvoDlfloTZbF7nafAi-UOsxmY0bRZdfCgm03-taNi9iQwFSkzQCV-lu73bs",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfAVSTmgAE8_lcwFZtXl7yD1V4IYdk2t_-w0oFjdL3TIXQIQkYHL5lt1V0Xxc",
+      "image_credit": "AL.com",
+      "news": [
+        {
+          "url": "https://www.al.com/alabamafootball/2026/12/alabama-cb-dijon-lee-plans-to-enter-transfer-portal.html",
+          "title": "Alabama CB Dijon Lee plans to enter transfer portal",
+          "publisher": "AL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfAVSTmgAE8_lcwFZtXl7yD1V4IYdk2t_-w0oFjdL3TIXQIQkYHL5lt1V0Xxc"
+        },
+        {
+          "url": "https://tdalabamamag.com/2026/12/24/breaking-alabama-starting-cornerback-to-enter-transfer-portal-per-report/",
+          "title": "BREAKING: Alabama starting cornerback to enter transfer portal, per report",
+          "publisher": "Touchdown Alabama",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUHblPSX2Ai1KNebMMg4p3PDIddYN7cx92uUhk1ah3LVDldHikK0jHq9mJgIw"
+        },
+        {
+          "url": "https://247sports.com/college/alabama/article/alabama-transfer-portal-tracker-live-updates-on-whos-coming-and-going-294770367/",
+          "title": "Alabama Transfer Portal Tracker: LIVE Updates on who’s coming and going",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2eky4y0GuF4Bbl-aJfVE4t2if5fCWY4pUaw8oV458PnXRU89qWoMCOLgGbOs"
+        }
+      ]
+    },
+    {
+      "query": "modern warfare 4 sales",
+      "approx_searches": "200+",
+      "published_at": "2026-12-24T20:30:00Z",
+      "related_news_urls": [
+        "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
+        "https://www.windowscentral.com/gaming/call-of-duty/the-legend-of-zelda-ocarina-of-time-remake-has-outsold-call-of-duty-modern-warfare-4-this-year-despite-being-on-just-one-console",
+        "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmOANcLvjCo5Ts0Rks_z7BVHtmFfmOxAry6SajLIJTSKm69GZ9zDKXtTbPUI8",
+      "image_credit": "IGN",
+      "news": [
+        {
+          "url": "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
+          "title": "Activision Says Modern Warfare 4 Delivered 'Meaningful' Year-Over-Year Growth for Call of Duty, So... Is the Franchise Actually Failing?",
+          "publisher": "IGN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmOANcLvjCo5Ts0Rks_z7BVHtmFfmOxAry6SajLIJTSKm69GZ9zDKXtTbPUI8"
+        },
+        {
+          "url": "https://www.windowscentral.com/gaming/call-of-duty/the-legend-of-zelda-ocarina-of-time-remake-has-outsold-call-of-duty-modern-warfare-4-this-year-despite-being-on-just-one-console",
+          "title": "Is Call of Duty finally losing its dominance? Ocarina of Time reportedly sold better.",
+          "publisher": "Windows Central",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqNHTcKIQZkftZEEP4kyVQTPwJ4gehYDYS_CgIeEKlmSmo3bLtUFt8M4YKZFk"
+        },
+        {
+          "url": "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition",
+          "title": "Activision Shares Statement As Call Of Duty Struggles Against Tough Competition",
+          "publisher": "Nintendo Life",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaqERo4uEXRfGvOYH2bD6h2FUJdB5u4sL9dDelNM2omC9sr9r_H5jEeOeCyHs"
+        }
+      ]
+    },
+    {
+      "query": "nick saban",
+      "approx_searches": "200+",
+      "published_at": "2026-12-24T20:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/nick-saban-horrible-hire-super-194308208.html",
+        "https://www.si.com/fannation/college/cfb-hq/news/nick-saban-touted-next-head-coach-historic-football-franchise",
+        "https://www.yardbarker.com/nfl/articles/robert_griffin_tells_cowboys_who_they_should_hire_as_next_head_coach/s1_17664_44755582"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaZA35wpedj-QvfKcxpHB1Rhe1IJ41xXySPA2be9y-6FsseyOpyQ4zyNx1gxs",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/nick-saban-horrible-hire-super-194308208.html",
+          "title": "‘Nick Saban Would Be a Horrible Hire’ — Super Bowl Champion Pushes Back on Robert Griffin III’s Suggestion for Cowboys To Get Ex-Alabama HC",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaZA35wpedj-QvfKcxpHB1Rhe1IJ41xXySPA2be9y-6FsseyOpyQ4zyNx1gxs"
+        },
+        {
+          "url": "https://www.si.com/fannation/college/cfb-hq/news/nick-saban-touted-next-head-coach-historic-football-franchise",
+          "title": "Nick Saban Touted as Next Head Coach of Historic Football Franchise",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpf5qoezA2Ttbo8OPu9T5eeGvCkEx0fcN4E4PdZGibsARqoWnoflYemB7Zw-0"
+        },
+        {
+          "url": "https://www.yardbarker.com/nfl/articles/robert_griffin_tells_cowboys_who_they_should_hire_as_next_head_coach/s1_17664_44755582",
+          "title": "Robert Griffin tells Cowboys who they should hire as next head coach",
+          "publisher": "Yardbarker",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSL9_7wo_-pLM9ECdoREgTkLm8YGeRp-CcIuBYlBERIQSdfHmJAX3mSpmnLi_w"
+        }
+      ]
+    },
+    {
+      "query": "delta plane off runway",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-24T20:20:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/us/delta-plane-slides-off-runway-snowy-minneapolis-st-paul",
+        "https://kstp.com/kstp-news/top-news/delta-plane-goes-off-runway-at-msp-amid-snowy-conditions/",
+        "https://bringmethenews.com/minnesota-lifestyle/delta-plane-veers-off-taxiway-while-preparing-to-depart-msp-airport"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQw9gveu9lA1qjszXUazGvnfNzRqllbtZFHthjm797KqxYkEaotXNdKwPCbEdg",
       "image_credit": "Fox News",
       "news": [
         {
-          "url": "https://www.foxnews.com/outkick-sports/super-bowl-champion-former-raiders-coach-antonio-pierce-open-getting-back-coaching",
-          "title": "Super Bowl champion, former Raiders coach Antonio Pierce open to getting back into coaching",
+          "url": "https://www.foxnews.com/us/delta-plane-slides-off-runway-snowy-minneapolis-st-paul",
+          "title": "Delta plane slides off runway in snowy Minneapolis-St Paul",
           "publisher": "Fox News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScpvoDlfloTZbF7nafAi-UOsxmY0bRZdfCgm03-taNi9iQwFSkzQCV-lu73bs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQw9gveu9lA1qjszXUazGvnfNzRqllbtZFHthjm797KqxYkEaotXNdKwPCbEdg"
         },
         {
-          "url": "https://www.foxnews.com/video/6410089924112",
-          "title": "Super Bowl champion, ex-Raiders coach talks potential return to the sidelines",
-          "publisher": "Fox News",
+          "url": "https://kstp.com/kstp-news/top-news/delta-plane-goes-off-runway-at-msp-amid-snowy-conditions/",
+          "title": "Delta plane goes off runway at MSP amid snowy conditions, FAA notes delays",
+          "publisher": "5 EYEWITNESS NEWS",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJt6noPOyuePrJBmgzFwLcJeciX217KLK43LHuQw1dU-Pw9Ij842_0FYXGBkk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjPxqS6_aCYZlMN2FFvUsvLjjl65zMTocp_Vn94X3V9XfU7x-0_LP_MgKuro8"
+        },
+        {
+          "url": "https://bringmethenews.com/minnesota-lifestyle/delta-plane-veers-off-taxiway-while-preparing-to-depart-msp-airport",
+          "title": "Delta plane veers off taxiway while preparing to depart MSP Airport",
+          "publisher": "Bring Me The News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkjm3r6Ll3qJi7BV48xuFDVOKPlusux1mdgPXcl47nItjRxhu2jyU_1-ITy0g"
         }
       ]
     },
     {
-      "query": "consejo mundial de boxeo",
+      "query": "hegseth pentagon immigration enforcement support",
       "approx_searches": "200+",
-      "published_at": "2026-12-24T15:10:00Z",
+      "published_at": "2026-12-24T20:20:00Z",
       "related_news_urls": [
-        "https://wbcboxing.com/round-12-2026-ano-de-grandes-batallas-2a-parte/",
-        "https://ovaciones.com/deportes/box/del-anthony-joshua-vs-tyson-fury-asi-fue-el-boxeo-en-2026/1018575",
-        "https://elmercurio.com.mx/deportes/un-ano-de-grandes-batallas-y-emociones-para-el-boxeo-mundial-primera-parte"
+        "https://thehill.com/policy/defense/6301455-hegseth-authorizes-military-immigration-support/",
+        "https://apnews.com/article/military-deportation-flights-dhs-immigrants-c482e9accbfaf6ea2a5d8adc23f3ce18",
+        "https://www.militarytimes.com/news/pentagon-congress/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjYthzPA3rRsI21zPhPYQS6jPtPEAjsFZozRax4ie_vBMcdP22x_KaSwFcgyw",
-      "image_credit": "World Boxing Council",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWYB17txdyuFNx8ez4AMI7vemZwp1M4_6BvinaAXQ-YKOtjwCasd_0rcs26CU",
+      "image_credit": "The Hill",
       "news": [
         {
-          "url": "https://wbcboxing.com/round-12-2026-ano-de-grandes-batallas-2a-parte/",
-          "title": "Round 12: 2026, año de grandes batallas (2ª parte)",
-          "publisher": "World Boxing Council",
+          "url": "https://thehill.com/policy/defense/6301455-hegseth-authorizes-military-immigration-support/",
+          "title": "Hegseth approves Pentagon assistance to ICE for deportation flights",
+          "publisher": "The Hill",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjYthzPA3rRsI21zPhPYQS6jPtPEAjsFZozRax4ie_vBMcdP22x_KaSwFcgyw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWYB17txdyuFNx8ez4AMI7vemZwp1M4_6BvinaAXQ-YKOtjwCasd_0rcs26CU"
         },
         {
-          "url": "https://ovaciones.com/deportes/box/del-anthony-joshua-vs-tyson-fury-asi-fue-el-boxeo-en-2026/1018575",
-          "title": "Del Anthony Joshua vs. Tyson Fury: así fue el boxeo en 2026",
-          "publisher": "Ovaciones",
+          "url": "https://apnews.com/article/military-deportation-flights-dhs-immigrants-c482e9accbfaf6ea2a5d8adc23f3ce18",
+          "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
+          "publisher": "AP News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROy9nh7OMWolhz8y166KvW9E85L9Hb9lRh_pefRLXNjfUTTI3A8DTWSd6rU8g"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6wYSJqjl4EeuaUDkdN5p2suPWOq2cASG7rKbpHYkz2kIDT0s5J2yekJ527NM"
         },
         {
-          "url": "https://elmercurio.com.mx/deportes/un-ano-de-grandes-batallas-y-emociones-para-el-boxeo-mundial-primera-parte",
-          "title": "Un año de grandes batallas y emociones para el boxeo mundial (primera parte)",
-          "publisher": "El Mercurio de Tamaulipas -",
+          "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/",
+          "title": "Hegseth authorizes more military flights for ICE deportations",
+          "publisher": "Military Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlUSE0dZWDC_fFKw5B4UdCs2Yxiigwbl_7dae15gVl0JvmocCMRai0l0-06hs"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTePBhD8yWQ_fO1LLOXB5JvXtwttSZWgfniyDzBRFI2sStivcm5-a2Ci1KyxGY"
         }
       ]
     },
     {
-      "query": "dunkin bears tote",
+      "query": "stop and shop hours christmas eve",
       "approx_searches": "200+",
-      "published_at": "2026-12-24T15:00:00Z",
+      "published_at": "2026-12-24T20:20:00Z",
       "related_news_urls": [
-        "https://secretchicago.com/free-bears-dunkin-tote-bags-chicagoland-december-2026/",
-        "https://wgnradio.com/lisa-dent/da-brew-of-chicago-tote-drop-with-local-chicago-artist-lisa-mccormick/",
-        "https://peradaban.id/en/dunkin-chicago-bears-tote-giveaway"
+        "https://www.providencejournal.com/story/grocery/shopping/2026/12/24/christmas-eve-hours-target-walmart-stopandshop-shaws-daves-traderjoes/93294012007/",
+        "https://www.the-independent.com/bulletin/news/trader-joes-christmas-eve-hours-open-b3108008.html",
+        "https://www.nacionale.com/en/articles/what-time-does-trader-joes-close-christmas-eve-2026-aldi-whole-foods-hours"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3WJdVTxMcxWu6tXbHDyKQ-24ZneOzTeO0iTCa5sag3E54QzBf_ms-DhaZg44",
-      "image_credit": "Secret Chicago",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQ9vMeyPQ3vZDkT5gdV2LtNRWmJlYba_lAA9a1xzE-9PdLOF87w43kjKfc6b0",
+      "image_credit": "The Providence Journal",
       "news": [
         {
-          "url": "https://secretchicago.com/free-bears-dunkin-tote-bags-chicagoland-december-2026/",
-          "title": "Free Bears x Dunkin’ tote bags drop tomorrow across Chicagoland",
-          "publisher": "Secret Chicago",
+          "url": "https://www.providencejournal.com/story/grocery/shopping/2026/12/24/christmas-eve-hours-target-walmart-stopandshop-shaws-daves-traderjoes/93294012007/",
+          "title": "What time do RI grocery stores close today on Christmas Eve?",
+          "publisher": "The Providence Journal",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3WJdVTxMcxWu6tXbHDyKQ-24ZneOzTeO0iTCa5sag3E54QzBf_ms-DhaZg44"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQ9vMeyPQ3vZDkT5gdV2LtNRWmJlYba_lAA9a1xzE-9PdLOF87w43kjKfc6b0"
         },
         {
-          "url": "https://wgnradio.com/lisa-dent/da-brew-of-chicago-tote-drop-with-local-chicago-artist-lisa-mccormick/",
-          "title": "‘Da Brew of Chicago’ tote drop with local Chicago artist Lisa McCormick",
-          "publisher": "WGN Radio 720",
+          "url": "https://www.the-independent.com/bulletin/news/trader-joes-christmas-eve-hours-open-b3108008.html",
+          "title": "Is Trader Joe’s open on Christmas Eve? Store confirms holiday hours",
+          "publisher": "The Independent",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyufcUEgEz3r7F4NjNcuRLo2ON0xTg-onvrj9GPa4ti0HtwXOqUwE6iVaVg64"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXNsv6gg9GOPoD7uYMqkbZ0n7kYyG_Zdukt4uXOwbPD0N1vG8oOayewFbgck4"
         },
         {
-          "url": "https://peradaban.id/en/dunkin-chicago-bears-tote-giveaway",
-          "title": "Dunkin Gives Away Chicago Bears Tote Bags Across Chicago",
-          "publisher": "Peradaban.id",
+          "url": "https://www.nacionale.com/en/articles/what-time-does-trader-joes-close-christmas-eve-2026-aldi-whole-foods-hours",
+          "title": "What time does Trader Joe's close on Christmas Eve 2026? 5 p.m., plus Aldi and Whole Foods hours",
+          "publisher": "Nacionale",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWlcAuTMSdHxtqEGc8wOusy4O2CFFMftn1tvM93u35YH7ozRZ-_5AwJT4EIzI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9Ao8WSiffDV0Iw4IUKXUWKPqRIpYIHjJQ4UrPjkqBpZv3D1gR8xexFqDEdUU"
+        }
+      ]
+    },
+    {
+      "query": "brent moss",
+      "approx_searches": "200+",
+      "published_at": "2026-12-24T20:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/mens-college-basketball/story/_/id/50874737/tulsa-brent-moss-released-ice-arrest-visa-issue",
+        "https://www.newson6.com/tulsa-oklahoma-news/university-of-tulsa-basketball-brent-moss-immigration-detained",
+        "https://tulsaworld.com/sports/college/tu/article_d6733f8f-ab07-43ad-b8d5-ba5d244ce33a.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQId0FBU1oAGkwdnnIU7tPzBmUe2uX7RDCH4cRau0Vj-bN6vL_efhmvgcUZWEI",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50874737/tulsa-brent-moss-released-ice-arrest-visa-issue",
+          "title": "Tulsa's Brent Moss released after ICE detention for overstaying visa",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQId0FBU1oAGkwdnnIU7tPzBmUe2uX7RDCH4cRau0Vj-bN6vL_efhmvgcUZWEI"
+        },
+        {
+          "url": "https://www.newson6.com/tulsa-oklahoma-news/university-of-tulsa-basketball-brent-moss-immigration-detained",
+          "title": "TU basketball player Brent Moss detained by ICE while traveling home for Christmas",
+          "publisher": "News On 6",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHAC8cRSpfeUKrhvw5m-lBdprxB_A7drWduKF9Bff6hp37IpVu1gCqrPfvYME"
+        },
+        {
+          "url": "https://tulsaworld.com/sports/college/tu/article_d6733f8f-ab07-43ad-b8d5-ba5d244ce33a.html",
+          "title": "TU basketball player Moss detained by ICE agents at Tulsa airport",
+          "publisher": "Tulsa World",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEag3_ioLmPlA52dNgBk2ef_nLgI6skcV5o9y9JZ9HrXhhCtkWF1cmxMxoVjc"
+        }
+      ]
+    },
+    {
+      "query": "packers injury report",
+      "approx_searches": "200+",
+      "published_at": "2026-12-24T20:10:00Z",
+      "related_news_urls": [
+        "https://www.packers.com/news/packers-rule-out-three-list-one-questionable-vs-bears-week-16-injury-report",
+        "https://www.cbssports.com/fantasy/football/news/packers-brandon-cisse-sidelined-for-christmas-day/",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-list-dt-warren-brinson-as-questionable-to-come-off-injured-reserve-for-fridays-game"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrLS4Xf6kIr78hjsDjklLql2XRcdp4cQMppkU4cbYSTZyhVHsy5u-2HnIcTCY",
+      "image_credit": "Green Bay Packers – packers.com",
+      "news": [
+        {
+          "url": "https://www.packers.com/news/packers-rule-out-three-list-one-questionable-vs-bears-week-16-injury-report",
+          "title": "Packers rule out three, list one questionable vs. Bears | Week 16 Injury Report",
+          "publisher": "Green Bay Packers – packers.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrLS4Xf6kIr78hjsDjklLql2XRcdp4cQMppkU4cbYSTZyhVHsy5u-2HnIcTCY"
+        },
+        {
+          "url": "https://www.cbssports.com/fantasy/football/news/packers-brandon-cisse-sidelined-for-christmas-day/",
+          "title": "Packers' Brandon Cisse: Sidelined for Christmas Day",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM3F3BrG7qR2wSUhGLQ9FcNlGqbd6YhJL37ow8jPvyDXNOndmhIhY_ZVFU_I8"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-list-dt-warren-brinson-as-questionable-to-come-off-injured-reserve-for-fridays-game",
+          "title": "Packers list DT Warren Brinson as questionable to come off injured reserve for Friday's game",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjXaPGzD7w39vhCIDnlb9xmBUULtfFzmrmYnqVTiau7bIOiKU1N5DuQminqv0"
+        }
+      ]
+    },
+    {
+      "query": "netflix r-rated thriller views",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-24T20:00:00Z",
+      "related_news_urls": [
+        "https://movieweb.com/the-body-stream-netflix-tudum-december-2026/",
+        "https://www.imdb.com/news/ni66162442/?ref_=nmnw_art_perm",
+        "https://www.eonline.com/news/1439001/the-bodys-quinn-shephard-kristina-bogic-cast-defend-show-amid-backlash"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCHx0VL-vS_WB_5PCry_1DGzfj3DYKWYJsd9x9vu5fSC5Mtp7AIjwQyFo9br8",
+      "image_credit": "MovieWeb",
+      "news": [
+        {
+          "url": "https://movieweb.com/the-body-stream-netflix-tudum-december-2026/",
+          "title": "Netflix's (Very) R-Rated 8-Part Thriller Adds Another 2.2 Million Views After 6 Weeks in the Top 10",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCHx0VL-vS_WB_5PCry_1DGzfj3DYKWYJsd9x9vu5fSC5Mtp7AIjwQyFo9br8"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66162442/?ref_=nmnw_art_perm",
+          "title": "Netflix’s 8-Part Yellowjackets Rival Officially Crosses 1 Billion Minutes Views",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZy6HnmUqXk87zJR6Il91rYNhGtk6N7PUYNQ7rM7YJ3KGMtkshigyoLBwmweU"
+        },
+        {
+          "url": "https://www.eonline.com/news/1439001/the-bodys-quinn-shephard-kristina-bogic-cast-defend-show-amid-backlash",
+          "title": "How The Body Cast Really Feels About Public Call to Cancel Show",
+          "publisher": "E! News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHkosmFmx7RRtD8Zid-qp4stWJFfj_sJkZ1vFWsWk3mwaafzP_5R1Ia-Pamqo"
         }
       ]
     }
