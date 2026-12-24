@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "source": "Google Trends Trending Now RSS",
+  "source_url": "https://trends.google.com/trending/rss?geo=US",
+  "region": "US",
+  "checked_at": "2026-12-24T01:59:55.232085Z",
+  "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
+  "topics": [
+    {
+      "query": "clima para amanhã",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-24T01:40:00Z",
+      "related_news_urls": [
+        "https://novo2026.portaldoholanda.com.br/amazonas/chuva-forte-abre-a-quarta-feira-em-manaus-que-deve-fechar-o-dia-com-33c",
+        "https://www.terra.com.br/noticias/previsao-do-tempo/previsao-do-tempo-em-manaus-hoje-veja-como-fica-o-clima-nesta-terca-feira,a90d00029f26ed86367f04fc45955260i5c73t8h.html",
+        "https://brasil61.com/n/previsao-do-tempo-manaus-am-tem-chuva-e-trovoadas-isoladas-a-tarde-temp261381"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQqR8NNeaPaOoOT0rGZOAEsstYMIhPzfrbb-Im1lI_z3-7Ie8h1ypnuyecEF0",
+      "image_credit": "Portal do Holanda",
+      "news": [
+        {
+          "url": "https://novo2026.portaldoholanda.com.br/amazonas/chuva-forte-abre-a-quarta-feira-em-manaus-que-deve-fechar-o-dia-com-33c",
+          "title": "Chuva forte abre a quarta-feira em Manaus, que deve fechar o dia com 33°C",
+          "publisher": "Portal do Holanda",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQqR8NNeaPaOoOT0rGZOAEsstYMIhPzfrbb-Im1lI_z3-7Ie8h1ypnuyecEF0"
+        },
+        {
+          "url": "https://www.terra.com.br/noticias/previsao-do-tempo/previsao-do-tempo-em-manaus-hoje-veja-como-fica-o-clima-nesta-terca-feira,a90d00029f26ed86367f04fc45955260i5c73t8h.html",
+          "title": "Previsão do tempo em Manaus hoje: veja como fica o clima nesta terça-feira",
+          "publisher": "Terra",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTunuiQXxgDIy5DQOGI1jWKS2x_fjfPpVpHnKcNemw1URok4qZSeK91FoJRQLM"
+        },
+        {
+          "url": "https://brasil61.com/n/previsao-do-tempo-manaus-am-tem-chuva-e-trovoadas-isoladas-a-tarde-temp261381",
+          "title": "Previsão do Tempo: Manaus/AM tem chuva e trovoadas isoladas à tarde",
+          "publisher": "Brasil 61",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMwntTGLM37jyfqe4oqc3O8TeJHpAdba8pe7aep5vUBmmG3umSHY5-Pmw2ZxQ"
+        }
+      ]
+    },
+    {
+      "query": "shai gilgeous-alexander",
+      "approx_searches": "500+",
+      "published_at": "2026-12-24T01:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/recap/_/gameId/401910170",
+        "https://www.freep.com/story/sports/nba/pistons/2026/12/23/detroit-pistons-small-lineup-big-offense-oklahoma-city-thunder/93357323007/",
+        "https://www.detroitnews.com/story/sports/nba/pistons/2026/12/22/pistons-hit-season-high-20-3-pointers-in-win-vs-thunder/93354355007/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDD_DoM244VE7upvrTyWw8pnnDraXEqhZMsuonpQrTb5SZmBTmiDQ4LBCHhyg",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910170",
+          "title": "Pistons 127-117 Thunder (Dec 22, 2026) Game Recap",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDD_DoM244VE7upvrTyWw8pnnDraXEqhZMsuonpQrTb5SZmBTmiDQ4LBCHhyg"
+        },
+        {
+          "url": "https://www.freep.com/story/sports/nba/pistons/2026/12/23/detroit-pistons-small-lineup-big-offense-oklahoma-city-thunder/93357323007/",
+          "title": "Detroit Pistons small starting five finding a groove on offense",
+          "publisher": "Detroit Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ80EDE0ZOKKRdd5UkOKF2Dq1vy6TCVuEV3lKvSqdY5yU9YF982tMmd1S7PFe8"
+        },
+        {
+          "url": "https://www.detroitnews.com/story/sports/nba/pistons/2026/12/22/pistons-hit-season-high-20-3-pointers-in-win-vs-thunder/93354355007/",
+          "title": "Pistons hit season-high 20 3-pointers in win vs. Thunder",
+          "publisher": "The Detroit News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS49lTLCSgxmrsnDTcxXDIU9AlnizBC9m8CYLExpwSrmtCY3WZe7jHiHpKFM9k"
+        }
+      ]
+    },
+    {
+      "query": "kareem abdul-jabbar",
+      "approx_searches": "200+",
+      "published_at": "2026-12-24T01:40:00Z",
+      "related_news_urls": [
+        "https://www.ms.now/opinion/ted-cruz-adam-schiff-wnba-golden-state-valkyries-resolution",
+        "https://www.theguardian.com/commentisfree/2026/dec/19/wnba-ted-cruz-dei",
+        "https://sports.yahoo.com/wnba/articles/nothing-dei-kareem-abdul-jabbar-181600285.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQv61U6vXXiN2aFjLDcPVKghMFpdv7iuuxJOHUlutCjGS-zul9E1_tQCwKLbQM",
+      "image_credit": "MS NOW",
+      "news": [
+        {
+          "url": "https://www.ms.now/opinion/ted-cruz-adam-schiff-wnba-golden-state-valkyries-resolution",
+          "title": "Opinion | Ted Cruz’s hypocritical objection to honoring the WNBA champs",
+          "publisher": "MS NOW",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQv61U6vXXiN2aFjLDcPVKghMFpdv7iuuxJOHUlutCjGS-zul9E1_tQCwKLbQM"
+        },
+        {
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/19/wnba-ted-cruz-dei",
+          "title": "A measure honoring the WNBA champs has too much ‘DEI’ for Ted Cruz | Arwa Madhawi",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoZz3D1ss8W2IdLmZdTycnDqmx6XFZKWRrEx-hWW9Z0dOT7VaGJJcu_kx9r98"
+        },
+        {
+          "url": "https://sports.yahoo.com/wnba/articles/nothing-dei-kareem-abdul-jabbar-181600285.html",
+          "title": "\"Nothing to do with DEI\" – Kareem Abdul-Jabbar rips Ted Cruz for blocking WNBA champions' tribute",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyKjKtdBwhD2xKSZzjT_yFOFZpqKXFtGhc5WjH5g6Wbo6blnERUdyrwhLCwlY"
+        }
+      ]
+    },
+    {
+      "query": "milwaukee brewers",
+      "approx_searches": "500+",
+      "published_at": "2026-12-24T01:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/mlb/articles/brewers-jacob-misiorowski-announces-marriage-223813176.html",
+        "https://www.jsonline.com/story/sports/mlb/brewers/2026/12/23/milwaukee-brewers-pitcher-jacob-misiorowski-married/93363297007/",
+        "https://www.si.com/mlb/brewers/onsi/brewers-star-jacob-misiorowski-announces-major-life-update-pat3"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsJIX4oz2njh5-No14M2GxxP0_UWrScVKCbyqNSdvHu30zAn7luRT__hm73Nc",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/mlb/articles/brewers-jacob-misiorowski-announces-marriage-223813176.html",
+          "title": "Brewers' Jacob Misiorowski Announces Marriage After Winning Cy Young, World Series in 2026",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsJIX4oz2njh5-No14M2GxxP0_UWrScVKCbyqNSdvHu30zAn7luRT__hm73Nc"
+        },
+        {
+          "url": "https://www.jsonline.com/story/sports/mlb/brewers/2026/12/23/milwaukee-brewers-pitcher-jacob-misiorowski-married/93363297007/",
+          "title": "Jacob Misiorowski announces he's married; see photos",
+          "publisher": "Milwaukee Journal Sentinel",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZZ-3gsNYfRWRWfOLe8K00kzd3z63Ri0gIouYXo92uxnWGni2CmMpGw5Gy90E"
+        },
+        {
+          "url": "https://www.si.com/mlb/brewers/onsi/brewers-star-jacob-misiorowski-announces-major-life-update-pat3",
+          "title": "Brewers Star Jacob Misiorowski Announces Major Life Update",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLCDgNIdDDWRzbHlzdC1iFxHOR6v2R7Mklryp-6coUrSHktnzDxuFmrZPciuU"
+        }
+      ]
+    },
+    {
+      "query": "kieran culkin",
+      "approx_searches": "500+",
+      "published_at": "2026-12-24T01:40:00Z",
+      "related_news_urls": [
+        "https://www.instyle.com/macaulay-culkin-kieran-culkin-parents-12283428",
+        "https://apnews.com/video/kieran-culkins-christmas-viewing-home-alone-9f1fb3b6686b43a4914fc0122e3ac25f",
+        "https://www.yahoo.com/news/video/kieran-culkins-daughter-just-found-out-her-dad-is-in-home-alone-161619280.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIT0DfW0gRm3-Mc4t3HhIjhLhcVSc9aUW1dDTQE0KSogRmiB1rBf1Nn6aoc9E",
+      "image_credit": "InStyle",
+      "news": [
+        {
+          "url": "https://www.instyle.com/macaulay-culkin-kieran-culkin-parents-12283428",
+          "title": "All About Macaulay and Kieran Culkin’s Parents, Christopher “Kit” Culkin and Patricia Brentrup",
+          "publisher": "InStyle",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIT0DfW0gRm3-Mc4t3HhIjhLhcVSc9aUW1dDTQE0KSogRmiB1rBf1Nn6aoc9E"
+        },
+        {
+          "url": "https://apnews.com/video/kieran-culkins-christmas-viewing-home-alone-9f1fb3b6686b43a4914fc0122e3ac25f",
+          "title": "Kieran Culkin’s Christmas viewing? ‘Home Alone’",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNUaihEgIumpz85UTgZhzc3NN_ZILtfjZ2tAAWY_nrhSKqXJf2bd_GlCEPAgg"
+        },
+        {
+          "url": "https://www.yahoo.com/news/video/kieran-culkins-daughter-just-found-out-her-dad-is-in-home-alone-161619280.html",
+          "title": "Kieran Culkin's daughter just found out her dad is in 'Home Alone'",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_uCoLmsem1B_pSZgO0Ny15rpK-MxxUls96hxhf66EXnUBs7ye054nx5r7Slg"
+        }
+      ]
+    },
+    {
+      "query": "christine baranski",
+      "approx_searches": "200+",
+      "published_at": "2026-12-24T01:40:00Z",
+      "related_news_urls": [
+        "https://playbill.com/article/watch-music-video-for-we-need-a-little-christmas-featuring-the-gilded-ages-christine-baranski",
+        "https://www.yahoo.com/news/videos/brian-stokes-mitchell-bringing-holiday-131117554.html",
+        "https://www.limapagi.id/en/baranski-gilded-age-christmas-video"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN751aTdVmZEXcKBiGehAZn4IEBqyr__SrmIqpV3YW-spARx-xhRCZbSK8Eo8",
+      "image_credit": "Playbill",
+      "news": [
+        {
+          "url": "https://playbill.com/article/watch-music-video-for-we-need-a-little-christmas-featuring-the-gilded-ages-christine-baranski",
+          "title": "Watch Music Video for 'We Need a Little Christmas,' Featuring The Gilded Age's Christine Baranski",
+          "publisher": "Playbill",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN751aTdVmZEXcKBiGehAZn4IEBqyr__SrmIqpV3YW-spARx-xhRCZbSK8Eo8"
+        },
+        {
+          "url": "https://www.yahoo.com/news/videos/brian-stokes-mitchell-bringing-holiday-131117554.html",
+          "title": "Brian Stokes Mitchell on bringing holiday cheer with 'The Gilded Age' cast",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrRk7LPzyW8_yQRQaDK0nTzVAQ2j7xDdlmmcmZdW8b8lrlMbZifnw-TIgoLTA"
+        },
+        {
+          "url": "https://www.limapagi.id/en/baranski-gilded-age-christmas-video",
+          "title": "Christine Baranski Releases Christmas Song Video for The Gilded Age",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSL8XEgFFXnLwsnQEn0o1o0iCtLEIleQRCIBAVrlfyKCbkqw9iOyk8Yb5Zo-Q8"
+        }
+      ]
+    },
+    {
+      "query": "lovb nebraska",
+      "approx_searches": "200+",
+      "published_at": "2026-12-24T01:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/olympics/article/how-to-watch-league-one-volleyball-on-yahoo-sports-network-streaming-matches-date-times-201755641.html",
+        "https://www.klkntv.com/lovb-nebraska-hosts-san-francisco-in-first-home-match-of-season/",
+        "https://www.si.com/onsi/volleyball/pro/how-to-watch-lovb-week-two-schedule-matchups-and-streaming-info-2026"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCc9c0-jbKDekcvPQ4gy9PrIpr9OPyy05ObvqLyp77SUNFZAF4EEuXeu1qJoM",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/olympics/article/how-to-watch-league-one-volleyball-on-yahoo-sports-network-streaming-matches-date-times-201755641.html",
+          "title": "How to watch League One Volleyball on Yahoo Sports Network: streaming, matches, date, times",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCc9c0-jbKDekcvPQ4gy9PrIpr9OPyy05ObvqLyp77SUNFZAF4EEuXeu1qJoM"
+        },
+        {
+          "url": "https://www.klkntv.com/lovb-nebraska-hosts-san-francisco-in-first-home-match-of-season/",
+          "title": "LOVB Nebraska hosts San Francisco in first home match of season",
+          "publisher": "KLKN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTR_ehqP9Y-XIVQ3I9ALu0Uvucnn0x8Mas7QBirtz0vuz2320VtfgT_E0AuXPA"
+        },
+        {
+          "url": "https://www.si.com/onsi/volleyball/pro/how-to-watch-lovb-week-two-schedule-matchups-and-streaming-info-2026",
+          "title": "How to Watch LOVB: Week Two Schedule, Matchups and Streaming Info",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_BS6weVOOaSGAsbsOhnT7M7JhGnqkFhO_KiZNyAi9a3kIRH2EO9BDsBoWqqI"
+        }
+      ]
+    },
+    {
+      "query": "keyshawn hall",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-24T01:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-sports/story/_/id/50862393/ncaa-says-pcsa-clears-disputed-athletes-play-fifth-year",
+        "https://www.foxnews.com/outkick-sports/ucla-basketball-mick-cronin-protect-college-sports-act-international-roster-cap-sold-out-players",
+        "https://www.vox.com/today-explained-newsletter/515378/protect-college-sports-act-football-nil"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRy-lLDJRR_RE8Ke-IL6_maTSGq6I1Ivyf8IioqASv4hScSueLvmcRTZGvqi7A",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-sports/story/_/id/50862393/ncaa-says-pcsa-clears-disputed-athletes-play-fifth-year",
+          "title": "NCAA says PCSA clears disputed athletes to play fifth year",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRy-lLDJRR_RE8Ke-IL6_maTSGq6I1Ivyf8IioqASv4hScSueLvmcRTZGvqi7A"
+        },
+        {
+          "url": "https://www.foxnews.com/outkick-sports/ucla-basketball-mick-cronin-protect-college-sports-act-international-roster-cap-sold-out-players",
+          "title": "UCLA basketball's Mick Cronin says Protect College Sports Act's international roster cap 'sold out' players | OutKick",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQeaP9kDYzAdjTfqUJTEo_U5DNZ_3r60FzY6fMjYsGHSdM94mgLtnytjE-DxC0"
+        },
+        {
+          "url": "https://www.vox.com/today-explained-newsletter/515378/protect-college-sports-act-football-nil",
+          "title": "Did Congress just ruin college sports?",
+          "publisher": "Vox",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQp4H6mbCFmwjVQu4wAIRE9ViYJQWib_QGSidqzRRzTuGl-nmdu454Qh-6Qq8"
+        }
+      ]
+    },
+    {
+      "query": "george clooney",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-24T01:40:00Z",
+      "related_news_urls": [
+        "https://screenrant.com/er-pilot-george-clooney-best-medical-drama-opening-scene-all-time/",
+        "https://www.limapagi.id/en/er-george-clooney-opening-scene",
+        "https://demokratis.co.id/en/er-clooney-doug-ross-pilot"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQn7ZTctfsCaMUAdYYY7vJHzn2T0e82DPa7wiIg6km9SxjPgGIvcM7MEGswVsw",
+      "image_credit": "ScreenRant",
+      "news": [
+        {
+          "url": "https://screenrant.com/er-pilot-george-clooney-best-medical-drama-opening-scene-all-time/",
+          "title": "32 Years Later, George Clooney Still Has The Best Opening Scene In Medical Drama History",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQn7ZTctfsCaMUAdYYY7vJHzn2T0e82DPa7wiIg6km9SxjPgGIvcM7MEGswVsw"
+        },
+        {
+          "url": "https://www.limapagi.id/en/er-george-clooney-opening-scene",
+          "title": "ER Introduced George Clooney With an Unforgettable Opening Scene",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSb-sn0OUO6wf2Srm_bJWm9zXd9mUJw-PUc1ffk_Koc7LkErPqBqyeBzjZd0Xc"
+        },
+        {
+          "url": "https://demokratis.co.id/en/er-clooney-doug-ross-pilot",
+          "title": "ER Introduces George Clooney as Dr Doug Ross in Pilot",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqsFyNSKLQUOlS9eOBvYmllA_Jm_8STx4fTqcHfajQssCs3v5--EuYX3wmMD4"
+        }
+      ]
+    },
+    {
+      "query": "tim allen",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-24T01:30:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/christmas-child-star-eric-lloyd-175919538.html",
+        "https://graziamagazine.com/us/articles/tim-allen-santa-clause-transformation-1994/",
+        "https://gadget.qoo10.co.id/en/news/tim-allen-comedy-grief-family-life-career/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTvGovxzo58O9uA1CxQvDGvXUnFCCf_6vOmN2psthuvp2NSWu7jkqg9rwu9GU",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/christmas-child-star-eric-lloyd-175919538.html",
+          "title": "Christmas child star Eric Lloyd looks so different - 32 years on from The Santa Clause",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTvGovxzo58O9uA1CxQvDGvXUnFCCf_6vOmN2psthuvp2NSWu7jkqg9rwu9GU"
+        },
+        {
+          "url": "https://graziamagazine.com/us/articles/tim-allen-santa-clause-transformation-1994/",
+          "title": "Tim Allen’s Santa Clause Belly Had a Secret Hidden Under the Red Velvet",
+          "publisher": "Grazia",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-9huMKcKOKnXvL_q4C_a34k4RcAZKPmz0buf0IMbpE9KwciV286ptY91rtio"
+        },
+        {
+          "url": "https://gadget.qoo10.co.id/en/news/tim-allen-comedy-grief-family-life-career/",
+          "title": "Tim Allen Uses Comedy to Explore Grief and Family Life Across His Career",
+          "publisher": "gadget.qoo10.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStpQsLXD2OjPgotBU8pTCPXJbjBJSvuUX52HpA9re8VRs4_6ZZnfFABXHJVrU"
+        }
+      ]
+    }
+  ]
+}
