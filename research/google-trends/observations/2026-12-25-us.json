@@ -3,356 +3,340 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-25T07:11:17.185376Z",
+  "checked_at": "2026-12-25T14:56:59.211083Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "san francisco weather",
-      "approx_searches": "100+",
-      "published_at": "2026-12-25T06:40:00Z",
-      "related_news_urls": [
-        "https://www.nbcsandiego.com/weather/cooler-temperatures-coastal-flooding-expected-through-christmas-in-san-diego/4116703/",
-        "https://www.sfgate.com/weather/article/cold-weather-christmas-week-22592294.php",
-        "https://www.vvng.com/cold-weather-advisory-issued-for-high-desert-as-freezing-temperatures-expected-through-christmas/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnKc4Aa4-fFbn3DxAcCc-HGEEvEr-q8bN6xtTZtvEtbxf_cn5kBv-EmScbuJA",
-      "image_credit": "NBC 7 San Diego",
-      "news": [
-        {
-          "url": "https://www.nbcsandiego.com/weather/cooler-temperatures-coastal-flooding-expected-through-christmas-in-san-diego/4116703/",
-          "title": "Christmas week brings some of the year's coldest temperatures and high tides to San Diego",
-          "publisher": "NBC 7 San Diego",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnKc4Aa4-fFbn3DxAcCc-HGEEvEr-q8bN6xtTZtvEtbxf_cn5kBv-EmScbuJA"
-        },
-        {
-          "url": "https://www.sfgate.com/weather/article/cold-weather-christmas-week-22592294.php",
-          "title": "Cold weather advisory issued as Bay Area temps to plunge",
-          "publisher": "SFGATE",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFdexSQ4oMs4EXP3PsLo6UFkoIc5saMVA3Eu7ZrDDNfynjALmN3_jND_JPI8w"
-        },
-        {
-          "url": "https://www.vvng.com/cold-weather-advisory-issued-for-high-desert-as-freezing-temperatures-expected-through-christmas/",
-          "title": "Cold Weather Advisory Issued For High Desert As Freezing Temperatures Expected Through Christmas",
-          "publisher": "VVNG",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoDoeODwwnRxWZ8MrxJnL2I3ShoDVCwtrZRFnH4TIfqrWxzCsd2elGeU5QQpQ"
-        }
-      ]
-    },
-    {
-      "query": "bowl game",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-25T06:20:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/outkick-sports/most-bowl-games-expected-canceled-thanks-24-team-college-football-playoff-new-report-says",
-        "https://frontofficesports.com/article/cfp-expansion-raises-questions-about-the-future-of-conferences/",
-        "https://www.theringer.com/2026/12/18/college-football/college-football-playoff-24-teams-who-gets-to-dream"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTI3zNOjQ7S7GTnnpMdYj03FhncxL0-2TuGV5-X4h38o0y2SGE4uBJoPZwBmtg",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/outkick-sports/most-bowl-games-expected-canceled-thanks-24-team-college-football-playoff-new-report-says",
-          "title": "Most bowl games are expected to be canceled thanks to 24-team College Football Playoff, new report says | OutKick",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTI3zNOjQ7S7GTnnpMdYj03FhncxL0-2TuGV5-X4h38o0y2SGE4uBJoPZwBmtg"
-        },
-        {
-          "url": "https://frontofficesports.com/article/cfp-expansion-raises-questions-about-the-future-of-conferences/",
-          "title": "CFP Expansion Raises Questions About the Future of Conferences",
-          "publisher": "Front Office Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL6CFzjqIPeE06UUspzCHYuDdWjgOBBWS3XRDGIqWWGgphe68BEiI9od1Qh-o"
-        },
-        {
-          "url": "https://www.theringer.com/2026/12/18/college-football/college-football-playoff-24-teams-who-gets-to-dream",
-          "title": "The 24-Team Playoff Will Change Who Gets to Dream",
-          "publisher": "The Ringer",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJgq8JEQQRJaygKbpPYeXz3SMMupi5fS5VohoSGXSqTK8DA_dpstIF7mLT9Ww"
-        }
-      ]
-    },
-    {
-      "query": "nintendo",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-25T06:20:00Z",
-      "related_news_urls": [
-        "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
-        "https://news.instant-gaming.com/en/articles/23754-nintendo-announces-acquisition-of-software-company-pux-corporation",
-        "https://tokyobrief.com/articles/nintendo-pux-majority-morpho-stake-210mn"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTH8d_wO2UCv5JY8h5TNy6UYvZiL3jD9pFfks2vMhhflof6sTj_xXE4h6tJuKM",
-      "image_credit": "Nintendo Life",
-      "news": [
-        {
-          "url": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
-          "title": "Nintendo To Acquire New Subsidiary To Strengthen Its Game Development",
-          "publisher": "Nintendo Life",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTH8d_wO2UCv5JY8h5TNy6UYvZiL3jD9pFfks2vMhhflof6sTj_xXE4h6tJuKM"
-        },
-        {
-          "url": "https://news.instant-gaming.com/en/articles/23754-nintendo-announces-acquisition-of-software-company-pux-corporation",
-          "title": "Nintendo announces acquisition of software company PUX Corporation",
-          "publisher": "Instant Gaming News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNn1UkKG1ij1UX5ZFoEK4Utwi56l0pHa6HekHlR1HeB91raSuCwaW-HxEx1-I"
-        },
-        {
-          "url": "https://tokyobrief.com/articles/nintendo-pux-majority-morpho-stake-210mn",
-          "title": "Nintendo to take majority of PUX with ¥210mn purchase from Morpho",
-          "publisher": "Tokyo Brief",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSW_3k9K_z0DehRR93dy9RcnR0wYagFmVT6his8v73ssK0cp1edFeKhgMx0WDI"
-        }
-      ]
-    },
-    {
-      "query": "celine dion",
+      "query": "toronto blue jays",
       "approx_searches": "200+",
-      "published_at": "2026-12-25T06:20:00Z",
+      "published_at": "2026-12-25T14:40:00Z",
       "related_news_urls": [
-        "https://www.bostonglobe.com/2026/12/24/lifestyle/celine-fort-point-neighborhood-bistro-canadian-flair/",
-        "https://people.com/jack-black-details-rocking-out-with-celine-dion-at-metallica-sphere-residency-12410097",
-        "https://entertainmentnow.com/music/jack-black-celine-dion-meeting-metallica-concert/"
+        "https://biz.chosun.com/en/en-sports/2026/12/18/PRQ7FRKTWFAURMOT373CXX3CSA/",
+        "https://roundtable.io/sports/mlb/bluejays/news/toronto-blue-jays-here-how-projection-models-anticipate-teams-starting-rotation-performing",
+        "https://www.si.com/mlb/bluejays/onsi/blue-jays-rotation-depth-may-not-be-nearly-strong-appears"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbMFW5hvZHIMz1-be2E3Jy0QPqk_vW-5SYSSzqvfsV40E4VZmHtK9Uhz4guik",
-      "image_credit": "The Boston Globe",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAcT9Ll75uIkPJWOpoUDiGPMc9EVh2DZ_WIErp3GiuXoLwDFLeP_FHFMjMk4A",
+      "image_credit": "Chosunbiz",
       "news": [
         {
-          "url": "https://www.bostonglobe.com/2026/12/24/lifestyle/celine-fort-point-neighborhood-bistro-canadian-flair/",
-          "title": "At Celine, Fort Point gets a neighborhood bistro with Canadian flair",
-          "publisher": "The Boston Globe",
+          "url": "https://biz.chosun.com/en/en-sports/2026/12/18/PRQ7FRKTWFAURMOT373CXX3CSA/",
+          "title": "Ponce gets first shot at Blue Jays rotation spot but faces uncertainty",
+          "publisher": "Chosunbiz",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbMFW5hvZHIMz1-be2E3Jy0QPqk_vW-5SYSSzqvfsV40E4VZmHtK9Uhz4guik"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAcT9Ll75uIkPJWOpoUDiGPMc9EVh2DZ_WIErp3GiuXoLwDFLeP_FHFMjMk4A"
         },
         {
-          "url": "https://people.com/jack-black-details-rocking-out-with-celine-dion-at-metallica-sphere-residency-12410097",
-          "title": "Jack Black Details Rocking Out with Céline Dion at Metallica’s Sphere Residency: ‘She Was Headbanging So Hard’",
-          "publisher": "People.com",
+          "url": "https://roundtable.io/sports/mlb/bluejays/news/toronto-blue-jays-here-how-projection-models-anticipate-teams-starting-rotation-performing",
+          "title": "Toronto Blue Jays: Here How Projection Models Anticipate Team's Starting Rotation Performing",
+          "publisher": "roundtable.io",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-J6ng83CBdsWV2qh8xDK-w1twO6Z0fY-_2_8GEjZqsI65vMF3-skB_5dF5fI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQU5VwlVVugN7vUZOArXPcQzbVOE8pxEhqowd_QOXbnMNY__l4Ky8wP_0jcVA0"
         },
         {
-          "url": "https://entertainmentnow.com/music/jack-black-celine-dion-meeting-metallica-concert/",
-          "title": "Jack Black Recalls Lovely Meeting With Celine Dion in the Most Unexpected Place",
-          "publisher": "EntertainmentNow",
+          "url": "https://www.si.com/mlb/bluejays/onsi/blue-jays-rotation-depth-may-not-be-nearly-strong-appears",
+          "title": "Blue Jays’ Rotation Depth May Not Be Nearly as Strong as It Appears",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRw9U6Dx249g8NaRmUbaGep44fe_maBCVydv5t9Z78WrOZkUnRmW5pBymywYDE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPQp5sHKNXETVfn67yC5k38a3VK-PoZ1udgHcfb4F2EoNBC7AEHLPFdKqLTto"
         }
       ]
     },
     {
-      "query": "jorge ortiz de pinedo",
+      "query": "iphone 15",
       "approx_searches": "200+",
-      "published_at": "2026-12-25T06:10:00Z",
+      "published_at": "2026-12-25T14:40:00Z",
       "related_news_urls": [
-        "https://www.univision.com/famosos/jorge-ortiz-de-pinedo-esposa-llevan-una-semana-hospitalizados-estado",
-        "https://www.reforma.com/hospitalizan-a-jorge-ortiz-de-pinedo-y-su-esposa/ar3338547",
-        "https://lopezdoriga.com/entretenimiento/hospitalizan-a-jorge-ortiz-de-pinedo-y-a-su-esposa-gabriela-sanchez/"
+        "https://tech.yahoo.com/videos/ultimate-gaming-phone-iphone-18-170000403.html",
+        "https://adigitalboom.com/guides/iphone-12-vs-iphone-18/",
+        "https://www.phonearena.com/reviews/iPhone-18-vs-iPhone-18-Pro-Expected-differences_id8108"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUXYGjS7pN3JX1z24CmfjuxcEGdP-bIOWXEwixAjKUdDeydEWs5QadFGGc_OI",
-      "image_credit": "Univision",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQU1Gh47pj06hjE2Wo4Q2w0CoRDXHWH_cpIuRNvfO55jEXybLdj6X_-3OnuvrY",
+      "image_credit": "Yahoo Tech",
       "news": [
         {
-          "url": "https://www.univision.com/famosos/jorge-ortiz-de-pinedo-esposa-llevan-una-semana-hospitalizados-estado",
-          "title": "Jorge Ortiz de Pinedo y su esposa llevan “una semana hospitalizados”: ¿cuál es su estado?",
-          "publisher": "Univision",
+          "url": "https://tech.yahoo.com/videos/ultimate-gaming-phone-iphone-18-170000403.html",
+          "title": "Ultimate Gaming Phone iPhone 18 Pro vs 17 Pro",
+          "publisher": "Yahoo Tech",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUXYGjS7pN3JX1z24CmfjuxcEGdP-bIOWXEwixAjKUdDeydEWs5QadFGGc_OI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQU1Gh47pj06hjE2Wo4Q2w0CoRDXHWH_cpIuRNvfO55jEXybLdj6X_-3OnuvrY"
         },
         {
-          "url": "https://www.reforma.com/hospitalizan-a-jorge-ortiz-de-pinedo-y-su-esposa/ar3338547",
-          "title": "Hospitalizan a Jorge Ortiz de Pinedo y su esposa",
-          "publisher": "Reforma",
+          "url": "https://adigitalboom.com/guides/iphone-12-vs-iphone-18/",
+          "title": "iPhone 12 vs iPhone 18 Pro: What Changes, What Still Fits",
+          "publisher": "Digital Boom",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmxaXlUvA7xGZXJA0zLHO212Ly2bfoqpMQEO9FWifniB_gyCRbfz9p5XA4bIs"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvWnFB-pnR6djRseRZArYEZOrVp3Rm27T4DjcNJZj_MStBdBj6ANowCsl-FGw"
         },
         {
-          "url": "https://lopezdoriga.com/entretenimiento/hospitalizan-a-jorge-ortiz-de-pinedo-y-a-su-esposa-gabriela-sanchez/",
-          "title": "Hospitalizan a Jorge Ortiz de Pinedo y a su esposa Gabriela Sánchez",
-          "publisher": "López-Dóriga Digital",
+          "url": "https://www.phonearena.com/reviews/iPhone-18-vs-iPhone-18-Pro-Expected-differences_id8108",
+          "title": "iPhone 18 vs iPhone 18 Pro: Expected differences",
+          "publisher": "PhoneArena",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYrg7uKf3SV9N4_vBbe98KLp-LGR4aUq2f0x1AuvQvxyvGhtWI-GUkqKrpeRo"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzF4L4MuWrz6SHIGHRCzRMxNKRz4eJ6gvqcV74ZiHMp00OqYJWJvpE8AHP4Js"
         }
       ]
     },
     {
-      "query": "power outage nyc",
+      "query": "star wars old republic remake",
       "approx_searches": "200+",
-      "published_at": "2026-12-25T05:40:00Z",
+      "published_at": "2026-12-25T14:30:00Z",
       "related_news_urls": [
-        "https://www.newsbreak.com/new-york-city-ny/crime/9951-20701_1798123088_spjpgnsi-low-hanging-service-line-and-area-power-outage",
-        "https://www.whec.com/weather-news/first-alert-weather-tracking-mild-weather-thursday-and-timing-some-rain-for-friday-11/",
-        "https://cnycentral.com/news/local/a-windy-night-and-thursday-then-a-green-christmas-morning-for-most-of-cny"
+        "https://www.gamefile.news/p/sabers-ceo-on-kotor-remake-jurassic-park-survival-turok",
+        "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
+        "https://variety.com/2026/gaming/news/star-wars-knights-of-the-old-republic-leak-player-details-1236981651/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSENNttQfzMpGiy4mVS27DIC9cfDgYQtVxW9jt8AI0vdRnNvBc5Low0wvT3fH4",
-      "image_credit": "NewsBreak: Local News & Alerts",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6E1lM3YsRQctJ_oRN1IqcVWzvmpEeznVT08t6MPaZF8LjRhC34-GdjWHBAYY",
+      "image_credit": "Game File | Stephen Totilo",
       "news": [
         {
-          "url": "https://www.newsbreak.com/new-york-city-ny/crime/9951-20701_1798123088_spjpgnsi-low-hanging-service-line-and-area-power-outage",
-          "title": "Low-hanging service line and area power outage, New York NY",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://www.gamefile.news/p/sabers-ceo-on-kotor-remake-jurassic-park-survival-turok",
+          "title": "Saber’s CEO talks unfiltered about Star Wars: Knights of the Old Republic remakes, their mysterious Jurassic Park game and more",
+          "publisher": "Game File | Stephen Totilo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSENNttQfzMpGiy4mVS27DIC9cfDgYQtVxW9jt8AI0vdRnNvBc5Low0wvT3fH4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6E1lM3YsRQctJ_oRN1IqcVWzvmpEeznVT08t6MPaZF8LjRhC34-GdjWHBAYY"
         },
         {
-          "url": "https://www.whec.com/weather-news/first-alert-weather-tracking-mild-weather-thursday-and-timing-some-rain-for-friday-11/",
-          "title": "Yellow Alert Weather: Strong winds Wednesday night through Christmas Eve morning",
-          "publisher": "WHEC.com",
+          "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
+          "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
+          "publisher": "PC Gamer",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwS4ynDB3rBGryr4OmcV36rvw9eH4zPvzDoMAf5retH0onpwHAKzxDx09Vb1A"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTobY5zpCYyrj2cOJfFbZrdRYXefTHsONUSeXgjUcS-E4B8-J407ojBt8hK8BY"
         },
         {
-          "url": "https://cnycentral.com/news/local/a-windy-night-and-thursday-then-a-green-christmas-morning-for-most-of-cny",
-          "title": "A Windy Night and Thursday, Then a Green Christmas Morning for Most of CNY",
-          "publisher": "WSTM",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMzCAFvtXL_o-ATEcvgKH3okuNx8S5yENmqSGlhNyG_avsVpaUybxOJn5Cqss"
-        }
-      ]
-    },
-    {
-      "query": "fireworks",
-      "approx_searches": "200+",
-      "published_at": "2026-12-25T05:30:00Z",
-      "related_news_urls": [
-        "https://www.inquirer.com/arts/philadelphia-new-years-eve-fireworks-free-viewing-spots-parties-20261224.html",
-        "https://925xtu.com/2026/12/23/battleship-new-jersey-opens-deck-for-new-years-eve-fireworks-rocky-50th-anniversary-show/",
-        "https://957benfm.com/2026/12/21/from-fireworks-and-rooftop-parties-to-concerts-and-hotel-getaways-where-to-celebrate-new-years-eve-2026/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1HT1zmhYgKEUeHCLxzWcegC-u7EpQuXP_tx9-XWNxtGbpodyCcO0JIAthydA",
-      "image_credit": "Inquirer.com",
-      "news": [
-        {
-          "url": "https://www.inquirer.com/arts/philadelphia-new-years-eve-fireworks-free-viewing-spots-parties-20261224.html",
-          "title": "Where to watch Philly’s New Year’s Eve fireworks, from free viewing spots to ticketed parties",
-          "publisher": "Inquirer.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1HT1zmhYgKEUeHCLxzWcegC-u7EpQuXP_tx9-XWNxtGbpodyCcO0JIAthydA"
-        },
-        {
-          "url": "https://925xtu.com/2026/12/23/battleship-new-jersey-opens-deck-for-new-years-eve-fireworks-rocky-50th-anniversary-show/",
-          "title": "Battleship New Jersey Opens Deck for New Year’s Eve Fireworks, 'Rocky' 50th Anniversary Show",
-          "publisher": "92.5 XTU",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnI_FO5m_Wn1lZcEBMd-lAnkV3fXx0lE0n7rFs30UYzprcW3CNDusGkAJNSac"
-        },
-        {
-          "url": "https://957benfm.com/2026/12/21/from-fireworks-and-rooftop-parties-to-concerts-and-hotel-getaways-where-to-celebrate-new-years-eve-2026/",
-          "title": "From Fireworks and Rooftop Parties to Concerts and Hotel Getaways: Where to Celebrate New Year's Eve 2026",
-          "publisher": "95.7 BEN FM",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPCWe9HjpjcbuKF_X9dGEsz8Ya2PVifbWvNZeJBGiSTuK4kysP5FPvjiHGAvY"
-        }
-      ]
-    },
-    {
-      "query": "miami heat dancer collapse",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-25T05:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50871216/heat-dancer-taken-stretcher-suffering-medical-emergency",
-        "https://sports.yahoo.com/nba/articles/magic-noah-penda-rips-losers-061950129.html",
-        "https://www.foxnews.com/outkick-sports/miami-heat-dancer-collapses-court-halftime-performance-frightening-medical-emergency"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQR8qCmLQKyIa6IwhOvfHMvvsJ0EnJT3r_7x2WBVLlwWJ8oApK1DQOAKVqplC8",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nba/story/_/id/50871216/heat-dancer-taken-stretcher-suffering-medical-emergency",
-          "title": "Heat say dancer awake and alert after medical emergency during halftime performance",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQR8qCmLQKyIa6IwhOvfHMvvsJ0EnJT3r_7x2WBVLlwWJ8oApK1DQOAKVqplC8"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/magic-noah-penda-rips-losers-061950129.html",
-          "title": "Magic’s Noah Penda rips ‘losers’ over comments on Heat dancer’s medical emergency",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm-6y8Qm0MxLlijlSA7SVyW6B9X6zUezozOzkSPZEE5ouvhz4xdCQj5RFJfM0"
-        },
-        {
-          "url": "https://www.foxnews.com/outkick-sports/miami-heat-dancer-collapses-court-halftime-performance-frightening-medical-emergency",
-          "title": "Miami Heat dancer collapses on court during halftime performance in frightening medical emergency | OutKick",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkIAwpL0d5yl4o5YnUizHiYy9TDySzWA6aVQqrTtczqiOGMsNle69zjLpwiOE"
-        }
-      ]
-    },
-    {
-      "query": "gabriel iglesias",
-      "approx_searches": "500+",
-      "published_at": "2026-12-25T05:10:00Z",
-      "related_news_urls": [
-        "https://www.ksat.com/news/local/2026/12/24/gabriel-fluffy-iglesias-gives-back-to-san-antonio-reflects-on-turning-50-and-recent-health-scare/",
-        "https://variety.com/2026/tv/news/gabriel-iglesias-netflix-special-epstein-files-joke-1236984346/",
-        "https://www.latimes.com/entertainment-arts/story/2026-12-23/gabriel-iglesias-lone-star-fluffy-five-life-lessons-netflix"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEZZkN_B1zEY9DxE08-adPWUO69g-0y3l6i5KFZeeD3L_TqP5HvR8xyyQR2jY",
-      "image_credit": "KSAT",
-      "news": [
-        {
-          "url": "https://www.ksat.com/news/local/2026/12/24/gabriel-fluffy-iglesias-gives-back-to-san-antonio-reflects-on-turning-50-and-recent-health-scare/",
-          "title": "Gabriel ‘Fluffy’ Iglesias gives back to San Antonio, reflects on turning 50 and recent health scare",
-          "publisher": "KSAT",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEZZkN_B1zEY9DxE08-adPWUO69g-0y3l6i5KFZeeD3L_TqP5HvR8xyyQR2jY"
-        },
-        {
-          "url": "https://variety.com/2026/tv/news/gabriel-iglesias-netflix-special-epstein-files-joke-1236984346/",
-          "title": "Gabriel Iglesias on His 10th Comedy Special, Staying Out of Politics and His Joke About Being in the Epstein Files",
+          "url": "https://variety.com/2026/gaming/news/star-wars-knights-of-the-old-republic-leak-player-details-1236981651/",
+          "title": "‘Star Wars: Knights of the Old Republic’ Remake Team on Player Character Changes, ‘Very Difficult 24 Hours’ Amid Pre-Game Awards Leak",
           "publisher": "Variety",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_u1kzPGZZFu4rCqqBhL8QSYAbntOvzORDxk8qiO-VSw2cdJlAKt0lSwwd4T4"
-        },
-        {
-          "url": "https://www.latimes.com/entertainment-arts/story/2026-12-23/gabriel-iglesias-lone-star-fluffy-five-life-lessons-netflix",
-          "title": "From getting kicked off TV to selling out stadiums: Five lessons from Fluffy",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRG439fqEBJGJj2PypK2Dij7hGvXRbVxBSl5d_pSkZ017u-2Tcc8LARO9-3RV4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-txERA2NOoc_WJfFB6hP2ah1m7yMUR1hv-TM7EMOZFzCub525AcuGFPhi0dA"
         }
       ]
     },
     {
-      "query": "florence pugh",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-25T05:10:00Z",
+      "query": "nyc flooding",
+      "approx_searches": "500000+",
+      "published_at": "2026-12-25T14:20:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/florence-pugh-quietly-dating-another-174233494.html",
-        "https://www.theunionstar.com/who-is-florence-pugh-dating/",
-        "https://cwibc.co.id/en/florence-pugh-finn-cole-relationship"
+        "https://www.cnn.com/2026/12/24/weather/christmas-winter-storm",
+        "https://www.bbc.com/news/articles/ck055pjm7gyno",
+        "https://gothamist.com/news/wettest-christmas-eve-ever-nyc-shatters-rainfall-record"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQS_zTCWGktPa0sxoVDpQG1hRXyKq21YU_zxlBDIVrl9D5nr6SHgWp2kXzQ_74",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLGo9D11t1wFDEcyQq9GlE3HXduWWLyK_CnkJneBGmRcRdLort4EHj6Byf93A",
+      "image_credit": "CNN",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/florence-pugh-quietly-dating-another-174233494.html",
-          "title": "Florence Pugh Has Been Quietly Dating Another British Actor",
+          "url": "https://www.cnn.com/2026/12/24/weather/christmas-winter-storm",
+          "title": "Winter storm derails Christmas plans with flooding and power outages in the Northeast and flight cancellations nationwide",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLGo9D11t1wFDEcyQq9GlE3HXduWWLyK_CnkJneBGmRcRdLort4EHj6Byf93A"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/ck055pjm7gyno",
+          "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTay_oiS3AmgSFATEWO0rEpQlYhj8IG7C1iLuoliJsoFT1N4_GL2uRmgmQ0Xlo"
+        },
+        {
+          "url": "https://gothamist.com/news/wettest-christmas-eve-ever-nyc-shatters-rainfall-record",
+          "title": "Wettest. Christmas. Eve. Ever: NYC shatters rainfall record",
+          "publisher": "Gothamist",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiXVGLE2KOHpzQiOQIqH97jHuQS22FEu2aC-nqbG7Whnp_SZPk0WW0nKXPdPE"
+        }
+      ]
+    },
+    {
+      "query": "vladimir putin",
+      "approx_searches": "200+",
+      "published_at": "2026-12-25T14:20:00Z",
+      "related_news_urls": [
+        "https://www.themoscowtimes.com/2026/12/25/putin-orders-conscription-of-286-000-new-recruits-in-2027-a812618",
+        "https://breakingthenews.net/Article/Russia-is-drafting-25000-more-citizens-than-in-2026/67838881",
+        "https://meduza.io/en/news/2026/12/25/putin-signs-decree-to-draft-286-000-russians-for-mandatory-military-service-in-2027"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv2iqRSsVweZ-LwFvTspO5mLVg8YifttaHvldUKndXV3cjWGD5DDbU5P44qZ4",
+      "image_credit": "The Moscow Times",
+      "news": [
+        {
+          "url": "https://www.themoscowtimes.com/2026/12/25/putin-orders-conscription-of-286-000-new-recruits-in-2027-a812618",
+          "title": "Putin Orders Conscription of 286,000 New Recruits in 2027",
+          "publisher": "The Moscow Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv2iqRSsVweZ-LwFvTspO5mLVg8YifttaHvldUKndXV3cjWGD5DDbU5P44qZ4"
+        },
+        {
+          "url": "https://breakingthenews.net/Article/Russia-is-drafting-25000-more-citizens-than-in-2026/67838881",
+          "title": "Russia is drafting 25,000 more citizens than in 2026",
+          "publisher": "Breakingthenews.net",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSRdqT9ke6RGraZuuqt8GGeb43kWgCw3mPIIzwSU-kg4qPU3EZwjexDJ5-ztY"
+        },
+        {
+          "url": "https://meduza.io/en/news/2026/12/25/putin-signs-decree-to-draft-286-000-russians-for-mandatory-military-service-in-2027",
+          "title": "Putin signs decree to draft 286,000 Russians for mandatory military service in 2027",
+          "publisher": "Meduza",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSV3WyJwv1SIscd84BDkzdyQYWktQTX_0_4d04Say1WHqaVkDGqyrBM161x3EM"
+        }
+      ]
+    },
+    {
+      "query": "nfl playoff standings week 16",
+      "approx_searches": "500+",
+      "published_at": "2026-12-25T14:20:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/news/playoff-clinching-scenarios-for-week-16-of-2026-nfl-season",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+        "https://sports.yahoo.com/nfl/breaking-news/article/week-16-nfl-playoff-scenarios-broncos-can-lock-down-afc-west-giants-can-clinch-nfc-east-174055909.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_e5u5fTzkWj7UhyXl_bHnmAGRcdsotWGT8HJMlKLXV79sNB_m0XJqzikKEk4",
+      "image_credit": "NFL.com",
+      "news": [
+        {
+          "url": "https://www.nfl.com/news/playoff-clinching-scenarios-for-week-16-of-2026-nfl-season",
+          "title": "Playoff-clinching scenarios for Week 16 of 2026 NFL season",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_e5u5fTzkWj7UhyXl_bHnmAGRcdsotWGT8HJMlKLXV79sNB_m0XJqzikKEk4"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+          "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKy_k-or9mEcy0zMvNpaAjIJlaBXOIBS1nqq3NKCwY6Hbd9fFkQzfyrgikB14"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/breaking-news/article/week-16-nfl-playoff-scenarios-broncos-can-lock-down-afc-west-giants-can-clinch-nfc-east-174055909.html",
+          "title": "Week 16 NFL playoff scenarios: Broncos can lock down AFC West, Giants can clinch NFC East",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOiuiYyOU6K29Flz__rB3VZR3y3lgZ2-2SmALyi2AnijX1fc_Phw3aIZXgfoE"
+        }
+      ]
+    },
+    {
+      "query": "universal studios",
+      "approx_searches": "500+",
+      "published_at": "2026-12-25T14:20:00Z",
+      "related_news_urls": [
+        "https://www.clickorlando.com/news/local/2026/12/23/emergency-on-incredible-hulk-coaster-at-universal-studios-ends-with-death/",
+        "https://www.wesh.com/article/islands-of-adventure-hulk-coaster-incident/74785292",
+        "https://www.yahoo.com/news/us/article/man-dies-from-medical-emergency-after-riding-universal-orlandos-incredible-hulk-roller-coaster-170030104.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxIGExzntGHpwNm4tblAgnc0C1nDFAjIJs_0OONnrNjdWgX_tCSLMznE--UlI",
+      "image_credit": "WKMG",
+      "news": [
+        {
+          "url": "https://www.clickorlando.com/news/local/2026/12/23/emergency-on-incredible-hulk-coaster-at-universal-studios-ends-with-death/",
+          "title": "Emergency on Incredible Hulk Coaster at Universal Studios ends with death",
+          "publisher": "WKMG",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxIGExzntGHpwNm4tblAgnc0C1nDFAjIJs_0OONnrNjdWgX_tCSLMznE--UlI"
+        },
+        {
+          "url": "https://www.wesh.com/article/islands-of-adventure-hulk-coaster-incident/74785292",
+          "title": "Universal Orlando addresses death of guest who rode The Incredible Hulk Coaster",
+          "publisher": "WESH",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoHNv2NeRWyLrezIOYpz2KPsnUBAtcut5jqfNPUDndZkVreBEjA5M8HwyGjig"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/article/man-dies-from-medical-emergency-after-riding-universal-orlandos-incredible-hulk-roller-coaster-170030104.html",
+          "title": "Man dies from medical emergency after riding Universal Orlando’s Incredible Hulk roller coaster",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQS_zTCWGktPa0sxoVDpQG1hRXyKq21YU_zxlBDIVrl9D5nr6SHgWp2kXzQ_74"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxwY9ibR6srjkMknhACZPhKQSB8aBNMijHte6Tr-34mrqOcrI6sGZltakKAkQ"
+        }
+      ]
+    },
+    {
+      "query": "jalen brunson",
+      "approx_searches": "500+",
+      "published_at": "2026-12-25T14:10:00Z",
+      "related_news_urls": [
+        "https://www.hollywoodreporter.com/business/business-news/jalen-brunson-quinta-brunson-chase-freedom-ad-debut-1236782416/",
+        "https://www.adweek.com/creativity/chase-lets-quinta-brunson-steal-jalen-brunsons-3-point-celebration/",
+        "https://bsinews.id/en/chase-brunson-comedy-campaign"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK5TU-09vN9CmT20Ig9juLEPVv4Cm9lDly6996ngPtDEG53UdQoOWylrPweXg",
+      "image_credit": "The Hollywood Reporter",
+      "news": [
+        {
+          "url": "https://www.hollywoodreporter.com/business/business-news/jalen-brunson-quinta-brunson-chase-freedom-ad-debut-1236782416/",
+          "title": "What Happened When Jalen Brunson Met Quinta Brunson",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK5TU-09vN9CmT20Ig9juLEPVv4Cm9lDly6996ngPtDEG53UdQoOWylrPweXg"
         },
         {
-          "url": "https://www.theunionstar.com/who-is-florence-pugh-dating/",
-          "title": "Who Is Florence Pugh Dating? Finn Cole, the Quiet 2024 Romance, Engagement Rumours and What Is Actually Confirmed in 2026",
-          "publisher": "The Union Star",
+          "url": "https://www.adweek.com/creativity/chase-lets-quinta-brunson-steal-jalen-brunsons-3-point-celebration/",
+          "title": "Chase Lets Quinta Brunson Steal Jalen Brunson’s 3-Point Celebration",
+          "publisher": "ADWEEK",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSo1xBAgPmBl4GG2CfUZIHQimD7aNNbvs6x5m6JUmy2G_yhLnuvPbBeCj00vUM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQl2RXiE3gQDbugLIHKAkdOnZGTtuaQ9tlX2i7mPHQ_7aN0VBIAnwbsMEYUixE"
         },
         {
-          "url": "https://cwibc.co.id/en/florence-pugh-finn-cole-relationship",
-          "title": "Florence Pugh Keeps Finn Cole Relationship Private in 2026",
-          "publisher": "cwibc.co.id",
+          "url": "https://bsinews.id/en/chase-brunson-comedy-campaign",
+          "title": "Chase Brings Jalen Brunson and Quinta Brunson Together",
+          "publisher": "bsinews.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOsGYplj5mPxhdd5z6owBQlkyh-eoAWMwiDWD9e5TJhtu2qTRagwxP5fLeP8I"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEAflcVDZ24yRIic-guRn0fs9XCvd0I9scD739BuCW3tZRlgcUPq_d3BXeuLs"
+        }
+      ]
+    },
+    {
+      "query": "john stamos wife",
+      "approx_searches": "200+",
+      "published_at": "2026-12-25T14:10:00Z",
+      "related_news_urls": [
+        "https://people.com/john-stamos-wife-jokes-that-her-expectations-for-christmas-have-risen-12409454"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtxOpvbQLqS87jPC8IaFkaPwxIMDtDPXZSjXpGw0xpPldA6v1O7BMxd_3vCsA",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/john-stamos-wife-jokes-that-her-expectations-for-christmas-have-risen-12409454",
+          "title": "John Stamos’ Wife Jokes Her ‘Expectations for Christmas Have Risen’ After He Posts Festive Full House Clip",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtxOpvbQLqS87jPC8IaFkaPwxIMDtDPXZSjXpGw0xpPldA6v1O7BMxd_3vCsA"
+        }
+      ]
+    },
+    {
+      "query": "nocturne episode 10",
+      "approx_searches": "200+",
+      "published_at": "2026-12-25T13:50:00Z",
+      "related_news_urls": [
+        "https://decider.com/2026/12/22/nocturne-season-2-release-date-info-lazarus-book-summary/",
+        "https://www.avclub.com/nocturne-recap-season-1-episode-10-no-good-deed",
+        "https://www.indiewire.com/news/general-news/nocturne-finale-stephen-graham-ending-did-jurek-die-1235238577/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1u3B27NsCCZ0L6EgystdVHmM3hYWI54LwbDLelN3jZYRq_SLSz8XodFWY_iU",
+      "image_credit": "Decider",
+      "news": [
+        {
+          "url": "https://decider.com/2026/12/22/nocturne-season-2-release-date-info-lazarus-book-summary/",
+          "title": "‘Nocturne’ Season 2 release date info, ‘Lazarus’ book summary, and more",
+          "publisher": "Decider",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1u3B27NsCCZ0L6EgystdVHmM3hYWI54LwbDLelN3jZYRq_SLSz8XodFWY_iU"
+        },
+        {
+          "url": "https://www.avclub.com/nocturne-recap-season-1-episode-10-no-good-deed",
+          "title": "Nocturne’s fascination with its villain shoots the season finale in the foot",
+          "publisher": "A.V. Club",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSx6H4JsKBDOZ1EbENMXlunNBJbFB74EMrgbX4sw4ox7BTyvjdXVDp-cKRo-bM"
+        },
+        {
+          "url": "https://www.indiewire.com/news/general-news/nocturne-finale-stephen-graham-ending-did-jurek-die-1235238577/",
+          "title": "‘Nocturne’ Bosses and Stephen Graham Break Down the Season 1 Finale: From Jurek’s Ultimate Fate to Jonah’s Touching Reunion",
+          "publisher": "IndieWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvJdxmSmn8u_UGupMIZc_apZHHAnV2ER4QWrnxA8RMepe5rF1Gkf57IFW8Rx0"
         }
       ]
     }
