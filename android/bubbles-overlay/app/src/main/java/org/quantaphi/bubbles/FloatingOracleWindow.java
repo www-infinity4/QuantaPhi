@@ -326,6 +326,19 @@ final class FloatingOracleWindow {
             }
         });
         page.addView(retryButton);
+        // Explicit native story tool; never substitutes the normal chat composer.
+        Button localStory = button("Offline story lab", false);
+        localStory.setMinHeight(dp(44));
+        localStory.setOnClickListener(v -> {
+            try {
+                service.startActivity(new Intent(service, OfflineStoryActivity.class)
+                    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
+                hide();
+            } catch (RuntimeException error) {
+                if (status != null) status.setText("Android could not open the offline story lab.");
+            }
+        });
+        page.addView(localStory);
         page.addView(close, new LinearLayout.LayoutParams(-1, dp(48)));
         // The website owns the only composer and conversation. Never substitute
         // a second local chat when loading, offline, or owner sync is unavailable.

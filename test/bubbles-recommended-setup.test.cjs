@@ -17,9 +17,13 @@ test('recommended setup is a single first-run path with real Android consent', (
   assert.match(activity, /if \(refreshRecommendedSetup != null\) refreshRecommendedSetup\.run\(\)/);
 });
 
-test('only contextual Start, Open chat and Stop controls appear by default', () => {
+test('contextual Start, Open chat, Stop and the offline story entry appear by default', () => {
   assert.match(activity, /essentials = java\.util\.Arrays\.asList\(/);
-  assert.match(activity, /title, copy, connect, chat, stop, state/);
+  assert.match(activity, /title, copy, connect, offlineStory, chat, stop, state/);
+  assert.match(activity, /offlineStory\.setText\("Run local AI with Termux"\)/);
+  assert.match(activity, /offlineStory\.setOnClickListener\(v ->\s*startActivity\(new Intent\(this, OfflineStoryActivity\.class\)\)\)/);
+  assert.match(activity, /layout\.addView\(offlineStory\)/);
+  assert.doesNotMatch(activity, /offlineStory\.setVisibility\(/);
   assert.match(activity, /connect\.setVisibility\(needsStart \? View\.VISIBLE : View\.GONE\)/);
   assert.match(activity, /chat\.setVisibility\(running \? View\.VISIBLE : View\.GONE\)/);
   assert.match(activity, /stop\.setVisibility\(running \? View\.VISIBLE : View\.GONE\)/);
