@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "source": "Google Trends Trending Now RSS",
+  "source_url": "https://trends.google.com/trending/rss?geo=US",
+  "region": "US",
+  "checked_at": "2026-12-25T00:55:58.921029Z",
+  "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
+  "topics": [
+    {
+      "query": "dennis rodman",
+      "approx_searches": "200+",
+      "published_at": "2026-12-25T00:40:00Z",
+      "related_news_urls": [
+        "https://www.newsbreak.com/dallas-sports-journal-325793972/5089770219005-dennis-rodman-doesn-t-believe-chicago-bulls-complete-2nd-3-peat-without-him-despite-having-michael-jordan-and-scottie-pippen-they-really-don-t-do-the-things-that-i-do",
+        "https://talksport.com/basketball/1940102/shawn-kemp-seattle-supersonics-nba-michael-jordan-dennis-rodman/",
+        "https://sports.yahoo.com/nba/articles/shaquille-o-neal-once-explained-153000871.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7P7iBIBmANB5m7fjy_20O4IpuOCgqj2jtD54Xl4W429BWk9Tu3_yVx0XWVe4",
+      "image_credit": "NewsBreak: Local News & Alerts",
+      "news": [
+        {
+          "url": "https://www.newsbreak.com/dallas-sports-journal-325793972/5089770219005-dennis-rodman-doesn-t-believe-chicago-bulls-complete-2nd-3-peat-without-him-despite-having-michael-jordan-and-scottie-pippen-they-really-don-t-do-the-things-that-i-do",
+          "title": "Dennis Rodman Doesn’t Believe Chicago Bulls Complete 2nd 3-Peat Without Him Despite Having Michael Jordan And Scottie Pippen: ‘They Really Don’t Do The Things That I Do’",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7P7iBIBmANB5m7fjy_20O4IpuOCgqj2jtD54Xl4W429BWk9Tu3_yVx0XWVe4"
+        },
+        {
+          "url": "https://talksport.com/basketball/1940102/shawn-kemp-seattle-supersonics-nba-michael-jordan-dennis-rodman/",
+          "title": "SuperSonics icon says 'genius' Bulls star was real reason Chicago won 1996 Finals - ‘MJ didn’t beat us'",
+          "publisher": "talkSPORT",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTf9H7kDFmhcJJcc_oGSsJ8JdgU_hWG2n6gX4DqNBpU_gJ8BR3Jr9cCc4kFPus"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/shaquille-o-neal-once-explained-153000871.html",
+          "title": "Shaquille O’Neal once explained why it didn’t matter if he was friends with Dennis Rodman",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxeszoIxum_YkENbx7RWiMvS3D9NMYVvItm0HRJ6JdUb-xWg8ucLaVYhN_hwE"
+        }
+      ]
+    },
+    {
+      "query": "falkland islands",
+      "approx_searches": "200+",
+      "published_at": "2026-12-25T00:30:00Z",
+      "related_news_urls": [
+        "https://www.telegraph.co.uk/world-news/2026/12/24/javier-milei-trump-will-help-argentina-take-falklands/",
+        "https://www.newsweek.com/javier-milei-trump-falkland-islands-12867536",
+        "https://www.thetimes.com/world/europe/article/us-argentina-falklands-javier-milei-jbbtwflfd"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGw_yaeFUeggsCJggauriyuaIuGc0VYR6NDOdJULeaa67rJYtTzOpyg4OEZ4k",
+      "image_credit": "The Telegraph",
+      "news": [
+        {
+          "url": "https://www.telegraph.co.uk/world-news/2026/12/24/javier-milei-trump-will-help-argentina-take-falklands/",
+          "title": "Burnham says Falklands ‘will remain British’ in swipe at Milei",
+          "publisher": "The Telegraph",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGw_yaeFUeggsCJggauriyuaIuGc0VYR6NDOdJULeaa67rJYtTzOpyg4OEZ4k"
+        },
+        {
+          "url": "https://www.newsweek.com/javier-milei-trump-falkland-islands-12867536",
+          "title": "Javier Milei Says Trump Will Help Argentina Take UK’s Falkland Islands",
+          "publisher": "Newsweek",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRE93oaCdMk3OaEai6hVAAeaVFqKtWBlz3cK46DhLKcjn46j9F60Jyxo_ZMGk"
+        },
+        {
+          "url": "https://www.thetimes.com/world/europe/article/us-argentina-falklands-javier-milei-jbbtwflfd",
+          "title": "Javier Milei: The US will help Argentina ‘recover’ Falkland Islands",
+          "publisher": "The Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPskX4PVEkfWJqRq-GJ5Az4xGV5VNqnpJoSgfC-6EMlMJTo829LZQe7zQz7C4"
+        }
+      ]
+    },
+    {
+      "query": "ryan fitzpatrick",
+      "approx_searches": "200+",
+      "published_at": "2026-12-25T00:30:00Z",
+      "related_news_urls": [
+        "https://www.syracuse.com/buffalo-bills/2026/12/buffalo-bills-james-cook-addresses-frustration-rumors-involving-josh-allen-and-joe-brady.html",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-cook-iii-can-set-record-for-consecutive-games-with-rushing-td",
+        "https://www.profootballnetwork.com/jordan-poyer-questions-james-cook-call-122426/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSihWbTfRL3s7lWQrQQWm_1AnKdViTZpMlqR2-dfLYGDzhPDTu4wfAeu4fS7wo",
+      "image_credit": "Syracuse.com",
+      "news": [
+        {
+          "url": "https://www.syracuse.com/buffalo-bills/2026/12/buffalo-bills-james-cook-addresses-frustration-rumors-involving-josh-allen-and-joe-brady.html",
+          "title": "James Cook shuts down questions about Bills controversy in a hurry",
+          "publisher": "Syracuse.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSihWbTfRL3s7lWQrQQWm_1AnKdViTZpMlqR2-dfLYGDzhPDTu4wfAeu4fS7wo"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-cook-iii-can-set-record-for-consecutive-games-with-rushing-td",
+          "title": "James Cook III can set record for consecutive games with rushing TD",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTplAQ47-kvust6WhNj2b0dFaTCiPU8ICG-7Ev3S9L7xHFwNO40nsn-eR-obZ0"
+        },
+        {
+          "url": "https://www.profootballnetwork.com/jordan-poyer-questions-james-cook-call-122426/",
+          "title": "Ex-Bills Captain Jordan Poyer Offers ‘Tinfoil Hat’ Theory on Why James Cook Missed Out on NFL Record",
+          "publisher": "Pro Football Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoWHKn-UAFFMhu2LYkD6yQpi260JQRmOBHrVFgUF9ljgPIGdQrdmAzoeDwkWI"
+        }
+      ]
+    },
+    {
+      "query": "richard sherman",
+      "approx_searches": "200+",
+      "published_at": "2026-12-25T00:30:00Z",
+      "related_news_urls": [
+        "https://sfstandard.com/2026/12/23/49ers-chiefs-rivalry-super-bowl-cowboys-1994/",
+        "https://www.49ers.com/video/kubiak-morris-preview-chiefs-experienced-coaching-discuss-defensive-line-chemistry-and-inside-pass-rush",
+        "https://www.kansascity.com/sports/nfl/kansas-city-chiefs/article318711784.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSewYt0MgTuiIVehkd4pLuPeKW29Ipw1dLzOg46EKSwLxwb-j_YHmDXIUbcvk",
+      "image_credit": "The San Francisco Standard",
+      "news": [
+        {
+          "url": "https://sfstandard.com/2026/12/23/49ers-chiefs-rivalry-super-bowl-cowboys-1994/",
+          "title": "In 1994, the 49ers had to slay the Cowboys to win it all. This season, it’s the Chiefs",
+          "publisher": "The San Francisco Standard",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSewYt0MgTuiIVehkd4pLuPeKW29Ipw1dLzOg46EKSwLxwb-j_YHmDXIUbcvk"
+        },
+        {
+          "url": "https://www.49ers.com/video/kubiak-morris-preview-chiefs-experienced-coaching-discuss-defensive-line-chemistry-and-inside-pass-rush",
+          "title": "Kubiak, Morris Preview Chiefs Experienced Coaching, Discuss Defensive Line Chemistry and Inside Pass Rush",
+          "publisher": "San Francisco 49ers",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1csrBancWdhE6K03wkWe6FYlrqP17KmciwGf9OpneNHn5ckQJhhfHVIbZaAw"
+        },
+        {
+          "url": "https://www.kansascity.com/sports/nfl/kansas-city-chiefs/article318711784.html",
+          "title": "Chiefs-49ers betting line, prediction: KC faces uphill battle vs. red-hot 49ers",
+          "publisher": "Kansas City Star",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROdSmchvBh5h41zEbRAQHXVWhf8tJGtunqfrXbP2z5VrNi4Y72SFw-U2NUmN4"
+        }
+      ]
+    },
+    {
+      "query": "ryan seacrest",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-25T00:20:00Z",
+      "related_news_urls": [
+        "https://www.cleveland.com/entertainment/2026/12/todays-famous-birthdays-list-for-december-24-2026-includes-celebrities-ryan-seacrest-ricky-martin.html",
+        "https://www.imdb.com/news/ni66160093/?ref_=nwc_art_perm",
+        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/ryan-seacrest-51-shows-off-142448800.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDV5HTYQzyCIZIPjOn6RWGNlQIH7TG2NtgHXqVVVmes6dh1JhrzdxcQN-UPAg",
+      "image_credit": "Cleveland.com",
+      "news": [
+        {
+          "url": "https://www.cleveland.com/entertainment/2026/12/todays-famous-birthdays-list-for-december-24-2026-includes-celebrities-ryan-seacrest-ricky-martin.html",
+          "title": "Today’s famous birthdays list for December 24, 2026 includes celebrities Ryan Seacrest, Ricky Martin",
+          "publisher": "Cleveland.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDV5HTYQzyCIZIPjOn6RWGNlQIH7TG2NtgHXqVVVmes6dh1JhrzdxcQN-UPAg"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66160093/?ref_=nwc_art_perm",
+          "title": "Ryan Seacrest Shows Off Impressive Results of His Workouts in New Photos",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbwO8ae-W9w5Tez5J12vdXqIUjwjgRv5lg62_z_1Cijw8kFkInvxEaUrjfeAw"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/ryan-seacrest-51-shows-off-142448800.html",
+          "title": "Ryan Seacrest, 51, Shows off Ripped Physique in Rare Shirtless Photos",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwHNVqAaz-isGBc9W6sclj3Xrk3K2EKJ17U7zoR2mBq1fIdSp2mzsgjby2Bg0"
+        }
+      ]
+    },
+    {
+      "query": "givespree lucy guo",
+      "approx_searches": "500+",
+      "published_at": "2026-12-25T00:20:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/small-business/articles/billionaire-lucy-guo-pledges-wish-174718615.html",
+        "https://fortune.com/2026/12/19/billionaire-lucy-guo-granting-strangers-christmas-wishes-from-rent-botox-designer-shoes-givespree/",
+        "https://www.newsweek.com/lucy-guo-givespree-christmas-wish-giveaway-app-scale-ai-12857574"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpW2IAtymvsEDSAPHw7av3wi967NxYVi7HGrjk0Kkob12OB6PlGKVLF1g0ENs",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/small-business/articles/billionaire-lucy-guo-pledges-wish-174718615.html",
+          "title": "Billionaire Lucy Guo Pledges a Wish a Day Until Christmas. ‘We’re in a Position to Help, So Why Not?’",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpW2IAtymvsEDSAPHw7av3wi967NxYVi7HGrjk0Kkob12OB6PlGKVLF1g0ENs"
+        },
+        {
+          "url": "https://fortune.com/2026/12/19/billionaire-lucy-guo-granting-strangers-christmas-wishes-from-rent-botox-designer-shoes-givespree/",
+          "title": "Billionaire Lucy Guo is paying for strangers' Christmas wishes, from rent money to Botox",
+          "publisher": "Fortune",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROjHa0Cybr9ASa5NZMW86PLLqvy0pZjPVs32EFiT03Tgq9x6AEQFwQSNilZ8g"
+        },
+        {
+          "url": "https://www.newsweek.com/lucy-guo-givespree-christmas-wish-giveaway-app-scale-ai-12857574",
+          "title": "Billionaire Lucy Guo’s Christmas Giveaway Reveals What Americans Truly Want",
+          "publisher": "Newsweek",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWbCu38yggRoXEZ4wX5VwzDg1hRS6XOQjtfX-K_cUQjk_ZGD6ygqLXMMvx88s"
+        }
+      ]
+    },
+    {
+      "query": "xavier hutchinson",
+      "approx_searches": "200+",
+      "published_at": "2026-12-25T00:20:00Z",
+      "related_news_urls": [
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/xavier-hutchinson-hip-not-on-final-injury-report",
+        "https://www.thefantasyfootballers.com/news/654748/xavier-hutchinson-on-track-to-play-thursday/",
+        "https://www.cbssports.com/fantasy/football/news/texans-xavier-hutchinson-still-nursing-hip-injury/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTW8IEVQM8a4UJSpXe4_HBCcGxTdmDtudXV0sNNBOmQTRe8Q2d-uVCJz7iubH0",
+      "image_credit": "NBC Sports",
+      "news": [
+        {
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/xavier-hutchinson-hip-not-on-final-injury-report",
+          "title": "Xavier Hutchinson (hip) not on final injury report",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTW8IEVQM8a4UJSpXe4_HBCcGxTdmDtudXV0sNNBOmQTRe8Q2d-uVCJz7iubH0"
+        },
+        {
+          "url": "https://www.thefantasyfootballers.com/news/654748/xavier-hutchinson-on-track-to-play-thursday/",
+          "title": "Xavier Hutchinson On track to play Thursday",
+          "publisher": "Fantasy Footballers Podcast",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj81_GZjTrvMlygDSfWn1MXoKwrO4OwR-J3NHKlrm3cdySYbsVGhFlO2t-1mA"
+        },
+        {
+          "url": "https://www.cbssports.com/fantasy/football/news/texans-xavier-hutchinson-still-nursing-hip-injury/",
+          "title": "Texans' Xavier Hutchinson: Still nursing hip injury",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQexRa8Hx2pyBcRXQyiO9IuI3sXxcQNc-vdCL5C--eX5-DsojU8VR8G9OHo9oo"
+        }
+      ]
+    },
+    {
+      "query": "laura bozzo",
+      "approx_searches": "200+",
+      "published_at": "2026-12-25T00:20:00Z",
+      "related_news_urls": [
+        "https://www.univision.com/famosos/laura-bozzo-reaparece-tras-estar-al-borde-de-la-muerte-gracias-a-dios-por-esta-nueva-oportunidad-video",
+        "https://es-us.vida-estilo.yahoo.com/laura-bozzo-reaparece-emotivo-mensaje-215823801.html",
+        "https://peopleenespanol.com/laura-bozzo-reaparece-tras-su-grave-crisis-de-salud-gracias-dios-por-esta-nueva-oportunidad-de-vida-12412859"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTVbrTMMorYLFYCT9IB7H71t_ftnjsZ5XSPSoQpIiXZAyPet1p6uYvdPvjYg88",
+      "image_credit": "Univision",
+      "news": [
+        {
+          "url": "https://www.univision.com/famosos/laura-bozzo-reaparece-tras-estar-al-borde-de-la-muerte-gracias-a-dios-por-esta-nueva-oportunidad-video",
+          "title": "Laura Bozzo reaparece tras estar al borde de la muerte: “Gracias a Dios por esta nueva oportunidad”",
+          "publisher": "Univision",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTVbrTMMorYLFYCT9IB7H71t_ftnjsZ5XSPSoQpIiXZAyPet1p6uYvdPvjYg88"
+        },
+        {
+          "url": "https://es-us.vida-estilo.yahoo.com/laura-bozzo-reaparece-emotivo-mensaje-215823801.html",
+          "title": "Laura Bozzo reaparece con emotivo mensaje tras superar grave emergencia de salud",
+          "publisher": "Yahoo en Español Vida y Estilo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRU9URLZXQV1EVgDsPRAA8JOu3WzJUeCm4m78PTfi_h9bqHmyk3jSqAWYunPMk"
+        },
+        {
+          "url": "https://peopleenespanol.com/laura-bozzo-reaparece-tras-su-grave-crisis-de-salud-gracias-dios-por-esta-nueva-oportunidad-de-vida-12412859",
+          "title": "Laura Bozzo reaparece tras su grave crisis de salud: “Gracias, Dios, por esta nueva oportunidad de vida”",
+          "publisher": "People en Español",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIUhG6M-ZZHA68g0aD53MvdknRjXstHQC9Z3SPPiptvvRBIvpvAvsnv5LFhTY"
+        }
+      ]
+    },
+    {
+      "query": "are the texans eliminated from the playoffs",
+      "approx_searches": "200+",
+      "published_at": "2026-12-25T00:20:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7881034/2026/12/21/jets-raiders-texans-playoff-elimination-nfl/",
+        "https://www.bleedinggreennation.com/news/194721/eagles-week-16-opponent-eliminated-from-playoff-contention",
+        "https://www.firstalert7.com/video/2026/12/23/sports-xtra-national-football-league-houston-out-playoff-race/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQerW27oLmsN1Aj1x5f4YA9F4elA_y4glw7gOT3xDJY2EEhXi_EBG8g4tepG0s",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7881034/2026/12/21/jets-raiders-texans-playoff-elimination-nfl/",
+          "title": "Patriots’ win over Chiefs eliminates Jets, Raiders, Texans from playoff contention",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQerW27oLmsN1Aj1x5f4YA9F4elA_y4glw7gOT3xDJY2EEhXi_EBG8g4tepG0s"
+        },
+        {
+          "url": "https://www.bleedinggreennation.com/news/194721/eagles-week-16-opponent-eliminated-from-playoff-contention",
+          "title": "Eagles’ Week 16 opponent eliminated from playoff contention",
+          "publisher": "Bleeding Green Nation",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTra-wX7FikrZFMCHh5vsWa099f19yIlL0-IOZASY6mxTbmxWOWu-vJJLaEA_E"
+        },
+        {
+          "url": "https://www.firstalert7.com/video/2026/12/23/sports-xtra-national-football-league-houston-out-playoff-race/",
+          "title": "SPORTS XTRA - National Football League, Houston out of playoff race",
+          "publisher": "CBS7",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNTA9WVoMBxY7DT5w5O0j5kEfljvTvcXoLcx2vXSjSG9jPxIPCE9JFe8ZRoVk"
+        }
+      ]
+    },
+    {
+      "query": "chinese new year 2027",
+      "approx_searches": "200+",
+      "published_at": "2026-12-25T00:20:00Z",
+      "related_news_urls": [
+        "https://www.minimeinsights.com/2026/12/24/vits-and-mcm-collaborate-to-introduce-instant-noodle-yee-sang-for-chinese-new-year-2027/",
+        "https://www.malaymail.com/news/malaysia/2026/12/23/cny-and-raya-2027-mag-adds-192-flights-offers-rm499-capped-fares-to-east-malaysia/248231",
+        "https://newswav.com/article/rm499-flight-to-sabah-sarawak-2027-dates-rules-how-to-book-A2612_Ra4eN1"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7WVugf3rW0u1IOlBFIzxUBKa7YpMtLstxJ407QKPnAK5qkXgWACvSej4lDm4",
+      "image_credit": "Mini Me Insights",
+      "news": [
+        {
+          "url": "https://www.minimeinsights.com/2026/12/24/vits-and-mcm-collaborate-to-introduce-instant-noodle-yee-sang-for-chinese-new-year-2027/",
+          "title": "Vit’s and MCM collaborate to introduce instant noodle Yee Sang for Chinese New Year 2027",
+          "publisher": "Mini Me Insights",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7WVugf3rW0u1IOlBFIzxUBKa7YpMtLstxJ407QKPnAK5qkXgWACvSej4lDm4"
+        },
+        {
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/23/cny-and-raya-2027-mag-adds-192-flights-offers-rm499-capped-fares-to-east-malaysia/248231",
+          "title": "CNY and Raya 2027: MAG adds 192 flights, offers RM499 capped fares to East Malaysia",
+          "publisher": "Malay Mail",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLbr2XR6VRUUupFf93pDGX2w61H3ASXI7XPgqFbB6snY1x4MG1johmuaZLytI"
+        },
+        {
+          "url": "https://newswav.com/article/rm499-flight-to-sabah-sarawak-2027-dates-rules-how-to-book-A2612_Ra4eN1",
+          "title": "RM499 Flight to Sabah Sarawak 2027: Dates, Rules & How to Book",
+          "publisher": "Newswav",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1lEaddQdSZBQOSGLAvbYHOsu7dX2O_1xkhj_885vDP0qOCR6bcUyTP76CDdE"
+        }
+      ]
+    }
+  ]
+}
