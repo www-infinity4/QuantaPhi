@@ -1,0 +1,35 @@
+.shopping-mall #product{border:1px solid #eedbda;border-radius:18px;padding:clamp(10px,3vw,20px);background:linear-gradient(#fff6f5,#fff 55%)}
+.shopping-mall #photo{background:white}
+.shopping-mall #brand{color:#a5222c;letter-spacing:.04em}
+.shopping-mall #variant{font-weight:650;margin:5px 0;color:#962231}
+.shopping-mall #status{font-size:14px;color:#435c64}
+.shopping-mall #activities,.shopping-mall .qca-controls{display:flex;gap:6px;flex-wrap:wrap}
+.shopping-mall #activities button,.shopping-mall .qca-controls button{font-size:14px;padding:7px 10px}
+.shopping-mall #activities [aria-pressed=true]{background:#143e48;color:white}
+.shopping-mall #list a{flex:1;min-width:120px}
+.shopping-mall #filters{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:8px;align-items:end;margin:10px 0}
+.shopping-mall #filters label,.shopping-mall #query{margin:0}
+.shopping-mall #review{scroll-margin:12px}
+.shopping-mall #product>.row:first-child{margin-top:0}
+.shopping-mall #product button{flex:auto}
+.shopping-mall h1{font-size:22px;margin:0}
+.shopping-mall>.row:first-of-type{margin:0 0 10px}
+.shopping-mall #activities{display:grid;grid-template-columns:repeat(3,1fr);margin-top:6px}
+.shopping-mall #activities button{padding:4px;font-size:13px;line-height:1.2}
+.shopping-mall #filters label{font-size:14px}
+.shopping-mall #filters :is(select,input){font-size:16px}
+.shopping-mall #status{margin-bottom:6px}
+.shopping-mall #product h2{line-height:1.2}
+.shopping-mall #photo{height:clamp(130px,24dvh,260px)}
+
+.shopping-mall #budget{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:8px}
+.shopping-mall #budget label{margin:8px 0 0;font-size:14px}
+.shopping-mall #budget :is(input,select){font-size:16px}
+.shopping-mall #offer{padding:12px 14px;background:#143e48;color:#fff;border-radius:12px}
+.shopping-mall #amount{display:block;font-size:28px;font-variant-numeric:tabular-nums}
+.shopping-mall #alternatives{display:grid;gap:5px}
+.shopping-mall #alternatives button{font-size:14px;text-align:left;white-space:normal}
+.shopping-mall details{margin:18px 0}
+.shopping-mall summary{cursor:pointer;font-weight:700;padding:10px 0}
+.shopping-mall #merchant{background:#a5222c;color:white;text-decoration:none;border-radius:10px;padding:12px}
+.shopping-mall [hidden]{display:none!important}

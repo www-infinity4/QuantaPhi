@@ -1,0 +1,10 @@
+#mallWindow{width:min(96vw,790px);height:92dvh;max-width:96vw;max-height:94dvh;border:0;border-radius:20px;padding:0;background:#fff;color:#14343d;box-shadow:0 20px 70px #081c2940}
+#mallWindow[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
+#mallWindow::backdrop{background:#0719288c}
+#mallWindow>div{display:flex;align-items:center;gap:6px;padding:8px 12px;background:#123740;color:white;font:14px system-ui}
+#mallWindow strong{margin-right:auto}
+#mallWindow button{min-height:44px;padding:6px 10px;border-radius:10px;border:1px solid #bdd6d8;background:white;color:#123740;font:600 14px system-ui}
+#mallWindow iframe{width:100%;height:100%;border:0}
+html:has(#mallWindow[open]){overflow:hidden}
+#frontGuide .tiles .mallLead{grid-column:1/-1;background:linear-gradient(110deg,#fff,#fff3f2);border-color:#ebccc9;color:#9b1828}
+#frontGuide .mallLead img,#mallQuick .mallDrive{float:right;width:76px;height:76px;margin-left:8px;object-fit:contain;background:white}
