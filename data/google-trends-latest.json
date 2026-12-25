@@ -3,340 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-25T14:56:59.211083Z",
+  "checked_at": "2026-12-25T20:20:14.866982Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "toronto blue jays",
-      "approx_searches": "200+",
-      "published_at": "2026-12-25T14:40:00Z",
-      "related_news_urls": [
-        "https://biz.chosun.com/en/en-sports/2026/12/18/PRQ7FRKTWFAURMOT373CXX3CSA/",
-        "https://roundtable.io/sports/mlb/bluejays/news/toronto-blue-jays-here-how-projection-models-anticipate-teams-starting-rotation-performing",
-        "https://www.si.com/mlb/bluejays/onsi/blue-jays-rotation-depth-may-not-be-nearly-strong-appears"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAcT9Ll75uIkPJWOpoUDiGPMc9EVh2DZ_WIErp3GiuXoLwDFLeP_FHFMjMk4A",
-      "image_credit": "Chosunbiz",
-      "news": [
-        {
-          "url": "https://biz.chosun.com/en/en-sports/2026/12/18/PRQ7FRKTWFAURMOT373CXX3CSA/",
-          "title": "Ponce gets first shot at Blue Jays rotation spot but faces uncertainty",
-          "publisher": "Chosunbiz",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAcT9Ll75uIkPJWOpoUDiGPMc9EVh2DZ_WIErp3GiuXoLwDFLeP_FHFMjMk4A"
-        },
-        {
-          "url": "https://roundtable.io/sports/mlb/bluejays/news/toronto-blue-jays-here-how-projection-models-anticipate-teams-starting-rotation-performing",
-          "title": "Toronto Blue Jays: Here How Projection Models Anticipate Team's Starting Rotation Performing",
-          "publisher": "roundtable.io",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQU5VwlVVugN7vUZOArXPcQzbVOE8pxEhqowd_QOXbnMNY__l4Ky8wP_0jcVA0"
-        },
-        {
-          "url": "https://www.si.com/mlb/bluejays/onsi/blue-jays-rotation-depth-may-not-be-nearly-strong-appears",
-          "title": "Blue Jays’ Rotation Depth May Not Be Nearly as Strong as It Appears",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPQp5sHKNXETVfn67yC5k38a3VK-PoZ1udgHcfb4F2EoNBC7AEHLPFdKqLTto"
-        }
-      ]
-    },
-    {
-      "query": "iphone 15",
-      "approx_searches": "200+",
-      "published_at": "2026-12-25T14:40:00Z",
-      "related_news_urls": [
-        "https://tech.yahoo.com/videos/ultimate-gaming-phone-iphone-18-170000403.html",
-        "https://adigitalboom.com/guides/iphone-12-vs-iphone-18/",
-        "https://www.phonearena.com/reviews/iPhone-18-vs-iPhone-18-Pro-Expected-differences_id8108"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQU1Gh47pj06hjE2Wo4Q2w0CoRDXHWH_cpIuRNvfO55jEXybLdj6X_-3OnuvrY",
-      "image_credit": "Yahoo Tech",
-      "news": [
-        {
-          "url": "https://tech.yahoo.com/videos/ultimate-gaming-phone-iphone-18-170000403.html",
-          "title": "Ultimate Gaming Phone iPhone 18 Pro vs 17 Pro",
-          "publisher": "Yahoo Tech",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQU1Gh47pj06hjE2Wo4Q2w0CoRDXHWH_cpIuRNvfO55jEXybLdj6X_-3OnuvrY"
-        },
-        {
-          "url": "https://adigitalboom.com/guides/iphone-12-vs-iphone-18/",
-          "title": "iPhone 12 vs iPhone 18 Pro: What Changes, What Still Fits",
-          "publisher": "Digital Boom",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvWnFB-pnR6djRseRZArYEZOrVp3Rm27T4DjcNJZj_MStBdBj6ANowCsl-FGw"
-        },
-        {
-          "url": "https://www.phonearena.com/reviews/iPhone-18-vs-iPhone-18-Pro-Expected-differences_id8108",
-          "title": "iPhone 18 vs iPhone 18 Pro: Expected differences",
-          "publisher": "PhoneArena",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzF4L4MuWrz6SHIGHRCzRMxNKRz4eJ6gvqcV74ZiHMp00OqYJWJvpE8AHP4Js"
-        }
-      ]
-    },
-    {
-      "query": "star wars old republic remake",
-      "approx_searches": "200+",
-      "published_at": "2026-12-25T14:30:00Z",
-      "related_news_urls": [
-        "https://www.gamefile.news/p/sabers-ceo-on-kotor-remake-jurassic-park-survival-turok",
-        "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
-        "https://variety.com/2026/gaming/news/star-wars-knights-of-the-old-republic-leak-player-details-1236981651/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6E1lM3YsRQctJ_oRN1IqcVWzvmpEeznVT08t6MPaZF8LjRhC34-GdjWHBAYY",
-      "image_credit": "Game File | Stephen Totilo",
-      "news": [
-        {
-          "url": "https://www.gamefile.news/p/sabers-ceo-on-kotor-remake-jurassic-park-survival-turok",
-          "title": "Saber’s CEO talks unfiltered about Star Wars: Knights of the Old Republic remakes, their mysterious Jurassic Park game and more",
-          "publisher": "Game File | Stephen Totilo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6E1lM3YsRQctJ_oRN1IqcVWzvmpEeznVT08t6MPaZF8LjRhC34-GdjWHBAYY"
-        },
-        {
-          "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
-          "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
-          "publisher": "PC Gamer",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTobY5zpCYyrj2cOJfFbZrdRYXefTHsONUSeXgjUcS-E4B8-J407ojBt8hK8BY"
-        },
-        {
-          "url": "https://variety.com/2026/gaming/news/star-wars-knights-of-the-old-republic-leak-player-details-1236981651/",
-          "title": "‘Star Wars: Knights of the Old Republic’ Remake Team on Player Character Changes, ‘Very Difficult 24 Hours’ Amid Pre-Game Awards Leak",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-txERA2NOoc_WJfFB6hP2ah1m7yMUR1hv-TM7EMOZFzCub525AcuGFPhi0dA"
-        }
-      ]
-    },
-    {
-      "query": "nyc flooding",
-      "approx_searches": "500000+",
-      "published_at": "2026-12-25T14:20:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/24/weather/christmas-winter-storm",
-        "https://www.bbc.com/news/articles/ck055pjm7gyno",
-        "https://gothamist.com/news/wettest-christmas-eve-ever-nyc-shatters-rainfall-record"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLGo9D11t1wFDEcyQq9GlE3HXduWWLyK_CnkJneBGmRcRdLort4EHj6Byf93A",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/24/weather/christmas-winter-storm",
-          "title": "Winter storm derails Christmas plans with flooding and power outages in the Northeast and flight cancellations nationwide",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLGo9D11t1wFDEcyQq9GlE3HXduWWLyK_CnkJneBGmRcRdLort4EHj6Byf93A"
-        },
-        {
-          "url": "https://www.bbc.com/news/articles/ck055pjm7gyno",
-          "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTay_oiS3AmgSFATEWO0rEpQlYhj8IG7C1iLuoliJsoFT1N4_GL2uRmgmQ0Xlo"
-        },
-        {
-          "url": "https://gothamist.com/news/wettest-christmas-eve-ever-nyc-shatters-rainfall-record",
-          "title": "Wettest. Christmas. Eve. Ever: NYC shatters rainfall record",
-          "publisher": "Gothamist",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiXVGLE2KOHpzQiOQIqH97jHuQS22FEu2aC-nqbG7Whnp_SZPk0WW0nKXPdPE"
-        }
-      ]
-    },
-    {
-      "query": "vladimir putin",
-      "approx_searches": "200+",
-      "published_at": "2026-12-25T14:20:00Z",
-      "related_news_urls": [
-        "https://www.themoscowtimes.com/2026/12/25/putin-orders-conscription-of-286-000-new-recruits-in-2027-a812618",
-        "https://breakingthenews.net/Article/Russia-is-drafting-25000-more-citizens-than-in-2026/67838881",
-        "https://meduza.io/en/news/2026/12/25/putin-signs-decree-to-draft-286-000-russians-for-mandatory-military-service-in-2027"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv2iqRSsVweZ-LwFvTspO5mLVg8YifttaHvldUKndXV3cjWGD5DDbU5P44qZ4",
-      "image_credit": "The Moscow Times",
-      "news": [
-        {
-          "url": "https://www.themoscowtimes.com/2026/12/25/putin-orders-conscription-of-286-000-new-recruits-in-2027-a812618",
-          "title": "Putin Orders Conscription of 286,000 New Recruits in 2027",
-          "publisher": "The Moscow Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv2iqRSsVweZ-LwFvTspO5mLVg8YifttaHvldUKndXV3cjWGD5DDbU5P44qZ4"
-        },
-        {
-          "url": "https://breakingthenews.net/Article/Russia-is-drafting-25000-more-citizens-than-in-2026/67838881",
-          "title": "Russia is drafting 25,000 more citizens than in 2026",
-          "publisher": "Breakingthenews.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSRdqT9ke6RGraZuuqt8GGeb43kWgCw3mPIIzwSU-kg4qPU3EZwjexDJ5-ztY"
-        },
-        {
-          "url": "https://meduza.io/en/news/2026/12/25/putin-signs-decree-to-draft-286-000-russians-for-mandatory-military-service-in-2027",
-          "title": "Putin signs decree to draft 286,000 Russians for mandatory military service in 2027",
-          "publisher": "Meduza",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSV3WyJwv1SIscd84BDkzdyQYWktQTX_0_4d04Say1WHqaVkDGqyrBM161x3EM"
-        }
-      ]
-    },
-    {
-      "query": "nfl playoff standings week 16",
+      "query": "jeremy lin",
       "approx_searches": "500+",
-      "published_at": "2026-12-25T14:20:00Z",
+      "published_at": "2026-12-25T20:00:00Z",
       "related_news_urls": [
-        "https://www.nfl.com/news/playoff-clinching-scenarios-for-week-16-of-2026-nfl-season",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
-        "https://sports.yahoo.com/nfl/breaking-news/article/week-16-nfl-playoff-scenarios-broncos-can-lock-down-afc-west-giants-can-clinch-nfc-east-174055909.html"
+        "https://www.nba.com/news/qa-espns-jeremy-lin-danny-green-preview-nba-on-christmas-day-slate",
+        "https://uk.sports.yahoo.com/news/now-part-media-kind-full-182128301.html",
+        "https://www.sportingnews.com/us/nba/news/nosebleeds-broadcast-booth-how-jeremy-lin-found-new-calling-espn/07b01bfc1686cfa9d16737b7"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_e5u5fTzkWj7UhyXl_bHnmAGRcdsotWGT8HJMlKLXV79sNB_m0XJqzikKEk4",
-      "image_credit": "NFL.com",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfIAQHAQauG711M99kv6RjPjM_0GxqBoO40Xx3tiNoaTaPVEm7QsRNP2HO7Xg",
+      "image_credit": "NBA.com",
       "news": [
         {
-          "url": "https://www.nfl.com/news/playoff-clinching-scenarios-for-week-16-of-2026-nfl-season",
-          "title": "Playoff-clinching scenarios for Week 16 of 2026 NFL season",
-          "publisher": "NFL.com",
+          "url": "https://www.nba.com/news/qa-espns-jeremy-lin-danny-green-preview-nba-on-christmas-day-slate",
+          "title": "Q&A: ESPN's Jeremy Lin, Danny Green preview NBA on Christmas Day slate",
+          "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_e5u5fTzkWj7UhyXl_bHnmAGRcdsotWGT8HJMlKLXV79sNB_m0XJqzikKEk4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfIAQHAQauG711M99kv6RjPjM_0GxqBoO40Xx3tiNoaTaPVEm7QsRNP2HO7Xg"
         },
         {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
-          "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKy_k-or9mEcy0zMvNpaAjIJlaBXOIBS1nqq3NKCwY6Hbd9fFkQzfyrgikB14"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/breaking-news/article/week-16-nfl-playoff-scenarios-broncos-can-lock-down-afc-west-giants-can-clinch-nfc-east-174055909.html",
-          "title": "Week 16 NFL playoff scenarios: Broncos can lock down AFC West, Giants can clinch NFC East",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOiuiYyOU6K29Flz__rB3VZR3y3lgZ2-2SmALyi2AnijX1fc_Phw3aIZXgfoE"
-        }
-      ]
-    },
-    {
-      "query": "universal studios",
-      "approx_searches": "500+",
-      "published_at": "2026-12-25T14:20:00Z",
-      "related_news_urls": [
-        "https://www.clickorlando.com/news/local/2026/12/23/emergency-on-incredible-hulk-coaster-at-universal-studios-ends-with-death/",
-        "https://www.wesh.com/article/islands-of-adventure-hulk-coaster-incident/74785292",
-        "https://www.yahoo.com/news/us/article/man-dies-from-medical-emergency-after-riding-universal-orlandos-incredible-hulk-roller-coaster-170030104.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxIGExzntGHpwNm4tblAgnc0C1nDFAjIJs_0OONnrNjdWgX_tCSLMznE--UlI",
-      "image_credit": "WKMG",
-      "news": [
-        {
-          "url": "https://www.clickorlando.com/news/local/2026/12/23/emergency-on-incredible-hulk-coaster-at-universal-studios-ends-with-death/",
-          "title": "Emergency on Incredible Hulk Coaster at Universal Studios ends with death",
-          "publisher": "WKMG",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxIGExzntGHpwNm4tblAgnc0C1nDFAjIJs_0OONnrNjdWgX_tCSLMznE--UlI"
-        },
-        {
-          "url": "https://www.wesh.com/article/islands-of-adventure-hulk-coaster-incident/74785292",
-          "title": "Universal Orlando addresses death of guest who rode The Incredible Hulk Coaster",
-          "publisher": "WESH",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoHNv2NeRWyLrezIOYpz2KPsnUBAtcut5jqfNPUDndZkVreBEjA5M8HwyGjig"
-        },
-        {
-          "url": "https://www.yahoo.com/news/us/article/man-dies-from-medical-emergency-after-riding-universal-orlandos-incredible-hulk-roller-coaster-170030104.html",
-          "title": "Man dies from medical emergency after riding Universal Orlando’s Incredible Hulk roller coaster",
+          "url": "https://uk.sports.yahoo.com/news/now-part-media-kind-full-182128301.html",
+          "title": "\"For me to now be a part of media is kind of this full-circle moment where the game doesn't go without you all telling stories, and upliftin",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxwY9ibR6srjkMknhACZPhKQSB8aBNMijHte6Tr-34mrqOcrI6sGZltakKAkQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjInlGW9WMEIQF1qdqYIzkPNHC_Gp32yg-GJjh8gXo9ABJR4WoXI8M11hP9Bw"
+        },
+        {
+          "url": "https://www.sportingnews.com/us/nba/news/nosebleeds-broadcast-booth-how-jeremy-lin-found-new-calling-espn/07b01bfc1686cfa9d16737b7",
+          "title": "From the nosebleeds to the broadcast booth: Inside Jeremy Lin's 'full-circle moment' at ESPN",
+          "publisher": "Sporting News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSedYJXBcg3vQhPUvlOOECgnCknlFvqMwmjBWMVNl1taBLy7-drX6wr33qqaN0"
         }
       ]
     },
     {
-      "query": "jalen brunson",
+      "query": "jeff simmons",
       "approx_searches": "500+",
-      "published_at": "2026-12-25T14:10:00Z",
+      "published_at": "2026-12-25T20:00:00Z",
       "related_news_urls": [
-        "https://www.hollywoodreporter.com/business/business-news/jalen-brunson-quinta-brunson-chase-freedom-ad-debut-1236782416/",
-        "https://www.adweek.com/creativity/chase-lets-quinta-brunson-steal-jalen-brunsons-3-point-celebration/",
-        "https://bsinews.id/en/chase-brunson-comedy-campaign"
+        "https://www.chicagotribune.com/2026/12/24/jeffery-simmons-chicago-bears-green-bay-packers/",
+        "https://www.usatoday.com/story/sports/nfl/bears/2026/12/20/josh-allen-jeffrey-simmons-trash-talk-thank-you/93321191007/",
+        "https://www.nbcchicago.com/chicago-sports-bears-sox-cubs-bulls-blackhawks/was-saturday-night-a-super-bowl-preview-bears-jeffery-simmons-has-best-response/4031683/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK5TU-09vN9CmT20Ig9juLEPVv4Cm9lDly6996ngPtDEG53UdQoOWylrPweXg",
-      "image_credit": "The Hollywood Reporter",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6AQueuzg0ErVLgfQE_xSqyNwdh6Vl3MbCLZo5Lo9hbxUGTJs2oxBjVkKse_M",
+      "image_credit": "Chicago Tribune",
       "news": [
         {
-          "url": "https://www.hollywoodreporter.com/business/business-news/jalen-brunson-quinta-brunson-chase-freedom-ad-debut-1236782416/",
-          "title": "What Happened When Jalen Brunson Met Quinta Brunson",
-          "publisher": "The Hollywood Reporter",
+          "url": "https://www.chicagotribune.com/2026/12/24/jeffery-simmons-chicago-bears-green-bay-packers/",
+          "title": "In critical closing stretch, Chicago Bears need Jeffery Simmons to be the game wrecker they traded for",
+          "publisher": "Chicago Tribune",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK5TU-09vN9CmT20Ig9juLEPVv4Cm9lDly6996ngPtDEG53UdQoOWylrPweXg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6AQueuzg0ErVLgfQE_xSqyNwdh6Vl3MbCLZo5Lo9hbxUGTJs2oxBjVkKse_M"
         },
         {
-          "url": "https://www.adweek.com/creativity/chase-lets-quinta-brunson-steal-jalen-brunsons-3-point-celebration/",
-          "title": "Chase Lets Quinta Brunson Steal Jalen Brunson’s 3-Point Celebration",
-          "publisher": "ADWEEK",
+          "url": "https://www.usatoday.com/story/sports/nfl/bears/2026/12/20/josh-allen-jeffrey-simmons-trash-talk-thank-you/93321191007/",
+          "title": "Josh Allen's thank you to Bears' star for trash talking was years in making",
+          "publisher": "USA Today",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQl2RXiE3gQDbugLIHKAkdOnZGTtuaQ9tlX2i7mPHQ_7aN0VBIAnwbsMEYUixE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT_gbqrQAhjWQbWPAMvCZCagUBOdROExu8nydul7tceu5DC0kSxolCAKUWVK0"
         },
         {
-          "url": "https://bsinews.id/en/chase-brunson-comedy-campaign",
-          "title": "Chase Brings Jalen Brunson and Quinta Brunson Together",
-          "publisher": "bsinews.id",
+          "url": "https://www.nbcchicago.com/chicago-sports-bears-sox-cubs-bulls-blackhawks/was-saturday-night-a-super-bowl-preview-bears-jeffery-simmons-has-best-response/4031683/",
+          "title": "Was Saturday night a Super Bowl preview? Bears' Jeffery Simmons has best response",
+          "publisher": "NBC 5 Chicago",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEAflcVDZ24yRIic-guRn0fs9XCvd0I9scD739BuCW3tZRlgcUPq_d3BXeuLs"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT41h05Qo2roS5UWwhb37l7uzQjBp0HlA7q5yuWZiSkT74okn4rIk-dhhPSMS8"
         }
       ]
     },
     {
-      "query": "john stamos wife",
-      "approx_searches": "200+",
-      "published_at": "2026-12-25T14:10:00Z",
+      "query": "jordan walsh",
+      "approx_searches": "500+",
+      "published_at": "2026-12-25T19:50:00Z",
       "related_news_urls": [
-        "https://people.com/john-stamos-wife-jokes-that-her-expectations-for-christmas-have-risen-12409454"
+        "https://www.bostonglobe.com/2026/12/24/sports/celtics-charity-work-holidays/",
+        "https://sports.yahoo.com/nba/articles/boston-celtics-forward-sam-hauser-140150356.html",
+        "https://www.aol.com/articles/boston-celtics-forward-sam-hauser-140150000.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtxOpvbQLqS87jPC8IaFkaPwxIMDtDPXZSjXpGw0xpPldA6v1O7BMxd_3vCsA",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8VGkoVKk0f9-yZau1ml9MvTSHEcRdTQ6caPCrNej1Xr7R2JJP4QJwh4cyR6M",
+      "image_credit": "The Boston Globe",
       "news": [
         {
-          "url": "https://people.com/john-stamos-wife-jokes-that-her-expectations-for-christmas-have-risen-12409454",
-          "title": "John Stamos’ Wife Jokes Her ‘Expectations for Christmas Have Risen’ After He Posts Festive Full House Clip",
-          "publisher": "People.com",
+          "url": "https://www.bostonglobe.com/2026/12/24/sports/celtics-charity-work-holidays/",
+          "title": "The Celtics have been doing the right thing a lot lately, and not just on the court",
+          "publisher": "The Boston Globe",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtxOpvbQLqS87jPC8IaFkaPwxIMDtDPXZSjXpGw0xpPldA6v1O7BMxd_3vCsA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8VGkoVKk0f9-yZau1ml9MvTSHEcRdTQ6caPCrNej1Xr7R2JJP4QJwh4cyR6M"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/boston-celtics-forward-sam-hauser-140150356.html",
+          "title": "Boston Celtics forward Sam Hauser on spreading some holiday cheer for local youth",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8CiW5rDpSVnyiFIkDR8YvG-bbL-2A3lPP1zgQWcBAGXK6_eAiGm8npD1vV0c"
+        },
+        {
+          "url": "https://www.aol.com/articles/boston-celtics-forward-sam-hauser-140150000.html",
+          "title": "Boston Celtics forward Sam Hauser on spreading some holiday cheer for local youth",
+          "publisher": "AOL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4uGGxuADaFJRT7xb_Y03ppaWneM0u7MCeloNV7YW6QsIDLosNdOpy4Ik8fSA"
         }
       ]
     },
     {
-      "query": "nocturne episode 10",
-      "approx_searches": "200+",
-      "published_at": "2026-12-25T13:50:00Z",
+      "query": "giannis antetokounmpo",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-25T19:50:00Z",
       "related_news_urls": [
-        "https://decider.com/2026/12/22/nocturne-season-2-release-date-info-lazarus-book-summary/",
-        "https://www.avclub.com/nocturne-recap-season-1-episode-10-no-good-deed",
-        "https://www.indiewire.com/news/general-news/nocturne-finale-stephen-graham-ending-did-jurek-die-1235238577/"
+        "https://bleacherreport.com/articles/25548864-heats-bam-adebayo-opens-working-through-initial-struggles-playing-giannis",
+        "https://sports.yahoo.com/nba/articles/not-easiest-guy-play-nba-185457313.html",
+        "https://allucanheat.com/bam-adebayo-isn-t-letting-heat-s-latest-hot-streak-hide-their-defensive-problems"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1u3B27NsCCZ0L6EgystdVHmM3hYWI54LwbDLelN3jZYRq_SLSz8XodFWY_iU",
-      "image_credit": "Decider",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9cBPqjoaTtWrk4TEDk5FbJITfOhlZp0mUmFvwkmfjjKFjhuKyKwHNklktSMg",
+      "image_credit": "Bleacher Report",
       "news": [
         {
-          "url": "https://decider.com/2026/12/22/nocturne-season-2-release-date-info-lazarus-book-summary/",
-          "title": "‘Nocturne’ Season 2 release date info, ‘Lazarus’ book summary, and more",
-          "publisher": "Decider",
+          "url": "https://bleacherreport.com/articles/25548864-heats-bam-adebayo-opens-working-through-initial-struggles-playing-giannis",
+          "title": "Heat's Bam Adebayo Opens Up on Working Through Initial Struggles Playing with Giannis",
+          "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1u3B27NsCCZ0L6EgystdVHmM3hYWI54LwbDLelN3jZYRq_SLSz8XodFWY_iU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9cBPqjoaTtWrk4TEDk5FbJITfOhlZp0mUmFvwkmfjjKFjhuKyKwHNklktSMg"
         },
         {
-          "url": "https://www.avclub.com/nocturne-recap-season-1-episode-10-no-good-deed",
-          "title": "Nocturne’s fascination with its villain shoots the season finale in the foot",
-          "publisher": "A.V. Club",
+          "url": "https://sports.yahoo.com/nba/articles/not-easiest-guy-play-nba-185457313.html",
+          "title": "‘Not the Easiest Guy To Play With’ — NBA Legend Charles Barkley Urges Giannis Antetokounmpo To ‘Make a Sacrifice’ Amid Heat Star’s Recent Heroics",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSx6H4JsKBDOZ1EbENMXlunNBJbFB74EMrgbX4sw4ox7BTyvjdXVDp-cKRo-bM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWlaBcKxhMhKW91nAHvvfDgdQcsG13SHwGepJdKsKwj5tMPZ-WJStQ0hE9WV8"
         },
         {
-          "url": "https://www.indiewire.com/news/general-news/nocturne-finale-stephen-graham-ending-did-jurek-die-1235238577/",
-          "title": "‘Nocturne’ Bosses and Stephen Graham Break Down the Season 1 Finale: From Jurek’s Ultimate Fate to Jonah’s Touching Reunion",
-          "publisher": "IndieWire",
+          "url": "https://allucanheat.com/bam-adebayo-isn-t-letting-heat-s-latest-hot-streak-hide-their-defensive-problems",
+          "title": "Bam Adebayo isn't letting Heat's latest hot streak Hide their defensive problems",
+          "publisher": "All U Can Heat",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvJdxmSmn8u_UGupMIZc_apZHHAnV2ER4QWrnxA8RMepe5rF1Gkf57IFW8Rx0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDph-KX8b_EDgK8kkJJ9IHdT8d2jOSE44cjTjpxXWrv92qD_VBvbZp_g_NnB0"
+        }
+      ]
+    },
+    {
+      "query": "cairo santos",
+      "approx_searches": "500+",
+      "published_at": "2026-12-25T19:50:00Z",
+      "related_news_urls": [
+        "https://www.profootballrumors.com/2026/12/bears-work-out-kickers-harrison-mevis-matthew-wright",
+        "https://bearswire.usatoday.com/story/sports/nfl/bears/2026/12/22/bears-workout-harrison-mevis-matthew-wright/93353130007/",
+        "https://www.bleachernation.com/bears/2026/12/22/bears-kicker-tryouts/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCFMkviZ65hMwWSzdmGYa07fdJ9DnN3ggIDyo9a6NctwXQFF72ufZAHUfElzQ",
+      "image_credit": "ProFootballRumors.com",
+      "news": [
+        {
+          "url": "https://www.profootballrumors.com/2026/12/bears-work-out-kickers-harrison-mevis-matthew-wright",
+          "title": "Bears Work Out Kickers Harrison Mevis, Matthew Wright",
+          "publisher": "ProFootballRumors.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCFMkviZ65hMwWSzdmGYa07fdJ9DnN3ggIDyo9a6NctwXQFF72ufZAHUfElzQ"
+        },
+        {
+          "url": "https://bearswire.usatoday.com/story/sports/nfl/bears/2026/12/22/bears-workout-harrison-mevis-matthew-wright/93353130007/",
+          "title": "Bears bring in 2 kickers for tryouts",
+          "publisher": "Bears Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToHVjGzqp6JaU84Zyj8NvpmYl0uAjJwl51lrEuzF2xSsAMW5IrGuCZ-7AK6ys"
+        },
+        {
+          "url": "https://www.bleachernation.com/bears/2026/12/22/bears-kicker-tryouts/",
+          "title": "Bears Kick the Tires on 2 Kickers",
+          "publisher": "Bleacher Nation",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAlEo-SqOEdEgfrbgUq4yAq2HVYBnzfkHjXus9mYHm1iSuYaLfteH3f6mqqww"
+        }
+      ]
+    },
+    {
+      "query": "neemias queta",
+      "approx_searches": "500+",
+      "published_at": "2026-12-25T19:50:00Z",
+      "related_news_urls": [
+        "https://www.masslive.com/celtics/2026/12/celtics-centers-unexpected-skill-creates-new-possibilities-for-boston.html",
+        "https://hardwoodhoudini.com/neemias-quetas-3-point-shooting-unlocking-new-layer-celtics",
+        "https://www.fantasypros.com/nba/news/628940/neemias-queta-posts-double-double-wednesday-against-trail-blazers.php"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRlM6t3K_DnYBSvDIiJ8rSD51hy-4JWwHGqkYTQlAptkxHqZyjjRzlyEAXRtA",
+      "image_credit": "MassLive",
+      "news": [
+        {
+          "url": "https://www.masslive.com/celtics/2026/12/celtics-centers-unexpected-skill-creates-new-possibilities-for-boston.html",
+          "title": "Celtics center’s unexpected skill creates new possibilities for Boston",
+          "publisher": "MassLive",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRlM6t3K_DnYBSvDIiJ8rSD51hy-4JWwHGqkYTQlAptkxHqZyjjRzlyEAXRtA"
+        },
+        {
+          "url": "https://hardwoodhoudini.com/neemias-quetas-3-point-shooting-unlocking-new-layer-celtics",
+          "title": "Neemias Queta's 3-point shooting is unlocking a new layer for the Celtics",
+          "publisher": "Hardwood Houdini",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkGvL4JHShydegLiz0sY5Iq1jvlutiN8co-8_ZC8xr9rj9qjAwksJFHvaqmk8"
+        },
+        {
+          "url": "https://www.fantasypros.com/nba/news/628940/neemias-queta-posts-double-double-wednesday-against-trail-blazers.php",
+          "title": "Neemias Queta posts double-double Wednesday against Trail Blazers",
+          "publisher": "FantasyPros",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVbi0lj1vKeHM50iJFe5_jV4GdsgoSWLV1L_XD7F33dbndAGstDUfEgRsGU9w"
+        }
+      ]
+    },
+    {
+      "query": "women's world cup",
+      "approx_searches": "200+",
+      "published_at": "2026-12-25T19:50:00Z",
+      "related_news_urls": [
+        "https://theanalyst.com/articles/womens-world-cup-2027-favourites-early-opta-supercomputer-predictions",
+        "https://equalizersoccer.com/2026/12/16/laulettas-xi-world-cup-draw-thoughts-and-random-nwsl-musings/",
+        "https://sports.yahoo.com/soccer/articles/anyone-sweden-disco-balls-nutmegs-153552257.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhZJ9WVQf_dEwtVYEYlm1skRz70H1ggBzAHuxb0Gf4cvUhjPgrmRl2d59rT8k",
+      "image_credit": "Opta Analyst",
+      "news": [
+        {
+          "url": "https://theanalyst.com/articles/womens-world-cup-2027-favourites-early-opta-supercomputer-predictions",
+          "title": "Who Are the Favourites for the 2027 Women's World Cup? The Early Opta Supercomputer Predictions",
+          "publisher": "Opta Analyst",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhZJ9WVQf_dEwtVYEYlm1skRz70H1ggBzAHuxb0Gf4cvUhjPgrmRl2d59rT8k"
+        },
+        {
+          "url": "https://equalizersoccer.com/2026/12/16/laulettas-xi-world-cup-draw-thoughts-and-random-nwsl-musings/",
+          "title": "Lauletta’s XI: World Cup draw thoughts and random NWSL musings",
+          "publisher": "Equalizer Soccer",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTw6GdDmRMSZbT-U_tRKRaaWt50E0ge2CHBoMtWL1P3iGw3zTbUPcB9oRlnaBw"
+        },
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/anyone-sweden-disco-balls-nutmegs-153552257.html",
+          "title": "Anyone but Sweden - Disco balls, nutmegs and reliving World Cup nightmares at a USWNT draw party in New York City",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3_l9Kb98oeXwPzGHvCRbJDCjFdLM7YPW6kkBLcB0hwsSar_gRd9Ify-rKfF8"
+        }
+      ]
+    },
+    {
+      "query": "jahdae walker",
+      "approx_searches": "200+",
+      "published_at": "2026-12-25T19:50:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/fantasy/football/news/bears-jahdae-walker-records-first-catch-since-week-1/",
+        "https://www.fantasypros.com/nfl/news/627977/jahdae-walker-catches-pass-week-15.php",
+        "https://beargoggleson.com/ben-johnson-may-be-starting-to-trust-jahdae-walker-more-than-zavion-thomas"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM3F3BrG7qR2wSUhGLQ9FcNlGqbd6YhJL37ow8jPvyDXNOndmhIhY_ZVFU_I8",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/fantasy/football/news/bears-jahdae-walker-records-first-catch-since-week-1/",
+          "title": "Bears' Jahdae Walker: Records first catch since Week 1",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM3F3BrG7qR2wSUhGLQ9FcNlGqbd6YhJL37ow8jPvyDXNOndmhIhY_ZVFU_I8"
+        },
+        {
+          "url": "https://www.fantasypros.com/nfl/news/627977/jahdae-walker-catches-pass-week-15.php",
+          "title": "Jahdae Walker catches pass in Week 15",
+          "publisher": "FantasyPros",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVRc31kmPLZCWgF0ElI1i2aNY3L0oHMS_FqWnpkFae183J8jhDKTq3ef77Vl8"
+        },
+        {
+          "url": "https://beargoggleson.com/ben-johnson-may-be-starting-to-trust-jahdae-walker-more-than-zavion-thomas",
+          "title": "Ben Johnson may be starting to trust Jahdae Walker more than Zavion Thomas",
+          "publisher": "Bear Goggles On",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1ycuZjNDPtsaauCh8rQiZhL3BBlkVmyjtxwEKRcPy8UgwR3-z2Az7pLIN8yU"
+        }
+      ]
+    },
+    {
+      "query": "ollie gordon",
+      "approx_searches": "200+",
+      "published_at": "2026-12-25T19:40:00Z",
+      "related_news_urls": [
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/ollie-gordon-ankle-will-be-limited-on-thursday",
+        "https://www.miamiherald.com/sports/article318705941.html",
+        "https://www.thefantasyfootballers.com/news/654835/ollie-gordon-ii-to-be-limited-in-wednesdays-practice/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHXFa4S9ZExi0rTWaca5o6rbslOgVHjFg2L78_uuPwqTipXlmtaJF5KD5W5Lo",
+      "image_credit": "NBC Sports",
+      "news": [
+        {
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/ollie-gordon-ankle-will-be-limited-on-thursday",
+          "title": "Ollie Gordon (ankle) will be limited on Thursday",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHXFa4S9ZExi0rTWaca5o6rbslOgVHjFg2L78_uuPwqTipXlmtaJF5KD5W5Lo"
+        },
+        {
+          "url": "https://www.miamiherald.com/sports/article318705941.html",
+          "title": "Miami Dolphins stable of injured tailbacks expected to play",
+          "publisher": "Miami Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR97_zc5ct31rQ4cKQjlWve6M0LPQBmbfqitLSaX2zSNb1O9Y9gBW9GPNRWMEQ"
+        },
+        {
+          "url": "https://www.thefantasyfootballers.com/news/654835/ollie-gordon-ii-to-be-limited-in-wednesdays-practice/",
+          "title": "Ollie Gordon II To be limited in Wednesday's practice",
+          "publisher": "Fantasy Footballers Podcast",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJeF8GJ3bZ7wYh77iFrn89zxNF23no3v0uVSEXuSgWGpOTZROwJEsGURJaxtc"
+        }
+      ]
+    },
+    {
+      "query": "detención",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-25T19:40:00Z",
+      "related_news_urls": [
+        "https://www.univision.com/noticias/trending/las-politicas-migratorias-de-trump-que-cambiaron-la-vida-de-los-inmigrantes-en-eeuu-este-2026",
+        "https://www.telemundo.com/noticias/noticias-telemundo/inmigracion/video/una-investigacion-revela-que-65-inmigrantes-han-muerto-en-custodia-de-ice-en-el-mandato-de-trump-tmvo13257403",
+        "https://www.laprensa.hn/mundo/detenciones-inmigrantes-permisos-trabajo-migracion-eeuu-NB33018306"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0pfkrEdKwBBpg5lf71qnxm2kmypQMAhBbOuW6vaPQwS85oaZt847Al-ivEpM",
+      "image_credit": "Univision",
+      "news": [
+        {
+          "url": "https://www.univision.com/noticias/trending/las-politicas-migratorias-de-trump-que-cambiaron-la-vida-de-los-inmigrantes-en-eeuu-este-2026",
+          "title": "Las políticas migratorias de Trump que cambiaron la vida de los inmigrantes en EEUU este año",
+          "publisher": "Univision",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0pfkrEdKwBBpg5lf71qnxm2kmypQMAhBbOuW6vaPQwS85oaZt847Al-ivEpM"
+        },
+        {
+          "url": "https://www.telemundo.com/noticias/noticias-telemundo/inmigracion/video/una-investigacion-revela-que-65-inmigrantes-han-muerto-en-custodia-de-ice-en-el-mandato-de-trump-tmvo13257403",
+          "title": "Una investigación revela que 65 inmigrantes han muerto en custodia de ICE en el mandato de Trump",
+          "publisher": "Telemundo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHnfbDzWLeRJxdTmUZ7ul4-VJpUUPDySzqdkvSvTkLi33Atv5cywYxJgNyM0Q"
+        },
+        {
+          "url": "https://www.laprensa.hn/mundo/detenciones-inmigrantes-permisos-trabajo-migracion-eeuu-NB33018306",
+          "title": "Detenciones de inmigrantes con permisos de trabajo marcaron el año migratorio en EE UU",
+          "publisher": "www.laprensa.hn",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_zmU2Uw-LPu1q2hJMql33_S3CO0r3ZIyS-FoSOQYpPtoWAxn6wBxhGv92w0E"
         }
       ]
     }
