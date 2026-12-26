@@ -3,356 +3,340 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-26T00:18:17.658514Z",
+  "checked_at": "2026-12-26T06:19:10.782606Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "khalil shakir",
-      "approx_searches": "50000+",
-      "published_at": "2026-12-26T00:00:00Z",
+      "query": "seth meyers",
+      "approx_searches": "200+",
+      "published_at": "2026-12-26T05:50:00Z",
       "related_news_urls": [
-        "https://www.nfl.com/videos/greg-dortch-s-46-yard-kick-return-gets-bills-into-broncos-territory-in-third-quarter",
-        "https://www.espn.com/nfl/recap/_/gameId/401873138",
-        "https://www.dailynorseman.com/minnesota-vikings-analysis/103244/week-15-observations-still-the-same-minnesota-vikings"
+        "https://www.broadwayworld.com/bwwtv/article/Seth-Meyers-Says-His-Slammed-Fingernail-Has-Become-a-Tattoo-20261223",
+        "https://ew.com/seth-meyers-details-how-he-sustained-bloody-fingernail-injury-12411276",
+        "https://latenighter.com/news/ratings/weekly-ratings-kimmel-nbc-holiday-break/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu2JFxy-IVaatt0n6afLX5s5efN9yUgWgJm0Fb-RI4sAq3POYKsVYsds1jlNc",
-      "image_credit": "NFL.com",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLkofNxnG7ljxgYVZczH75FpxriTRBV0ahNR4LFg2E1xcWxdIOFn63AVTIbuI",
+      "image_credit": "BroadwayWorld",
       "news": [
         {
-          "url": "https://www.nfl.com/videos/greg-dortch-s-46-yard-kick-return-gets-bills-into-broncos-territory-in-third-quarter",
-          "title": "Buffalo Bills wide receiver Greg Dortch’s 46-yard kick return gets Bills into Denver Broncos’ territory in third quarter",
-          "publisher": "NFL.com",
+          "url": "https://www.broadwayworld.com/bwwtv/article/Seth-Meyers-Says-His-Slammed-Fingernail-Has-Become-a-Tattoo-20261223",
+          "title": "Seth Meyers Says His Slammed Fingernail Has Become a 'Tattoo'",
+          "publisher": "BroadwayWorld",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu2JFxy-IVaatt0n6afLX5s5efN9yUgWgJm0Fb-RI4sAq3POYKsVYsds1jlNc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLkofNxnG7ljxgYVZczH75FpxriTRBV0ahNR4LFg2E1xcWxdIOFn63AVTIbuI"
         },
         {
-          "url": "https://www.espn.com/nfl/recap/_/gameId/401873138",
-          "title": "Lions 27-24 Vikings (Dec 20, 2026) Game Recap",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmkCidGPJqmlAC76j0PvoOaLocSZ7IuTQovvTd3H6yEV_0dG4oUghVmmEqz70"
-        },
-        {
-          "url": "https://www.dailynorseman.com/minnesota-vikings-analysis/103244/week-15-observations-still-the-same-minnesota-vikings",
-          "title": "Week 15 Observations: Still the Same",
-          "publisher": "Daily Norseman",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRz_0EQulZUEKiEbrx3ZSEqrn_-qftk0Wo42a2eFp4_NAHjOhbK_TQOy7YWfgA"
-        }
-      ]
-    },
-    {
-      "query": "glen powell",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-26T00:00:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/movies/articles/glen-powell-suits-captain-america-174001996.html",
-        "https://www.tvline.com/2349121/chad-powers-renewed-final-season-3-ending-glen-powell/",
-        "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/361974-chad-powers-a-third-and-final-season-for-glen-powell-on-disney"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9Wkxvmtc9MOaX3DkyvcEj4f3HBnfEpc9jYBoqt7YExOze4mlY9hchS_WmkgA",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/glen-powell-suits-captain-america-174001996.html",
-          "title": "Glen Powell Suits Up As New Captain America For Post-Avengers: Secret Wars MCU Reboot In New Marvel Art",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9Wkxvmtc9MOaX3DkyvcEj4f3HBnfEpc9jYBoqt7YExOze4mlY9hchS_WmkgA"
-        },
-        {
-          "url": "https://www.tvline.com/2349121/chad-powers-renewed-final-season-3-ending-glen-powell/",
-          "title": "Hulu Officially Renews Chad Powers For Third And Final Season",
-          "publisher": "TVLine",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSF8q-ddgRzwgG6Q86l6CislGNJxTkzgK3oIOpYaWNj57Dv1YkIZc4GCL-3fBs"
-        },
-        {
-          "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/361974-chad-powers-a-third-and-final-season-for-glen-powell-on-disney",
-          "title": "Disney+ renews Glen Powell’s comedy Chad Powers for a final season",
-          "publisher": "Sortir à Paris",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIBDG6bhN_8aar4zbV7lLIZlrHzTW2uWJ96YzG4Cj2rsNf7k332xxSPFU77Z0"
-        }
-      ]
-    },
-    {
-      "query": "jean smart",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-26T00:00:00Z",
-      "related_news_urls": [
-        "https://ew.com/inside-the-real-life-romances-of-designing-women-12339221",
-        "https://deadline.com/2026/12/the-family-stone-sequel-wraps-production-1237249187/",
-        "https://www.cinemablend.com/movies/thinking-about-diane-keaton-bts-photos-the-family-stone-sequel"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxfIck0kbKIWnlUTf73X4QGC48TN4XO6iJx6e83aEGe7MXSnrVE5pSb1XfQFE",
-      "image_credit": "Entertainment Weekly",
-      "news": [
-        {
-          "url": "https://ew.com/inside-the-real-life-romances-of-designing-women-12339221",
-          "title": "Inside the real-life love stories behind ‘Designing Women’",
+          "url": "https://ew.com/seth-meyers-details-how-he-sustained-bloody-fingernail-injury-12411276",
+          "title": "Seth Meyers details how he sustained bloody fingernail injury: ‘I’ve fallen in love with it’",
           "publisher": "Entertainment Weekly",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxfIck0kbKIWnlUTf73X4QGC48TN4XO6iJx6e83aEGe7MXSnrVE5pSb1XfQFE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwqhKy6yRnf6EEYcOaktZaxvK9Og0K2yiUYwKGiFVNfNasNGUHs9Gqo-szTTY"
         },
         {
-          "url": "https://deadline.com/2026/12/the-family-stone-sequel-wraps-production-1237249187/",
-          "title": "‘The Family Stone’ Sequel Wraps Production: “A Most Deeply Meaningful Experience”",
-          "publisher": "Deadline",
+          "url": "https://latenighter.com/news/ratings/weekly-ratings-kimmel-nbc-holiday-break/",
+          "title": "Weekly Ratings: Kimmel Leads, NBC Rallies Ahead of Holiday Break",
+          "publisher": "LateNighter",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrfbRAd5Vvxxx56xIfFeotSX16S-tqJJWol4KYFc5gvzbZ04YMlpbgednhmyw"
-        },
-        {
-          "url": "https://www.cinemablend.com/movies/thinking-about-diane-keaton-bts-photos-the-family-stone-sequel",
-          "title": "I Can’t Stop Thinking About Diane Keaton After BTS Photos From The Family Stone Sequel Drop",
-          "publisher": "Cinemablend",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTU4TtWHve1C1czqrCpndvWKaBJUZhC9yJskTCnwP6m8TpsDl7i-nthNi1avek"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqMQceq8voQECWjqdlP6mJO89H3ycHtgAZYniF6XOiJ_Sb8brue7WcLeg1fu4"
         }
       ]
     },
     {
-      "query": "mardi gras 2027",
-      "approx_searches": "500+",
-      "published_at": "2026-12-26T00:00:00Z",
+      "query": "julian strawther",
+      "approx_searches": "200+",
+      "published_at": "2026-12-26T05:30:00Z",
       "related_news_urls": [
-        "https://www.wwltv.com/article/entertainment/events/mardi-gras/new-orleans-2027-mardi-gras-parade-schedule/289-4f9ae16a-571b-4567-b24d-e235ff31303a",
-        "https://newsadvance.com/sports/college/basketball/men/article_b2456e46-8311-54bd-bc07-f18fa5293291.html",
-        "https://pressofatlanticcity.com/article_aae56378-d412-465e-a634-499bc18d0da6.html"
+        "https://www.espn.com/nba/recap/_/gameId/401910168",
+        "https://www.nba.com/watch/video/game-recap-nuggets-126-clippers-88-dec-21",
+        "https://www.denverpost.com/2026/12/21/nuggets-clippers-stats-rui-hachimura-aaron-gordon-kris-dunn/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc04yp-cBiIxJk2MRpiQKplxK5WnzZqNhSb8RS2f9_USQKHXkgopAyZU7Xiyw",
-      "image_credit": "wwltv.com",
-      "news": [
-        {
-          "url": "https://www.wwltv.com/article/entertainment/events/mardi-gras/new-orleans-2027-mardi-gras-parade-schedule/289-4f9ae16a-571b-4567-b24d-e235ff31303a",
-          "title": "New Orleans 2027 Mardi Gras parade schedule",
-          "publisher": "wwltv.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc04yp-cBiIxJk2MRpiQKplxK5WnzZqNhSb8RS2f9_USQKHXkgopAyZU7Xiyw"
-        },
-        {
-          "url": "https://newsadvance.com/sports/college/basketball/men/article_b2456e46-8311-54bd-bc07-f18fa5293291.html",
-          "title": "Tulsa basketball player was arrested at airport. His wife helped deliver a Christmas miracle",
-          "publisher": "Lynchburg News and Advance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNXJ-dgwAwrqBwPBWnIYO5Bh8zUKX-QQqfwW9cUGrUTo1KgFGBKYPZo2OWrQA"
-        },
-        {
-          "url": "https://pressofatlanticcity.com/article_aae56378-d412-465e-a634-499bc18d0da6.html",
-          "title": "From a place to drink beer to film studio: Egg Harbor City's Tower Site history",
-          "publisher": "Press of Atlantic City",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE0vsUGQ-SaEEivBO3U_GPznCMOp7zO49EXPFxcAJDwWQzDXNIq9PM8C8Qrvk"
-        }
-      ]
-    },
-    {
-      "query": "zach allen",
-      "approx_searches": "500+",
-      "published_at": "2026-12-25T23:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50850330/broncos-dt-zach-allen-all-pro-underrated-quarterback-hits",
-        "https://sports.yahoo.com/nfl/articles/zach-allen-league-leader-surprising-030842456.html",
-        "https://heavy.com/sports/nfl/denver-broncos/defensive-tackle-zach-allen-nightmare-decision/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ75kDE06iw08DSUA4oLTEaJ2BKJDCuzp7_dOn1mKd4OVZvmZbUGaD5qIgUkyY",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAJdGHL5ZcTiHaiYjgDDwGb4U9Dp-brtxda1qX4NDJT-g1udgdjMRhUmz3EKo",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/nfl/story/_/id/50850330/broncos-dt-zach-allen-all-pro-underrated-quarterback-hits",
-          "title": "The underrated All-Pro: No one torments quarterbacks like Broncos DT Zach Allen",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910168",
+          "title": "Nuggets 126-88 Clippers (Dec 21, 2026) Game Recap",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ75kDE06iw08DSUA4oLTEaJ2BKJDCuzp7_dOn1mKd4OVZvmZbUGaD5qIgUkyY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAJdGHL5ZcTiHaiYjgDDwGb4U9Dp-brtxda1qX4NDJT-g1udgdjMRhUmz3EKo"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/zach-allen-league-leader-surprising-030842456.html",
-          "title": "Zach Allen Is A League Leader In This Surprising Pass Rush Stat",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.nba.com/watch/video/game-recap-nuggets-126-clippers-88-dec-21",
+          "title": "Game Recap: Nuggets 126, Clippers 88 (Dec. 21)",
+          "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoZVt8rQMUMNQ2V6BDDKOa3wXQRIoDyozsyKycl4nLO7quN_oikKn8rWHUVsk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrB5UnPUnNUiPyHWn6ny3dpmelKahtiDE9ukmwqici-0UqAcz5FvrwO7TK5D4"
         },
         {
-          "url": "https://heavy.com/sports/nfl/denver-broncos/defensive-tackle-zach-allen-nightmare-decision/",
-          "title": "Broncos Star Zach Allen Facing ‘Nightmare’ Postseason Decision",
-          "publisher": "Heavy.com",
+          "url": "https://www.denverpost.com/2026/12/21/nuggets-clippers-stats-rui-hachimura-aaron-gordon-kris-dunn/",
+          "title": "In Nuggets’ first game against Aaron Gordon, ex-Clippers steal the show",
+          "publisher": "The Denver Post",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAXAlLAdW9x1YdcoeBbb7S9mUFYdJ73twrN5W8yKw63cN8Blq-zQmwRaKDcww"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTM2PL3oWlQcAQCY2aQMeyP2vtCzYii-1AKPA4GwNgjfTMur8oAMsZlWuLHGZE"
         }
       ]
     },
     {
-      "query": "nfl officiating packers vs bears",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-25T23:50:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/outkick-sports/nfl-officiating-scrutiny-penalties-missed-calls-shape-packers-bears-outcome",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/refs-give-the-bears-some-christmas-gifts-on-17-play-94-yard-opening-touchdown-drive",
-        "https://www.nbcchicago.com/news/local/xavier-mckinney-picks-up-bizarre-penalty-in-packers-vs-bears-game/4032973/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQk5hPODgDVGsj3YN-g-2fI_aXH8hQ5tNktBJjyPiABKwr_kAfycQH89hQ82ao",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/outkick-sports/nfl-officiating-scrutiny-penalties-missed-calls-shape-packers-bears-outcome",
-          "title": "NFL officiating under scrutiny after penalties and missed calls shape Packers vs Bears outcome",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQk5hPODgDVGsj3YN-g-2fI_aXH8hQ5tNktBJjyPiABKwr_kAfycQH89hQ82ao"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/refs-give-the-bears-some-christmas-gifts-on-17-play-94-yard-opening-touchdown-drive",
-          "title": "Refs give the Bears some Christmas gifts on 17-play, 94-yard opening touchdown drive",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMw2wUwMwvgk6NyMcXEAULPrkK1ZsnyZgL_A_CUYWKlwK5JrrXRzpiUEcJTiA"
-        },
-        {
-          "url": "https://www.nbcchicago.com/news/local/xavier-mckinney-picks-up-bizarre-penalty-in-packers-vs-bears-game/4032973/",
-          "title": "Xavier McKinney picks up bizarre penalty in Packers vs. Bears game",
-          "publisher": "NBC 5 Chicago",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzo_CBbqgzQUHWZI47Kpr8K17NcpApmoWqNG0GjFh8_aezotGH_bFiGQQG6VI"
-        }
-      ]
-    },
-    {
-      "query": "lottery",
-      "approx_searches": "500+",
-      "published_at": "2026-12-25T23:50:00Z",
-      "related_news_urls": [
-        "https://www.newsday.com/long-island/nassau/suffolk-lottery-scratch-off-winner-n58fo995",
-        "https://www.silive.com/lottery/2026/12/ny-lottery-10-million-scratch-off-prize-claimed-in-upstate-new-york.html",
-        "https://greaterlongisland.com/brentwood-5-million-scratch-off-prize/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR05ergHEKurtd2Rb2ZrQjK9g61HxUjJDugfwzAatpbd3nnErFzyhGl88REyIo",
-      "image_credit": "Newsday",
-      "news": [
-        {
-          "url": "https://www.newsday.com/long-island/nassau/suffolk-lottery-scratch-off-winner-n58fo995",
-          "title": "Long Islander wins $5 million in New York Lottery scratch-off",
-          "publisher": "Newsday",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR05ergHEKurtd2Rb2ZrQjK9g61HxUjJDugfwzAatpbd3nnErFzyhGl88REyIo"
-        },
-        {
-          "url": "https://www.silive.com/lottery/2026/12/ny-lottery-10-million-scratch-off-prize-claimed-in-upstate-new-york.html",
-          "title": "N.Y. Lottery: $10 million scratch-off prize claimed in Upstate New York",
-          "publisher": "SILive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQy6voAlQqn3ZFYp--DGFll5L7wsSH0UQDvI7Q47GXzkU56mI5FpoErHrNOSwA"
-        },
-        {
-          "url": "https://greaterlongisland.com/brentwood-5-million-scratch-off-prize/",
-          "title": "Brentwood player claims $5 million scratch-off prize",
-          "publisher": "Greater Long Island",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRepQXmotLD2eA6TaF5DjTepEmWfKpWmua8qTCK-uxS-iJYTFhZH6sOBxjs23I"
-        }
-      ]
-    },
-    {
-      "query": "tyrese maxey",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-25T23:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/sixers-nick-nurse-addresses-tyrese-182025394.html",
-        "https://thesixersense.com/76ers-are-refusing-scrap-backcourt-experiment-that-not-working",
-        "https://www.phillyvoice.com/sixers-news-analysis-nick-nurse-76ers-tyrese-maxey-anfernee-simons-lineup-nba-labaron-philon-jr/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTo0XxsgIaAKBs6rf_WH3cHufCD0KhtLAjk1S6BkeeOGoYG3aeNvSuD4axSVDw",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/sixers-nick-nurse-addresses-tyrese-182025394.html",
-          "title": "Sixers' Nick Nurse addresses Tyrese Maxey-Anfernee Simons lineups",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTo0XxsgIaAKBs6rf_WH3cHufCD0KhtLAjk1S6BkeeOGoYG3aeNvSuD4axSVDw"
-        },
-        {
-          "url": "https://thesixersense.com/76ers-are-refusing-scrap-backcourt-experiment-that-not-working",
-          "title": "76ers are refusing to scrap a backcourt experiment that is not working",
-          "publisher": "The Sixer Sense",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJMjZtx3-SUFZxtycNmpNPg0sV9hO8S1VZ_r-0pYTqPFZ3u3-gXCaN9nqu0q0"
-        },
-        {
-          "url": "https://www.phillyvoice.com/sixers-news-analysis-nick-nurse-76ers-tyrese-maxey-anfernee-simons-lineup-nba-labaron-philon-jr/",
-          "title": "Sixers mailbag: Why Tyrese Maxey and Anfernee Simons play together so often",
-          "publisher": "PhillyVoice",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTpewHjhgrTwFVl_a0KScqr8EYFPpaGMuEyxs2wlNGTlF824ArMenJMJrY-V4"
-        }
-      ]
-    },
-    {
-      "query": "club américa",
-      "approx_searches": "500+",
-      "published_at": "2026-12-25T23:30:00Z",
-      "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17672431/america-remonta-bolsa-valores-bicampeonato-femenil",
-        "https://www.beaumontenterprise.com/sports/article/geyse-ferreira-brilla-con-el-america-que-supera-22594744.php",
-        "https://cnnespanol.cnn.com/2026/12/23/deportes/video/futbol-femenino-mexico-mejor-del-ano"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEsQIL_NpLRY6ZjbBnq_shmJ0xcjG1AAXMn0V_ojRGL7maaczk9GMHh3oxPow",
-      "image_credit": "ESPN Deportes",
-      "news": [
-        {
-          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17672431/america-remonta-bolsa-valores-bicampeonato-femenil",
-          "title": "América, remonta en la bolsa con el bicampeonato femenil",
-          "publisher": "ESPN Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEsQIL_NpLRY6ZjbBnq_shmJ0xcjG1AAXMn0V_ojRGL7maaczk9GMHh3oxPow"
-        },
-        {
-          "url": "https://www.beaumontenterprise.com/sports/article/geyse-ferreira-brilla-con-el-america-que-supera-22594744.php",
-          "title": "Geyse Ferreira brilla con el América, que supera al Monterrey e hila títulos en Liga MX de mujeres",
-          "publisher": "Beaumont Enterprise",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvGJD5RYSQkSj7jmrTUwRJlmOckMFU99cQtkKf1gYgxNlxcRav1LNQY8FNBOI"
-        },
-        {
-          "url": "https://cnnespanol.cnn.com/2026/12/23/deportes/video/futbol-femenino-mexico-mejor-del-ano",
-          "title": "Lo mejor del año del fútbol femenino de México",
-          "publisher": "CNN en Español",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTY4Ut_6GvZ2BpRJlf2eOQTwm9ugF9ixRdAaaRG8KBUBIQye1StBdmMre99Sfg"
-        }
-      ]
-    },
-    {
-      "query": "kate hudson",
+      "query": "martin short",
       "approx_searches": "200+",
-      "published_at": "2026-12-25T23:30:00Z",
+      "published_at": "2026-12-26T05:30:00Z",
       "related_news_urls": [
-        "https://people.com/inside-kate-hudson-family-christmas-traditions-exclusive-12403250",
-        "https://pagesix.com/2026/12/25/celebrity-news/kate-hudson-shares-the-surprisingly-risque-way-her-family-celebrates-christmas/",
-        "https://ew.com/kate-hudson-explains-why-family-will-always-get-little-naked-christmas-12415601"
+        "https://www.allrecipes.com/martin-short-raw-tomatoes-12393119"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDCQJP7ycbSGVO2-Jgw-ahEwId2pD0enicSIfEC6fbAz1agMWs8TuZ9r47ojE",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0oqXIKRh4M6vMl_e6tJufYJHJwue_4ZMLrE0O11KVskd870AEqEMCSXgfZAM",
+      "image_credit": "Allrecipes",
       "news": [
         {
-          "url": "https://people.com/inside-kate-hudson-family-christmas-traditions-exclusive-12403250",
-          "title": "Inside Kate Hudson’s Family Christmas Traditions: ‘We Always Get a Little Naked’ (Exclusive)",
-          "publisher": "People.com",
+          "url": "https://www.allrecipes.com/martin-short-raw-tomatoes-12393119",
+          "title": "The 1 Food Martin Short Refuses to Eat—Even for $10,000",
+          "publisher": "Allrecipes",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDCQJP7ycbSGVO2-Jgw-ahEwId2pD0enicSIfEC6fbAz1agMWs8TuZ9r47ojE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0oqXIKRh4M6vMl_e6tJufYJHJwue_4ZMLrE0O11KVskd870AEqEMCSXgfZAM"
+        }
+      ]
+    },
+    {
+      "query": "charles bassey",
+      "approx_searches": "200+",
+      "published_at": "2026-12-26T05:10:00Z",
+      "related_news_urls": [
+        "https://bluemanhoop.com/steve-kerr-warriors-out-excuses-not-start-charles-bassey",
+        "https://bluemanhoop.com/draymond-green-s-absence-has-made-charles-bassey-vital-warriors-role-even-clearer",
+        "https://bsinews.id/en/warriors-horford-center-struggles-clippers"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUOx_d23B0ZsEyOxftGDLc4QHT-ZPQ6Id86JFjk_TPQhGANwipc-IfFgpEayE",
+      "image_credit": "Blue Man Hoop",
+      "news": [
+        {
+          "url": "https://bluemanhoop.com/steve-kerr-warriors-out-excuses-not-start-charles-bassey",
+          "title": "Steve Kerr and the Warriors are out of excuses not to start Charles Bassey",
+          "publisher": "Blue Man Hoop",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUOx_d23B0ZsEyOxftGDLc4QHT-ZPQ6Id86JFjk_TPQhGANwipc-IfFgpEayE"
         },
         {
-          "url": "https://pagesix.com/2026/12/25/celebrity-news/kate-hudson-shares-the-surprisingly-risque-way-her-family-celebrates-christmas/",
-          "title": "Kate Hudson shares the surprisingly risqué way her family celebrates Christmas",
-          "publisher": "Page Six",
+          "url": "https://bluemanhoop.com/draymond-green-s-absence-has-made-charles-bassey-vital-warriors-role-even-clearer",
+          "title": "Draymond Green's absence has made Charles Bassey's vital Warriors role even clearer",
+          "publisher": "Blue Man Hoop",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2ZGghFHwsss6BkJw7IR9bGLtR6a7UKrISvShjJoY2XkU7b7u1nPB-2gOEzGQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvOWsWVg3OgY5oWpj2vGcFgJwD4m4a5FmiseQdK5IHFZt230gReeCvjdlr0O0"
         },
         {
-          "url": "https://ew.com/kate-hudson-explains-why-family-will-always-get-little-naked-christmas-12415601",
-          "title": "Kate Hudson explains why family will ‘always get a little naked’ on Christmas",
+          "url": "https://bsinews.id/en/warriors-horford-center-struggles-clippers",
+          "title": "Warriors Face Center Problem After Horford Struggles Against Clippers",
+          "publisher": "bsinews.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHKEqmqdJWoUHozX0mdLW2Q3cP3-EPlXWXgh1sHTy5VAiOFCZLDDXasGtJUlY"
+        }
+      ]
+    },
+    {
+      "query": "anya taylor-joy",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-26T05:00:00Z",
+      "related_news_urls": [
+        "https://collider.com/anya-taylor-joy-miniaturist-thrilling-miniseries-perfect-start-to-finish/",
+        "https://cwibc.co.id/en/miniaturist-historical-thriller",
+        "https://peradaban.id/en/anya-taylor-joy-miniaturist-period-drama"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRObNU5iNZEKqsip7eZrdJEOeO6zOdkIyKaYaxfaTDfpbUJ5nHoNdd7_Rs1-MM",
+      "image_credit": "Collider",
+      "news": [
+        {
+          "url": "https://collider.com/anya-taylor-joy-miniaturist-thrilling-miniseries-perfect-start-to-finish/",
+          "title": "Anya Taylor-Joy’s 3-Part Thrilling Miniseries Is Perfect From Start to Finish",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRObNU5iNZEKqsip7eZrdJEOeO6zOdkIyKaYaxfaTDfpbUJ5nHoNdd7_Rs1-MM"
+        },
+        {
+          "url": "https://cwibc.co.id/en/miniaturist-historical-thriller",
+          "title": "Anya Taylor Joy Leads The Miniaturist Historical Thriller",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfJ-v-2U4AJn2hTw0xwIYLtQNMbp6iUxaiQBj8gyJTBybT0yFOjrK3PxxrNEY"
+        },
+        {
+          "url": "https://peradaban.id/en/anya-taylor-joy-miniaturist-period-drama",
+          "title": "Anya Taylor-Joy Leads The Miniaturist Period Drama",
+          "publisher": "Peradaban.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfJ-v-2U4AJn2hTw0xwIYLtQNMbp6iUxaiQBj8gyJTBybT0yFOjrK3PxxrNEY"
+        }
+      ]
+    },
+    {
+      "query": "warriors game today",
+      "approx_searches": "500+",
+      "published_at": "2026-12-26T04:50:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose",
+        "https://www.nba.com/watch/video/game-recap-clippers-114-warriors-109-dec-23",
+        "https://www.hoopsrumors.com/2026/12/western-notes-curry-warriors-flagg-durant.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdCWpAfmVIAdO579VwSKE-P2HaGrzNOlNF3AP3CDW8nld7jvyz2AmwT7rQstc",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose",
+          "title": "Stephen Curry plays through elbow injury as Warriors lose to Clippers",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdCWpAfmVIAdO579VwSKE-P2HaGrzNOlNF3AP3CDW8nld7jvyz2AmwT7rQstc"
+        },
+        {
+          "url": "https://www.nba.com/watch/video/game-recap-clippers-114-warriors-109-dec-23",
+          "title": "Game Recap: Clippers 114, Warriors 109 (Dec. 23)",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyOM8nX-gdaLQDKWrhEiIf7ypPtR2cjzo9DMIwu7U_LABA3hQAjDfLmIgf5JU"
+        },
+        {
+          "url": "https://www.hoopsrumors.com/2026/12/western-notes-curry-warriors-flagg-durant.html",
+          "title": "Western Notes: Curry, Warriors, Flagg, Durant",
+          "publisher": "Hoops Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgD4VneO-UEc3BtVfQIESdtCrcakOZaenBxiLh-Lko1neL8SlQYJfGHj8e6qg"
+        }
+      ]
+    },
+    {
+      "query": "anderson cooper",
+      "approx_searches": "200+",
+      "published_at": "2026-12-26T04:50:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/24/nyregion/andy-cohen-anderson-cooper-new-years-eve.html",
+        "https://www.imdb.com/news/ni66167482/?ref_=nmnw_art_perm",
+        "https://www.cinemablend.com/television/anderson-cooper-andy-cohen-total-snacks-10th-new-years-live-anniversary-pics"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuSMomgvJN28o0DvvfbQ6m3n6yk3OZe2YEXCxAXaBshh_zwZ-ga5ZuHk4P1rU",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/24/nyregion/andy-cohen-anderson-cooper-new-years-eve.html",
+          "title": "Andy Cohen and Anderson Cooper: Still Tipsy on New Year’s Eve",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuSMomgvJN28o0DvvfbQ6m3n6yk3OZe2YEXCxAXaBshh_zwZ-ga5ZuHk4P1rU"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66167482/?ref_=nmnw_art_perm",
+          "title": "New Year’s Eve TV guide: how to watch the ball drop at home",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRH3lJQe0G6n8i9sVz76Jy_u1ogwf_S5sNQK3hGHMpua3y7brs92tWMnYljw_M"
+        },
+        {
+          "url": "https://www.cinemablend.com/television/anderson-cooper-andy-cohen-total-snacks-10th-new-years-live-anniversary-pics",
+          "title": "Pack Your Lunch, Because Anderson Cooper & Andy Cohen Are Total Snacks In 10th New Year's Anni Pics",
+          "publisher": "Cinemablend",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNKzEdlamil4-JRnelq31LDQtS8JiIQXsDT_nH4gy6n0VyM4aEtiaFg2eUUFA"
+        }
+      ]
+    },
+    {
+      "query": "paddy pimblett",
+      "approx_searches": "500+",
+      "published_at": "2026-12-26T04:40:00Z",
+      "related_news_urls": [
+        "https://www.si.com/fannation/mma/news/ufc-s-paddy-pimblett-has-a-new-rival-he-hates-more-than-ilia-topuria",
+        "https://www.mmafighting.com/ufc/525739/arman-tsarukyan-calls-paddy-pimblett-bigger-fight-than-justin-gaethje",
+        "https://bloodyelbow.com/2026/12/24/joe-rogan-calls-for-paddy-pimblett-to-fight-for-ufc-title-next-as-he-suggests-justin-gaethje-retirement/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzzNEbqQvonl0vVUUcDHa4fTksPrSO4GNn9OUUWxqgd1FJgV0F336Gvb17DdY",
+      "image_credit": "Sports Illustrated",
+      "news": [
+        {
+          "url": "https://www.si.com/fannation/mma/news/ufc-s-paddy-pimblett-has-a-new-rival-he-hates-more-than-ilia-topuria",
+          "title": "UFC's Paddy Pimblett Has a New Rival He Hates More Than Ilia Topuria",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzzNEbqQvonl0vVUUcDHa4fTksPrSO4GNn9OUUWxqgd1FJgV0F336Gvb17DdY"
+        },
+        {
+          "url": "https://www.mmafighting.com/ufc/525739/arman-tsarukyan-calls-paddy-pimblett-bigger-fight-than-justin-gaethje",
+          "title": "Arman Tsarukyan calls Paddy Pimblett ‘bigger fight than’ Justin Gaethje",
+          "publisher": "MMA Fighting",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQObo4v3fPoRwn_HMwZqwcTXxcHisfSenGj6Up_rnnJetHH8o4Kks7oMnBaf2Q"
+        },
+        {
+          "url": "https://bloodyelbow.com/2026/12/24/joe-rogan-calls-for-paddy-pimblett-to-fight-for-ufc-title-next-as-he-suggests-justin-gaethje-retirement/",
+          "title": "Joe Rogan calls for Paddy Pimblett to fight for UFC title next as he suggests Justin Gaethje retirement",
+          "publisher": "Bloody Elbow",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSb-PfalxDcAw1g87s0E1hrA0DE0VtrUfIgLMBMbwl1f8oq4JNMQiBBLhIdpos"
+        }
+      ]
+    },
+    {
+      "query": "stephen amell",
+      "approx_searches": "500+",
+      "published_at": "2026-12-26T04:40:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/tv/articles/baywatch-gets-early-premiere-following-200000452.html",
+        "https://collider.com/fox-baywatch-reboot-release-date-january-2027/",
+        "https://ew.com/baywatch-brooks-nader-teases-rivalry-with-stephen-amell-character-12391436"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5kBlhpUzSO9gYfyup71V49M7Y1GaVeWyEH7-LtVZkI7Yr3pCgYTTD7imLcuY",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/baywatch-gets-early-premiere-following-200000452.html",
+          "title": "‘Baywatch’ Gets Early Premiere Following Fox NFL Doubleheader",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5kBlhpUzSO9gYfyup71V49M7Y1GaVeWyEH7-LtVZkI7Yr3pCgYTTD7imLcuY"
+        },
+        {
+          "url": "https://collider.com/fox-baywatch-reboot-release-date-january-2027/",
+          "title": "'Arrow' Star's Reboot of an Iconic '90s Series Officially Arrives in 2 Weeks",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNaELPTU_IiJjpJ7jiVjJ33w6A2XlZN6PApApQupgLeE5SE4bAXMg4lgCGyY0"
+        },
+        {
+          "url": "https://ew.com/baywatch-brooks-nader-teases-rivalry-with-stephen-amell-character-12391436",
+          "title": "Brooks Nader teases rivalry between her character and Stephen Amell’s on Baywatch : ‘Praying on his downfall’",
           "publisher": "Entertainment Weekly",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhkNvvIL7Pd-6cYZ7Y03rOSyXUI1L3D-wGxuvgqrWot8d2d52FGRCWKJcq_Bw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCayMiWG06undeE7XsxX6-_NDiFfyEXAk6N9_KnmEIYgKkUndf6kjTZI7x4CE"
+        }
+      ]
+    },
+    {
+      "query": "iren",
+      "approx_searches": "200+",
+      "published_at": "2026-12-26T04:40:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/santa-claus-rally-sends-iren-114137410.html",
+        "https://www.benzinga.com/trading-ideas/movers/26/12/64432718/why-is-iren-stock-surging-thursday-2",
+        "https://www.quantisnow.com/desk/ryan-holt/ryan-the-hours-sell-the-buildings-bill-2026-12-23"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-NXqG_9IqmbuApUyYnCpqJPFCRp-GkxgC3_Cwt_jxU-s5KijljR43wqGE6p4",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/santa-claus-rally-sends-iren-114137410.html",
+          "title": "Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-NXqG_9IqmbuApUyYnCpqJPFCRp-GkxgC3_Cwt_jxU-s5KijljR43wqGE6p4"
+        },
+        {
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64432718/why-is-iren-stock-surging-thursday-2",
+          "title": "Why Is IREN Stock Surging Thursday?",
+          "publisher": "Benzinga",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkFZDSvF99FTzYbTFBk2N-itWEiiSy-DY_jivkLFYnNvRnBUBQhyvptbHFG6c"
+        },
+        {
+          "url": "https://www.quantisnow.com/desk/ryan-holt/ryan-the-hours-sell-the-buildings-bill-2026-12-23",
+          "title": "The Hours Sell. The Buildings Bill.",
+          "publisher": "Quantisnow",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDwkm2OegyRoKXw9YI71JMoR5u_NK2sPN5ciOYomaiCj_UC4NTsICKmSJLfcw"
         }
       ]
     }
