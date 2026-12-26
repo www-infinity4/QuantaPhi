@@ -71,7 +71,7 @@ function mountedGate(t,payload,{startFails=false,walletMissing=false,walletServi
  const popups=[],calls=[],storage=new Map();
  if(oauthReturn)storage.set('bubbles:oauth-return-note:v1',JSON.stringify({provider:oauthProvider,result:oauthReturn,at:Date.now()}));
  let recoveredGoogle=false,recoveredCloudflare=false,sessionReads=0;
- const host={document:root,QuantaCloudConnection:{resolveDeviceToken:async()=>walletMissing?'':'sq_'+'a'.repeat(40)},
+ const host={document:root,QuantaBrainOwner:{retryWallet:()=>calls.push({path:'brain-recheck'})},QuantaCloudConnection:{resolveDeviceToken:async()=>walletMissing?'':'sq_'+'a'.repeat(40)},
   addEventListener(){},removeEventListener(){},setTimeout:()=>1,clearTimeout(){},
   sessionStorage:{getItem:key=>storage.get(key),setItem:(key,value)=>storage.set(key,value),removeItem:key=>storage.delete(key)},
   open(){const popup={location:{},close(){}};popups.push(popup);return popup;}};
@@ -367,9 +367,9 @@ test('Bubbles chat and Account Connections share the current Google and Cloudfla
  for(const content of [source,accounts,shared])
   assert.match(content,/bubbles-connections\.mjs\?v=20261106-google-multi-cloudflare-full8/);
  for(const content of [source,html])
-  assert.match(content,/bubbles-signin-gate\.mjs\?v=20261106-google-multi-cloudflare-full8/);
+  assert.match(content,/bubbles-signin-gate\.mjs\?v=20261225-owner-retry1/);
  assert.match(gate,/bubbles-connections-gate\.mjs\?v=20261106-google-multi-cloudflare-full8/);
- assert.match(html,/bubbles-ai\.js\?v=20261205-watson-owner34/);
+ assert.match(html,/bubbles-ai\.js\?v=20261225-owner-retry1/);
 });
 
 test('Cloudflare account list is authoritative for a verified wallet if the permission gate returns stale connection state',()=>{
@@ -521,4 +521,16 @@ test('failed optional provider callback never labels a verified Bubbles wallet u
  assert.equal(ui.get('bubblesSigninGate').dataset.ready,'false');
  assert.equal(ui.get('bubblesSigninGate').hidden,true);
  assert.equal(ui.calls.some(c=>c.path==='/start'),false);
+});
+
+test('page and inline sign-in retries check Brain independently without enabling a grant',async t=>{
+ for(const chat of [false,true]){
+  const ui=mountedGate(t,{ok:true,walletVerified:false},{chat,walletMissing:true});
+  await new Promise(setImmediate);
+  const retry=ui.get(chat?'chatBubblesRetrySignInCheck':'bubblesRetrySignInCheck');
+  retry.listeners.click();
+  await new Promise(setImmediate);
+  assert.equal(ui.calls.filter(c=>c.path==='brain-recheck').length,1);
+  assert.equal(ui.calls.some(c=>c.path==='/start'||c.path.includes('permission')),false);
+ }
 });

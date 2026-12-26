@@ -321,5 +321,6 @@ body.oracle-octaves-page .bubbles-wallet-asset{
 body.oracle-octaves-page .bubbles-wallet-asset :is(small,strong){color:#312722}
 @media(max-width:640px){
   body.oracle-octaves-page .bubbles-chatgpt-entry:not([hidden]){padding:8px}
-  body.oracle-octaves-page .bubbles-chatgpt-entry p{display:none}
+  body.oracle-octaves-page .bubbles-chatgpt-entry p:not([role=status]){display:none}
+  body.oracle-octaves-page .bubbles-chatgpt-entry p[role=status]{flex:0 1 auto;overflow-wrap:anywhere}
 }

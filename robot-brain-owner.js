@@ -89,7 +89,9 @@ const check={bridge:'pending',credential:'pending',server:'pending',reason:'chec
 async function walletIdentity(){
  try{
   const bridge=window.QuantaCloudConnection;
-  if(bridge?.ready)await boundedOwnerWait(()=>bridge.ready,10000);
+  // A selected device proof can go straight to Brain while the optional
+  // cross-site wallet link is still waiting for storage access.
+  if(bridge?.ready&&bridge.hasCredential?.()!==true)await boundedOwnerWait(()=>bridge.ready,10000);
   check.bridge=bridge?'ready':'missing';
   let token=bridge?.resolveDeviceToken?await boundedOwnerWait(()=>bridge.resolveDeviceToken(),10000):'';
   if(!token){try{token=new window.InfinityCloudWallet({appName:document.title}).token()}catch{}}
@@ -99,13 +101,18 @@ async function walletIdentity(){
   // The server confirms the session against the private Unified Wallet service.
   const response=await ownerFetch(SESSION,{method:'POST',headers:{Authorization:'Bearer '+token},cache:'no-store'},15000);
   if(response.status===404||response.status===401||response.status===403){
-   check.server='rejected';check.reason='wallet-not-linked';return {state:'not-linked'};
+   let reason='';
+   try{reason=(await boundedOwnerWait(()=>response.json(),2500))?.error}catch{}
+   check.server='rejected';
+   check.reason=reason==='wallet_connection_required'?'wallet-proof-required':
+    reason==='wallet_not_verified'?'wallet-not-verified':'wallet-not-linked';
+   return {state:'not-linked'};
   }
   if(!response.ok){
    check.server='unreachable';check.reason='brain-response-'+response.status;return {state:'unreachable'};
   }
   const body=await boundedOwnerWait(()=>response.json(),10000);
-  if(!body?.ok||!/^rb_[a-f0-9]{64}$/.test(body.token||'')||Number(body.expiresAt)<=Date.now()){
+  if(!body?.ok||!/^rb_[a-f0-9]{64}$/.test(body.token||'')||!Number.isFinite(body.expiresAt)||body.expiresAt<=Date.now()){
    check.server='unreachable';check.reason='invalid-brain-session';return {state:'unreachable'};
   }
   check.server='verified';check.reason='verified';
@@ -115,7 +122,10 @@ async function walletIdentity(){
 let resolveReady;
 const ready=new Promise(resolve=>{resolveReady=resolve});
 window.QuantaBrainOwner={ready,verify,walletIdentity,
- currentHeaders:()=>verifiedHeaders&&host?.dataset?.state==='verified'?verifiedHeaders:null,
+ currentHeaders:()=>{
+  if(verifiedSource==='wallet'&&Date.now()>=walletExpiry)expireWallet();
+  return verifiedHeaders&&host?.dataset?.state==='verified'?verifiedHeaders:null;
+ },
  diagnostics:()=>({
  bridge:check.bridge,credential:check.credential,server:check.server,reason:check.reason,
  owner:typeof document!=='undefined'&&document.getElementById?.('robotBrainOwner')?.dataset?.state==='verified'?'verified':'not-verified'
@@ -124,31 +134,53 @@ window.QuantaBrainOwner={ready,verify,walletIdentity,
 if(typeof document==='undefined')return;
 const host=document.getElementById('robotBrainOwner');
 const node=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
+let retryPending=false,walletRevision=0,renewRevision=0,walletExpiry=0,expiryTimer=null;
 let busy=false,pairingInFlight=false,retryTimer=null,renewTimer=null,verifiedHeaders=null,verifiedSource='';
 const later=(fn,ms)=>{clearTimeout(retryTimer);retryTimer=setTimeout(fn,ms)};
 
+function expireWallet(){
+ if(verifiedSource!=='wallet')return;
+ lockWallet();
+ void retryWallet();
+}
+function scheduleWallet(expiresAt){
+ walletExpiry=expiresAt;
+ clearTimeout(renewTimer);clearTimeout(expiryTimer);
+ const remaining=expiresAt-Date.now();
+ renewTimer=setTimeout(renewWallet,Math.max(10000,Math.min(15*60*1000,remaining-60000)));
+ expiryTimer=setTimeout(expireWallet,Math.max(0,remaining));
+}
 async function renewWallet(){
  if(verifiedSource!=='wallet')return;
+ const revision=++renewRevision;
+ const headers=verifiedHeaders;
  const result=await walletIdentity();
+ if(revision!==renewRevision||verifiedSource!=='wallet'||headers!==verifiedHeaders)return;
  if(result.state==='verified'){
   // Mutate the same header object captured by the two Brain components.
   verifiedHeaders.Authorization=result.headers.Authorization;
-  const delay=Math.max(10000,Math.min(15*60*1000,result.expiresAt-Date.now()-60000));
-  clearTimeout(renewTimer);renewTimer=setTimeout(renewWallet,delay);
+  scheduleWallet(result.expiresAt);
  }else if(result.state==='no-wallet'||result.state==='not-linked'){
   // Lock owner-only operations without reloading and destroying the live chat.
   // A missing/rejected wallet is not evidence that Cloudflare OAuth expired.
-  clearTimeout(renewTimer);
-  verifiedHeaders=null;verifiedSource='';
-  host.dataset.state='locked';
+  lockWallet();
   form(result.state==='no-wallet'?
    'Your wallet session is unavailable. Bubbles chat remains open; reconnect the existing wallet for owner-only work.':
    'The Brain could not verify this wallet as its owner. Owner tools are paused; your chat is preserved.');
-  window.dispatchEvent?.(new Event('bubbles:owner-lost'));
   later(()=>start(),30000);
  }else{
   clearTimeout(renewTimer);renewTimer=setTimeout(renewWallet,30000);
  }
+}
+function lockWallet(){
+ if(verifiedSource!=='wallet')return;
+ ++renewRevision;
+ clearTimeout(renewTimer);clearTimeout(expiryTimer);
+ // Clear the same object captured by the existing Brain clients.
+ verifiedHeaders.Authorization='';
+ verifiedHeaders=null;verifiedSource='';walletExpiry=0;
+ host.dataset.state='locked';
+ window.dispatchEvent?.(new Event('bubbles:owner-lost'));
 }
 function unlocked(headers,token,source,expiresAt){
  clearTimeout(retryTimer);
@@ -168,12 +200,15 @@ function unlocked(headers,token,source,expiresAt){
   bar.append(copy,lock,status);
  }
  host.replaceChildren(bar);
- resolveReady(headers);
+ if(source==='wallet')scheduleWallet(expiresAt);
+ // Two legacy Brain components retain the first ready result. Expose only
+ // the current verified wallet proof there, never revive a retired snapshot.
+ resolveReady(source==='wallet'?Object.freeze({
+  get Authorization(){
+   return verifiedSource==='wallet'&&Date.now()<walletExpiry?verifiedHeaders?.Authorization||'':'';
+  }
+ }):headers);
  window.dispatchEvent?.(new Event('bubbles:owner-restored'));
- if(source==='wallet'){
-  const delay=Math.max(10000,Math.min(15*60*1000,expiresAt-Date.now()-60000));
-  clearTimeout(renewTimer);renewTimer=setTimeout(renewWallet,delay);
- }
 }
 // The Android WebView cannot silently inherit Chrome's authenticated cookies.
 // Let its first-party chat redeem an explicitly supplied, short-lived owner
@@ -221,6 +256,17 @@ function form(message){
  recover.href='/wallet-recovery.html?return=robot-brain&verify=1';
  recover.style.cssText='display:inline-block;text-align:center;background:#5e2795;color:#fff;padding:12px 16px;min-height:44px;box-sizing:border-box;border-radius:12px;font-weight:700;text-decoration:none';
  actions.append(recover);
+ if(document.getElementById('bubblesChatGPTTopAccess')){
+  recover.href='/wallet-recovery.html?signin=starquest&returnTo=/bubbles.html';
+  recover.textContent='Sign in with your existing wallet';
+  const retry=node('button','Check wallet again','rbo-recover');
+  retry.type='button';
+  retry.addEventListener('click',async()=>{
+   retry.disabled=true;
+   try{await retryWallet()}finally{retry.disabled=false}
+  });
+  actions.prepend(retry);
+ }
  const explanation=node('p','Your existing wallet is checked automatically when the page opens. If the browser credential was deleted, recover the original account; a native Bubbles APK may retain a previously verified wallet separately. No new wallet is created.');
  explanation.className='rbo-recovery-help';
  host.replaceChildren(actions,explanation,details);
@@ -228,30 +274,57 @@ function form(message){
 async function start(attempt=0){
  if(!host||host.dataset.state==='verified'||busy)return;
  busy=true;
+ clearTimeout(retryTimer);
+ const revision=walletRevision;
+ const superseded=()=>revision!==walletRevision||host.dataset.state==='verified';
  try{
   const wallet=await walletIdentity();
+  if(superseded())return;
   if(wallet.state==='verified'){unlocked(wallet.headers,null,'wallet',wallet.expiresAt);return}
   const token=await readToken();
+  if(superseded())return;
   if(token){
    const existing=await verify(token);
+   if(superseded())return;
    if(existing.state==='verified'){unlocked(existing.headers,token,'key');return}
    if(existing.state==='unreachable'&&wallet.state!=='not-linked'){const wait=RETRY_MS[Math.min(attempt,RETRY_MS.length-1)];form('Brain is temporarily unreachable. Retrying automatically.');later(()=>start(attempt+1),wait);return}
   }
-  if(wallet.state==='not-linked')form('Your Unified Wallet was recognized, but has not yet been securely linked as Robot Brain\'s owner account. Nothing has been unlocked for another wallet.');
+  if(wallet.state==='not-linked'&&check.reason==='wallet-proof-required')form('Brain did not receive a usable wallet sign-in. Reconnect your existing wallet and check again.');
+  else if(wallet.state==='not-linked'&&check.reason==='wallet-not-verified')form('The wallet service could not verify this device. Sign in again with the existing account.');
+  else if(wallet.state==='not-linked')form('Your Unified Wallet was recognized, but has not yet been securely linked as Robot Brain\'s owner account. Nothing has been unlocked for another wallet.');
   else if(wallet.state==='no-wallet')form('Connect your existing Unified Wallet on QuantaPhi; Robot Brain will check it automatically.');
   else{
    const wait=RETRY_MS[Math.min(attempt,RETRY_MS.length-1)];
    form('Wallet verification is temporarily unavailable. Retrying automatically.');
    later(()=>start(attempt+1),wait);
   }
- }finally{busy=false}
+ }finally{
+  busy=false;
+  if(retryPending){retryPending=false;void start()}
+ }
+}
+function retryWallet(){
+ if(!host||host.dataset.state==='verified')return;
+ if(busy){retryPending=true;return}
+ return start();
+}
+function walletChanged(){
+ ++walletRevision;
+ lockWallet();
+ return retryWallet();
 }
 if(host){
+ window.QuantaBrainOwner.retryWallet=retryWallet;
+ window.QuantaBrainOwner.recheckWallet=walletChanged;
  start();
- const retry=()=>{if(host.dataset.state!=='verified')start()};
- document.addEventListener('starquest:ledger-connected',retry);
- document.addEventListener('starquest:auth-changed',()=>{if(verifiedSource==='wallet')renewWallet();else retry()});
- window.addEventListener('infinity:wallet-state',retry);
- document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&verifiedSource==='wallet')renewWallet();else retry()});
+ document.addEventListener('starquest:ledger-connected',retryWallet);
+ document.addEventListener('starquest:auth-changed',walletChanged);
+ window.addEventListener('infinity:wallet-state',retryWallet);
+ window.addEventListener('storage',event=>{
+  if(event.key===null||event.key==='starquest_session'||event.key?.startsWith('starquest_ledger_device_v1:'))void walletChanged();
+ });
+ const resume=()=>verifiedSource==='wallet'?renewWallet():retryWallet();
+ window.addEventListener('pageshow',event=>{if(event.persisted)void resume()});
+ document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')void resume()});
 }else readToken().then(verify).then(r=>{if(r.state==='verified')resolveReady(r.headers)});
 })();
