@@ -53,7 +53,7 @@ test('public Free AI answers through the deployed Bubbles gateway', {
  skip: process.env.BUBBLES_FREE_LIVE !== '1' && process.env.GITHUB_HEAD_REF !== 'test/bubbles-free-acceptance-1907',
  timeout: 45000
 },async t=>{
- const site=await fetch('https://quantaphi.org/bubbles-ai.js?v=20261205-watson-owner34',{signal:AbortSignal.timeout(10000)});
+ const site=await fetch('https://quantaphi.org/bubbles-ai.js?v=20261225-owner-retry1',{signal:AbortSignal.timeout(10000)});
  const panel=site.ok && (await site.text()).includes('/v1/free-text');
  t.diagnostic('QuantaPhi Free AI panel present: '+panel+' HTTP '+site.status);
  const res=await fetch('https://bubbles-tools.marvaseater.workers.dev/v1/free-text',{

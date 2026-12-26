@@ -1076,7 +1076,7 @@ async function checkPanelGate(){
  syncOwnerIdentity();
  chatGateLoading=true;
  try{
-  const {mountBubblesSigninGate}=await import('/bubbles-signin-gate.mjs?v=20261106-google-multi-cloudflare-full8');
+  const {mountBubblesSigninGate}=await import('/bubbles-signin-gate.mjs?v=20261225-owner-retry1');
   chatGateMounted=!!mountBubblesSigninGate({root:document,host:window,prefix:'chat'});
   if(!chatGateMounted)throw Error('signin_gate_mount_failed');
  }catch{
@@ -1681,21 +1681,29 @@ if(!embedded){
  }
  const grantBridge=async()=>{
   if(quickButton.disabled)return;
-  approvalRevision++;
+  const revision=++approvalRevision;
   quickButton.disabled=true;
   if(topButton)topButton.disabled=true;
   approvalStatus.textContent=quickState.textContent='Checking your five-day approval…';
   try{
    const view=await loadBrowser();
+   if(revision!==approvalRevision)return;
    const saved=await view.approveChatGPT();
+   if(revision!==approvalRevision)return;
    if(!saved?.enabled)throw Error('Cloudflare did not confirm the approval.');
    const current=await view.checkChatGPT();
-   showVerifiedApproval(current);
+   if(revision===approvalRevision)showVerifiedApproval(current);
   }catch(error){
-   showApproval('Could not verify ChatGPT access. '+String(error?.message||error).slice(0,150));
+   if(revision!==approvalRevision)return;
+   if(error?.message==='owner_authorization_required'){
+    showApproval('Rechecking Brain sign-in. Tap Allow again after verification.');
+    // Recheck identity only. Never replay an enable after a failed request.
+    await window.QuantaBrainOwner?.recheckWallet?.();
+   }else showApproval('Could not confirm five-day access. Check your wallet connection and try again.');
   }finally{
    quickButton.disabled=false;
    if(topButton)topButton.disabled=false;
+   if(revision!==approvalRevision&&ownerReady)void refreshApproval();
   }
  };
  quickButton.addEventListener('click',()=>void grantBridge());
@@ -1703,12 +1711,19 @@ if(!embedded){
   // An event or query flag is NOT a verified owner session. The backend
   // independently enforces owner credentials and active consent on POST.
   void verifiedOwnerHeaders().then(headers=>{
-   if(!headers?.Authorization)return;
+   if(!headers?.Authorization||!ownerReady||ownerHeaders!==headers)return;
    quick.hidden=false;quick.style.display='';
    const top=topButton?.closest?.('.bubbles-chatgpt-entry');
    if(top){top.hidden=false;top.style.display='';}
   }).catch(()=>{});
  };
+ window.addEventListener('bubbles:owner-lost',()=>{
+  ++approvalRevision;
+  showApproval('Verify your owner session to check ChatGPT access.');
+  quick.hidden=true;quick.style.display='none';
+  const top=topButton?.closest?.('.bubbles-chatgpt-entry');
+  if(top){top.hidden=true;top.style.display='none';}
+ });
  window.addEventListener('bubbles:owner-ready',revealVerifiedOwnerGPT);
  if(window.QuantaBrainOwner?.ready)void window.QuantaBrainOwner.ready.then(headers=>{
   if(headers?.Authorization)revealVerifiedOwnerGPT();
@@ -4565,7 +4580,7 @@ window.addEventListener('bubbles:owner-lost',()=>{
  ownerMode.textContent='Owner session needs verification · chat and history remain available.';
  workButton.hidden=true;
  workStatus.textContent='Owner-only operations paused. Reconnect the existing wallet; Cloudflare sign-in is separate.';
- if(chatGate){chatGate.dataset.ownerVerified='false';chatGate.hidden=true;}
+ if(chatGate){chatGate.dataset.ownerVerified='false';chatGate.hidden=false;}
 });
 window.addEventListener('bubbles:owner-restored',()=>void connectOwner());
 // Two Red macro sectors share an authenticated, purpose-scoped channel.

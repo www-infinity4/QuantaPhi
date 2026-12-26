@@ -294,7 +294,11 @@ export function mountBubblesSigninGate({root=document,host=window,prefix=''}={})
    }
   });
  }
- if(retry)retry.addEventListener('click',()=>void refresh());
+ if(retry)retry.addEventListener('click',()=>{
+  // Provider status cannot establish Brain ownership. Retry both independent checks.
+  void host.QuantaBrainOwner?.retryWallet?.();
+  void refresh();
+ });
  if(cancel)cancel.addEventListener('click',()=>{
   client.cancelConnect();oauthInProgress=false;
   setStatus('Sign-in cancelled. You can try again.');updateButtons();
