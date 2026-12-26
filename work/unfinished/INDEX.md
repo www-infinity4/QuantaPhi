@@ -2,6 +2,7 @@
 
 Read [README](README.md) and root [AGENTS.md](../../AGENTS.md) before editing code. Entries below are routing pointers, **not** verified current percent-complete estimates. Each ticket's issue comments and latest exact-head PR/CI are authoritative. Agents must verify and update after each work session.
 | Project | Canonical issue | Linked source | Dot | Progress | Sessions spent / remaining | Next verified action |
+| Bubbles Independent AI · Script 141 | [#1907](https://github.com/www-infinity4/QuantaPhi/issues/1907) | [Local recall and recovery](TICKET-1907-LOCAL-141.md) | 🔵 | 60% estimated for this slice | 1 / 1–2 | Verify the private phone snapshot and comprehension checks |
 | Infinity Photos | [#2347](https://github.com/www-infinity4/QuantaPhi/issues/2347) | [TICKET-2347](TICKET-2347.md) | 🟡 | 40% estimated | 1 / 2–5 | Verify gallery on Android |
 | Element Discovery Tree | [#2343](https://github.com/www-infinity4/QuantaPhi/issues/2343) | [TICKET-2343](TICKET-2343.md) | 🟡 | 75% estimated | 2 / 0–1 | Verify public vanadium comparison |
 | Creator feed | [#2274](https://github.com/www-infinity4/QuantaPhi/issues/2274) | [TICKET-2274](TICKET-2274.md) | 🟠 | 50% estimated | 3 / 2–4 | Verify saved channel coverage |
