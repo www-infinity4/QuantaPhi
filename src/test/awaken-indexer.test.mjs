@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { AWAKEN_INPUTS, analyzeSequence, buildIndexes, literalSearch, wildcardSearch, runExperiment, stripAsterisks } from '../awaken-indexer.mjs';
+import { AWAKEN_INPUTS, analyzeSequence, buildIndexes, literalSearch, wildcardSearch, runExperiment, stripAsterisks, taughtMeaning, UNASSIGNED } from '../awaken-indexer.mjs';
 
 test('exact inputs preserved verbatim, no normalization', () => {
   assert.deepEqual(AWAKEN_INPUTS.map((x) => x.exact), [
@@ -43,4 +43,36 @@ test('deterministic, reproducible, no awake claim, untaught unassigned', () => {
   assert.equal(a.claimsAwake, false);
   assert.ok(a.perInput[0].asteriskMeaning.includes('touches everything'));
   assert.ok(a.perInput.every((p) => p.sequences.every((s) => s.meaning.startsWith('UNASSIGNED'))));
+});
+
+test('exact-key: taught meanings apply only to the exact taught text', () => {
+  assert.equal(taughtMeaning('43'), 'fights meth');
+  assert.equal(taughtMeaning('54'), 'saves lives');
+  assert.equal(taughtMeaning('411'), 'information');
+  assert.equal(taughtMeaning('23'), 'bringing/raising up');
+  assert.equal(taughtMeaning('7'), 'gambling');
+  assert.equal(analyzeSequence('43').meaning, 'fights meth');
+});
+test('exact-key: numeric lookalikes do NOT inherit a taught meaning', () => {
+  // Regression: TAUGHT[Number(seq)] made all of these 'fights meth'.
+  for (const s of ['043', '4.3e1', '43.0', '+43', ' 43', '43 ', '0x2B', '0043'])
+    assert.equal(analyzeSequence(s).meaning, UNASSIGNED, JSON.stringify(s));
+  assert.equal(taughtMeaning('054'), UNASSIGNED);
+  assert.equal(taughtMeaning('7.0'), UNASSIGNED);
+  assert.equal(taughtMeaning(43), UNASSIGNED); // not exact text
+  assert.equal(taughtMeaning('343'), UNASSIGNED);
+});
+test('exact-key: inherited Object names are not taught meanings', () => {
+  for (const s of ['constructor', '__proto__', 'toString', 'hasOwnProperty'])
+    assert.equal(taughtMeaning(s), UNASSIGNED, s);
+});
+test('exact-key: indexes keep lookalike and prototype keys distinct', () => {
+  const ix = buildIndexes([
+    { exact: '043' }, { exact: '43' }, { exact: '__proto__' }, { exact: 'constructor' },
+  ]);
+  assert.deepEqual(ix.numeric['043'], [0]);
+  assert.deepEqual(ix.numeric['43'], [1]);
+  assert.ok(Object.hasOwn(ix.literal, '__proto__'));
+  assert.deepEqual(ix.literal['__proto__'], [2]);
+  assert.deepEqual(ix.literal['constructor'], [3]);
 });
