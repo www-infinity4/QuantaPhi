@@ -108,7 +108,7 @@ const bounded=(work,ms)=>{
 export async function runReadAgent({question,input='',plan,invoke,now=Date.now,maxSteps=4,deadlineMs=60000,onEmpty=()=>{}}){
  const started=now(),observations=[],seen=new Set();let stopReason='round_limit';
  const remaining=()=>deadlineMs-(now()-started);
- for(let round=0;round<3&&observations.length<maxSteps;round++){
+ for(let round=0;round<4&&observations.length<maxSteps;round++){
   if(remaining()<=0){stopReason='deadline';break;}
   let result;
   try{result=await bounded(plan({pacing:{round,budgetMs:Math.min(15000,remaining())},messages:[
@@ -124,7 +124,9 @@ export async function runReadAgent({question,input='',plan,invoke,now=Date.now,m
   const calls=envelope(result);
   if(!Array.isArray(calls)||!calls.length){stopReason='model_finished';break;}
   let progressed=false;
-  for(const call of calls.slice(0,maxSteps-observations.length)){
+  // Invalid or repeated suggestions must not consume the last execution slot.
+  for(const call of calls.slice(0,4)){
+   if(observations.length>=maxSteps)break;
    let step;
    try{const raw=call?.function?.arguments??call?.arguments;step=validateReadStep(call?.function?.name||call?.name,typeof raw==='string'?JSON.parse(raw):raw,question,observations);}
    catch{stopReason='invalid_step';continue;}

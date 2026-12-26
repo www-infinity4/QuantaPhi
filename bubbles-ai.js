@@ -121,7 +121,20 @@ async function bubblesFetch(url,options={},timeoutMs=15000){
  },timeoutMs);});
  try{return await Promise.race([deadline,(async()=>{
   if(typeof AI==='string'&&url===AI&&typeof options.body==='string'&&window.QuantaCloudConnection){
-   try{const body=JSON.parse(options.body);if(!body.image){if(!body.requestId)body.requestId=crypto.randomUUID();const walletToken=await Promise.race([Promise.resolve(window.QuantaCloudConnection.resolveDeviceToken?.()),new Promise(resolve=>setTimeout(resolve,500))]);if(walletToken)options={...options,body:JSON.stringify({...body,walletToken})};}}catch{}
+   let walletTimer;
+   try{
+    const body=JSON.parse(options.body);
+    if(!body.image){
+     if(!body.requestId)body.requestId=crypto.randomUUID();
+     const walletToken=await Promise.race([
+      Promise.resolve(window.QuantaCloudConnection.resolveDeviceToken?.()),
+      new Promise(resolve=>{walletTimer=setTimeout(resolve,Math.min(5500,timeoutMs/2))})
+     ]);
+     if(walletToken)body.walletToken=walletToken;
+     options={...options,body:JSON.stringify(body)};
+    }
+   }catch{/* Wallet recovery must not prevent a public reply. */}
+   finally{clearTimeout(walletTimer)}
   }
   const response=await fetch(url,{...options,signal:controller.signal});
   // Browser Response supplies arrayBuffer(). Test transports may implement only json().
@@ -2641,7 +2654,14 @@ function describeBubblesToolOutcome(json,answer){
   needs_input:'The tool needs more information before it can run.',
   partial:'The tool result is partial; further verification is needed.'
  };
- const note=explanations[state]||(incomplete?'The tool returned data, but the requested explanation or outcome remains incomplete.':'');
+ const reason=json.receipt.stopReason;
+ const diagnostic=json.receipt.tool==='agent.read_sequence'&&(incomplete||state==='failed'||state==='partial')?(
+  ['planner_application_budget','planner_daily_allocation'].includes(reason)?'The AI service reached its usage limit. Signing in again will not restore that allowance.':
+  reason==='planner_rate_limited'?'The planning service is rate limited. Try again later.':
+  reason==='planner_denied'?'The planning service denied access. The tool connection needs checking.':
+  ['deadline','planner_timeout'].includes(reason)?'The read timed out before all steps could be verified.':
+  ['step_limit','round_limit'].includes(reason)?'The read reached its step limit. Only the reported results are verified.':''):'';
+ const note=diagnostic||explanations[state]||(incomplete?'The tool returned data, but the requested explanation or outcome remains incomplete.':'');
  return note?(text?text+'\n\n'+note:note):text;
 }
 function normalizeOwnerAssistantReply(reply,request,ownerVerified){
@@ -3976,7 +3996,11 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
   }else{
    response=await bubblesFetch(AI,{method:'POST',headers:{'content-type':'application/json','accept':'application/json',...(!embedded&&ownerReady&&ownerHeaders?.Authorization?{Authorization:ownerHeaders.Authorization}:{})},body:JSON.stringify(lookupPayload())},(!embedded&&ownerReady&&ownerHeaders?.Authorization)
  ?110000:(detailed?60000:38000));
-   json=await response.json();
+   try{json=await response.json();}
+   catch{
+    throw Error(response.status===429?'The service is rate limited. Try again later.':
+     'The assistant service returned an unreadable response (HTTP '+response.status+'). No action was confirmed.');
+   }
   }
   if(!response.ok||json.ok===false)throw Error(String(json.output||json.error||'Oracle conversation failed'));
   if(nativeOverlay&&json.receipt?.tool)gptStatus.textContent=json.receipt.status==='complete'?'Reply ready.':'The result needs checking.';
@@ -4024,7 +4048,9 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
   }
   if(json.receipt){
    if(typeof CustomEvent==='function')window.dispatchEvent(new CustomEvent('bubbles:iteration',{detail:{
-    type:'tool_receipt',tool:json.receipt.tool,status:json.receipt.status,receiptId:json.receipt.id
+    type:'tool_receipt',tool:json.receipt.tool,status:json.receipt.status,receiptId:json.receipt.id,
+    steps:json.receipt.tool==='agent.read_sequence'&&Array.isArray(json.receipt.steps)
+     ?json.receipt.steps.slice(0,4).map(step=>({tool:step?.tool,status:step?.status})):undefined
    }}));
    status.textContent=json.answerStatus==='partial'||json.receipt.status==='failed'?'I could not verify the full result.':'Reply ready.';
   }
@@ -4080,8 +4106,16 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
   const respond=typeof detail.respond==='function'?detail.respond:()=>{};
   const text=String(detail.text||'').slice(0,1800).trim();
   if(embedded||busy||turnPending||!text){respond({ok:false,error:'bubbles_chat_not_ready'});return}
-  const before=messages.length;
+  // The rolling history drops old entries on each push. Its length can stay
+  // at 400 even when both the user message and the reply were appended.
+  const anchor=messages.at(-1);
+  const originalThread=activeThread;
   Promise.resolve(sendMessage(text,false)).then(()=>{
+   const before=anchor?messages.lastIndexOf(anchor)+1:0;
+   if(activeThread!==originalThread||(anchor&&before===0)){
+    respond({ok:false,error:'bubbles_did_not_return_a_confirmed_answer'});
+    return;
+   }
    const replies=messages.slice(before).filter(x=>x.role==='assistant');
    const answer=String(replies.at(-1)?.text||'');
    // A displayed error is not evidence that the requested GPT tool ran.
@@ -4131,8 +4165,7 @@ if(!embedded){
   finally{ask.disabled=false;question.readOnly=false;}
  });
  freePanel.append(freeTitle,notice,question,ask,result);
- if(nativeOverlay)tools.insertBefore(freePanel,summary.nextSibling);
- else composer.before(freePanel);
+ tools.insertBefore(freePanel,summary.nextSibling);
 }
 
 const backToChat=()=>{repositoryPicker.open=false;input.focus();};
