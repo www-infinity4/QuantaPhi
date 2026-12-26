@@ -455,7 +455,7 @@ async function currentOwnerContext(query){
    ]);
   }catch{}finally{if(timer!==undefined&&typeof clearTimeout==="function")clearTimeout(timer)}
   if(ownerHeaders!==headers||activeThread!==thread||!ownerReady)return empty;
-  const response=await bubblesFetch(BRAIN+'/owner/conversation',{method:'POST',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({messages:submitted?[submitted]:[],submittedMessageId:submitted?.id,query,sessionId:thread,bitContext:!!submitted,...(walletToken?{walletToken}:{})})},6500);
+  const response=await bubblesFetch(BRAIN+'/owner/conversation',{method:'POST',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({messages:submitted?[submitted]:[],submittedMessageId:submitted?.id,query,sessionId:thread,bitContext:!!submitted,...(walletToken?{walletToken}:{})})},/\b(?:remember|earlier|previous|last time|continue|resume|again|already|told you|finish|stalled|fix that|that card)\b/i.test(query)?6500:3000);
   const result=await response.json();
   if(!response.ok||!result.ok||ownerHeaders!==headers||activeThread!==thread||!ownerReady)return empty;
   if(submitted&&currentSubmittedMessage?.id===submitted.id)currentBitContext=result.bitContext?.sessionId===thread?result.bitContext:null;
@@ -1393,22 +1393,15 @@ async function suggestRepositoryTargets(request,preview=false){
  // a repository. Both voice and typed repair requests use this path.
  if(!repositorySelectionExplicit){
   try{
-   if(!repositoryCatalogComplete)await loadRepositoryCatalog();
-   const namedRepo=repositoryCatalog.find(repo=>new RegExp('\\b'+repo.split('/')[1].replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\b','i').test(request));
-   if(namedRepo){repositorySelection.clear();repositorySelection.add(namedRepo);
-    repositoryState.textContent='Named repository selected: '+namedRepo+'. Direct GitHub action.';
-    renderRepositoryOptions();
-    return {ok:true,status:'repository_suggestions',catalogComplete:true,
-     candidates:[{repository:namedRepo,score:100,reason:'named by owner'}],
-     selection:[namedRepo],confidence:'high',requiresReview:false,
-     source:'owner-named-repository',reason:'Owner named the repository.'};}
-   if(repositoryCatalogComplete){
-    const discovery=await import('/bubbles-project-discovery.mjs?v=20261106-contextual1');
+   {
+    // Search authenticated GitHub source first. Listing hundreds of repositories
+    // is only a fallback, not a blocker before every ordinary repair.
+    const discovery=await import('/bubbles-project-discovery.mjs?v=20261203-owner-source4');
     const ownerTurns=messages.filter(m=>m.role==='user'&&typeof m.text==='string'&&m.text!==request).slice(-8);
     const searchRequest=discovery.sourceQueryFor(request,ownerTurns);
     const key=searchRequest.toLowerCase().trim();
     if(!repositorySourceSearch||repositorySourceSearch.key!==key||Date.now()-repositorySourceSearch.at>60000){
-     const pending=discovery.discoverProject({request:searchRequest,catalog:repositoryCatalog,
+     const pending=discovery.discoverProject({request:searchRequest,catalog:repositoryCatalogComplete?repositoryCatalog:null,
       views:discovery.relevantProjectViews(request),invoke:async operation=>{
        return settleGithubRead(operation,{showProgress:!preview});
       }});
@@ -1421,6 +1414,7 @@ async function suggestRepositoryTargets(request,preview=false){
     const target=evidence?.repository||(
      knownCard&&repositoryCatalog.includes(knownCard.repository)?knownCard.repository:'');
     if(target&&seq===repositorySuggestionSequence&&!repositorySelectionExplicit){
+     if(evidence&&!repositoryCatalog.includes(evidence.repository))repositoryCatalog.push(evidence.repository);
      const grounded=Boolean(evidence);
      const matched={ok:true,status:'repository_suggestions',catalogComplete:true,
       candidates:[{repository:target,score:100,reason:grounded?'verified source file':'registered card mapping'}],
@@ -1454,7 +1448,7 @@ async function suggestRepositoryTargets(request,preview=false){
  if(result.requiresReview&&!result.allTargets&&!repositorySelectionExplicit&&!repositorySourceSearch){
   try{
    if(!repositoryCatalogComplete)await loadRepositoryCatalog();
-   const discovery=await import('/bubbles-project-discovery.mjs?v=20261106-contextual1');
+   const discovery=await import('/bubbles-project-discovery.mjs?v=20261203-owner-source4');
    const evidence=repositoryCatalogComplete?await discovery.discoverProject({request,catalog:repositoryCatalog,
     views:discovery.relevantProjectViews(request),invoke:async operation=>{
      return settleGithubRead(operation,{showProgress:!preview});
@@ -3627,7 +3621,7 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
  })||{related:ownerContext.related,recent:messages.slice(nativeOverlay?-12:-40),
   indexedHistory:String(indexedHistory),instructions:userRules,note:''};
  const relevant=continuity.related.filter(m=>!messages.slice(-40).some(x=>x.id===m.id));
- const projectContextModule=await import('/bubbles-project-discovery.mjs?v=20261106-contextual1').catch(()=>null);
+ const projectContextModule=await import('/bubbles-project-discovery.mjs?v=20261203-owner-source4').catch(()=>null);
  const observedViews=projectContextModule?.relevantProjectViews(request)||[];
  // This resolves ordinary phrases like "fix Gary Cardone's Sunday promotion"
  // and "fix that card" from the connected card catalog and recent user turns.
