@@ -231,6 +231,159 @@ class Script141(unittest.TestCase):
         self.assertEqual(list(self.private.iterdir()), [])
         self.assertTrue((self.lab / "new_document").exists())
 
+    def test_online_backup_while_committing_and_appending(self):
+        from threading import Event, Thread
+        db_path = self.lab / "logic.db"
+        self.db.execute("CREATE TABLE batches (seq INTEGER, part INTEGER)")
+        self.db.execute("CREATE TABLE pages (payload BLOB)")
+        self.db.execute("INSERT INTO pages VALUES (zeroblob(2500000))")
+        self.db.commit()
+        log = self.lab / "experiments.jsonl"
+        stop, started = Event(), Event()
+        errors = []
+
+        def produce():
+            try:
+                writer = sqlite3.connect(db_path, timeout=3)
+                try:
+                    with log.open("a", buffering=1) as stream:
+                        n = 0
+                        while not stop.is_set():
+                            with writer:
+                                writer.executemany("INSERT INTO batches VALUES (?,?)",
+                                                   [(n, 1), (n, 2)])
+                            stream.write(json.dumps({"seq": n}) + "\n")
+                            n += 1
+                            started.set()
+                            stop.wait(.002)
+                finally:
+                    writer.close()
+            except Exception as error:
+                errors.append(error)
+                started.set()
+
+        t = Thread(target=produce, daemon=True)
+        t.start()
+        try:
+            self.assertTrue(started.wait(3))
+            self.assertIn("Lab changed", self.call("backup", ok=False))
+            out = self.call("live")
+            self.assertIn("LIVE SNAPSHOT", out)
+            self.assertIn("BACKUP OK", out)
+            self.assertEqual(out.count(" PASS"), 4)
+            self.assertIn("BUBBLESOS ADAPTER OK", out)
+            name = out.split("ID=")[1].split()[0]
+            self.call("verify", name)
+            self.call("restore", name)
+        finally:
+            stop.set()
+            t.join(5)
+        self.assertFalse(t.is_alive())
+        self.assertFalse(errors)
+        recovered = self.home / ("omni-index-lab-restored-" + name)
+        self.assertFalse(list(recovered.glob("logic.db-*")))
+        self.assertTrue(log.read_bytes().startswith((recovered / log.name).read_bytes()))
+        self.assertGreater((recovered / log.name).stat().st_size, 0)
+        snap = sqlite3.connect(recovered / "logic.db")
+        self.addCleanup(snap.close)
+        self.assertEqual(snap.execute("PRAGMA integrity_check").fetchall(), [("ok",)])
+        self.assertIsNone(snap.execute("SELECT seq FROM batches GROUP BY seq "
+                                       "HAVING COUNT(*) != 2").fetchone())
+        frozen = snap.execute("SELECT COUNT(*) FROM batches").fetchone()[0]
+        self.assertGreater(frozen, 0)
+        self.assertGreater(self.db.execute("SELECT COUNT(*) FROM batches").fetchone()[0], frozen)
+
+    def test_live_committed_data_only_and_rollback_journal(self):
+        self.db.execute("INSERT INTO facts VALUES ('uncommitted')")
+        side = sqlite3.connect(self.lab / "other store #2")
+        self.addCleanup(side.close)
+        side.execute("CREATE TABLE saved (v)")
+        side.execute("INSERT INTO saved VALUES ('committed')")
+        side.commit()
+        side.execute("INSERT INTO saved VALUES ('uncommitted')")
+        out = self.call("backup-live")
+        self.assertIn("SQLite=2", out)
+        name = out.split("ID=")[1].split()[0]
+        root = self.private / name / "lab"
+        self.assertFalse((root / "other store #2-journal").exists())
+        for path, table, expected in [("logic.db", "facts", 5), ("other store #2", "saved", 1)]:
+            db = sqlite3.connect((root / path).as_uri() + "?immutable=1", uri=True)
+            self.addCleanup(db.close)
+            self.assertEqual(db.execute("SELECT count(*) FROM " + table).fetchone()[0], expected)
+        self.assertTrue(self.db.in_transaction and side.in_transaction)
+        self.assertFalse((self.brain / "bubbles_141.py").exists())
+
+    def test_live_rejects_rewritten_logs_code_and_new_files(self):
+        from unittest.mock import patch
+        sys.path.insert(0, str(APP))
+        self.addCleanup(sys.path.pop, 0)
+        import preserve
+        self.private.mkdir(mode=0o700)
+        saved = preserve.manifest
+        for name, reason in [("writer.log", "log bytes"), ("worker.py", "regular file"),
+                             ("new.txt", "added or removed")]:
+            with self.subTest(name=name):
+                if name != "new.txt":
+                    (self.lab / name).write_text("first")
+                def changed(root, entries):
+                    data = saved(root, entries)
+                    (self.lab / name).write_text("other")
+                    return data
+                with patch.object(preserve, "manifest", changed):
+                    with self.assertRaisesRegex(preserve.Stop, reason):
+                        preserve.snapshot(self.home, self.private, live=True)
+                self.assertEqual(list(self.private.iterdir()), [])
+                self.assertEqual((self.lab / name).read_text(), "other")
+
+    def test_live_missing_or_untrusted_companion(self):
+        orphan = self.lab / "missing.db-wal"
+        orphan.write_bytes(b"orphan")
+        self.assertIn("Unpaired", self.call("live", ok=False))
+        orphan.unlink()
+        private = self.home / "private"
+        private.write_text(self.sensitive)
+        (self.lab / "logic.db-journal").symlink_to(private)
+        self.assertIn("symlink", self.call("live", ok=False))
+        self.assertFalse((self.private / "Bubbles141.zip").exists())
+        self.assertEqual(private.read_text(), self.sensitive)
+
+    def test_live_integrity_fails_before_install(self):
+        (self.lab / "atomic_memory.db").write_bytes(b"damaged")
+        out = self.call("live", ok=False)
+        self.assertNotIn("BACKUP OK", out)
+        self.assertFalse((self.private / "Bubbles141.zip").exists())
+        self.assertFalse((self.brain / "bubbles_141.py").exists())
+
+    def test_live_warns_on_partial_log_and_preserves_bytes(self):
+        (self.lab / "notes-journal").mkdir()
+        here = "notes-journal/updates.jsonl"
+        part = b'{"id":1}\n{"id":'
+        (self.lab / here).write_bytes(part)
+        out = self.call("backup-live")
+        self.assertIn("CHECK LOG TAILS   1", out)
+        name = out.split("ID=")[1].split()[0]
+        self.call("restore", name)
+        self.assertEqual((self.home / ("omni-index-lab-restored-" + name) / here).read_bytes(), part)
+
+    def test_live_malformed_wal_page_size_blocks_install(self):
+        # Only damage a disposable copy. Leave the open fixture connection alone.
+        shutil.copyfile(self.lab / "logic.db", self.lab / "damaged.db")
+        wal = bytearray((self.lab / "logic.db-wal").read_bytes())
+        wal[8] ^= 1
+        (self.lab / "damaged.db-wal").write_bytes(wal)
+        out = self.call("live", ok=False)
+        self.assertIn("Invalid WAL header", out)
+        self.assertNotIn("BACKUP OK", out)
+        self.assertFalse((self.private / "Bubbles141.zip").exists())
+
+    def test_live_snapshot_tamper_rejected_before_restore(self):
+        out = self.call("backup-live")
+        name = out.split("ID=")[1].split()[0]
+        with (self.private / name / "lab/logic.db").open("ab") as f:
+            f.write(b"more bytes")
+        self.assertIn("differ", self.call("restore", name, ok=False))
+        self.assertFalse((self.home / ("omni-index-lab-restored-" + name)).exists())
+
     def test_bad_db_and_unsafe_paths_stop_setup(self):
         bad = self.lab / "atomic_memory.db"
         bad.write_bytes(b"SQLite format 3\0" + b"broken" * 100)
