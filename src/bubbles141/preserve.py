@@ -1,4 +1,4 @@
-"""Private, byte-preserving lab snapshots. No opening the live SQLite files."""
+"""Private exact lab snapshots or explicit live SQLite backups."""
 from contextlib import closing
 import hashlib
 import json
@@ -70,12 +70,16 @@ def manifest(root, entries):
     return data
 
 
-def copy_exact(src, dest):
-    before = inventory(src)
+def check_space(dest, before):
     need = sum(s[2] for s in before.values() if s[0] == "file")
     peak = max((s[2] for s in before.values() if s[0] == "file"), default=0)
     if shutil.disk_usage(dest).free < need + 2 * peak + 32 * 1024**2:
         raise Stop("Insufficient private storage for the snapshot and integrity checks.")
+
+
+def copy_exact(src, dest):
+    before = inventory(src)
+    check_space(dest, before)
     for name, (kind, mode, *_) in before.items():
         a, b = src / name, dest / name
         if kind == "dir":
@@ -97,6 +101,171 @@ def copy_exact(src, dest):
     if manifest(dest, inventory(dest)) != original:
         raise Stop("Copy verification failed. Original lab untouched.")
     return original
+
+
+SIDECARS = ("-wal", "-shm", "-journal")
+APPENDABLE = {".log", ".jsonl", ".ndjson"}
+SQLITE = b"SQLite format 3\0"
+
+
+def _read_file(path):
+    return open(path, "rb", opener=lambda p, f: os.open(p, f | os.O_NOFOLLOW | os.O_NONBLOCK))
+
+
+def _prefix(path, length, target=None):
+    """Read a fixed amount even if the source is growing."""
+    h = hashlib.sha256()
+    with _read_file(path) as f:
+        while length:
+            chunk = f.read(min(length, 1024 * 1024))
+            if not chunk:
+                raise Stop("A file shrank during capture. Live backup stopped.")
+            if target is not None:
+                target.write(chunk)
+            h.update(chunk)
+            length -= len(chunk)
+    return h.hexdigest()
+
+
+def _live_inventory(root):
+    for attempt in range(4):
+        try:
+            return inventory(root)
+        except FileNotFoundError:
+            # A transient SQLite sidecar can disappear between list and stat.
+            if attempt == 3:
+                raise Stop("File list changing too quickly for a verified backup.") from None
+            time.sleep(.05)
+
+
+def _db_names(src, entries):
+    dbs = set()
+    for name, (kind, *_) in entries.items():
+        if kind != "file" or _is_companion(name, entries):
+            continue
+        with _read_file(src / name) as f:
+            if f.read(16) == SQLITE:
+                dbs.add(name)
+    for name, (kind, *_) in entries.items():
+        if (kind == "file" and name.endswith(("-shm", "-wal", ".db-journal", ".sqlite-journal",
+                                              ".sqlite3-journal")) and not _is_companion(name, dbs)):
+            raise Stop("Unpaired SQLite companion. No files were skipped.")
+    return dbs
+
+
+def _is_companion(name, dbs):
+    return any(name.endswith(s) and name[:-len(s)] in dbs for s in SIDECARS)
+
+
+def _check_wal(source, head):
+    if not head:
+        return
+    with _read_file(source) as main:
+        page_size = int.from_bytes(main.read(18)[16:18], "big")
+    if page_size == 1:
+        page_size = 65536
+    if (len(head) != 32 or int.from_bytes(head[:4], "big") not in (0x377F0682, 0x377F0683)
+            or int.from_bytes(head[8:12], "big") != page_size):
+        raise Stop("Invalid WAL header. No install.")
+
+
+def _online_db(source, target, mode, deadline_seconds=180):
+    """Pin one committed read transaction so hot WALs cannot restart the copy forever."""
+    for suffix in SIDECARS:
+        other = Path(str(source) + suffix)
+        try:
+            if not stat.S_ISREG(other.lstat().st_mode):
+                raise Stop("Unsafe SQLite companion.")
+            if suffix == "-wal":
+                with _read_file(other) as f:
+                    head = f.read(32)
+                _check_wal(source, head)
+        except FileNotFoundError:
+            pass
+    until = time.monotonic() + deadline_seconds
+
+    def progress(status, left, total):
+        if time.monotonic() > until:
+            raise Stop("SQLite snapshot time limit reached. No install.")
+
+    with closing(sqlite3.connect(source.as_uri() + "?mode=ro", uri=True, timeout=3)) as reader:
+        reader.execute("PRAGMA query_only=ON")
+        reader.execute("PRAGMA trusted_schema=OFF")
+        reader.execute("BEGIN")
+        reader.execute("SELECT count(*) FROM sqlite_master").fetchone()
+        with closing(sqlite3.connect(target, timeout=3)) as dest:
+            dest.execute("PRAGMA synchronous=FULL")
+            reader.backup(dest, pages=256, progress=progress, sleep=.05)
+    os.chmod(target, mode)
+
+
+def copy_live(src, dest):
+    """One coherent image per database. Preserve all ordinary files and verified log prefixes."""
+    before = _live_inventory(src)
+    dbs = _db_names(src, before)
+    check_space(dest, before)
+    expected = {}
+    logs = set()
+    print(f"LIVE CAPTURE   SQLite={len(dbs)}", flush=True)
+    for name, (kind, mode, size, *_) in before.items():
+        a, b = src / name, dest / name
+        if _is_companion(name, dbs):
+            if kind != "file":
+                raise Stop("Unsafe SQLite companion.")
+            continue
+        if kind == "dir":
+            b.mkdir(mode=0o700)
+            value = None
+        elif kind == "link":
+            value = os.readlink(a)
+            b.symlink_to(value)
+        elif name in dbs:
+            if a.resolve() != a:
+                raise Stop("SQLite path changed during capture.")
+            _online_db(a, b, mode)
+            value = digest(b)
+        else:
+            if a.suffix.lower() in APPENDABLE:
+                logs.add(name)
+            with b.open("xb") as out:
+                value = _prefix(a, size, out)
+                out.flush()
+                os.fsync(out.fileno())
+            shutil.copystat(a, b, follow_symlinks=False)
+        expected[name] = [kind, mode, value]
+    for name in reversed(before):
+        if before[name][0] == "dir":
+            shutil.copystat(src / name, dest / name, follow_symlinks=False)
+    if manifest(dest, inventory(dest)) != expected:
+        raise Stop("Snapshot readback mismatch. No install.")
+    tails = 0
+    for name in logs:
+        if _prefix(src / name, before[name][2]) != expected[name][2]:
+            raise Stop("Existing log bytes changed. No install.")
+        if before[name][2]:
+            with (dest / name).open("rb") as log:
+                log.seek(-1, os.SEEK_END)
+                tails += log.read(1) != b"\n"
+    after = _live_inventory(src)
+    if {n for n in after if not _is_companion(n, dbs)} != set(expected):
+        raise Stop("Lab files were added or removed during capture. No install.")
+    for name, current in after.items():
+        if _is_companion(name, dbs):
+            if current[0] != "file":
+                raise Stop("Unsafe SQLite companion.")
+            continue
+        old = before[name]
+        if current[:2] != old[:2] or current[3:5] != old[3:5]:
+            raise Stop("Lab file replaced or permissions changed. No install.")
+        if name in logs:
+            if current[2] < old[2]:
+                raise Stop("A log was truncated. No install.")
+        elif name not in dbs and old[0] != "dir" and current != old:
+            raise Stop("A regular file changed during capture. No install.")
+    print(f"LIVE SNAPSHOT   databases={len(dbs)}   log_prefixes={len(logs)}", flush=True)
+    if tails:
+        print(f"CHECK LOG TAILS   {tails} without final newline. Check before resuming logs.", flush=True)
+    return expected
 
 
 def check_databases(root, data, scratch):
@@ -129,8 +298,7 @@ def check_databases(root, data, scratch):
             if wal.exists() and wal.stat().st_size:
                 with wal.open("rb") as f:
                     raw = f.read(32)
-                if len(raw) < 32 or int.from_bytes(raw[:4], "big") not in (0x377F0682, 0x377F0683):
-                    raise Stop("Invalid WAL header. No install.")
+                _check_wal(clone, raw)
             with closing(sqlite3.connect(clone, timeout=3)) as db:
                 db.execute("PRAGMA trusted_schema=OFF")
                 if db.execute("PRAGMA integrity_check").fetchall() != [("ok",)]:
@@ -146,7 +314,7 @@ def check_databases(root, data, scratch):
     return count
 
 
-def snapshot(home, store):
+def snapshot(home, store, *, live=False):
     lab = home / "omni-index-lab"
     if not lab.is_dir() or not (lab / "bubbles_unified.py").is_file():
         raise Stop("Cannot find ~/omni-index-lab/bubbles_unified.py.")
@@ -156,7 +324,7 @@ def snapshot(home, store):
     root = out / "lab"
     root.mkdir(mode=0o700)
     try:
-        data = copy_exact(lab, root)
+        data = copy_live(lab, root) if live else copy_exact(lab, root)
         encoded = json.dumps(data, sort_keys=True, ensure_ascii=True).encode("ascii")
         with (out / "manifest.json").open("xb") as f:
             f.write(encoded)
@@ -167,7 +335,8 @@ def snapshot(home, store):
     except BaseException:
         shutil.rmtree(out, ignore_errors=True)
         raise
-    print(f"COPY MATCHED   ID={name}   entries={len(data)}", flush=True)
+    label = "SNAPSHOT MATCHED" if live else "COPY MATCHED"
+    print(f"{label}   ID={name}   entries={len(data)}", flush=True)
     print("MANIFEST SHA256", hashlib.sha256(encoded).hexdigest(), flush=True)
     count = check_databases(root, data, out)
     print(f"BACKUP OK   SQLite={count}", flush=True)

@@ -8,6 +8,23 @@ The standalone ZIP accepts the same arguments. Leave it zipped.
 
     python -I "$HOME/storage/downloads/Bubbles141.zip"
 
+### While workers are running
+
+If the exact copy stops with “Lab changed during backup”, use live setup from this revision. Choose one command according to where the code is stored.
+
+    python -I -B src/bubbles141 live
+    python -I "$HOME/storage/downloads/Bubbles141Live.zip" live
+
+Use backup-live in place of live for a backup alone. The original setup and backup actions still require an unchanged tree.
+
+Live mode captures each SQLite database in its own committed read transaction. A writer can advance between databases. For an exact common point across databases, use the original mode when writers are idle. Live mode folds committed changes into the database copies. It omits SQLite coordination and journal files from the result. Existing read locks may delay a capture, and rollback-mode writers can briefly wait for readers. The backup loop has a 180-second limit per database. No worker is killed. SQLite can create or refresh coordination files for read-only access.
+
+A growing .log, .jsonl or .ndjson file is copied through its initial length. The same bytes must match on a second read. CHECK LOG TAILS means at least one saved prefix lacks a final newline. Inspect its final record before restarting a log consumer on a restored copy. Changing regular files, rewritten log prefixes, path replacements and added or removed files stop the capture. Credentials and filenames stay out of the receipt.
+
+Treat BACKUP OK as verification of the captured files and SQLite integrity. A pre-existing damaged transaction log can prevent SQLite from seeing historical rows. Compare the aggregate counts with a trusted prior checkpoint before relying on this backup. A live backup cannot repair earlier corruption.
+
+### Exact setup
+
 Setup exits after it completes the following steps.
 
 1. Copy the contents of ~/omni-index-lab into a fresh ~/.bubbles-141/ID/lab directory. The directory also has a sibling manifest.json. The printed ID selects a backup. Keep the manifest hash separately for later comparison.
@@ -17,7 +34,7 @@ Setup exits after it completes the following steps.
 
 ## Backup and recovery
 
-The backup is private plaintext on this device. It includes hidden files, which might contain sensitive information. Keep the entire directory out of Git, shared storage and chat. It cannot protect against losing the phone. No files outside the lab are backed up. Absolute links, escaping links and special files stop the copy. Active changes can interrupt a full snapshot. Retry during a quiet interval. No writer is killed. A matched copy is retained even if later SQLite checks fail. Treat only BACKUP OK as a verified snapshot. Every setup or backup creates a separate copy.
+The backup is private plaintext on this device. It includes hidden files, which might contain sensitive information. Keep the entire directory out of Git, shared storage and chat. It cannot protect against losing the phone. No files outside the lab are backed up. Absolute links, escaping links and special files stop the copy. Active changes can interrupt a full snapshot. Retry during a quiet interval or choose live mode. No writer is killed. A matched copy is retained even if later SQLite checks fail. Treat only BACKUP OK as a verified snapshot. Every setup or backup creates a separate copy.
 
     python -I "$HOME/storage/downloads/Bubbles141.zip" backup
     python -I "$HOME/.bubbles-141/Bubbles141.zip" verify BACKUP_ID

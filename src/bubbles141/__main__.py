@@ -102,7 +102,7 @@ def main():
         return 0
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", nargs="?", default="setup",
-                        choices=("setup", "backup", "verify", "restore", "ask", "chat", "exam"))
+                        choices=("setup", "backup", "live", "backup-live", "verify", "restore", "ask", "chat", "exam"))
     parser.add_argument("backup_id", nargs="?")
     args = parser.parse_args()
     if args.action == "ask":
@@ -119,8 +119,8 @@ def main():
         if args.action in ("verify", "restore"):
             verify(HOME, store, args.backup_id, restore=args.action == "restore")
         else:
-            snapshot(HOME, store)
-            if args.action == "setup":
+            snapshot(HOME, store, live=args.action in ("live", "backup-live"))
+            if args.action in ("setup", "live"):
                 passed = exam()
                 install(store)
                 if not passed:
