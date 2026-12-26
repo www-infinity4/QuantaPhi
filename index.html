@@ -365,10 +365,6 @@ body.oracle-quanta .qcp-builder-shortcut{display:none!important}
   </div>
   <div class="oracle-direction-action">
     <p id="oracleCardReason" role="status" aria-live="polite">Choosing another useful interactive card…</p>
-    <div class="oracle-essentials-jumps" role="group" aria-label="Open selected medicine cabinet Quick Cards">
-      <button type="button" data-oracle-spotlight="source-blue-star-ointment">Blue Star Ointment</button>
-      <button type="button" data-oracle-spotlight="source-neosporin-original-1oz">Neosporin Original</button>
-    </div>
   </div>
   <div class="oracle-card-deck-stage" id="oracleCardStage" aria-live="off"></div>
   <details class="oracle-card-library"><summary id="oracleCardInventory">Choose a card</summary><label for="oracleCardChooser">Jump to an available card</label><select id="oracleCardChooser"><option value="">Choose a card…</option></select><p>Select any original interactive card or source experience.</p></details>
@@ -592,7 +588,6 @@ body.oracle-quanta .qcp-builder-shortcut{display:none!important}
  </article>
 </section>
 <section id="shopAdPhi" aria-label="Shop Phi and Ad Phi"></section>
-<section id="essentialsQuickCards" aria-label="Original medicine cabinet product Quick Cards" hidden></section>
 <section id="radioClubhouse" aria-label="Radio Clubhouse · new Antique Radio Forums discussions"></section>
 <section class="card" id="result" hidden><div id="field"></div><article id="overview"></article><button class="overviewShare" id="overviewShare" type="button">Share AI Overview +0.1 ★</button><div class="meter" id="meter"></div></section>
 <section id="infinityAffiliates" aria-label="Infinity Affiliates · match approved brands and request product affiliations"></section>
@@ -2105,8 +2100,6 @@ window.addEventListener('storage',e=>{if(['c13b0_infinity_token_ledger_v3','infi
 <script type="module" src="/disability-housing-card.mjs?v=20261029-1"></script>
 <script type="module" src="/design-lab/quick-card.mjs?v=1"></script>
 <script type="module" src="/brand-product-cards.mjs?v=20261101-moving-feed1"></script>
-<link rel="stylesheet" href="/essentials-quick-cards.css?v=20261107-otc-live1">
-<script type="module" src="/essentials-quick-cards.mjs?v=20261107-otc-live1"></script>
 <script type="module" src="/coupon-quick-cards.mjs?v=20261103-infinity-wallet1"></script>
 <script type="module" src="/science-quick-cards.mjs?v=20261023-science1"></script>
 <link rel="stylesheet" href="/infinity-affiliates-card.css?v=20261107-adpartners1">
@@ -2189,13 +2182,14 @@ window.addEventListener('storage',e=>{if(['c13b0_infinity_token_ledger_v3','infi
   ];
   var last=-1, player=null, started=false;
   function pick(){ var i; do{i=Math.floor(Math.random()*TRACKS.length)}while(i===last&&TRACKS.length>1); last=i; return TRACKS[i]; }
-  function frame(){ return document.querySelector('iframe[src*="youtube.com/embed"]'); }
+  function frame(){ return document.getElementById('quantaEntranceVideo'); }
   function load(track){
     var f=frame(); if(!f) return;
     f.src='https://www.youtube.com/embed/'+track.id+'?autoplay=1&controls=1&playsinline=1&enablejsapi=1&rel=0';
     f.title=track.title;
   }
   window.addEventListener('message',function(e){
+    var f0=frame(); if(!f0||e.source!==f0.contentWindow) return;
     try{ var d=JSON.parse(e.data);
       if(d.event==='onStateChange'&&d.info===0) load(pick());
       if(d.event==='onError') load(pick());
