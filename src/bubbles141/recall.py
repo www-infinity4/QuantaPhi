@@ -21,13 +21,31 @@ COUNT = re.compile(
 REFERENCES = {"it", "that", "this", "them", "that one", "they", "this one", "that document",
               "the same one", "the same document", "the same project", "that project"}
 FOLLOWUPS = [
-    (re.compile(r"(?:and )?(?:what is its purpose|what is it (?:used )?for|why was it created)", re.I),
-     re.compile(r"\b(?:purpose|used for|designed to|created to|built to)\b", re.I)),
-    (re.compile(r"(?:and )?(?:where is it (?:stored|kept|located)|where is it)", re.I),
-     re.compile(r"\b(?:stored|kept|located|saved) (?:in|on|at|under)\b", re.I)),
-    (re.compile(r"(?:and )?(?:who (?:created|built|wrote|designed) it|who is its author)", re.I),
-     re.compile(r"\b(?:author|created by|designed by|built by|written by)\b", re.I)),
+    (re.compile(r"(?:and )?(?:what(?: is|'s) its purpose|what is it (?:used )?for|"
+                r"why was it created|what does it do|what is its function)", re.I), "purpose"),
+    (re.compile(r"(?:and )?where is it(?: stored| kept| located)?", re.I), "location"),
+    (re.compile(r"(?:and )?(?:who (?:created|built|wrote|designed) it|who is its author)", re.I), "author"),
 ]
+ROLE = re.compile(r"^(?:what is the (?:purpose|function) of (.+)|"
+                  r"what does (.+) do|what is (.+) used for)$", re.I)
+EXPLORE = re.compile(r"^(?:explore\s+(.+)|(.+?)\s+explore)$", re.I)
+BOUNDARY = re.compile(r"(?:[;\n]+|(?<=[.!?])\s+)")
+# Require a predicate attached to the named subject. Return the original quote,
+# keeping qualifications and distinguishing observed behavior from speculation.
+PREDICATES = {
+    "purpose": re.compile(
+        r"^(?:(?:is|was|are|were)\s+(?:used (?:for|to)|designed to|created to|built to|"
+        r"intended (?:to|for)|responsible for)|(?:has|serves) the purpose of|"
+        r"(?:store|save|keep|hold|record|organize|retrieve|find|sort|filter|classify|"
+        r"calculate|identify|process|track|measure|search|convert|provide|protect|"
+        r"map|link|detect|monitor|collect|preserve|manage|analyze|index|encode|read|"
+        r"write|generate|predict|rank|return|use|allow|enable|support|recover|"
+        r"restore|check|validate|verify|extract|transform|build|coordinate|"
+        r"translate|compare|route|group|capture|recognize|connect|resolve)(?:s|es)?|"
+        r"identifies|classifies|verifies)\s+\S", re.I),
+    "location": re.compile(r"^(?:(?:is|was|are|were) )?(?:stored|kept|located|saved) (?:in|on|at|under) ", re.I),
+    "author": re.compile(r"^(?:(?:is|was|are|were) )?(?:created|designed|built|written) by ", re.I),
+}
 
 
 def clean_input(text, maxlen=1024):
@@ -45,31 +63,43 @@ def plan(question, prior):
     if not q:
         raise BadInput
     prior = clean_input(prior, 240)
-    for pattern, cue in FOLLOWUPS:
+    for pattern, intent in FOLLOWUPS:
         if pattern.fullmatch(q):
-            return (q, prior, None, cue) if prior else None
+            return (q, prior, None, intent) if prior else None
     match = COUNT.fullmatch(q)
     about = ABOUT.fullmatch(q)
-    unit = None
+    role = ROLE.fullmatch(q)
+    explore = EXPLORE.fullmatch(q)
+    how = re.fullmatch(r"how (?:do|does) (.+) work", q, re.I)
+    unit = intent = None
     if match:
         unit, subject = match[1], match[2] or match[3]
+    elif explore:
+        subject, intent = explore[1] or explore[2], "explore"
+    elif role:
+        subject, intent = role[1] or role[2] or role[3], "purpose"
+    elif how:
+        subject = how[1]
     elif about:
         subject = about[1]
     elif re.fullmatch(r"(?:and )?how many [\w-]+", q, re.I):
         unit, subject = q.split()[-1], "it"
     elif re.fullmatch(r"(?:tell me more|go on|what else|can you elaborate|and then)", q, re.I):
         subject = "it"
+    elif (len(q) <= 240 and len(q.split()) <= 10 and re.fullmatch(r"[\w][\w '’.-]*", q)
+          and not re.match(r"^(?:what|who|where|why|how|when|which|can|does|is|are|do)\b", q, re.I)):
+        subject = q
     else:
         subject = ""
-    follows = subject.casefold() in REFERENCES
-    if follows:
+    if subject.casefold() in REFERENCES:
         subject = prior
         if not subject:
             return None
         q = f"How many {unit} does {subject} contain" if unit else "Tell me about " + subject
+    subject = re.sub(r"^the\s+", "", subject, flags=re.I)
     if len(subject) > 240:
         raise BadInput
-    return q, subject, unit, None
+    return q, subject, unit, intent
 
 
 def result(status="knowledge_gap", reply="I don't have enough evidence for that.",
@@ -84,81 +114,136 @@ def excerpt(value):
                             for c in value).split())[:900]
 
 
-def from_documents(docs, purpose, topic, unit, cue):
-    """For counts, require a direct subject, quantity and unit in one clause."""
-    wanted = set(purpose.terms(topic))
-    if not wanted:
+def sentences(text):
+    if not isinstance(text, str) or SENSITIVE.search(text):
+        return
+    for part in BOUNDARY.split(text):
+        line = re.sub(r"^According to my retained documents:\s*", "", excerpt(part), flags=re.I)
+        if line and not line.endswith("?") and not re.match(r"^(?:Source|Memory|Status):", line, re.I):
+            yield line
+
+
+def literal(topic):
+    return re.escape(topic).replace(r"\ ", r"\s+")
+
+
+def supports(topic, intent):
+    """One independent piece of evidence must support the complete request."""
+    if intent == "explore":
+        words = set(re.findall(r"\w+", topic.casefold()))
+        return lambda s: bool(words) and words <= set(re.findall(r"\w+", s.casefold()))
+    if not topic:
         return None
-    if unit:
-        stem = re.escape(unit.casefold().removesuffix("s"))
-        measure = re.compile(r"(?<![\w.,+-])(\d+(?:,\d{3})*)\s+" + stem + r"s?\b", re.I)
-        label = re.escape(topic).replace(r"\ ", r"\s+")
-        relation = re.compile(
-            r"^(?:the\s+)?" + label + r"\s*(?:[:—-]\s*|"
-            r"(?:has|holds|contains|includes|stores|lists|covers|tracks|comprises)\s+"
-            r"(?:(?:exactly|a total of)\s+)?|"
-            r"(?:uses|has)\s+(?:a |an |the )?(?:[\w-]+\s+){0,4}"
-            r"(?:catalog|catalogue|index|database|collection|dataset|table|file|list)\s+"
-            r"(?:with|of|containing|including|holding)\s+)$", re.I)
-    rows = docs.recall(topic, 30)
+    label = literal(topic)
+    if not re.search(r"\w", topic):
+        raise BadInput
+    phrase = re.compile(r"(?<![\w-])" + label + r"(?![\w-])", re.I)
+    if intent is None:
+        return phrase.search
+    prefix = re.compile(r"^(?:the |a |an )?" + label + r"(?:\s+|:\s*)", re.I)
+    explicit = re.compile(r"^(?:the )?" + intent + r" of (?:the )?" + label + r" is \S", re.I)
+    possessive = re.compile(r"^(?:the )?" + label + r"['’]s " + intent + r" is \S", re.I)
+
+    def check(s):
+        start = prefix.match(s)
+        return bool(explicit.match(s) or possessive.match(s)
+                    or (start and PREDICATES[intent].match(s[start.end():])))
+    return check
+
+
+def select(lines, matches, topic):
     answers = {}
-    for row in rows:
-        line = re.sub(r"^According to my retained documents:\s*", "",
-                      excerpt(row.get("content")), flags=re.I)
-        if not line or not wanted.issubset(set(purpose.terms(line))):
-            continue
-        if cue:
-            for sentence in re.split(r"(?<=[.!?])\s+|;\s*", line):
-                if cue.search(sentence) and wanted.issubset(set(purpose.terms(sentence))):
-                    answers.setdefault(sentence.casefold(), sentence)
-            if len(answers) >= 2:
-                break
-        elif unit:
-            for sentence in re.split(r"(?<=[.!?])\s+|;\s*|\s+(?:and|but|while|whereas)\s+", line,
-                                     flags=re.I):
-                values = list(measure.finditer(sentence))
-                if not values or not relation.fullmatch(sentence[:values[0].start()]):
+    for value in lines:
+        for line in sentences(value):
+            if matches(line):
+                answers.setdefault(line.casefold(), line)
+                if len(answers) == 2:
+                    break
+        if len(answers) == 2:
+            break
+    if answers:
+        return result("library_based_unverified", "\n".join(answers.values()), len(answers), topic)
+
+
+def count_answer(lines, topic, unit):
+    """For counts, require a direct subject, quantity and unit in one clause."""
+    stem = re.escape(unit.casefold().removesuffix("s"))
+    measure = re.compile(r"(?<![\w.,+-])(\d+(?:,\d{3})*)\s+" + stem + r"s?\b", re.I)
+    relation = re.compile(
+        r"^(?:the\s+)?" + literal(topic) + r"\s*(?:[:—-]\s*|"
+        r"(?:has|holds|contains|includes|stores|lists|covers|tracks|comprises)\s+"
+        r"(?:(?:exactly|a total of)\s+)?|"
+        r"(?:uses|has)\s+(?:a |an |the )?(?:[\w-]+\s+){0,4}"
+        r"(?:catalog|catalogue|index|database|collection|dataset|table|file|list)\s+"
+        r"(?:with|of|containing|including|holding)\s+)$", re.I)
+    answers = {}
+    for value in lines:
+        for line in sentences(value):
+            for clause in re.split(r"\s+(?:and|but|while|whereas)\s+", line, flags=re.I):
+                values = list(measure.finditer(clause))
+                if not values or not relation.fullmatch(clause[:values[0].start()]):
                     continue
                 if len(values) > 1:
                     return result("clarify", "Which count do you mean?")
-                answers.setdefault(values[0][1].replace(",", ""), sentence)
-        else:
-            answers.setdefault(line.casefold(), line)
-            if len(answers) == 2:
-                break
-    if not answers:
-        return None
-    if unit and len(answers) > 1:
+                answers.setdefault(values[0][1].replace(",", ""), clause)
+    if len(answers) > 1:
         return result("conflict", "The saved lines give different counts. Which source should I use?")
-    selected = list(answers.values())[:2]
-    return result("library_based_unverified", "\n".join(selected), len(selected), topic)
+    if answers:
+        return result("library_based_unverified", next(iter(answers.values())), 1, topic)
+    return result()
+
+
+def indexed(purpose, topic):
+    if callable(getattr(purpose, "search", None)):
+        for row in purpose.search(topic, 30):
+            yield row.get("statement")
+
+
+def constructed(constructor, query):
+    record = constructor.construct(query)
+    evidence = record.get("evidence")
+    if record.get("status") == "knowledge_gap" or not isinstance(evidence, (list, tuple)) or not evidence:
+        return []
+    statements = [e["statement"] for e in evidence if isinstance(e, dict) and e.get("statement")]
+    # Older constructors supplied evidence numbers only. Even there, validate
+    # each individual sentence before returning it or increasing the count.
+    return statements or [record.get("answer")]
 
 
 def respond(question, prior, natural, docs, purpose, constructor):
     parsed = plan(question, prior)
     if not parsed:
         return result("clarify", "Which subject do you mean?")
-    q, topic, unit, cue = parsed
+    q, topic, unit, intent = parsed
     if topic:
-        hit = from_documents(docs, purpose, topic, unit, cue)
+        lines = [row.get("content") for row in docs.recall(topic, 30)]
+        if unit:
+            lines.extend(indexed(purpose, topic))
+            lines.extend(constructed(constructor, "Explain " + topic))
+            return count_answer(lines, topic, unit)
+        matches = supports(topic, intent)
+        hit = select(lines, matches, topic)
         if hit:
             return hit
-        if unit or cue:
+    else:
+        wanted = set(purpose.terms(q))
+        if not wanted:
             return result()
-    # Preserve the Script 140 fallback order. Do not turn a partially matching
-    # constructor answer or an empty evidence list into a fact.
-    text = excerpt(natural.answer(q))
-    if text and (not topic or set(purpose.terms(topic)).issubset(set(purpose.terms(text)))):
-        return result("library_based_unverified", text, 1, topic)
-    record = constructor.construct(q)
-    evidence = record.get("evidence")
-    text = excerpt(record.get("answer"))
-    if (not text or record.get("status") == "knowledge_gap"
-            or not isinstance(evidence, (list, tuple)) or not evidence):
-        return result()
+        matches = lambda line: wanted <= set(purpose.terms(line))
+
+    # Search the actual topic again for follow-ups. The short question by itself
+    # has no subject. No prior answer or private chat history is persisted.
+    query = topic or q
     if topic:
-        wanted = set(purpose.terms(topic))
-        statements = [text] + [excerpt(e.get("statement")) for e in evidence if isinstance(e, dict)]
-        if not wanted or not any(wanted.issubset(set(purpose.terms(s))) for s in statements):
-            return result()
-    return result("library_based_unverified", text, len(evidence), topic)
+        hit = select(indexed(purpose, topic), matches, topic)
+        if hit:
+            return hit
+    hit = select([natural.answer(query)], matches, topic)
+    if hit:
+        return hit
+    hit = select(constructed(constructor, "Explain " + topic if topic else q), matches, topic)
+    if hit:
+        return hit
+    if intent == "explore":
+        return result(reply="I couldn't find a single local passage with all those terms. Try fewer keywords.")
+    return result()

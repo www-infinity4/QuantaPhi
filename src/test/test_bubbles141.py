@@ -131,6 +131,91 @@ class Script141(unittest.TestCase):
             self.assertEqual(self.ask(query)["status"], "clarify")
         self.assertEqual(self.ask("Who created it?", "Silver Lake")["evidence"], 0)
 
+    def memory_rows(self, *facts):
+        rows = [{"number": i, "statement": fact, "status": "unverified"}
+                for i, fact in enumerate(facts)]
+        (self.lab / "answer_constructor.py").write_text(
+            "def construct(q):\n    rows = " + repr(rows) + "\n"
+            "    return dict(answer=' '.join(x['statement'] for x in rows),"
+            "status='library_based_unverified', evidence=rows)\n")
+
+    def test_memory_only_purpose_and_evidence_count(self):
+        self.memory_rows("Cloud Archive stores weather data.", "Archive folders hold receipts.",
+                         "Cloud colors change at sunset.")
+        topic = self.ask("What do you know about Cloud Archive?")
+        self.assertEqual(topic["reply"], "Cloud Archive stores weather data.")
+        self.assertEqual(topic["evidence"], 1)
+        use = self.ask("What is its purpose?", topic["topic"])
+        self.assertEqual(use["reply"], "Cloud Archive stores weather data.")
+        self.assertEqual(use["evidence"], 1)
+        self.assertEqual(self.ask("What does Cloud Archive do?")["reply"], use["reply"])
+        self.assertEqual(self.ask("What does it do?", topic["topic"])["reply"], use["reply"])
+
+    def test_bare_name_and_memory_count_conflict(self):
+        self.memory_rows("Clay Box contains 53 records.", "Clay Box verifies integrity.",
+                         "Dust Tool recovers receipts.")
+        self.assertIn("73 records", self.ask("Silver Atlas")["reply"])
+        self.assertEqual(self.ask("Clay Box")["topic"], "Clay Box")
+        self.assertIn("53 records", self.ask("How many records does Clay Box have?")["reply"])
+        self.assertIn("verifies integrity", self.ask("What is its purpose?", "Clay Box")["reply"])
+        self.assertIn("recovers receipts", self.ask("What does Dust Tool do?")["reply"])
+        self.add("Clay Box holds 92 records.")
+        self.assertEqual(self.ask("How many records does it have?", "Clay Box")["status"], "conflict")
+
+    def test_never_join_partial_names_across_facts(self):
+        self.memory_rows("First key identifies a row.", "Signal Indexxer maps values.",
+                         "Indexxer sorts messages.")
+        missing = self.ask("What do you know about the First Indexxer?")
+        self.assertEqual((missing["status"], missing["evidence"], missing["topic"]),
+                         ("knowledge_gap", 0, ""))
+        self.add("First key identifies a row. Signal Indexxer maps values.")
+        self.assertEqual(self.ask("Explain First Indexxer")["evidence"], 0)
+        self.add("The First Indexxer sorts messages. First key identifies a row.")
+        answer = self.ask("Tell me about the First Indexxer")
+        self.assertEqual(answer["reply"], "The First Indexxer sorts messages.")
+        self.assertEqual(self.ask("What is its purpose?", answer["topic"])["reply"], answer["reply"])
+
+    def test_explore_is_an_instruction_and_needs_joint_evidence(self):
+        self.add("Maple charts show signal drift.", "River monitors measure pressure.")
+        self.assertEqual(self.ask("maple pressure river explore")["evidence"], 0)
+        self.add("River pressure is measured by Maple sensors.")
+        for q in ("maple pressure river explore", "Explore maple pressure river"):
+            r = self.ask(q)
+            self.assertEqual(r["reply"], "River pressure is measured by Maple sensors.")
+            self.assertEqual(r["evidence"], 1)
+        self.assertEqual(self.ask("maple pressure river unseenword explore")["evidence"], 0)
+
+    def test_document_and_index_purpose_with_scope(self):
+        self.add("Ink Lamp was launched in June. Thread Spool is used for knitting.",
+                 "Ink Lamp is mentioned and Thread Spool is used for knitting.")
+        self.assertEqual(self.ask("What is its purpose?", "Ink Lamp")["evidence"], 0)
+        with (self.lab / "purpose_indexxer.py").open("a") as f:
+            f.write("\ndef search(q, limit=5):\n"
+                    "    return [dict(statement='Ink Lamp filters blue light.')]\n")
+        self.assertEqual(self.ask("What is its purpose?", "Ink Lamp")["reply"],
+                         "Ink Lamp filters blue light.")
+        self.assertEqual(self.ask("What is its purpose?")["status"], "clarify")
+
+    def test_filtered_evidence_and_pasted_final_line(self):
+        self.memory_rows("Oak Spring retrieves facts.", "Secret password=fixture-private-should-never-be-printed")
+        result = self.call("chat", payload="Explain Oak Spring\n\nWhat is its purpose?\n\nTell me about Oak Spring.")
+        self.assertEqual(result.count("Oak Spring retrieves facts."), 3)
+        self.assertNotIn("YOU: YOU:", result)
+
+    def test_upgrade_is_parallel_to_existing_install(self):
+        first = self.private / "Bubbles141.zip"
+        self.private.mkdir(mode=0o700)
+        first.write_bytes(b"prior release")
+        old_adapter = self.brain / "bubbles_141.py"
+        old_adapter.write_text("# old adapter")
+        for _ in range(2):
+            self.assertIn("Bubbles145.zip", self.call("install145"))
+        self.assertEqual(first.read_bytes(), b"prior release")
+        self.assertEqual(old_adapter.read_text(), "# old adapter")
+        self.assertIn("73 records", self.call(app=self.brain / "bubbles_145.py",
+                                              payload="Describe Silver Atlas\n"))
+        self.assertFalse(list(self.private.glob("*/manifest.json")))
+
     def setup_ok(self):
         receipt = self.call()
         self.assertIn("BACKUP OK", receipt)
