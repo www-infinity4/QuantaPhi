@@ -1,0 +1,336 @@
+{
+  "schemaVersion": 1,
+  "mission": "Owner requests first; read actual README, current code and CI before changing a file. Route work by color, preserve wallet ledgers and verify deployed work.",
+  "priorityPolicy": "0: owner-critical activation and wallet; 1: broken experiences; 2: continuity and research",
+  "autoExecute": {
+    "moltnook": "GitHub Actions can commit verified generated evidence to this repository",
+    "crossRepository": "Requires an installed write-capable runner on each owning repository; observation is not edit authority",
+    "externalChats": "ChatGPT/Gemini chat transcripts must be explicitly exported or connected with authorized integration; not read automatically"
+  },
+  "jobs": [
+    {
+      "id": "MN-001",
+      "priority": 0,
+      "title": "Publish Moltnook at quantaphi.org/moltnook/ and keep Oracle Octaves controls canonical",
+      "repo": "Moltnook",
+      "agent": "greenbeans",
+      "next": "pink-panther",
+      "checkPaths": [
+        "index.html",
+        "agent-room.js",
+        "agent-room.css"
+      ],
+      "status": "queued",
+      "source": "Owner-requested Infinity backlog, 2026-10-10",
+      "sourceUrl": "https://github.com/www-infinity4/Moltnook/blob/main/agents/jobs.json",
+      "scope": "Repository diagnosis; write changes only through the owning repository's authenticated automation"
+    },
+    {
+      "id": "MN-002",
+      "priority": 0,
+      "title": "Run the prioritized color-agent iteration machine; show real job traces, commits and test evidence",
+      "repo": "Moltnook",
+      "agent": "bluth",
+      "next": "greenbeans",
+      "checkPaths": [
+        "agents/roster.json",
+        ".github/workflows/moltnook-agent-room.yml"
+      ],
+      "status": "queued",
+      "source": "Owner-requested Infinity backlog, 2026-10-10",
+      "sourceUrl": "https://github.com/www-infinity4/Moltnook/blob/main/agents/jobs.json",
+      "scope": "Repository diagnosis; write changes only through the owning repository's authenticated automation"
+    },
+    {
+      "id": "Q-001",
+      "priority": 0,
+      "title": "Reconcile Unified Wallet StarCoins with Media Star including tenths and masked account identity",
+      "repo": "QuantaPhi",
+      "agent": "blueberry",
+      "next": "pink-panther",
+      "checkPaths": [
+        "wallet-runtime.js",
+        "star-coin-cloud.js",
+        "fred-spaces-radio.js"
+      ],
+      "status": "queued",
+      "source": "Owner-requested Infinity backlog, 2026-10-10",
+      "sourceUrl": "https://github.com/www-infinity4/Moltnook/blob/main/agents/jobs.json",
+      "scope": "Repository diagnosis; write changes only through the owning repository's authenticated automation"
+    },
+    {
+      "id": "Q-002",
+      "priority": 0,
+      "title": "Verify Star, Collect and Share +0.1 payout receipts across story, media and image cards",
+      "repo": "QuantaPhi",
+      "agent": "pink-panther",
+      "next": "greenbeans",
+      "checkPaths": [
+        "phi-story-writer.js",
+        "infinite-book.js",
+        "test/starcoin-wallet-modal-sync.test.cjs"
+      ],
+      "status": "queued",
+      "source": "Owner-requested Infinity backlog, 2026-10-10",
+      "sourceUrl": "https://github.com/www-infinity4/Moltnook/blob/main/agents/jobs.json",
+      "scope": "Repository diagnosis; write changes only through the owning repository's authenticated automation"
+    },
+    {
+      "id": "C-001",
+      "priority": 1,
+      "title": "Restore Code Phi live iteration, reliable previews and website-builder search handoff",
+      "repo": "Omni-Phi",
+      "agent": "greenbeans",
+      "next": "pink-panther",
+      "checkPaths": [
+        "README.md"
+      ],
+      "status": "queued",
+      "source": "Owner-requested Infinity backlog, 2026-10-10",
+      "sourceUrl": "https://github.com/www-infinity4/Moltnook/blob/main/agents/jobs.json",
+      "scope": "Repository diagnosis; write changes only through the owning repository's authenticated automation"
+    },
+    {
+      "id": "Q-003",
+      "priority": 1,
+      "title": "Keep Reads and Realms infinite, original, mystery/adventure/ghost/invention stories",
+      "repo": "QuantaPhi",
+      "agent": "gold-diggers-ink",
+      "next": "purple-pearl",
+      "checkPaths": [
+        "infinite-book.js",
+        "infinite-book-discovery.js"
+      ],
+      "status": "queued",
+      "source": "Owner-requested Infinity backlog, 2026-10-10",
+      "sourceUrl": "https://github.com/www-infinity4/Moltnook/blob/main/agents/jobs.json",
+      "scope": "Repository diagnosis; write changes only through the owning repository's authenticated automation"
+    },
+    {
+      "id": "Q-004",
+      "priority": 1,
+      "title": "Keep Story Writer light blue; preserve fantasy keywords, story illustrations and paid actions",
+      "repo": "QuantaPhi",
+      "agent": "purple-pearl",
+      "next": "pink-panther",
+      "checkPaths": [
+        "phi-story-writer.css",
+        "phi-story-writer.js"
+      ],
+      "status": "queued",
+      "source": "Owner-requested Infinity backlog, 2026-10-10",
+      "sourceUrl": "https://github.com/www-infinity4/Moltnook/blob/main/agents/jobs.json",
+      "scope": "Repository diagnosis; write changes only through the owning repository's authenticated automation"
+    },
+    {
+      "id": "B-001",
+      "priority": 1,
+      "title": "Repair Bitcoin Crusher foot button and in-page research/history viewer",
+      "repo": "Bitcoin-Crusher",
+      "agent": "naked-gold-digger",
+      "next": "greenbeans",
+      "checkPaths": [
+        "README.md"
+      ],
+      "status": "queued",
+      "source": "Owner-requested Infinity backlog, 2026-10-10",
+      "sourceUrl": "https://github.com/www-infinity4/Moltnook/blob/main/agents/jobs.json",
+      "scope": "Repository diagnosis; write changes only through the owning repository's authenticated automation"
+    },
+    {
+      "id": "Q-005",
+      "priority": 1,
+      "title": "Audit image generation caption spelling, fix-image source handoff and retries",
+      "repo": "QuantaPhi",
+      "agent": "pink-panther",
+      "next": "greenbeans",
+      "checkPaths": [
+        "phi-image-builder.js",
+        "phi-image-type-studio.js"
+      ],
+      "status": "queued",
+      "source": "Owner-requested Infinity backlog, 2026-10-10",
+      "sourceUrl": "https://github.com/www-infinity4/Moltnook/blob/main/agents/jobs.json",
+      "scope": "Repository diagnosis; write changes only through the owning repository's authenticated automation"
+    },
+    {
+      "id": "CL-001",
+      "priority": 1,
+      "title": "Connect Claude-Flow source-verified job intake with scoped build and review receipts",
+      "repo": "claude-flow",
+      "agent": "greenbeans",
+      "next": "purple-people-eater",
+      "checkPaths": [
+        "phi/moltnook-agent-bridge.json",
+        "phi/scripts/run-moltnook-observer.mjs"
+      ],
+      "status": "queued",
+      "source": "Owner-requested Infinity backlog, 2026-10-10",
+      "sourceUrl": "https://github.com/www-infinity4/Moltnook/blob/main/agents/jobs.json",
+      "scope": "Repository diagnosis; write changes only through the owning repository's authenticated automation"
+    },
+    {
+      "id": "Q-006",
+      "priority": 2,
+      "title": "Restore paired Quant + Infinity search commits and no mint on refresh",
+      "repo": "QuantaPhi",
+      "agent": "blueberry",
+      "next": "pink-panther",
+      "checkPaths": [
+        "search-wallet-sync.js",
+        "cloud-wallet-client.js"
+      ],
+      "status": "queued",
+      "source": "Owner-requested Infinity backlog, 2026-10-10",
+      "sourceUrl": "https://github.com/www-infinity4/Moltnook/blob/main/agents/jobs.json",
+      "scope": "Repository diagnosis; write changes only through the owning repository's authenticated automation"
+    },
+    {
+      "id": "OR-001",
+      "priority": 2,
+      "title": "Check physics and hydrogen portal claims against measurable evidence",
+      "repo": "Oracle-Octaves",
+      "agent": "orange-julius",
+      "next": "purple-people-eater",
+      "checkPaths": [
+        "README.md"
+      ],
+      "status": "queued",
+      "source": "Owner-requested Infinity backlog, 2026-10-10",
+      "sourceUrl": "https://github.com/www-infinity4/Moltnook/blob/main/agents/jobs.json",
+      "scope": "Repository diagnosis; write changes only through the owning repository's authenticated automation"
+    },
+    {
+      "id": "MN-003",
+      "priority": 2,
+      "title": "Make reusable per-repository read/repair dashboard without publishing any visitor's credentials",
+      "repo": "Moltnook",
+      "agent": "purple-pleasure",
+      "next": "greenbeans",
+      "checkPaths": [
+        "README.md",
+        "AGENTS.md"
+      ],
+      "status": "queued",
+      "source": "Owner-requested Infinity backlog, 2026-10-10",
+      "sourceUrl": "https://github.com/www-infinity4/Moltnook/blob/main/agents/jobs.json",
+      "scope": "Repository diagnosis; write changes only through the owning repository's authenticated automation"
+    },
+    {
+      "id": "SHOP-001",
+      "priority": 0,
+      "title": "Complete Shop Phi seller camera media R2/D1 persistence with scoped owner receipts",
+      "repo": "WidgetPhi",
+      "agent": "greenbeans",
+      "next": "pink-panther",
+      "checkPaths": [
+        "cloudflare/shop-phi-api.mjs",
+        "cloudflare/shop-phi-schema.sql"
+      ],
+      "status": "queued",
+      "source": "Owner requested photo-first verified Shop Phi sales, 2026-10-12",
+      "sourceUrl": "https://github.com/www-infinity4/Oracle-Octaves/issues/5",
+      "scope": "Propose/implement only via authorized WidgetPhi branch. Authenticate seller, store private original media, D1 state, item digest, media scans; CI receipt before release. Frontend https://github.com/www-infinity4/QuantaPhi/tree/main and architecture doc docs/SHOP-PHI-MARKETPLACE-ARCHITECTURE.md."
+    },
+    {
+      "id": "SHOP-002",
+      "priority": 0,
+      "title": "Route specialized image/product robots for truthful descriptions, anti-fraud and sold-comps pricing",
+      "repo": "QuantaPhi",
+      "agent": "blueberry",
+      "next": "gold-diggers-ink",
+      "checkPaths": [
+        "shop-phi-seller.js",
+        "shop-phi-policy.js",
+        "shop-ad-phi.js"
+      ],
+      "status": "queued",
+      "source": "Owner requested robot-run Shop Phi listing verification and price assistance, 2026-10-12",
+      "sourceUrl": "https://github.com/www-infinity4/Oracle-Octaves/issues/6",
+      "scope": "Bluey import → Blueberry evidence checks → Gold Digger's Ink source-backed sold comparisons → Bluth moderation → Pink Panther independent verification. No fake authenticity, guessed coin grades or invented price, server blocks prohibited products."
+    },
+    {
+      "id": "SHOP-003",
+      "priority": 1,
+      "title": "Connect approved seller listings into organic Quant search and disclosed Ad Phi placement",
+      "repo": "Shop-Phi",
+      "agent": "bluth",
+      "next": "greenbeans",
+      "checkPaths": [
+        "index.html"
+      ],
+      "status": "queued",
+      "source": "Owner requested Shop Phi eBay-like marketplace and contextual Quant matching, 2026-10-12",
+      "sourceUrl": "https://github.com/www-infinity4/Oracle-Octaves/issues/7",
+      "scope": "Use real approved inventory and relevance to current search, not invented item cards or sensitive targeting; Ad Phi sponsorship separately labeled; no checkout claims until settlement."
+    },
+    {
+      "id": "GROW-001",
+      "priority": 1,
+      "title": "Google discovery: review QuantaPhi AI research, image, video, Bubbles landing page and sitemap",
+      "repo": "QuantaPhi",
+      "agent": "gold-diggers-ink",
+      "next": "blueberry",
+      "checkPaths": [
+        "explore/index.html",
+        "index.html",
+        "sitemap.xml"
+      ],
+      "source": "Owner requested more real users and Cloudflare-measured growth, 2026-10-13",
+      "sourceUrl": "https://github.com/www-infinity4/QuantaPhi/blob/main/explore/index.html",
+      "status": "queued",
+      "scope": "Yellow: inspect indexed, public and useful content. Blue: check canonical URLs, sitemap and exact feature promises. Green: improve only verified code, Pink: run audit, Purple: explain verified search impressions. A crawlable page is not a ranking or an indexed URL receipt."
+    },
+    {
+      "id": "GROW-002",
+      "priority": 1,
+      "title": "Bot site-health checks: monitor real URLs, canonical metadata, social cards and visible failure receipts",
+      "repo": "QuantaPhi",
+      "agent": "pink-panther",
+      "next": "greenbeans",
+      "checkPaths": [
+        "scripts/audience-audit.mjs",
+        "test/audience-audit.test.mjs",
+        ".github/workflows/audience-watch.yml"
+      ],
+      "source": "Owner requested more real users and Cloudflare-measured growth, 2026-10-13",
+      "sourceUrl": "https://github.com/www-infinity4/QuantaPhi/blob/main/explore/index.html",
+      "status": "queued",
+      "scope": "Run scheduled read-only HTTP audit and publish evidence JSON; verify sitemap and share metadata. Do not claim successful conversion, browser playback, search ranking, payouts or human-visitor counts from a 200 response."
+    },
+    {
+      "id": "GROW-003",
+      "priority": 1,
+      "title": "Twitter referral and shared AI pages: verify destination stays on QuantaPhi and preview cards match pages",
+      "repo": "QuantaPhi",
+      "agent": "greenbeans",
+      "next": "pink-panther",
+      "checkPaths": [
+        "bubbles.html",
+        "video-studio.html",
+        "test/social-share-preview.test.cjs"
+      ],
+      "source": "Owner requested more real users and Cloudflare-measured growth, 2026-10-13",
+      "sourceUrl": "https://github.com/www-infinity4/QuantaPhi/blob/main/explore/index.html",
+      "status": "queued",
+      "scope": "Check QuantaPhi canonical URL, OpenGraph image/title/description, Twitter previews, and exact destination on sharing. Keep original source link as secondary provenance. Do not assume all Twitter webviews supply referers or credit unseen visits."
+    },
+    {
+      "id": "GROW-004",
+      "priority": 2,
+      "title": "Human audience growth: separate Cloudflare HTTP requests, browser page loads, bot traffic and Google Search clicks",
+      "repo": "Moltnook",
+      "agent": "blueberry",
+      "next": "purple-pearl",
+      "checkPaths": [
+        "agents/jobs.json",
+        "agents/color-child-bots.mjs",
+        "activity/iterations.json"
+      ],
+      "source": "Owner requested more real users and Cloudflare-measured growth, 2026-10-13",
+      "sourceUrl": "https://github.com/www-infinity4/QuantaPhi/blob/main/explore/index.html",
+      "status": "queued",
+      "scope": "Different metrics are noninterchangeable. Do not infer 270000 customers from request counts; require account-scoped Cloudflare analytics reader for numbers and GSC reader for impressions. Report missing integration honestly. No automatic ads, bots clicking ads, artificial traffic or token issuance."
+    }
+  ]
+}
