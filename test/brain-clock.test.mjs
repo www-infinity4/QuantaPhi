@@ -2058,3 +2058,86 @@ test('background queue reconciliation runs at most once per five minutes without
  assert.equal(calls,1);
  now+=5*60*1000;await clock.retryPendingWork();assert.equal(calls,2);
 });
+
+
+test('owner ticket creation fails closed on missing readback', async () => {
+ const db={
+  prepare(sql){
+   return {
+    bind(){
+     return {
+      async first(){return null;},
+      async all(){return {results:[]};},
+      async run(){return {meta:{changes:1}};}
+     };
+    }
+   };
+  }
+ };
+ const env={WORK_DB:db,WRITER_OWNER_HASH:'a'.repeat(64)};
+ const result=await ownerTickets(env,'/work/tickets/create',{
+  request:'Test missing ticket readback',
+  repository:'www-infinity4/QuantaPhi',
+  context:{
+   kind:'robot-directions',
+   submission_id:'test-missing-readback'
+  }
+ });
+ assert.equal(result.status,503);
+ assert.equal(result.result.ok,false);
+ assert.equal(result.result.error,'owner_ticket_readback_unavailable');
+});
+
+{
+const header=Buffer.from(JSON.stringify({
+ alg:'RS256',kid:'test-key'
+})).toString('base64url');
+
+const request=()=>new Request(
+ 'https://example.test/owner/bridge-work',{
+ method:'POST',
+ headers:{Authorization:`Bearer ${header}.e30.AAAA`}
+});
+
+const scenarios=[
+ ['HTTP 503',async()=>new Response('',{status:503})],
+ ['HTTP 429',async()=>new Response('',{status:429})],
+ ['Network failure',async()=>{throw Error('network');}],
+ ['Malformed JSON',async()=>new Response('{')],
+ ['Missing keys',async()=>Response.json({})],
+ ['Invalid keys',async()=>Response.json({keys:'invalid'})]
+];
+
+
+
+for(const [name,mock] of scenarios){
+ test('Bridge HTTP recovery: '+name,async()=>{
+  const original=globalThis.fetch;
+  try{
+   globalThis.fetch=mock;
+   const response=await brainWorker.fetch(request(),{
+    CLOCK:{
+     idFromName:()=>assert.fail('Unexpected forwarding')
+    }
+   });
+   assert.equal(response.status,503);
+   assert.deepEqual(await response.json(),{
+    ok:false,
+    error:'owner_bridge_authentication_unavailable'
+   });
+  }finally{
+   globalThis.fetch=original;
+  }
+ });
+}
+
+test('Bridge rejects invalid credentials',async()=>{
+ const response=await brainWorker.fetch(new Request(
+  'https://example.test/owner/bridge-work',{
+   method:'POST',
+   headers:{Authorization:'Bearer invalid'}
+  }),{});
+ assert.equal(response.status,401);
+});
+
+}

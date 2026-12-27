@@ -25,9 +25,16 @@ export async function authenticateOwnerBridge(request) {
   if(parts.length!==3) throw Error('owner_bridge_identity_required');
   const header=JSON.parse(new TextDecoder().decode(bytes(parts[0])));
   if(header.alg!=='RS256'||typeof header.kid!=='string') throw Error('owner_bridge_signature_rejected');
-  const response=await fetch(ISSUER+'/.well-known/jwks',{signal:AbortSignal.timeout(10000)});
-  if(!response.ok) throw Error('owner_bridge_keys_unavailable');
-  const key=(await response.json()).keys?.find(k=>k.kid===header.kid&&k.kty==='RSA');
+  let jwks;
+  try {
+    const response=await fetch(ISSUER+'/.well-known/jwks',{signal:AbortSignal.timeout(10000)});
+    if(!response.ok) throw Error('owner_bridge_keys_unavailable');
+    jwks=await response.json();
+    if(!Array.isArray(jwks?.keys)) throw Error('owner_bridge_keys_unavailable');
+  } catch {
+    throw Error('owner_bridge_keys_unavailable');
+  }
+  const key=jwks.keys.find(k=>k?.kid===header.kid&&k?.kty==='RSA');
   if(!key) throw Error('owner_bridge_key_unknown');
   const imported=await crypto.subtle.importKey('jwk',key,{name:'RSASSA-PKCS1-v1_5',hash:'SHA-256'},false,['verify']);
   if(!await crypto.subtle.verify('RSASSA-PKCS1-v1_5',imported,bytes(parts[2]),new TextEncoder().encode(parts[0]+'.'+parts[1])))
