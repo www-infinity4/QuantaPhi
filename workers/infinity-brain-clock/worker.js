@@ -2011,8 +2011,11 @@ export default{
     let claims;
     try{
      claims=await authenticateOwnerBridge(request);
-    }catch{
-     return output(request,{ok:false,error:'owner_bridge_identity_unavailable'},401);
+    }catch(error){
+      if(error?.message==='owner_bridge_keys_unavailable'){
+        return output(request,{ok:false,error:'owner_bridge_authentication_unavailable'},503);
+      }
+      return output(request,{ok:false,error:'owner_bridge_identity_unavailable'},401);
     }
     if(Number(request.headers.get('Content-Length')||0)>6000)
      return output(request,{ok:false,error:'owner_bridge_body_too_large'},413);
