@@ -1,0 +1,110 @@
+{
+  "clean_exact_match": true,
+  "existing_modules_preserved": false,
+  "false_positives_on_noise_16_frames": 0,
+  "layer_separation_verified": {
+    "auth_clean_valid": true,
+    "auth_tampered_rejected": true,
+    "ecc_rep3_recovered_exact": true
+  },
+  "message_len_bytes": 20,
+  "mode": "offline_simulation_only",
+  "noise_tolerance": [
+    {
+      "byte_accuracy": 1.0,
+      "exact_match": true,
+      "snr_db": "clean"
+    },
+    {
+      "byte_accuracy": 1.0,
+      "exact_match": true,
+      "snr_db": 20
+    },
+    {
+      "byte_accuracy": 1.0,
+      "exact_match": true,
+      "snr_db": 10
+    },
+    {
+      "byte_accuracy": 1.0,
+      "exact_match": true,
+      "snr_db": 5
+    },
+    {
+      "byte_accuracy": 1.0,
+      "exact_match": true,
+      "snr_db": 0
+    },
+    {
+      "byte_accuracy": 1.0,
+      "exact_match": true,
+      "snr_db": -3
+    }
+  ],
+  "pattern_analysis": {
+    "autocorrelation_top_peaks": [
+      {
+        "lag_ms": 18.12,
+        "lag_samples": 145,
+        "r": 0.5575
+      },
+      {
+        "lag_ms": 15.38,
+        "lag_samples": 123,
+        "r": 0.4659
+      },
+      {
+        "lag_ms": 20.5,
+        "lag_samples": 164,
+        "r": 0.3652
+      }
+    ],
+    "dft_top_peaks_first_symbol": [
+      {
+        "freq_hz": 390.62,
+        "magnitude": 0.23331
+      },
+      {
+        "freq_hz": 593.75,
+        "magnitude": 0.08124
+      },
+      {
+        "freq_hz": 578.12,
+        "magnitude": 0.05802
+      },
+      {
+        "freq_hz": 781.25,
+        "magnitude": 0.05729
+      },
+      {
+        "freq_hz": 406.25,
+        "magnitude": 0.05673
+      }
+    ]
+  },
+  "performance": {
+    "decode_ms": 82.79,
+    "encode_ms": 25.57,
+    "samples_per_sec_decode": 338205.1
+  },
+  "phase": "Resonance Research Phase 2",
+  "signal_meta": {
+    "duration_sec": 3.5,
+    "num_nibbles": 40,
+    "rhythm_gaps_ms": [
+      20,
+      30,
+      20,
+      40
+    ],
+    "sample_rate": 8000,
+    "symbol_ms": 60,
+    "total_samples": 28000
+  },
+  "toy_crypto_audit": {
+    "caesar_plaintext_match": true,
+    "caesar_shift_recovered": 73,
+    "xor_key_match": true,
+    "xor_key_recovered_hex": "4b3958"
+  }
+}
