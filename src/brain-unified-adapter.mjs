@@ -16,6 +16,12 @@ export function askLocalBrain(question, prior = "") {
   for (const key of ["PATH", "PREFIX", "TMPDIR", "LANG", "LC_ALL", "ANDROID_ROOT", "ANDROID_DATA", "LD_LIBRARY_PATH"]) {
     if (process.env[key]) env[key] = process.env[key];
   }
+  // Termux requires its trusted host preload for subprocess execution.
+  if (process.env.PREFIX === "/data/data/com.termux/files/usr" &&
+      process.env.LD_PRELOAD ===
+        process.env.PREFIX + "/lib/libtermux-exec.so") {
+    env.LD_PRELOAD = process.env.LD_PRELOAD;
+  }
   return new Promise((resolve, reject) => {
     const fail = () => reject(new Error("Local Brain unavailable"));
     const child = execFile("python3", ["-I", "-B", "-S", source, "ask"],
