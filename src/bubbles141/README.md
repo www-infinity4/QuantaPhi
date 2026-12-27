@@ -1,4 +1,21 @@
-# Bubbles Independent AI · Script 141
+# Bubbles Independent AI · Scripts 141 and 145
+
+## Script 145 for an existing lab
+
+Use /exit to leave the previous chat. In Termux choose one installation command.
+
+    python -I -B src/bubbles141 install145
+    python -I -B "$HOME/storage/downloads/Bubbles145.zip" install145
+
+This creates ~/.bubbles-141/Bubbles145.zip and adds ~/BubblesOS/brain/bubbles_145.py when the brain directory exists. It requires no database migration, new backup, network inference, or service. It leaves the previous launcher and adapter in place. A different file at either new destination stops installation. Use the explicit install145 action. The default action remains the original backup and setup.
+
+    python -I -B "$HOME/.bubbles-141/Bubbles145.zip" chat
+
+Try a subject name, then “What is its purpose?” or “What does it do?” The adapter searches documents and indexed statements for the named subject. It accepts a limited set of explicit purpose phrases and action verbs attached to that subject. Each answer quotes separate matching sentences. Evidence counts are distinct returned statements, not a count of independent sources. A count query checks both documents and memories for incompatible amounts. When a query has no adequate evidence the chat clears its topic.
+
+Use “explore” before or after a group of keywords to search for those words in any order in one local sentence. There is no external search or background teaching. A gap indicates that the bounded search did not return an adequate match. Stored text can be inaccurate, and literal subject matching can miss paraphrases. The previous Script 141 commands below remain available for recovery and rollback. For Script 145 in BubblesOS import bubbles_145 instead of bubbles_141. No automatic production routing is changed.
+
+## Script 141 setup and recovery
 
 Run on the same private Termux account that owns the trusted Script 140 lab. Python 3.10+ with SQLite is required. Use one existing terminal. From the QuantaPhi checkout run
 

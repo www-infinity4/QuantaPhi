@@ -44,19 +44,20 @@ def add_new(path, data):
         raise Stop("Install readback failed.")
 
 
-def install(store):
+def install(store, version="141"):
     files = sources()
-    dest = store / "Bubbles141.zip"
+    dest = store / f"Bubbles{version}.zip"
     add_new(dest, archive(files))
-    print("LOCAL APP OK   ~/.bubbles-141/Bubbles141.zip")
+    print("LOCAL APP OK   ~/.bubbles-141/" + dest.name)
     brain = HOME / "BubblesOS/brain"
     if not brain.is_dir():
         print("BUBBLESOS PENDING   ~/BubblesOS/brain not found")
         return
     if brain.resolve() != brain:
         raise Stop("BubblesOS location is a symlink. Adapter skipped.")
-    add_new(brain / "bubbles_141.py", files["bubbles_141.py"])
-    print("BUBBLESOS ADAPTER OK   ~/BubblesOS/brain/bubbles_141.py")
+    adapter = brain / f"bubbles_{version}.py"
+    add_new(adapter, files["bubbles_141.py"])
+    print("BUBBLESOS ADAPTER OK   ~/BubblesOS/brain/" + adapter.name)
 
 
 def exam():
@@ -80,7 +81,14 @@ def chat():
     print("Local recall only. /reset clears the topic. /exit closes this session.")
     while True:
         try:
-            q = input("YOU: ").strip()
+            if sys.stdin.isatty():
+                import select
+                if not select.select([sys.stdin], [], [], 0)[0]:
+                    print("YOU: ", end="", flush=True)
+            line = sys.stdin.readline()
+            if line == "":
+                break
+            q = line.strip()
         except EOFError:
             break
         if q in ("/exit", "/quit"):
@@ -102,7 +110,8 @@ def main():
         return 0
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", nargs="?", default="setup",
-                        choices=("setup", "backup", "live", "backup-live", "verify", "restore", "ask", "chat", "exam"))
+                        choices=("setup", "backup", "live", "backup-live", "verify", "restore",
+                                 "ask", "chat", "exam", "install145"))
     parser.add_argument("backup_id", nargs="?")
     args = parser.parse_args()
     if args.action == "ask":
@@ -116,7 +125,9 @@ def main():
         return 0 if exam() else 2
     else:
         store = private(HOME / ".bubbles-141")
-        if args.action in ("verify", "restore"):
+        if args.action == "install145":
+            install(store, "145")
+        elif args.action in ("verify", "restore"):
             verify(HOME, store, args.backup_id, restore=args.action == "restore")
         else:
             snapshot(HOME, store, live=args.action in ("live", "backup-live"))

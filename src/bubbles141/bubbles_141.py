@@ -15,7 +15,8 @@ def local_env():
 def request(question, prior="", *, app=None):
     if not isinstance(question, str) or not isinstance(prior, str):
         raise ValueError("Question and topic must be text.")
-    path = app or Path.home() / ".bubbles-141/Bubbles141.zip"
+    archive = "Bubbles145.zip" if Path(__file__).name == "bubbles_145.py" else "Bubbles141.zip"
+    path = app or Path.home() / ".bubbles-141" / archive
     args = [sys.executable, "-I", "-B", "-S", str(path), "_worker"]
     data = json.dumps({"question": question, "prior": prior}, ensure_ascii=True).encode("ascii")
     if len(data) > 16384:

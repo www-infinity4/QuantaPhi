@@ -1,27 +1,27 @@
 ---
 issue: 1907
 related_issue: 2110
-project: "Bubbles Independent AI · Script 141 local recall"
+project: "Bubbles Independent AI · Script 145 local recall"
 repo: www-infinity4/QuantaPhi
-branch: fix/1907-script-141-live
-source_baseline: f9ab1ece3c6611325a8583587a558e13ec80597b
+branch: fix/1907-145-recall
+source_baseline: 038976a71c06bb11d27608c66883a9bf8dbbd44f
 state: source_tested
 dot: "🔵"
 progress_percent: 60
-progress_basis: "Estimate for this slice only. Local snapshot and restore, context tests and source adapters passed. Hosted acceptance and device acceptance remain."
-sessions_spent: 2
+progress_basis: "Estimate for this slice only. Single-statement matching, source integration and local tests passed. Hosted acceptance and device acceptance remain."
+sessions_spent: 3
 sessions_remaining_estimate: "1–2"
 agent: Codex
 lease_id: null
 lease_expires_at: null
 task_session_id: null
 fence: null
-last_observed_at_utc: "2026-12-26T23:36:16Z"
+last_observed_at_utc: "2026-12-26T23:51:37Z"
 merged: false
 deployed: false
 live_verified: false
-blocker: "Phone exact copy stopped because the lab changed. Live mode awaits a device receipt."
-next_action: "Run Script 141 live on the lab host and inspect its backup and exam receipt locally."
+blocker: "Script 145 requires hosted review and on-device verification."
+next_action: "Check the versioned adapter on the lab host with related and unrelated subject names."
 ---
 
 Continues [Brain #1907](https://github.com/www-infinity4/QuantaPhi/issues/1907) and
@@ -54,3 +54,19 @@ confirmed continuous commits and identified partial log records and a damaged
 WAL header. A tail warning and page-size regression check now cover these
 cases. The estimate covers three local milestones. Hosted review of this
 revision and device acceptance are the two remaining milestones.
+
+## Session 3 · Script 145 contextual recall
+
+PR #2387 merged at the current baseline. Script 141 recovery and direct adapter
+checks passed on the owner device. Subsequent local conversation exposed a
+purpose follow-up gap and a false match across multiple unrelated statements.
+The original release remains available. The versioned adapter and installer
+keep the lab and prior installation intact.
+
+Seven additional source tests cover purpose, entity boundaries, exploration,
+pasted input, private data handling, missing facts and version coexistence.
+Independent checks found bare topics, memory-only counts and additional
+function verbs that were missed. These now have regression coverage.
+Python 3.13 passed 49 tests and Node 24 passed 18 tests. Device testing for
+this revision is distinct from prior recovery acceptance. No serving or
+inference endpoint was changed.
