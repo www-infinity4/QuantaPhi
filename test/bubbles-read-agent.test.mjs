@@ -196,3 +196,19 @@ test('organic reading list requires two live publisher paragraphs and rejects re
  }
  assert.equal(await organicReferences('Research a different topic',()=>assert.fail()),null);
 });
+
+test('three sequential reads can finish and a repeated suggestion cannot crowd out the last read',async()=>{
+ for(const maxSteps of [3,4]){
+  const queries=['hydrogen','helium','lithium'],seen=[];
+  const result=await runReadAgent({question:'Search hydrogen, helium and lithium',maxSteps,
+   plan:async({pacing:{round}})=>{
+    const search=i=>call('web_search',{query:queries[i]});
+    return round===2?planned(search(1),search(2)):round<2?planned(search(round)):planned();
+   },
+   invoke:async step=>{seen.push(step.query);return {ok:true,receipt:{tool:'web.search',status:'complete'}}}
+  });
+  assert.deepEqual(seen,queries);
+  assert.equal(result.receipt.stopReason,maxSteps===3?'step_limit':'model_finished');
+  assert.equal(result.receipt.status,maxSteps===3?'partial':'complete');
+ }
+});

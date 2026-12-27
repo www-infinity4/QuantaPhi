@@ -4,6 +4,9 @@
  */
 import {newBitSession,applyBitObservation,gitsSummary} from './bubbles-bit-session.mjs?v=gits2';
 const TOOL_NAMES=Object.freeze({
+ 'weather.current':['Weather','checking conditions','current conditions received'],
+ 'news.headlines':['News','checking headlines','headlines received'],
+ 'resonance.calculate':['Calculator','calculating resonance','resonance calculated'],
  'web.search':['Web','searching sources','search results received'],
  'web.read_page':['Web','reading source page','source page read'],
  'google.search':['Google','searching','search results received'],
@@ -121,6 +124,23 @@ export function advanceLiveBits(previous,event){
  }
  if(!['tool_started','tool_progress','tool_receipt'].includes(event.type))return s;
  const tool=clean(event.tool,75);
+ // A sequence has a single parent receipt. Its steps are display-only observations.
+ if(event.type==='tool_receipt'&&tool==='agent.read_sequence'){
+  const id=event.receiptId;
+  if(!idOkay(id)||s.seenReceipts.includes(id))return s;
+  s.seenReceipts=[...s.seenReceipts.slice(-499),id];
+  const reads=['weather.current','news.headlines','resonance.calculate','web.search','web.read_page','github.read_repository','github.read_file'];
+  let shown=0;
+  for(const step of Array.isArray(event.steps)?event.steps.slice(0,4):[]){
+   const name=clean(step?.tool,75).replace('_','.');
+   if(!reads.includes(name))continue;
+   const phase=step.status==='complete'?'complete':step.status==='failed'?'failed':'unverified';
+   add(phase==='unverified'?TOOL_NAMES[name][0]+' · result unverified':toolTitle(name,phase,''),phase,{tool:name,receiptTail:id.slice(-8)});
+   shown++;
+  }
+  if(!shown)add('No read steps verified',event.status==='failed'?'failed':'unverified');
+  return s;
+ }
  if(!Object.hasOwn(TOOL_NAMES,tool))return s;
  const receipt=clean(event.receiptId,100),opId=idOkay(event.operationId)?event.operationId:'';
  const existing=opId?s.entries.find(e=>e.operationId===opId&&e.tool===tool):null;

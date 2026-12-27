@@ -120,7 +120,38 @@ test('non-JSON live gateway failure reports HTTP status and safe media category 
   }});
   assert.equal(result.status,'failed');
   assert.equal(calls,1);
-  assert.equal(result.error,'Bubbles health: missing JSON response (HTTP '+http+', media '+media+')');
+  assert.equal(result.error,(http===429?'worker_health rate limited':'Bubbles health: missing JSON response')+' (HTTP '+http+', media '+media+')');
   assert.doesNotMatch(JSON.stringify(result),/private upstream details/);
  }
+});
+
+test('throttling stops public probes without leaking error bodies or retrying chat',async()=>{
+ for(const [at,media] of [[1,'html'],[3,'json'],[7,'json']]){
+  const fixture=stub();
+  let calls=0;
+  const report=await runSmoke({full:true,fetcher:async(...args)=>{
+   if(++calls!==at)return fixture.fetcher(...args);
+   return new Response(media==='html'?'private marker':'{"error":"private marker"}',{
+    status:429,headers:{'content-type':media==='html'?'text/html':'application/json'}
+   });
+  }});
+  assert.equal(report.status,'failed');
+  assert.equal(calls,at);
+  assert.equal(report.throttle.http,429);
+  assert.equal(report.throttle.media,media);
+  assert.equal(report.throttle.stage,({1:'worker_health',3:'brain_owner_gate',7:'live_gpt_reply'})[at]);
+  assert.doesNotMatch(JSON.stringify(report),/private marker/);
+ }
+});
+
+test('ordinary chat failures also exclude upstream error text',async()=>{
+ const fixture=stub();
+ const report=await runSmoke({full:true,fetcher:(url,options)=>
+  url.endsWith('/v1/assist')&&options.headers.Origin==='https://quantaphi.org'
+   ?Response.json({error:'private marker'},{status:503})
+   :fixture.fetcher(url,options)});
+ assert.equal(report.status,'failed');
+ assert.equal(report.error,'Bubbles GPT response unavailable: HTTP 503');
+ assert.equal(report.throttle,undefined);
+ assert.doesNotMatch(JSON.stringify(report),/private marker/);
 });

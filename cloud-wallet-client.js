@@ -194,15 +194,18 @@ async function retryBitVouchers(){
  try{
   const token=findDeviceToken()||await resolveDeviceToken();if(!token)return;
   for(const entry of pendingBitVouchers().filter(item=>(item.retryAfter||0)<=Date.now()).slice(0,5)){
-   let settled=false;
+   let settled=false,timer;
    try{
-    const response=await fetch(ENDPOINT+'/v1/wallet/credit-voucher',{method:'POST',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},body:JSON.stringify(entry.voucher),signal:AbortSignal.timeout(8000)});
+    const controller=new AbortController();
+    timer=setTimeout(()=>controller.abort(),8000);
+    const response=await fetch(ENDPOINT+'/v1/wallet/credit-voucher',{method:'POST',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},body:JSON.stringify(entry.voucher),signal:controller.signal});
     const proof=await response.json();
     if(response.ok&&proof.ok===true&&proof.asset==='BUBBLE_BIT'&&proof.receiptId===entry.voucher.packet.receiptId&&/^bb_[a-f0-9]{64}$/.test(proof.creditId||'')&&proof.amount===1){
      localStorage.removeItem(entry.key);settled=true;
      global.dispatchEvent(new CustomEvent('bubbles:bit-credit',{detail:{receiptId:proof.creditId,amount:1}}));
     }
    }catch{/* Retry the remaining independent entitlements even during a partial outage. */}
+   finally{clearTimeout(timer)}
    if(!settled&&localStorage.getItem(entry.key)){
     const attempts=Math.min(10,(entry.attempts||0)+1);
     localStorage.setItem(entry.key,JSON.stringify({voucher:entry.voucher,attempts,retryAfter:Date.now()+Math.min(3600000,30000*2**(attempts-1))}));
@@ -247,7 +250,15 @@ if(PAID_ORIGINS.has(location.origin)&&global.QuantaCloudConnectionDisableAutoRec
 class InfinityUnifiedWallet{
  constructor(options={}){this.endpoint=options.endpoint||ENDPOINT;this.appName=options.appName||document.title||location.hostname;this.state=null;this.listeners=new Set()}
  token(){const token=findDeviceToken();if(!/^sq_[A-Za-z0-9_-]{32,}$/.test(token))throw new Error('Connect the same StarQuest account before using the unified wallet.');return token}
- async request(path,options={}){const response=await fetch(this.endpoint+path,{signal:AbortSignal.timeout(8000),...options,headers:{'content-type':'application/json','authorization':'Bearer '+this.token(),...(options.headers||{})}});const result=await response.json().catch(()=>({}));if(!response.ok)throw new Error(result.error||'unified_wallet_request_failed');return result}
+ async request(path,options={}){
+  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),8000);
+  try{
+   const response=await fetch(this.endpoint+path,{signal:controller.signal,...options,headers:{'content-type':'application/json','authorization':'Bearer '+this.token(),...(options.headers||{})}});
+   const result=await response.json().catch(()=>({}));
+   if(!response.ok)throw new Error(result.error||'unified_wallet_request_failed');
+   return result;
+  }finally{clearTimeout(timer)}
+ }
  async connect(){return this.refresh()}
  async refresh(){this.state=await this.request('/v1/wallet/state',{cache:'no-store'});this.listeners.forEach(fn=>fn(this.state));global.dispatchEvent(new CustomEvent('infinity:wallet-state',{detail:this.state}));return this.state}
  async importLegacy({importKey='browser-v1',balances={},tokens=[]}={}){const result=await this.request('/v1/wallet/import',{method:'POST',body:JSON.stringify({importKey,source:this.appName,balances,tokens})});await this.refresh();return result}

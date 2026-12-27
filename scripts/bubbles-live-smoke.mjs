@@ -12,9 +12,6 @@ const TRUSTED='https://quantaphi.org';
 const UNTRUSTED='https://untrusted-bubbles-check.invalid';
 
 function check(ok,detail) {if(!ok)throw Error(detail);}
-async function request(fetcher,url,options={}) {
- return fetcher(url,{...options,signal:options.signal||AbortSignal.timeout(30000),redirect:'follow'});
-}
 async function jsonResponse(response,label) {
  const contentType=response.headers?.get('content-type');
  const media=!contentType?'missing':/^text\/html(?:;|$)/i.test(contentType)?'html':/^text\//i.test(contentType)?'text':'other';
@@ -26,27 +23,37 @@ export async function runSmoke({fetcher=fetch,full=false}={}) {
  const report={schemaVersion:1,checkedAt:new Date().toISOString(),scope:full?'public-live-integration':'credential-free-boundary',
   ownerCredentialProvided:false,walletWrites:0,verifiedBrainJobReceipts:0,checks:[]};
  const add=(name,result,details={})=>report.checks.push({name,result,...details});
+ async function request(stage,url,options={}) {
+  const response=await fetcher(url,{...options,signal:options.signal||AbortSignal.timeout(30000),redirect:'follow'});
+  if(response.status===429){
+   const type=response.headers.get('content-type')?.split(';')[0].trim().toLowerCase();
+   const media=type==='application/json'?'json':type==='text/html'?'html':'other';
+   report.throttle={stage,http:429,media};
+   throw Error(stage+' rate limited (HTTP 429, media '+media+')');
+  }
+  return response;
+ }
  try {
-  const health=await request(fetcher,TOOLS+'/health',{method:'GET'});
+  const health=await request('worker_health',TOOLS+'/health',{method:'GET'});
   const h=await jsonResponse(health,'Bubbles health');
   check(health.status===200&&h.ok===true&&h.service==='bubbles-tools','Bubbles health not ready: HTTP '+health.status);
   check(h.tools?.chat===true&&h.tools?.speech===true,'Bubbles AI/speech bindings not available');
   add('worker_health','pass',{http:health.status,chatAvailable:true,speechAvailable:true});
 
-  const foreign=await request(fetcher,TOOLS+'/v1/assist',{method:'POST',headers:{Origin:UNTRUSTED,'Content-Type':'application/json'},
+  const foreign=await request('foreign_origin_denied',TOOLS+'/v1/assist',{method:'POST',headers:{Origin:UNTRUSTED,'Content-Type':'application/json'},
    body:JSON.stringify({request:'This is only a denied-origin test'})});
   const denial=await jsonResponse(foreign,'Bubbles foreign-origin check');
   check(foreign.status===403&&denial.error==='origin_not_allowed','Bubbles foreign origin was not denied');
   add('foreign_origin_denied','pass',{http:foreign.status});
 
   // This is a read-only request with NO Authorization header.
-  const brain=await request(fetcher,BRAIN+'/work/tickets/list',{method:'POST',
+  const brain=await request('brain_owner_gate',BRAIN+'/work/tickets/list',{method:'POST',
    headers:{Origin:TRUSTED,'Content-Type':'application/json'},body:'{}'});
   check([401,403,404].includes(brain.status),'Uncredentialed Robot Brain ticket read was not denied: '+brain.status);
   add('brain_owner_gate','pass',{http:brain.status,noCredential:true});
 
   if(full){
-   const page=await request(fetcher,SITE+'/bubbles.html');
+   const page=await request('bubbles_page_assets',SITE+'/bubbles.html');
    check(page.status===200,'Bubbles page not publicly reachable: '+page.status);
    const html=await page.text();
    check(html.includes('/bubbles-ai.js?v=')&&html.includes('/bubbles-brain-actions.js?v='),
@@ -55,7 +62,7 @@ export async function runSmoke({fetcher=fetch,full=false}={}) {
 
    // Public configuration evidence, never proof of provider registration or
    // owner consent. Report both counts without treating six as 386.
-   const scopeRes=await request(fetcher,SITE+'/api/bubbles/connections/scope-inventory?smoke=1');
+   const scopeRes=await request('scope_inventory',SITE+'/api/bubbles/connections/scope-inventory?smoke=1');
    check(scopeRes.status===200,'Cloudflare scope inventory unavailable: HTTP '+scopeRes.status);
    const scope=await jsonResponse(scopeRes,'Cloudflare scope inventory');
    const allowed=scope.scopeInventory?.serverAllowlistCount;
@@ -75,7 +82,7 @@ export async function runSmoke({fetcher=fetch,full=false}={}) {
      fullScopeRequestConfigured:scope.configured&&allowed===386&&requested===386,
      clientRegistrationVerified:false,ownerConsentVerified:false});
 
-   const brainScript=await request(fetcher,SITE+'/bubbles-brain-actions.js');
+   const brainScript=await request('brain_script',SITE+'/bubbles-brain-actions.js');
    check(brainScript.status===200,'Bubbles owner adapter not reachable: '+brainScript.status);
    const code=await brainScript.text();
    check(code.includes('resolveFollowupRequest')&&code.includes('makeJobs'),
@@ -84,13 +91,13 @@ export async function runSmoke({fetcher=fetch,full=false}={}) {
 
    // Synthetic PUBLIC chat, no user information or owner identity. This checks
    // actual Workers AI inference, not whether a repository was edited.
-   const chat=await request(fetcher,TOOLS+'/v1/assist',{method:'POST',
+   const chat=await request('live_gpt_reply',TOOLS+'/v1/assist',{method:'POST',
     headers:{Origin:TRUSTED,'Content-Type':'application/json'},
     body:JSON.stringify({request:'Continue building QuantaPhi robot brain.',
       input:'We already implemented an owner-only verified ticket adapter. State one specific next source/test verification step, distinguishing a plan from an actual completed job. No generic menu.'})});
    const answer=await jsonResponse(chat,'Bubbles live AI inference');
    check(chat.status===200&&answer.ok===true&&typeof answer.output==='string',
-    'Bubbles GPT response unavailable: HTTP '+chat.status+' '+String(answer.error||''));
+    'Bubbles GPT response unavailable: HTTP '+chat.status);
    check(answer.model==='@cf/openai/gpt-oss-120b','Bubbles model did not match deployed source');
    check(answer.output.length>35,'Bubbles output too short for useful engineering guidance');
    check(!(answer.output.includes('src/ticket_adapter.py')||answer.output.includes('tests/test_owner_ticket_adapter.py')),

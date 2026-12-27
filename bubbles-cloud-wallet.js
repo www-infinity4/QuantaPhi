@@ -9,7 +9,7 @@ const history=byId('bubblesWalletHistory');
 const receipts=byId('bubblesWalletReceipts');
 const refresh=byId('bubblesWalletRefresh');
 if(!state||!balances||!history||!receipts||!refresh)return;
-let pending=false,lastUser='',walletGeneration=0;
+let refreshAfterCredit=false,pending=false,lastUser='',walletGeneration=0;
 function status(message){state.textContent=message}
 function money(value){return Number.isFinite(Number(value))?Number(value).toLocaleString(undefined,{maximumFractionDigits:1}):'—'}
 function accountTime(value){const number=Number(value);if(!Number.isFinite(number)||number<=0)return '';const t=new Date(number);return Number.isNaN(+t)?'':t.toLocaleString()}
@@ -222,9 +222,17 @@ async function load(){
   status('Could not verify the current wallet: '+String(error.message||error).slice(0,180)+'. Stored Cloudflare records were not changed.');
  }finally{
   pending=false;refresh.disabled=false;
-  if(generation!==walletGeneration)void load();
+  if(generation!==walletGeneration||refreshAfterCredit){
+   refreshAfterCredit=false;
+   void load();
+  }
  }
 }
+// Always re-read balances from the ledger. Event amounts are not authoritative.
+global.addEventListener?.('bubbles:bit-credit',()=>{
+ if(pending)refreshAfterCredit=true;
+ else void load();
+});
 refresh.addEventListener('click',()=>void load());
 document.addEventListener('starquest:ledger-connected',()=>void load());
 document.addEventListener('starquest:auth-changed',()=>{

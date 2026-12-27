@@ -1,5 +1,5 @@
 import {publishReviewed} from './brain-publish.mjs';
-import {readBrainRunnerResponse} from './brain-runner-response.mjs';
+import {readBrainRunnerResponse,claimWithBackoff} from './brain-runner-response.mjs';
 import {archiveScreenshots} from './archive-screenshots.mjs';
 import fs from 'node:fs/promises';
 import crypto from 'node:crypto';
@@ -41,7 +41,9 @@ async function browserCheck(){
 }
 try{
  await fs.mkdir('brain-receipts',{recursive:true});
- const claimed=await call('claim',{});
+ const claimed=await claimWithBackoff(()=>call('claim',{}),{
+  onRetry(waitMs){ (report.claimRetryDelaysMs ??= []).push(waitMs); }
+ });
  lease=claimed.lease;
  if(claimed.claimObservations)report.claimObservations=claimed.claimObservations;
  if(!lease){

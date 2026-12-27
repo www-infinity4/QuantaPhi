@@ -46,16 +46,20 @@ test('review holds invalid, expired, duplicate and sponsored offers',()=>{
   {...c,id:'unsanctioned-ad',sponsored:true}],{today:'2026-11-07'});
  assert.equal(cards.length,1);assert.equal(held.length,5);
 });
-test('homepage directly spotlights both ORIGINAL cards inside Oracle and never launches a duplicate carousel',()=>{
+test('homepage carousel carries no Neosporin/Blue Star test-ad buttons or essentials cards (Kris Dec 25)',()=>{
  const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');
  const deck=readFileSync(new URL('../oracle-card-deck.js',import.meta.url),'utf8');
- const ui=readFileSync(new URL('../essentials-quick-cards.mjs',import.meta.url),'utf8');
- assert.match(html,/<section id="essentialsQuickCards"[^>]+hidden/);
- assert.match(html,/data-oracle-spotlight="source-blue-star-ointment"/);
- assert.match(html,/data-oracle-spotlight="source-neosporin-original-1oz"/);
- assert.match(deck,/#essentialsQuickCards \.iqc-card\[data-source-id\]/);
- assert.match(ui,/mountCardActions/);
- assert.match(ui,/quantaphi:source-cards-ready/);
- assert.match(ui,/dataset\.sourceReady='true'/);
- assert.match(ui,/dataset\.personalization='disabled'/);
+ const css=readFileSync(new URL('../essentials-quick-cards.css',import.meta.url),'utf8');
+ assert.doesNotMatch(html,/oracle-essentials-jumps/);
+ assert.doesNotMatch(html,/data-oracle-spotlight="source-blue-star-ointment"/);
+ assert.doesNotMatch(html,/data-oracle-spotlight="source-neosporin-original-1oz"/);
+ assert.doesNotMatch(html,/Neosporin Original|Blue Star Ointment/);
+ assert.doesNotMatch(html,/id="essentialsQuickCards"/);
+ assert.doesNotMatch(html,/essentials-quick-cards\.(?:css|mjs)/);
+ assert.doesNotMatch(deck,/#essentialsQuickCards/);
+ assert.doesNotMatch(css,/oracle-essentials-jumps/);
+ // Carousel itself stays: deck stage and reason line remain on the homepage.
+ assert.match(html,/id="oracleCardDeck"/);
+ assert.match(html,/id="oracleCardStage"/);
+ assert.match(html,/id="oracleCardReason"/);
 });

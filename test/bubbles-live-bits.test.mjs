@@ -285,3 +285,15 @@ test('real Bubbles messenger mounts iteration rows in the conversation after the
  assert.equal(current.children[1].children.length,3,'A tool state change updates its row rather than inventing another iteration');
  assert.equal(state.credits,0);
 });
+
+test('multi-read receipts show real child outcomes once without inventing credit or writes',()=>{
+ const initial=advanceLiveBits(turn(),{type:'memory',state:'retrieved'});
+ const event={type:'tool_receipt',tool:'agent.read_sequence',receiptId:'sequence_00001',status:'partial',steps:[
+  {tool:'weather.current',status:'complete'},{tool:'news_headlines',status:'failed'},
+  {tool:'github.commit',status:'complete'},{tool:'web.search',status:'partial'}]};
+ const state=advanceLiveBits(initial,event);
+ assert.deepEqual(state.entries.slice(2).map(e=>e.state),['complete','failed','unverified']);
+ assert.equal(advanceLiveBits(state,event).sequence,5);
+ assert.equal(state.candidates,0);
+ assert.equal(state.credits,0);
+});

@@ -48,7 +48,7 @@ test('five-day GPT bridge treats a displayed failed chat response as failed, not
  const check=async assistant=>{
   const messages=[];let handler;
   const context={window:{addEventListener:(event,fn)=>{if(event==='bubbles:chatgpt-bridge')handler=fn}},
-   embedded:false,busy:false,turnPending:false,messages,
+   activeThread:"test",embedded:false,busy:false,turnPending:false,messages,
    sendMessage:async()=>{messages.push(assistant)},Promise,String};
   vm.runInNewContext(listener,context);
   return new Promise(resolve=>handler({detail:{text:'Check Bubbles tool work',respond:resolve}}));
@@ -85,4 +85,40 @@ test('failed memory saves and failed public source reads carry explicit unsucces
  assert.match(memory,/memorySaved/);
  assert.match(memory,/failed:true/);
  assert.match(reader,/readVerified\?\{\}:\{failed:true\}/);
+});
+
+test('bridge finds only new replies when the 400-message history rolls over',async()=>{
+ const start=source.indexOf("window.addEventListener('bubbles:chatgpt-bridge'");
+ const end=source.indexOf("if(!embedded)tools.append(repositoryPicker)",start);
+ async function turn(reply,reset=false){
+  let handler;
+  const ctx={window:{addEventListener:(_,fn)=>{handler=fn}},activeThread:"test",embedded:false,busy:false,turnPending:false,
+   messages:Array.from({length:400},()=>({role:'assistant',text:'old reply'})),
+   sendMessage:async()=>{
+    if(reset){ctx.messages=[{role:'assistant',text:'other thread'}];return}
+    ctx.messages=[...ctx.messages,{role:'user',text:'hello'}].slice(-400);
+    if(reply)ctx.messages=[...ctx.messages,reply].slice(-400);
+   }};
+  vm.runInNewContext(source.slice(start,end),ctx);
+  return new Promise(resolve=>handler({detail:{text:'hello',respond:resolve}}));
+ }
+ assert.equal((await turn({role:'assistant',text:'fresh reply'})).reply,'fresh reply');
+ assert.equal((await turn({role:'assistant',text:'failed',failed:true})).error,'bubbles_chat_request_failed');
+ assert.equal((await turn(null)).ok,false);
+ assert.equal((await turn(null,true)).ok,false);
+});
+
+test('a recovered wallet taking over 500ms can receive a voucher without replaying the request',async()=>{
+ const AI='https://assistant.test/v1/assist',calls=[],queued=[];
+ const ctx={AI,crypto,Response,AbortController,setTimeout,clearTimeout,TextDecoder,
+  window:{QuantaCloudConnection:{
+   resolveDeviceToken:()=>new Promise(resolve=>setTimeout(()=>resolve('sq_fixture'),650)),
+   queueBitVoucher:v=>queued.push(v)
+  }},
+  fetch:async(url,init)=>{calls.push(JSON.parse(init.body));return Response.json({bitVoucher:{signature:'fixture'}})}
+ };
+ vm.runInNewContext(source.slice(source.indexOf('async function bubblesFetch('),source.indexOf('const params=new URLSearchParams(location.search)')),ctx);
+ await ctx.bubblesFetch(AI,{method:'POST',body:JSON.stringify({request:'weather',requestId:'existing-id'})},4000);
+ assert.deepEqual(calls,[{request:'weather',requestId:'existing-id',walletToken:'sq_fixture'}]);
+ assert.equal(queued.length,1);
 });

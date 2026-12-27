@@ -22,10 +22,25 @@ export async function readBrainRunnerResponse(response,operation){
  const makeError=message=>Object.assign(Error(message),{runnerFailure});
  const fail=kind=>makeError('runner_'+op+'_'+kind+'http_'+status);
  if(response.redirected||status>=300&&status<400)throw fail('redirect_');
- if(!/^application\/(?:json|[a-z0-9.+-]+\+json)(?:\s*;|$)/i.test(response.headers.get('content-type')||''))throw fail('non_json_');
+ if(!/^application\/(?:json|[a-z0-9.+-]+\+json)(?:\s*;|$)/i.test(response.headers.get('content-type')||'')){
+  const error=fail('non_json_');
+  if(op==='claim'&&status===429)
+   Object.defineProperty(error,'retryAfter',{value:response.headers.get('retry-after')});
+  throw error;
+ }
  let data;
  try{data=await response.json();}catch{throw fail('invalid_json_');}
  if(!response.ok||data?.ok===false){
+  // A daily D1 limit is a blocked claim, not a transient gateway retry.
+  if(op==='claim'&&status===429&&data?.error==='runner_database_read_quota_exhausted'&&
+     data.provider==='cloudflare-d1'&&data.recoveryVerified===false){
+   const now=Date.now();
+   if(Number.isSafeInteger(data.retryAt)&&data.retryAt>now&&data.retryAt<=now+25*60*60*1000){
+    const details=Object.freeze({...runnerFailure,provider:'cloudflare-d1',
+     retryAt:data.retryAt,recoveryVerified:false});
+    throw Object.assign(Error(data.error),{runnerFailure:details});
+   }
+  }
   if(typeof data?.error==='string'&&safeErrors.has(data.error))throw makeError(data.error);
   throw fail('');
  }
@@ -34,4 +49,34 @@ export async function readBrainRunnerResponse(response,operation){
    Object.hasOwn(data,'claimObservations')&&(data.lease===null||!validClaimObservations(data.claimObservations))))
   throw fail('invalid_receipt_');
  return data;
+}
+
+// Retry only gateway throttling before a lease. Never replay a mutation or
+// shorten a server wait that exceeds the local budget.
+export async function claimWithBackoff(claim, {
+  sleep = ms => new Promise(resolve => setTimeout(resolve, ms)),
+  now = Date.now, random = Math.random, onRetry = () => {}
+} = {}) {
+  for (let attempt = 0; ; attempt++) {
+    try {
+      return await claim();
+    } catch (error) {
+      if (attempt >= 2 || error.message !== 'runner_claim_non_json_http_429' ||
+          error.runnerFailure?.operation !== 'claim' || error.runnerFailure.httpStatus !== 429) throw error;
+      const header = error.retryAfter;
+      let delay = 1000 * 2 ** attempt;
+      if (header != null) {
+        if (/^\d+$/.test(header)) delay = Number(header) * 1000;
+        else {
+          const time = Date.parse(header);
+          if (!Number.isFinite(time) || new Date(time).toUTCString() !== header) throw error;
+          delay = time - now();
+        }
+      }
+      if (delay > 30000) throw error;
+      const waitMs = Math.max(delay, 1000) + Math.floor(random() * 500);
+      onRetry(waitMs);
+      await sleep(waitMs);
+    }
+  }
 }

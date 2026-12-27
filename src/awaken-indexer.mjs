@@ -19,11 +19,25 @@ export const AWAKEN_INPUTS = Object.freeze([
 ]);
 
 // Taught by Kris only. 343/141/153/34 etc. are NOT taught -> UNASSIGNED.
+// Keys are EXACT text (Dec 26 fix): a meaning applies only to the exact
+// string Kris taught. '043', '4.3e1', '43.0', '+43', ' 43' are different
+// exact inputs and must NOT inherit 43 = fights meth through numeric
+// coercion (the old TAUGHT[Number(seq)] lookup did exactly that).
 export const TAUGHT = Object.freeze({
   '*': 'touches everything - first prefix, then all characters (Kris taught)',
-  43: 'fights meth', 54: 'saves lives', 411: 'information',
-  23: 'bringing/raising up', 7: 'gambling',
+  '43': 'fights meth', '54': 'saves lives', '411': 'information',
+  '23': 'bringing/raising up', '7': 'gambling',
 });
+
+export const UNASSIGNED = 'UNASSIGNED - not taught, not invented';
+
+// Exact-key lookup only: no Number()/String() coercion, no trimming, and
+// Object.hasOwn so inherited names ('constructor', '__proto__', ...) can
+// never pose as taught meanings. Non-string input is not exact text.
+export function taughtMeaning(exact) {
+  return (typeof exact === 'string' && Object.hasOwn(TAUGHT, exact))
+    ? TAUGHT[exact] : UNASSIGNED;
+}
 
 export const sha256 = (s) => createHash('sha256').update(s, 'utf8').digest('hex');
 
@@ -37,15 +51,23 @@ export function analyzeSequence(seq) {
     sum: digits.reduce((a, b) => a + b, 0),
     symmetrical: digits.length > 0 && digits.join('') === [...digits].reverse().join(''),
     parity: digits.map((d) => (d % 2 ? 'Odd' : 'Even')),
-    meaning: TAUGHT[Number(seq)] ?? 'UNASSIGNED - not taught, not invented',
+    meaning: taughtMeaning(seq),
   };
 }
 
-const push = (obj, key, id) => { (obj[key] ??= []).push(id); };
+// Indexes are built in Maps so every key is exact text: '043' and '43'
+// stay distinct, and '__proto__'/'constructor' are ordinary keys instead
+// of hitting Object.prototype. Converted to plain objects on return
+// (Object.fromEntries defines '__proto__' as a real own property).
+const push = (map, key, id) => {
+  const ids = map.get(key);
+  if (ids) ids.push(id); else map.set(key, [id]);
+};
 
 // Parallel indexes over the SAME exact dataset. Originals never modified.
 export function buildIndexes(inputs = AWAKEN_INPUTS) {
-  const literal = {}, wildcard = {}, word = {}, ngram = {}, numeric = {}, symbol = {}, byte = {};
+  const literal = new Map(), wildcard = new Map(), word = new Map(),
+    ngram = new Map(), numeric = new Map(), symbol = new Map(), byte = new Map();
   inputs.forEach(({ exact }, id) => {
     push(literal, exact, id);                                   // literal character / exact
     push(wildcard, exact.replaceAll('*', '.*'), id);            // wildcard pattern form
@@ -56,7 +78,9 @@ export function buildIndexes(inputs = AWAKEN_INPUTS) {
     [...exact].forEach((ch, i) => { if (!/[A-Za-z0-9 ]/.test(ch)) push(symbol, `${ch}@${i}`, id); });
     push(byte, Buffer.from(exact, 'utf8').toString('hex'), id); // byte-level
   });
-  return { literal, wildcard, word, ngram, numeric, symbol, byte };
+  return Object.fromEntries(Object.entries(
+    { literal, wildcard, word, ngram, numeric, symbol, byte })
+    .map(([k, m]) => [k, Object.fromEntries(m)]));
 }
 
 export function literalSearch(inputs, needle) {

@@ -88,7 +88,7 @@ test('claim observation receipts preserve only bounded known unverified states f
  assert.equal(idle,'runner_claim_invalid_receipt_http_200');
 });
 
-async function idleWriterFixture(t,{status=200,idleCode='no_matching_runner_adapter'}={}){
+async function idleWriterFixture(t,{status=200,quotaRetryAt=null,throttleOnce=false,origin='',idleCode='no_matching_runner_adapter'}={}){
  const dir=await fs.mkdtemp(join(tmpdir(),'brain-idle-writer-'));
  t.after(()=>fs.rm(dir,{recursive:true,force:true}));
  const git=args=>execFileSync('git',args,{cwd:dir,encoding:'utf8',stdio:['ignore','pipe','pipe']}).trim();
@@ -109,16 +109,38 @@ async function idleWriterFixture(t,{status=200,idleCode='no_matching_runner_adap
 import {register} from 'node:module';
 import {appendFileSync} from 'node:fs';
 register(${JSON.stringify('data:text/javascript;base64,'+Buffer.from(hook).toString('base64'))},import.meta.url);
+let throttleOnce=${throttleOnce};
 globalThis.fetch=async(url,options={})=>{
  const u=new URL(url);
  appendFileSync(process.env.FIXTURE_TRAFFIC_LOG,JSON.stringify({kind:'fetch',path:u.origin+u.pathname})+'\\n');
  if(u.origin==='https://fixture-identity.invalid'&&u.searchParams.get('audience')==='infinity-brain-writer')return Response.json({value:'fixture-oidc'});
- if(u.href==='https://infinity-brain-clock.marvaseater.workers.dev/runner/claim'&&options.headers.Authorization==='Bearer fixture-oidc')return Response.json(${JSON.stringify(claim)},{status:${status}});
+ if(u.href==='${origin||"https://infinity-brain-clock.marvaseater.workers.dev"}/runner/claim'&&options.headers.Authorization==='Bearer fixture-oidc'){
+  if(${quotaRetryAt}!==null)return Response.json({
+   ok:false,error:'runner_database_read_quota_exhausted',provider:'cloudflare-d1',
+   retryAt:${quotaRetryAt},recoveryVerified:false,detail:'private provider marker'
+  },{status:429});
+  if(throttleOnce||${status}===429){
+   throttleOnce=false;
+   return new Response("private provider marker",{status:429});
+  }
+  return Response.json(${JSON.stringify(claim)},{status:${status}});
+ }
  throw Error('unexpected fixture network operation');
 };
 `);
- const result=spawnSync(process.execPath,['--import',preload,fileURLToPath(writer)],{cwd:dir,encoding:'utf8',timeout:10000,
-  env:{...process.env,ACTIONS_ID_TOKEN_REQUEST_URL:'https://fixture-identity.invalid/token',ACTIONS_ID_TOKEN_REQUEST_TOKEN:'fixture-request',GITHUB_TOKEN:'fixture-github',FIXTURE_TRAFFIC_LOG:logPath}});
+ // Capture the real diagnostic even on runners without child-process pipes.
+ const stderrPath=join(dir,'writer.stderr');
+ const stderrFile=await fs.open(stderrPath,'w',0o600);
+ let result;
+ try{
+  result=spawnSync(process.execPath,['--import',preload,fileURLToPath(writer)],{cwd:dir,encoding:'utf8',timeout:10000,
+   stdio:['ignore','ignore',stderrFile.fd],
+   env:{...process.env,BRAIN_RUNNER_ORIGIN:origin,ACTIONS_ID_TOKEN_REQUEST_URL:'https://fixture-identity.invalid/token',ACTIONS_ID_TOKEN_REQUEST_TOKEN:'fixture-request',GITHUB_TOKEN:'fixture-github',FIXTURE_TRAFFIC_LOG:logPath}});
+ }finally{
+  await stderrFile.close();
+ }
+ if(result.error)throw result.error;
+ result.stderr=await fs.readFile(stderrPath,'utf8');
  const report=JSON.parse(await fs.readFile(join(dir,'brain-receipts','report.json'),'utf8'));
  const traffic=(await fs.readFile(logPath,'utf8')).trim().split('\n').map(line=>JSON.parse(line));
  return {result,report,traffic,originalHead,head:git(['rev-parse','HEAD']),originalPreview,preview:await fs.readFile(previewPath,'utf8')};
@@ -148,4 +170,86 @@ test('failed claim stays blocked rather than becoming an apparently successful i
  assert.match(f.result.stderr,/blocked claim HTTP 503 runner_operation_unavailable/);
  assert.doesNotMatch(JSON.stringify(f.report),/private provider marker/);
  assert.equal(f.traffic.length,2);assert.equal(f.preview,f.originalPreview);assert.equal(f.head,f.originalHead);
+});
+
+test('claim throttling honors server waits and preserves blocked receipts',async()=>{
+ const {claimWithBackoff,readBrainRunnerResponse}=await import('../scripts/brain-runner-response.mjs');
+ const waits=[];
+ const options={sleep:async ms=>waits.push(ms),random:()=>0.5,now:()=>0};
+ const throttle=header=>new Response('gateway',{status:429,headers:header?{'Retry-After':header}:{}});
+ const run=(responses,op='claim')=>{
+  waits.length=0;
+  return claimWithBackoff(()=>readBrainRunnerResponse(responses.shift(),op),options);
+ };
+ const idle={ok:true,lease:null};
+ assert.deepEqual(await run([throttle('3'),throttle(new Date(8000).toUTCString()),Response.json(idle)]),idle);
+ assert.deepEqual(waits,[3250,8250]);
+ await assert.rejects(run([throttle(),throttle(),throttle()]),error=>{
+  assert.deepEqual(error.runnerFailure,{operation:'claim',httpStatus:429});
+  return error.message==='runner_claim_non_json_http_429';
+ });
+ assert.deepEqual(waits,[1250,2250]);
+ for(const [response,op,reason] of [
+  [throttle('31'),'claim',/non_json_http_429/],
+  [throttle('invalid'),'claim',/non_json_http_429/],
+  [throttle(),'result',/runner_result_non_json_http_429/],
+  [new Response(null,{status:403}),'claim',/non_json_http_403/],
+  [Response.json({error:'provider_quota_exhausted'},{status:429}),'claim',/provider_quota_exhausted/]
+ ]){
+  await assert.rejects(run([response],op),reason);
+  assert.deepEqual(waits,[]);
+ }
+});
+
+test('persistent gateway 429 retries twice with fresh identity then blocks',async t=>{
+ const f=await idleWriterFixture(t,{status:429});
+ assert.equal(f.result.status,1);
+ assert.equal(f.report.status,'blocked');
+ assert.deepEqual(f.report.runnerFailure,{operation:'claim',httpStatus:429});
+ assert.equal(f.report.error,'runner_claim_non_json_http_429');
+ assert.doesNotMatch(JSON.stringify(f.report),/private provider marker/);
+ assert.equal(f.report.claimRetryDelaysMs.length,2);
+ assert.equal(f.traffic.length,6);
+ assert.deepEqual(f.traffic,[...f.traffic.slice(0,2),...f.traffic.slice(0,2),...f.traffic.slice(0,2)]);
+ assert.equal(f.head,f.originalHead);
+});
+
+test('recovered claim keeps the configured origin and reports the retry',async t=>{
+ const origin='https://fixture-runner.invalid';
+ const f=await idleWriterFixture(t,{origin,throttleOnce:true});
+ assert.equal(f.result.status,0);
+ assert.equal(f.report.status,'idle');
+ assert.equal(f.report.claimRetryDelaysMs.length,1);
+ const [delay]=f.report.claimRetryDelaysMs;
+ assert.ok(delay>=1000&&delay<1500);
+ assert.deepEqual(f.traffic.map(x=>x.path),Array(2).fill([
+  'https://fixture-identity.invalid/token',origin+'/runner/claim'
+ ]).flat());
+ assert.doesNotMatch(JSON.stringify(f.report),/private provider marker|fixture-oidc/);
+});
+
+test('D1 daily limit preserves retry time without retrying or reporting recovery',async t=>{
+ const retryAt=Date.now()+3600000;
+ const f=await idleWriterFixture(t,{quotaRetryAt:retryAt});
+ assert.equal(f.result.status,1);
+ assert.equal(f.report.status,'blocked');
+ assert.equal(f.report.error,'runner_database_read_quota_exhausted');
+ assert.deepEqual(f.report.runnerFailure,{operation:'claim',httpStatus:429,
+  provider:'cloudflare-d1',retryAt,recoveryVerified:false});
+ assert.equal(f.traffic.length,2);
+ assert.equal(f.report.claimRetryDelaysMs,undefined);
+ assert.doesNotMatch(JSON.stringify(f.report),/private provider marker|fixture-oidc/);
+});
+
+test('invalid or unrelated quota details are omitted',async()=>{
+ const {readBrainRunnerResponse}=await import('../scripts/brain-runner-response.mjs');
+ const quota={ok:false,error:'runner_database_read_quota_exhausted',provider:'cloudflare-d1',
+  retryAt:Date.now()+3600000,recoveryVerified:false};
+ for(const extra of [{retryAt:'private'},{retryAt:-1},{retryAt:Number.MAX_SAFE_INTEGER},
+  {provider:'other'},{recoveryVerified:true},{error:'provider_quota_exhausted'}]){
+  await assert.rejects(readBrainRunnerResponse(Response.json({...quota,...extra},{status:429}),'claim'),err=>{
+   assert.deepEqual(err.runnerFailure,{operation:'claim',httpStatus:429});
+   return true;
+  });
+ }
 });
