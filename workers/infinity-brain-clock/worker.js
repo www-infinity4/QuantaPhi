@@ -1929,6 +1929,7 @@ export async function ownerTickets(env,path,body){
   await db.prepare(sql).bind(id,ownerHash,handoffHash,'QuantaPhi Robot Brain','https://quantaphi.org/',repository,
    title||request.slice(0,120),request,automatic?JSON.stringify(context.color_jobs).slice(0,24000):'',JSON.stringify(context),automatic?'ready':'draft',now,now,now+30*86400000,ownerHash,repository,fingerprint).run();
   const row=await db.prepare("SELECT * FROM work_tickets WHERE owner_hash=? AND repository=? AND json_extract(context_json,'$.request_fingerprint')=? LIMIT 1").bind(ownerHash,repository,fingerprint).first();
+  if(!row)return denied('owner_ticket_readback_unavailable',503);
   return {status:200,result:{ok:true,ticket:publicTicket(row),deduplicated:row.id!==id,startRequested:automatic&&row.id===id}};
  }
  if(path==='/work/tickets/update'){
@@ -2007,7 +2008,12 @@ export default{
   }
   if(path==='/owner/bridge-work'&&request.method==='POST'){
    try{
-    const claims=await authenticateOwnerBridge(request);
+    let claims;
+    try{
+     claims=await authenticateOwnerBridge(request);
+    }catch{
+     return output(request,{ok:false,error:'owner_bridge_identity_unavailable'},401);
+    }
     if(Number(request.headers.get('Content-Length')||0)>6000)
      return output(request,{ok:false,error:'owner_bridge_body_too_large'},413);
     const raw=await request.text();
@@ -2024,7 +2030,7 @@ export default{
        return response.json();
       }});
     return output(request,result.result,result.status);
-   }catch{return output(request,{ok:false,error:'owner_bridge_work_unavailable'},401)}
+   }catch{return output(request,{ok:false,error:'owner_bridge_service_unavailable'},503)}
   }
   if(path.startsWith('/tools/phone/')&&request.method==='POST'){
    const op=path.slice('/tools/phone/'.length),origin=request.headers.get('Origin');
