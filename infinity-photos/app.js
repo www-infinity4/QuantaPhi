@@ -19,6 +19,23 @@ function store(action,value){
   tx.onabort=tx.onerror=()=>reject(Error('Storage unavailable'));
  });
 }
+
+async function normalizeMedia(file){
+ if(!file.size)return null;
+ if(allowed.test(file.type))return file;
+ if(file.type&&file.type!=='application/octet-stream')return null;
+ const b=new Uint8Array(await file.slice(0,16).arrayBuffer());
+ let type='';
+ if(b.length>=8&&[137,80,78,71,13,10,26,10].every((v,i)=>b[i]===v))
+  type='image/png';
+ else if(b.length>=3&&b[0]===255&&b[1]===216&&b[2]===255)
+  type='image/jpeg';
+ if(!type)return null;
+ return new File([file],file.name,{
+  type,lastModified:file.lastModified
+ });
+}
+
 function prepare(row){return {...row,url:URL.createObjectURL(row.file)}}
 function record(item){const {url,...row}=item;return row}
 function select(list,mode,query){
@@ -66,8 +83,11 @@ async function add(files,sample=false){
  const saved=!sample&&$('keep').checked;
  lock(true);let added=0,skipped=0,failed=0;
  try{
-  for(const file of files){
-   if(!file.size||!allowed.test(file.type)){skipped++;continue}
+  for(const original of files){
+   let file;
+   try{file=await normalizeMedia(original)}
+   catch{failed++;continue}
+   if(!file){skipped++;continue}
    const row={id:crypto.randomUUID(),name:file.name,date:file.lastModified,file,star:false,album:sample?'Demo':'',saved};
    if(saved){try{await store('add',row)}catch{failed++;continue}}
    items.push(prepare(row));added++;
