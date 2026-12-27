@@ -2058,3 +2058,32 @@ test('background queue reconciliation runs at most once per five minutes without
  assert.equal(calls,1);
  now+=5*60*1000;await clock.retryPendingWork();assert.equal(calls,2);
 });
+
+
+test('owner ticket creation fails closed on missing readback', async () => {
+ const db={
+  prepare(sql){
+   return {
+    bind(){
+     return {
+      async first(){return null;},
+      async all(){return {results:[]};},
+      async run(){return {meta:{changes:1}};}
+     };
+    }
+   };
+  }
+ };
+ const env={WORK_DB:db,WRITER_OWNER_HASH:'a'.repeat(64)};
+ const result=await ownerTickets(env,'/work/tickets/create',{
+  request:'Test missing ticket readback',
+  repository:'www-infinity4/QuantaPhi',
+  context:{
+   kind:'robot-directions',
+   submission_id:'test-missing-readback'
+  }
+ });
+ assert.equal(result.status,503);
+ assert.equal(result.result.ok,false);
+ assert.equal(result.result.error,'owner_ticket_readback_unavailable');
+});
