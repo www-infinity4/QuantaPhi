@@ -72,3 +72,16 @@ Pilot tasks:
 Bubbles / Red: inventory read from connected sources. Orange: platform choice blocked by unverified real destination. Blue: no database import authorized. Green: no production code changed. Pink: no test run. Purple: no approved deployment decision. Black: issue/branch record only.
 
 **Next executable action:** locate the actual owner-controlled Google compute resource (or identify an existing self-hosted always-on runtime), and independently verify its hosting, billing limits, persistence, URL and auth. Then build the non-destructive static page pilot on this issue's branch and test it. Track M01–M08 on issue #2110; do not create another migration ticket.
+
+## 2026-12-28 · Indexxer owner-local AI pilot · Codex · 🟡
+
+Scope from owner request on Dec 28. Replace Bubbles Cloudflare AI using existing Indexxer, English recall, math and color builder. Preserve hosting and other services. Base 1011d3104efec8faf199c8a4c40a765ee0538412, branch codex/2110-indexxer-phone-20261228, tested code 951e505c9da069a5c9429f81423c514287e08e38. One pilot session, estimated 2 of 6 stages complete, at least four follow-up sessions depending on device and independent storage access. Does not change overall migration percentage.
+
+1. Done. Inventory #2393 runtime and #2395 Primary and Meta, Script 141 recall, #2297 recovery. Workers inference remains in workers/bubbles-tools/owner-inference.mjs and other consumers. Guido building references do not establish post-quantum encryption.
+2. Done in source. Explicit askIndexxer or python3 -I -B -S src/indexxer_brain.py chat. Trusted lab only. First 30 recall candidates, normalized phrase matching, evidence limited to excerpts. Integer expressions with rational results. Build a card about SUBJECT creates private escaped HTML via feed_job and apply_job with fixed digest check. Never pass free-form test commands. Use /reset between topics and /exit to stop. No automatic remote inference.
+3. Next action. Run tools/C13B0-INDEXXER-2110.sh on the owner phone. Check Silver Atlas, follow-up, reset, limits, latency and compare memory counts with prior trusted backup. Live copies are per-database and can use substantial disk space.
+4. Verify approved private code and data destinations separately. Restore to a clean device, compare counts and manifests, check actual network disconnection and replay. No private uploads from this cart. Validate separate Gaido implementation and key recovery with owner evidence.
+5. Check English and math coverage, multi-step jobs through signed executor, tool receipts and rollback. Run owner-only comparisons on the existing chat UI before any inference switch. Keep users isolated.
+6. Only after review, approval, exact-head CI and device acceptance, route supported traffic with rollback, verify remote invocation counts and retain original backups. Rollback now is simply exiting local chat.
+
+Tests initially failed without the new entry points. 124 Python tests, two Node adapter tests, one separate synthetic encrypted recovery test passed. Phone cart tested in disposable homes with synthetic documents and a simulated GitHub CLI for the network variant. Independent phone, live network, deployment, CI and customer traffic unverified.
