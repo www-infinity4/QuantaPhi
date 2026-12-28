@@ -85,3 +85,7 @@ Scope from owner request on Dec 28. Replace Bubbles Cloudflare AI using existing
 6. Only after review, approval, exact-head CI and device acceptance, route supported traffic with rollback, verify remote invocation counts and retain original backups. Rollback now is simply exiting local chat.
 
 Tests initially failed without the new entry points. 124 Python tests, two Node adapter tests, one separate synthetic encrypted recovery test passed. Phone cart tested in disposable homes with synthetic documents and a simulated GitHub CLI for the network variant. Independent phone, live network, deployment, CI and customer traffic unverified.
+
+### 2026-12-28 · Codex session 2 · 🟡 · #2396
+
+Pilot remains at 2/6 stages with four or more sessions estimated. Original head a5f0bdf passed five general workflows. V2 code 7150a8d9ef31efa2ab6af9a787f307a0ada7c63e passes 127 Python suite tests, two Node adapter tests and two recovery tests locally. The new calculator job generates a standalone Python file, validates arithmetic and rejection cases and returns its private path. English arithmetic and follow-up titles covered. Read-only pair checks require optional private ~/.bubbles-141/replica-check.json as described in tools/omni_backup/phone_check.py. Never commit this file. All three pairs passed with synthetic storage. Device separation, actual remote data, Android and production still pending. Next run V2 on phone and review aggregate results. Stop with /exit.
