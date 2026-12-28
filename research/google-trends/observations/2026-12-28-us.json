@@ -3,356 +3,314 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-28T10:50:03.600050Z",
+  "checked_at": "2026-12-28T21:13:10.895295Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "prison",
-      "approx_searches": "100+",
-      "published_at": "2026-12-28T10:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html",
-        "https://www.kron4.com/news/bay-area/elizabeth-holmes-dropped-by-longtime-lawyers-ahead-of-bid-to-leave-prison/",
-        "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTm0JsZb5oK_UDmJPLlSKjeNDSuZ9YaOvdua2IgzpvUvSFamvw6dSyZW0FtI5g",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html",
-          "title": "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTm0JsZb5oK_UDmJPLlSKjeNDSuZ9YaOvdua2IgzpvUvSFamvw6dSyZW0FtI5g"
-        },
-        {
-          "url": "https://www.kron4.com/news/bay-area/elizabeth-holmes-dropped-by-longtime-lawyers-ahead-of-bid-to-leave-prison/",
-          "title": "Elizabeth Holmes dropped by longtime lawyers ahead of bid to leave prison",
-          "publisher": "KRON4",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJ5d6thAL9ry6RCH7PJSP6NWnUEkxh23lXBEpvx245W8AvY9hTB74Xrk7EKOU"
-        },
-        {
-          "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
-          "title": "Elizabeth Holmes has a new legal team",
-          "publisher": "TechCrunch",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJw_2UpE9Pw0NnZ42E1cONfU2tmE5wKihGp6COXnunRX80veNwMZyfn2_4tDQ"
-        }
-      ]
-    },
-    {
-      "query": "washington post",
-      "approx_searches": "100+",
-      "published_at": "2026-12-28T10:00:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
-        "https://www.washingtonpost.com/world/2026/12/21/bolder-ukraine-targets-russians-far-front-lines/",
-        "https://www.intellinews.com/ukraine-arms-mali-rebels-to-hit-russian-forces-washington-post/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1PJ0HjxpaKyOBN78WBiG9b4N5vUvL2WCxeEY2eMeeowr_IdfjQFciXkegfHc",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
-          "title": "How Ukraine Is Fighting Russia Around the World",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1PJ0HjxpaKyOBN78WBiG9b4N5vUvL2WCxeEY2eMeeowr_IdfjQFciXkegfHc"
-        },
-        {
-          "url": "https://www.washingtonpost.com/world/2026/12/21/bolder-ukraine-targets-russians-far-front-lines/",
-          "title": "Ukraine unnerves backers by aiding al-Qaeda-linked rebels to target Russians",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCv8dBsc_7cFDhx8kMZha_a4C_krdrv6EbMq4uHpbew1iUxbcEurfJkRhSxXk"
-        },
-        {
-          "url": "https://www.intellinews.com/ukraine-arms-mali-rebels-to-hit-russian-forces-washington-post/",
-          "title": "Ukraine arms Mali rebels to hit Russian forces – Washington Post",
-          "publisher": "IntelliNews",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwVu5qhso_5nQAvBdJkTjfZ1AkGNNdnIZs8vq7mVbL39wVwkj9m-Mm0aF1STo"
-        }
-      ]
-    },
-    {
-      "query": "covid symptoms",
-      "approx_searches": "500+",
-      "published_at": "2026-12-28T10:00:00Z",
-      "related_news_urls": [
-        "https://www.today.com/health/coronavirus/new-covid-variant-pj21-perijove-symptoms-2026-what-know-rcna612620",
-        "https://www.medicalpark.com.tr/en/health-guide/covid-19",
-        "https://www.newsweek.com/maps-show-3-states-where-covid-perijove-will-bring-misery-for-christmas-12856243"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwOQ_E6oC8iv5ueB-kNwn7Lv8M3Wj3UIwnFyJaBddpCBpYZOoxlYmK3pMVmms",
-      "image_credit": "TODAY.com",
-      "news": [
-        {
-          "url": "https://www.today.com/health/coronavirus/new-covid-variant-pj21-perijove-symptoms-2026-what-know-rcna612620",
-          "title": "The New PJ.2.1 ‘Perijove’ COVID Variant Now Dominant in the US. What Are the Symptoms?",
-          "publisher": "TODAY.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwOQ_E6oC8iv5ueB-kNwn7Lv8M3Wj3UIwnFyJaBddpCBpYZOoxlYmK3pMVmms"
-        },
-        {
-          "url": "https://www.medicalpark.com.tr/en/health-guide/covid-19",
-          "title": "COVID-19: New Variants Including PJ.2.1, Testing, and Treatment",
-          "publisher": "Medical Park",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQA0cjuszEsFrpolfrTa2wddyls1QGhE3YK_FAFK9tyBp_gy7EX_visWMaY4g"
-        },
-        {
-          "url": "https://www.newsweek.com/maps-show-3-states-where-covid-perijove-will-bring-misery-for-christmas-12856243",
-          "title": "Maps Show 3 States Where COVID Perijove Will Bring Misery for Christmas",
-          "publisher": "Newsweek",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdU2T7k8u_ELsiRjg6IWKZREG-40-AZnwJRFMEwhaebn6q222su_ldfI0h_Do"
-        }
-      ]
-    },
-    {
-      "query": "石油",
-      "approx_searches": "100+",
-      "published_at": "2026-12-28T09:30:00Z",
-      "related_news_urls": [
-        "https://news.10jqka.com.cn/20261228/c683342626.shtml",
-        "https://news.futunn.com/post/1007880612/the-gold-bull-market-is-founded-on-skepticism-about-currency",
-        "https://hk.stockstar.com/RB2026122800024527.shtml"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSrtbKzdd1hQ4HkzygVKAC-_f32N2vdClL3Uit35gQ3f3xM9Kj-kOwLQhcf8w",
-      "image_credit": "同花顺财经",
-      "news": [
-        {
-          "url": "https://news.10jqka.com.cn/20261228/c683342626.shtml",
-          "title": "石油供应过剩预期会压低黄金吗？",
-          "publisher": "同花顺财经",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSrtbKzdd1hQ4HkzygVKAC-_f32N2vdClL3Uit35gQ3f3xM9Kj-kOwLQhcf8w"
-        },
-        {
-          "url": "https://news.futunn.com/post/1007880612/the-gold-bull-market-is-founded-on-skepticism-about-currency",
-          "title": "黄金牛市建立在“货币价值怀疑论”之上，只有“AI大幅提升生产力”和“美国整顿财政”才会击溃黄金",
-          "publisher": "富途牛牛",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3YDpAfi-g7ql_KqrAst5-Pwxjr-vQrIEYjMSSvfx49c06U7-jL4TBAzXYbxo"
-        },
-        {
-          "url": "https://hk.stockstar.com/RB2026122800024527.shtml",
-          "title": "12月28日港股原材料行业沽空数据盘点，玖龙纸业、中化化肥、环球新材国际沽空金额位居行业前三-证券之星",
-          "publisher": "证券之星",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpuJsAvrsDN99RosEhfEc6zImFUjTj0fxnBVegJ8GsS-R_biYhK1GP3tRUxHo"
-        }
-      ]
-    },
-    {
-      "query": "cobalt in cuba",
+      "query": "porto fc",
       "approx_searches": "200+",
-      "published_at": "2026-12-28T09:20:00Z",
+      "published_at": "2026-12-28T20:50:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/mtg-hits-trump-serious-questions-144457002.html",
-        "https://thehill.com/policy/defense/6301729-mtg-claims-trump-cuba-ai-arms-race/",
-        "https://www.newsbreak.com/radaronline-561399/5093921545385-donald-trump-s-former-maga-firebrand-marjorie-taylor-greene-says-his-incoming-press-secretary-is-spreading-war-propaganda-as-cuba-strike-fears-mount-the-admin-is-out-of-control"
+        "https://www.nytimes.com/athletic/7889708/2026/12/28/samu-aghehowa-premier-league-transfer/",
+        "https://www.teamtalk.com/tottenham-hotspur/accelerate-move-100m-rated-striker-decision-between-seven-targets",
+        "https://www.football365.com/news/tottenham-accelerate-sign-chosen-top-striker-target-january-verdict-reached-joining"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQw-fzCL_xsIFznzIztuuOmsa2DtIcWMUhz_brjuKJPNTEppbM9ae5e-xwcPI",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRp0n9EAmLJZ5k10_5tUDd1dHAGx8N-12VWWGaovXlrF4YGMCN-FpKTzsJRTMQ",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7889708/2026/12/28/samu-aghehowa-premier-league-transfer/",
+          "title": "Why Premier League teams want Samu Aghehowa, Porto’s chance-magnet striker",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRp0n9EAmLJZ5k10_5tUDd1dHAGx8N-12VWWGaovXlrF4YGMCN-FpKTzsJRTMQ"
+        },
+        {
+          "url": "https://www.teamtalk.com/tottenham-hotspur/accelerate-move-100m-rated-striker-decision-between-seven-targets",
+          "title": "Tottenham to accelerate move for €100m-rated star as De Zerbi weighs up SEVEN striker targets",
+          "publisher": "TEAMtalk",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSth4dSZiIHl0cC4SXLmiCUHgm3GQDM-Ra-w4ty51FEb3v--9FTz8IC18diXVY"
+        },
+        {
+          "url": "https://www.football365.com/news/tottenham-accelerate-sign-chosen-top-striker-target-january-verdict-reached-joining",
+          "title": "Tottenham 'accelerate' to sign chosen top striker target in January with verdict reached on joining",
+          "publisher": "Football365",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXrmjbjHCXIuvFeQjUp_mADniO-Z1RzI7IUh7o730zb0ac3RFeQ6VnmSxPmmQ"
+        }
+      ]
+    },
+    {
+      "query": "julia garner",
+      "approx_searches": "200+",
+      "published_at": "2026-12-28T20:50:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/videos/julia-garner-mark-foster-romance-115500567.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTL-BcoTXV1a_ouvpvkQNAs6_5p0rxYS7OLSCDVgXnPkuGCtLyGEnmEo35K14",
       "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.yahoo.com/mtg-hits-trump-serious-questions-144457002.html",
-          "title": "MTG Hits Trump With 'Some Serious Questions' On Cuba: 'What Happened To America First?'",
+          "url": "https://www.yahoo.com/entertainment/videos/julia-garner-mark-foster-romance-115500567.html",
+          "title": "Julia Garner and Mark Foster’s Romance Through the Years",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQw-fzCL_xsIFznzIztuuOmsa2DtIcWMUhz_brjuKJPNTEppbM9ae5e-xwcPI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTL-BcoTXV1a_ouvpvkQNAs6_5p0rxYS7OLSCDVgXnPkuGCtLyGEnmEo35K14"
+        }
+      ]
+    },
+    {
+      "query": "karl-anthony towns victor wembanyama defense",
+      "approx_searches": "500+",
+      "published_at": "2026-12-28T20:40:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/outkick-sports/ex-spurs-star-calls-out-knicks-karl-anthony-towns-incredibly-reckless-closeouts-victor-wembanyama",
+        "https://sports.yahoo.com/nba/articles/spurs-sean-elliott-doesn-t-175625872.html",
+        "https://www.nj.com/knicks/2026/12/thats-a-dirty-play-charles-barkley-calls-out-knicks-kat.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcEVc0-zM9Mh5pE0H-BtNAHDEAQW_SI9IHh1VnZ3ZHIN00n6vSjSxPEShfkbc",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/outkick-sports/ex-spurs-star-calls-out-knicks-karl-anthony-towns-incredibly-reckless-closeouts-victor-wembanyama",
+          "title": "Ex-Spurs star calls out Knicks' Karl-Anthony Towns for 'incredibly reckless' closeouts on Victor Wembanyama",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcEVc0-zM9Mh5pE0H-BtNAHDEAQW_SI9IHh1VnZ3ZHIN00n6vSjSxPEShfkbc"
         },
         {
-          "url": "https://thehill.com/policy/defense/6301729-mtg-claims-trump-cuba-ai-arms-race/",
-          "title": "Greene floats theory that Trump’s interest in Cuba is tied to AI race with China",
+          "url": "https://sports.yahoo.com/nba/articles/spurs-sean-elliott-doesn-t-175625872.html",
+          "title": "Spurs’ Sean Elliott doesn’t hold back in rant on Karl-Anthony Towns’ Wemby closeouts",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLZPxR4K-H9ChJCsvaTN0LqsSNvyHYbRK1S3ZMvqEcKg1dOHFWTaSObLORMF4"
+        },
+        {
+          "url": "https://www.nj.com/knicks/2026/12/thats-a-dirty-play-charles-barkley-calls-out-knicks-kat.html",
+          "title": "‘That’s a dirty play’: Charles Barkley calls out Knicks’ KAT for dangerous play on Wemby",
+          "publisher": "NJ.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDRgu0IS6qoInTq_sqwZ8HQTCs7sxTa67qU8WCwvCsFmRBma8NsS_slCUFmO4"
+        }
+      ]
+    },
+    {
+      "query": "homelessness",
+      "approx_searches": "200+",
+      "published_at": "2026-12-28T20:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/28/us/politics/supreme-court-trump-homelessness.html",
+        "https://www.scotusblog.com/2026/12/trump-administration-asks-supreme-court-to-intervene-in-homelessness-funding-dispute/",
+        "https://thehill.com/regulation/court-battles/6304400-trump-supreme-court-homelessness-program-overhaul/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMZkM_9wf3KRFNHSvv7izCAyFtvkuyS3XhMXogMFs-VuE85PrarB37ZgPlc4w",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/28/us/politics/supreme-court-trump-homelessness.html",
+          "title": "Trump Asks Supreme Court to Allow Changes to Homelessness Program",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMZkM_9wf3KRFNHSvv7izCAyFtvkuyS3XhMXogMFs-VuE85PrarB37ZgPlc4w"
+        },
+        {
+          "url": "https://www.scotusblog.com/2026/12/trump-administration-asks-supreme-court-to-intervene-in-homelessness-funding-dispute/",
+          "title": "Trump administration asks Supreme Court to intervene in homelessness funding dispute",
+          "publisher": "SCOTUSblog",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsyL1etogJmZd0ohhcGnFpHERNByQd-hr3W9i0LVFfkPIwmhqjSH9McGwZdKM"
+        },
+        {
+          "url": "https://thehill.com/regulation/court-battles/6304400-trump-supreme-court-homelessness-program-overhaul/",
+          "title": "Trump administration asks Supreme Court to lift block on homelessness program overhaul",
           "publisher": "The Hill",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSumwBU_lR9kEF4ukb-12daeAzywep8PIMzCROk3C76L9G1GEyvTYlAIYo4EuM"
-        },
-        {
-          "url": "https://www.newsbreak.com/radaronline-561399/5093921545385-donald-trump-s-former-maga-firebrand-marjorie-taylor-greene-says-his-incoming-press-secretary-is-spreading-war-propaganda-as-cuba-strike-fears-mount-the-admin-is-out-of-control",
-          "title": "Donald Trump's Former MAGA Firebrand Marjorie Taylor Greene Says His Incoming Press Secretary Is Spreading War 'Propaganda' as Cuba Strike Fears Mount — 'The Admin Is Out of Contro",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc7XN1uiCTJkCMNOY7XbvLNK74d45qbDRaiIczCyrAIKXv0X_mXfB9CqN5D98"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-8y3hQIhEt_7ADEA_OpTGN6OD8qZRVDDOQK4tTfTsKvza3WyxoMYcuoyamOU"
         }
       ]
     },
     {
-      "query": "bahamas",
-      "approx_searches": "100+",
-      "published_at": "2026-12-28T09:00:00Z",
+      "query": "bears path to top seed",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-28T20:40:00Z",
       "related_news_urls": [
-        "https://www.caribjournal.com/2026/12/27/a-beachfront-jewish-center-just-opened-in-nassau-one-of-the-caribbeans-top-destinations-for-kosher-travel/",
-        "https://www.newsbreak.com/khisa-wabwile-357574874/5090665943037-chabad-of-the-bahamas-led-by-rabbi-shalom-and-sheera-bluming-proudly-celebrates-the-opening-of-its-beautiful-new-beachfront-building-mazal-tov",
-        "https://peradaban.id/en/chabad-bahamas-jewish-center"
+        "https://www.nbcchicago.com/news/local/chicago-bears-playoff-update-clinching-scenarios-how-they-can-win-the-top-seed/4033598/",
+        "https://bearswire.usatoday.com/story/sports/nfl/bears/2026/12/28/chicago-bears-playoffs-path-number-one-seed-nfc/93396397007/",
+        "https://sports.yahoo.com/nfl/articles/chicago-bears-no-1-seed-162005551.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-zjJywevO_B5wpsd5__iexh9HDTp94qF8tttWETB5_d5JY7VBNoZ7EjNHoQM",
-      "image_credit": "Caribbean Journal",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSG69RGtXo9NjY8DvGs1N7dGEKvR_p3CO47NON_yPkbpBG5_Vmg8Pt4iZp4yvo",
+      "image_credit": "NBC 5 Chicago",
       "news": [
         {
-          "url": "https://www.caribjournal.com/2026/12/27/a-beachfront-jewish-center-just-opened-in-nassau-one-of-the-caribbeans-top-destinations-for-kosher-travel/",
-          "title": "A Beachfront Jewish Center Just Opened in Nassau, One of the Caribbean’s Top Destinations for Kosher Travel",
-          "publisher": "Caribbean Journal",
+          "url": "https://www.nbcchicago.com/news/local/chicago-bears-playoff-update-clinching-scenarios-how-they-can-win-the-top-seed/4033598/",
+          "title": "Chicago Bears playoff update: Clinching scenarios, how they can win the top seed",
+          "publisher": "NBC 5 Chicago",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-zjJywevO_B5wpsd5__iexh9HDTp94qF8tttWETB5_d5JY7VBNoZ7EjNHoQM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSG69RGtXo9NjY8DvGs1N7dGEKvR_p3CO47NON_yPkbpBG5_Vmg8Pt4iZp4yvo"
         },
         {
-          "url": "https://www.newsbreak.com/khisa-wabwile-357574874/5090665943037-chabad-of-the-bahamas-led-by-rabbi-shalom-and-sheera-bluming-proudly-celebrates-the-opening-of-its-beautiful-new-beachfront-building-mazal-tov",
-          "title": "Chabad of the Bahamas, led by Rabbi Shalom and Sheera Bluming, proudly celebrates the opening of its beautiful new beachfront building! 🏝️ Mazal Tov!",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://bearswire.usatoday.com/story/sports/nfl/bears/2026/12/28/chicago-bears-playoffs-path-number-one-seed-nfc/93396397007/",
+          "title": "Bears still have path to the No. 1 seed in the NFC playoffs",
+          "publisher": "Bears Wire",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROs2tjklHJrMri3s-UtbhL-slZhCFW-7yq1Fmw_DRvw_eeLVdaxQeLnoHM6R8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuIEs0gpgM9AWeVdYcjb9H8i-q9aq8JdTuF_IRP-nvZwZZR2GXtoTKcAbMxIk"
         },
         {
-          "url": "https://peradaban.id/en/chabad-bahamas-jewish-center",
-          "title": "Chabad Opens New Jewish Center on Nassau Beachfront",
-          "publisher": "Peradaban.id",
+          "url": "https://sports.yahoo.com/nfl/articles/chicago-bears-no-1-seed-162005551.html",
+          "title": "Chicago Bears' No. 1 Seed Chances Get Lifeline Thanks to 49ers' Week 16 Result",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjblFdLK3JjPFgaXHcZE1hkas1mC0XpU1iMXcXOLYflhrukgVjTuszd2cTGS0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2hf2uIORK5SicC1ZAJv5ermBDxPo3qVl8JogKNelOfL26ihZmBbhnbzZILxI"
         }
       ]
     },
     {
-      "query": "sydney fc",
-      "approx_searches": "200+",
-      "published_at": "2026-12-28T09:00:00Z",
+      "query": "kate middleton red manicure christmas",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-28T20:20:00Z",
       "related_news_urls": [
-        "https://cwibc.co.id/en/sydney-macarthur-league-clash",
-        "https://www.westernadvocate.com.au/story/9414740/sky-blues-fall-short-of-alm-comeback-in-bulls-draw/",
-        "https://www.theaustralian.com.au/sport/football/aleague-round-10-western-sydney-wanderers-defeat-newcastle-jets/news-story/275e7867a8ef37d4eb745dcfd7982a7f"
+        "https://people.com/did-kate-middleton-break-royal-protocol-surprise-beauty-move-christmas-12424070",
+        "https://www.cheatsheet.com/news/princess-kate-goes-viral-after-breach-of-protol-and-remarks-during-christmas-day-appearance.html/",
+        "https://www.hellomagazine.com/healthandbeauty/943164/kate-middleton-breaks-royal-protocol-christmas-day/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7Z_j18rZBw07nMJs3FoTFWRPqxjT45It_V8aasyqEitnXHQEjfmzLtVkBMgU",
-      "image_credit": "cwibc.co.id",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwnlZmyxjlh64OFw_HJuRxGuAjb84ARAfFavNeBIbE8DvZanLKbpYtuyLkwoE",
+      "image_credit": "People.com",
       "news": [
         {
-          "url": "https://cwibc.co.id/en/sydney-macarthur-league-clash",
-          "title": "Sydney Faces Macarthur in A-League Men Clash",
-          "publisher": "cwibc.co.id",
+          "url": "https://people.com/did-kate-middleton-break-royal-protocol-surprise-beauty-move-christmas-12424070",
+          "title": "Did Kate Middleton Break Royal Protocol with Surprise Beauty Move on Christmas?",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7Z_j18rZBw07nMJs3FoTFWRPqxjT45It_V8aasyqEitnXHQEjfmzLtVkBMgU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwnlZmyxjlh64OFw_HJuRxGuAjb84ARAfFavNeBIbE8DvZanLKbpYtuyLkwoE"
         },
         {
-          "url": "https://www.westernadvocate.com.au/story/9414740/sky-blues-fall-short-of-alm-comeback-in-bulls-draw/",
-          "title": "Sky Blues fall short of ALM comeback in Bulls draw",
-          "publisher": "Western Advocate",
+          "url": "https://www.cheatsheet.com/news/princess-kate-goes-viral-after-breach-of-protol-and-remarks-during-christmas-day-appearance.html/",
+          "title": "Princess Kate Goes Viral After Breach of Protol and Remarks During Christmas Day Appearance",
+          "publisher": "Showbiz Cheat Sheet",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZfoWHKvcs-gikdM936HSFr1SPrkiyc3YOUvoAhBWf1pX0N8O-e8xaD6ui-6I"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO9ia5F4Syy623UzXOV6bVYV1gwnStwlptvwedV6VD8a035OYJq-JeX-_VzJ8"
         },
         {
-          "url": "https://www.theaustralian.com.au/sport/football/aleague-round-10-western-sydney-wanderers-defeat-newcastle-jets/news-story/275e7867a8ef37d4eb745dcfd7982a7f",
-          "title": "Lack of execution ends Sydney FC’s hopes of top spot after draw",
-          "publisher": "The Australian",
+          "url": "https://www.hellomagazine.com/healthandbeauty/943164/kate-middleton-breaks-royal-protocol-christmas-day/",
+          "title": "Princess Kate flouts age-old royal rule in rare rebellious moment",
+          "publisher": "HELLO!",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3_BQrPWbkx_oELWxoSoagukl82BVyJrfESuwzXqRlVrR2e4ZVH-BfSbZ4b5k"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjqXPJn07g4eW19bOGIHTs8j5G4WzAAVLnXM0ydBDm79sIA6Ope6cSFmTJNpM"
         }
       ]
     },
     {
-      "query": "brad pitt movies cliff booth",
-      "approx_searches": "200+",
-      "published_at": "2026-12-28T09:00:00Z",
+      "query": "is amon ra st brown playing tonight",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-28T20:20:00Z",
       "related_news_urls": [
-        "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/",
-        "https://www.belfasttelegraph.co.uk/entertainment/film-tv/quentin-tarantino-has-a-deep-deep-lifelong-obsession-with-hollywood/a/166567460.html",
-        "https://cwibc.co.id/en/elizabeth-debicki-film-theater-career"
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/schefty-st-brown-ribs-planning-to-play",
+        "https://www.foxsports.com/stories/nfl/amon-ra-st-brown-will-out-monday-night-against-giants-per-jay-glazer",
+        "https://www.usatoday.com/story/sports/nfl/lions/2026/12/28/amon-ra-st-brown-injury-update-week-16/93394949007/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6PQ-mCAI7bAYeAkEwIuITgeWm4zTRyUA6j70db8bf1lk6WqPRiZ0ufsOr_sg",
-      "image_credit": "Variety",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR91W4HY1F7wxC-p1Uv5eCf1AodMZDpplwQ1jmcxilt5o1BCNhbySMgunil0y8",
+      "image_credit": "NBC Sports",
       "news": [
         {
-          "url": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/",
-          "title": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
-          "publisher": "Variety",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/schefty-st-brown-ribs-planning-to-play",
+          "title": "Schefty: St. Brown (ribs) ‘planning to play’",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6PQ-mCAI7bAYeAkEwIuITgeWm4zTRyUA6j70db8bf1lk6WqPRiZ0ufsOr_sg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR91W4HY1F7wxC-p1Uv5eCf1AodMZDpplwQ1jmcxilt5o1BCNhbySMgunil0y8"
         },
         {
-          "url": "https://www.belfasttelegraph.co.uk/entertainment/film-tv/quentin-tarantino-has-a-deep-deep-lifelong-obsession-with-hollywood/a/166567460.html",
-          "title": "‘Quentin Tarantino has a deep, deep, lifelong obsession with Hollywood’",
-          "publisher": "Belfast Telegraph",
+          "url": "https://www.foxsports.com/stories/nfl/amon-ra-st-brown-will-out-monday-night-against-giants-per-jay-glazer",
+          "title": "Amon-Ra St. Brown Doing All He Can To Play Monday Night vs. The Giants, Per Jay Glazer",
+          "publisher": "FOX Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSG290s6Vy3jHJ6y2H8blbt9mVih5evX8Hk_Ii25YxNyV-wiw1uebR25bIjlKA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrk46c5PivNrBspB5pFkYgfEUH4hX62U3YnipspC1_4oe5X63iuTPPbzesPPc"
         },
         {
-          "url": "https://cwibc.co.id/en/elizabeth-debicki-film-theater-career",
-          "title": "Elizabeth Debicki Expands Her Career Across Film and Theater",
-          "publisher": "cwibc.co.id",
+          "url": "https://www.usatoday.com/story/sports/nfl/lions/2026/12/28/amon-ra-st-brown-injury-update-week-16/93394949007/",
+          "title": "Is Amon-Ra St. Brown playing today? Latest updates on Lions WR",
+          "publisher": "USA Today",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRa_xpz8TWFxWhGXIN58abCI6FVtphpASM-VcUIJmMCTihqN4bduI15_dVX9Wk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4ngqjjhKReETiBC4pKQdiNL0qiFRMtGzN22oiRMdGvHTKhXBS_3rpXrP4igI"
         }
       ]
     },
     {
-      "query": "iran war",
-      "approx_searches": "200+",
-      "published_at": "2026-12-28T08:50:00Z",
+      "query": "kent state vs kentucky",
+      "approx_searches": "500+",
+      "published_at": "2026-12-28T20:20:00Z",
       "related_news_urls": [
-        "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/",
-        "https://gizmodo.com/the-u-s-air-force-reportedly-kicked-off-the-iran-war-with-one-tech-whoopsie-after-another-2000856818",
-        "https://www.telegraph.co.uk/us/news/2026/12/27/us-needs-10-years-to-arm-for-war-with-china/"
+        "https://lsusports.net/news/2026/12/27/no-6-womens-basketball-defeats-alcorn-state-in-last-nonconference-matchup-of-the-season",
+        "https://www.wbrz.com/news/no-6-lsu-women-s-basketball-beats-alcorn-state-125-37/",
+        "https://www.espn.com/womens-college-basketball/recap/_/gameId/401912976"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOzCvquXAqKb5mYSBs10lcSO6gGKajgebrsp8VqkbgmhWKUkHT9inF36YdYdI",
-      "image_credit": "The Hill",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLCuJjQYJwX3THYUSmSptdx-g-8Wq8qj1aXFcI4MDMPkKbETZbHf9V_CDx9VA",
+      "image_credit": "LSUsports.net",
       "news": [
         {
-          "url": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/",
-          "title": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report",
-          "publisher": "The Hill",
+          "url": "https://lsusports.net/news/2026/12/27/no-6-womens-basketball-defeats-alcorn-state-in-last-nonconference-matchup-of-the-season",
+          "title": "No. 6 LSU Defeats Alcorn State, 125-37, In Final Non-Conference Contest",
+          "publisher": "LSUsports.net",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOzCvquXAqKb5mYSBs10lcSO6gGKajgebrsp8VqkbgmhWKUkHT9inF36YdYdI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLCuJjQYJwX3THYUSmSptdx-g-8Wq8qj1aXFcI4MDMPkKbETZbHf9V_CDx9VA"
         },
         {
-          "url": "https://gizmodo.com/the-u-s-air-force-reportedly-kicked-off-the-iran-war-with-one-tech-whoopsie-after-another-2000856818",
-          "title": "The U.S. Air Force Reportedly Kicked Off the Iran War With One Tech Whoopsie After Another",
-          "publisher": "Gizmodo",
+          "url": "https://www.wbrz.com/news/no-6-lsu-women-s-basketball-beats-alcorn-state-125-37/",
+          "title": "No. 6 LSU women's basketball beats Alcorn State 125-37",
+          "publisher": "WBRZ",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPe6DsnHSsrLNeOKATUAoprRyRGQJXDsaSs4eHRsO9Yl7kjWgWn5IH3YfjKgU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7Z17PQtWGERi3RnnHMFekRAB7cZB8tVz7_7wC3ZiNV4cKPzdXm1kY6PuSdKI"
         },
         {
-          "url": "https://www.telegraph.co.uk/us/news/2026/12/27/us-needs-10-years-to-arm-for-war-with-china/",
-          "title": "US ‘needs 10 years to arm for war with China’",
-          "publisher": "The Telegraph",
+          "url": "https://www.espn.com/womens-college-basketball/recap/_/gameId/401912976",
+          "title": "LSU 125-37 Alcorn State (Dec 27, 2026) Game Recap",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjohDt7pEFf5pL5n_Zzkn48hMDpmsEQEgBFT28gYDItXycs9E8YQT4dhJUAiY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSO8bCiAc7Rn2kMl4RlZmabKTJ8BN9_fLUOmIe0JSuhentWrJK7mXYjodGA1Mk"
         }
       ]
     },
     {
-      "query": "venezuela",
-      "approx_searches": "100+",
-      "published_at": "2026-12-28T08:50:00Z",
+      "query": "rieger lorenz",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-28T20:10:00Z",
+      "related_news_urls": [],
+      "image_url": null,
+      "image_credit": "",
+      "news": []
+    },
+    {
+      "query": "gta patch",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-28T20:00:00Z",
       "related_news_urls": [
-        "https://www.elnacional.com/columnas/2026/12/el-tribunal-supremo-que-necesita-venezuela/",
-        "https://www.costadelsolfm.org/2026/12/arturo-molina-el-ano-que-cerro-con-las-luces-apagadas/",
-        "https://noticialdia.com/al-dia/reformas-legales-excarcelaciones-y-relevos-marcaron-el-cierre-del-sistema-de-justicia-en-venezuela/"
+        "https://www.forbes.com/sites/paultassi/2026/12/28/gta-6-is-about-to-patch-a-widespread-player-complaint/",
+        "https://www.vice.com/en/article/rockstar-quietly-adds-gta-6-vignette-option-but-theres-a-catch/",
+        "https://www.kitguru.net/gaming/matthew-wilson/gta-vi-may-finally-let-players-reduce-its-heavy-vignette-effect/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMtXP1abvGRlUEi7wj9NgXQc57_OjCsngHJSfOPIFYm15ZJ4qg6i5bSKxxMK8",
-      "image_credit": "El Nacional",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDoP8klKiJoKQDct7--6owjAyCBY8l7Nq-Isl7uHp6iy4pPue_tH8j5LtAb0c",
+      "image_credit": "Forbes",
       "news": [
         {
-          "url": "https://www.elnacional.com/columnas/2026/12/el-tribunal-supremo-que-necesita-venezuela/",
-          "title": "El Tribunal Supremo que necesita Venezuela",
-          "publisher": "El Nacional",
+          "url": "https://www.forbes.com/sites/paultassi/2026/12/28/gta-6-is-about-to-patch-a-widespread-player-complaint/",
+          "title": "‘GTA 6’ Is About To Patch A Widespread Player Complaint",
+          "publisher": "Forbes",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMtXP1abvGRlUEi7wj9NgXQc57_OjCsngHJSfOPIFYm15ZJ4qg6i5bSKxxMK8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDoP8klKiJoKQDct7--6owjAyCBY8l7Nq-Isl7uHp6iy4pPue_tH8j5LtAb0c"
         },
         {
-          "url": "https://www.costadelsolfm.org/2026/12/arturo-molina-el-ano-que-cerro-con-las-luces-apagadas/",
-          "title": "Arturo Molina: El año que cerró con las luces apagadas",
-          "publisher": "Emisora Costa del Sol 93.1 FM",
+          "url": "https://www.vice.com/en/article/rockstar-quietly-adds-gta-6-vignette-option-but-theres-a-catch/",
+          "title": "Rockstar Quietly Adds GTA 6 Vignette Filter Option But There’s a Catch",
+          "publisher": "VICE",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIxhEpdiqSfs62Z5cRXUijh-HGHmmDnfKQInxa2BCDsc-bY6vJfJe31QqezuI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZW5qyHJgKm2ud3adZnKUIZAg_ntWE83KZcUFZo7aFU07tLsEB47Vct6bLeiY"
         },
         {
-          "url": "https://noticialdia.com/al-dia/reformas-legales-excarcelaciones-y-relevos-marcaron-el-cierre-del-sistema-de-justicia-en-venezuela/",
-          "title": "Reformas legales, excarcelaciones y relevos marcaron el cierre del sistema de justicia en Venezuela",
-          "publisher": "Noticia al Dia",
+          "url": "https://www.kitguru.net/gaming/matthew-wilson/gta-vi-may-finally-let-players-reduce-its-heavy-vignette-effect/",
+          "title": "GTA VI may finally let players reduce its heavy vignette effect",
+          "publisher": "KitGuru",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUHZhkhuxA6Q39dHzl1Rbf530EbtOrdMs7RvgZePkRZCWg4224f-SRWgxpdV4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpO1VZSgS7ZndcvE0WbVDI0C5jV0pNIuPGpyiMUHq2t0mbnQ-Ho7rnc92rocU"
         }
       ]
     }
