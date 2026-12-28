@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "source": "Google Trends Trending Now RSS",
+  "source_url": "https://trends.google.com/trending/rss?geo=US",
+  "region": "US",
+  "checked_at": "2026-12-28T02:59:06.954597Z",
+  "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
+  "topics": [
+    {
+      "query": "dallas stars",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-28T02:40:00Z",
+      "related_news_urls": [
+        "https://www.usatoday.com/sports/nhl/event/2026/2998809/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NHL&tile=1",
+        "https://www.usatoday.com/sports/nhl/event/2026/2998234/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NHL&tile=4",
+        "https://www.usatoday.com/sports/nhl/event/2026/2999393/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NHL&tile=7"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSQTv-JTxBmx0ksP2gLDvbBZpC0x0r23TSuydhA7GXlCLoXzdZ3FACl0Api0k",
+      "image_credit": "USA Today",
+      "news": [
+        {
+          "url": "https://www.usatoday.com/sports/nhl/event/2026/2998809/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NHL&tile=1",
+          "title": "Boston Bruins at New Jersey Devils - NHL Game Summary - Dec 27, 2026",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSQTv-JTxBmx0ksP2gLDvbBZpC0x0r23TSuydhA7GXlCLoXzdZ3FACl0Api0k"
+        },
+        {
+          "url": "https://www.usatoday.com/sports/nhl/event/2026/2998234/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NHL&tile=4",
+          "title": "Colorado Avalanche at Anaheim Ducks - NHL Game Summary - Dec 27, 2026",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4v8-Fq3RyUB9IpdVPAu-wyEDlgOKtpbnSOy7wcUi9WXUzJAv9QFydVn3ciQk"
+        },
+        {
+          "url": "https://www.usatoday.com/sports/nhl/event/2026/2999393/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NHL&tile=7",
+          "title": "Edmonton Oilers at Columbus Blue Jackets - NHL Game Summary - Dec 27, 2026",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRk7zdGgx05iSrQULmxPxX0r3rfeK3ogCJfgzYdsfzCxjmt9sNYW8IfeiR15Q0"
+        }
+      ]
+    },
+    {
+      "query": "los angeles dodgers",
+      "approx_searches": "500+",
+      "published_at": "2026-12-28T02:40:00Z",
+      "related_news_urls": [
+        "https://nypost.com/2026/12/27/sports/former-dodgers-star-yasiel-puig-opens-up-about-9-4m-debt/",
+        "https://en.albat.com/thedugout/lmb-yasiel-puig-returns-to-el-aguila-de-veracruz-after-filing-for-bankruptcy-in-the-us-20261227-0028.html",
+        "https://www.law360.com/bankruptcy-authority/articles/2570787/puig-blames-flooding-car-crash-for-missing-ch-11-records"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTA3UzlRXx-Lsi-FbgHPsdArLU9DJs7DmuZyIrntHk7zOVWruS0IVMY2g1IkkY",
+      "image_credit": "New York Post",
+      "news": [
+        {
+          "url": "https://nypost.com/2026/12/27/sports/former-dodgers-star-yasiel-puig-opens-up-about-9-4m-debt/",
+          "title": "Dodgers folk hero bares all losing $52 million, going bankrupt with millions in debt",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTA3UzlRXx-Lsi-FbgHPsdArLU9DJs7DmuZyIrntHk7zOVWruS0IVMY2g1IkkY"
+        },
+        {
+          "url": "https://en.albat.com/thedugout/lmb-yasiel-puig-returns-to-el-aguila-de-veracruz-after-filing-for-bankruptcy-in-the-us-20261227-0028.html",
+          "title": "LMB: Yasiel Puig Returns to El Águila de Veracruz After Filing for Bankruptcy in the US",
+          "publisher": "Al Bat",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMxztehtBfmkaxQ46UUBXopBhx9-BHfAtbvta8qMROBRUJ9HrG6eOJ59NpLTg"
+        },
+        {
+          "url": "https://www.law360.com/bankruptcy-authority/articles/2570787/puig-blames-flooding-car-crash-for-missing-ch-11-records",
+          "title": "Puig Blames Flooding, Car Crash For Missing Ch. 11 Records",
+          "publisher": "Law360",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSlBeF1Fre22nXfX_NZv8HcpfV-FURzz4px9RbzBDK8UsXZrYRyLW_OWvUYdQ"
+        }
+      ]
+    },
+    {
+      "query": "florida",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-28T02:30:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/26/us/st-petersburg-florida-apartment-stabbing",
+        "https://www.nytimes.com/2026/12/26/us/mother-children-killed-murder-suicide-florida.html",
+        "https://www.wtsp.com/article/news/crime/suspect-identified-florida-st-petersburg-stabbing-murder-family/67-280cb468-4652-4187-896d-468637a5a921"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpj9aMIR-Nz5n7RGQ3771OSZdpgzbOpWT9gXgYMoO6n0ZCV5rjA8sJaZMNEt8",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/26/us/st-petersburg-florida-apartment-stabbing",
+          "title": "Suspect in Florida stabbing that killed 3 children and woman had filed for divorce, records show",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpj9aMIR-Nz5n7RGQ3771OSZdpgzbOpWT9gXgYMoO6n0ZCV5rjA8sJaZMNEt8"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/26/us/mother-children-killed-murder-suicide-florida.html",
+          "title": "Mother and 3 Children Killed in Murder-Suicide Attempt in Florida",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnTjW4eDjFzIuXrDFzQD2XL9FlOzKZX73p2mD-880VhKfNZfEP6-rPqrxtVVw"
+        },
+        {
+          "url": "https://www.wtsp.com/article/news/crime/suspect-identified-florida-st-petersburg-stabbing-murder-family/67-280cb468-4652-4187-896d-468637a5a921",
+          "title": "Suspect charged in St. Pete domestic incident that left 4 dead, including 3 children",
+          "publisher": "wtsp.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEnX8QMKWFrqVv5PS_S_QKHtC_mT9MT_2FBHp8GMuYs7UGrQPd0yxeej367iA"
+        }
+      ]
+    },
+    {
+      "query": "is lebron playing tonight",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-28T02:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
+        "https://bleacherreport.com/articles/25549263-lebron-james-bronny-sign-1-1-topps-card-after-making-nba-history-lakers-vs-76ers",
+        "https://www.nba.com/watch/video/game-recap-76ers-126-lakers-104-dec-25"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSey2z0Mv1HpbQM2odOGmXL5FDkdmX_DNkxumlC0wQuCF-K95RPQcV4YaAFEmg",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
+          "title": "Bronny James defends LeBron, bests dad in NBA's first father-son duel",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSey2z0Mv1HpbQM2odOGmXL5FDkdmX_DNkxumlC0wQuCF-K95RPQcV4YaAFEmg"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25549263-lebron-james-bronny-sign-1-1-topps-card-after-making-nba-history-lakers-vs-76ers",
+          "title": "LeBron James, Bronny Sign 1-of-1 Topps Card After Making NBA History in Lakers vs. 76ers",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-DWU2vqkU3dBq8lPbLInFW80HjLW-4_LpNmcg_LBC88rembsC2Rc31kFHEq8"
+        },
+        {
+          "url": "https://www.nba.com/watch/video/game-recap-76ers-126-lakers-104-dec-25",
+          "title": "Game Recap: 76ers 126, Lakers 104 (Dec. 25)",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsq2QmhfwOrxgDToKBRfF3xbF-GUkzTwET5KtgiL4P18apHn2yuwyMVrgoJTI"
+        }
+      ]
+    },
+    {
+      "query": "fantasy television",
+      "approx_searches": "200+",
+      "published_at": "2026-12-28T02:30:00Z",
+      "related_news_urls": [
+        "https://www.tvline.com/2354256/best-fantasy-tv-shows-based-on-books-ranked/",
+        "https://collider.com/best-fantasy-shows-based-on-classic-books-ranked/",
+        "https://collider.com/fantasy-shows-pilot-episodes-perfect/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-Kh6-1Brg16jXHVkiNN0fVQf65_qk7tLoEZJCYgJa_N63o7SdtXrEU0iy1xQ",
+      "image_credit": "TVLine",
+      "news": [
+        {
+          "url": "https://www.tvline.com/2354256/best-fantasy-tv-shows-based-on-books-ranked/",
+          "title": "15 Best Fantasy TV Shows Based On Books, Ranked",
+          "publisher": "TVLine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-Kh6-1Brg16jXHVkiNN0fVQf65_qk7tLoEZJCYgJa_N63o7SdtXrEU0iy1xQ"
+        },
+        {
+          "url": "https://collider.com/best-fantasy-shows-based-on-classic-books-ranked/",
+          "title": "5 Best Fantasy Shows Adapted From Classic Books, Ranked",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoLjnfZucJDY1WC-cJ6nbK6X088A82VLI9GFE649__mPy9jgzmF-rckJa-i5w"
+        },
+        {
+          "url": "https://collider.com/fantasy-shows-pilot-episodes-perfect/",
+          "title": "8 Fantasy Shows With Pilot Episodes That Are 10/10, No Notes",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1W-1KykH1XlHXR4G7CqgaWBMLKKTXWPrl6vNJKiYDmfdmUIo5AxRrhYOD32o"
+        }
+      ]
+    },
+    {
+      "query": "terence steele",
+      "approx_searches": "200+",
+      "published_at": "2026-12-28T02:20:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50844635/rams-myles-garrett-baited-cowboys-terence-steele-headbutt-fourth-down",
+        "https://thelandryhat.com/cowboys-should-leave-brian-schottenheimer-in-la-after-terence-steele-headbutt",
+        "https://www.newsbreak.com/essentially-sports-363861119/5093476053102-cowboys-trio-fined-by-nfl-ahead-of-jaguars-clash"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRizgZ7K9yTVkXDdK3pKdiPdAGDhp1xx_eKgGhjle6nQS4ntIw8DbdkANhZC0",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50844635/rams-myles-garrett-baited-cowboys-terence-steele-headbutt-fourth-down",
+          "title": "Rams' Myles Garrett: Baited Cowboys' Terence Steele into head-butt on 4th down",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRizgZ7K9yTVkXDdK3pKdiPdAGDhp1xx_eKgGhjle6nQS4ntIw8DbdkANhZC0"
+        },
+        {
+          "url": "https://thelandryhat.com/cowboys-should-leave-brian-schottenheimer-in-la-after-terence-steele-headbutt",
+          "title": "Cowboys should leave Brian Schottenheimer in LA after Terence Steele’s headbutt",
+          "publisher": "The Landry Hat",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU1yNMDlQ3V7fE4qjWkZ8zYx0HFyekhoUFA6xKkfZy-KEXF8BZ6wUm5YSjqyA"
+        },
+        {
+          "url": "https://www.newsbreak.com/essentially-sports-363861119/5093476053102-cowboys-trio-fined-by-nfl-ahead-of-jaguars-clash",
+          "title": "Cowboys Trio Fined by NFL Ahead of Jaguars Clash",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5CBJN70IDzlWu8ZFDGaWXnLm0WRPb6jY0njDc_Un0_8pkKDEzuLwxM0ITB4M"
+        }
+      ]
+    },
+    {
+      "query": "tyler goodson",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-28T02:10:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/cowboys-wr-dealt-season-ending-205819612.html",
+        "https://www.bloggingtheboys.com/dallas-cowboys-injuries/231612/final-injury-report-jaguars-game",
+        "https://www.cbssports.com/fantasy/football/news/cowboys-tyler-goodson-back-in-action-in-week-16/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUVK9IU71xNd_nv2WAGpyFMrKw80u7Vh0OfsXREVRec9rq4LeZltJKA--unUY",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/cowboys-wr-dealt-season-ending-205819612.html",
+          "title": "Cowboys WR Dealt Season-Ending Injury News",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUVK9IU71xNd_nv2WAGpyFMrKw80u7Vh0OfsXREVRec9rq4LeZltJKA--unUY"
+        },
+        {
+          "url": "https://www.bloggingtheboys.com/dallas-cowboys-injuries/231612/final-injury-report-jaguars-game",
+          "title": "Cowboys injuries: Dallas looking pretty healthy vs. Jaguars",
+          "publisher": "Blogging The Boys",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDbItiwTH_9ct1_cssul9_jP4czGQEGHQGt7r6TzqdEtPlWM_MbtTtedVw02Q"
+        },
+        {
+          "url": "https://www.cbssports.com/fantasy/football/news/cowboys-tyler-goodson-back-in-action-in-week-16/",
+          "title": "Cowboys' Tyler Goodson: Back in action in Week 16",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAzjvjitGSYkruBkDLnfGzA-gic1LMI-iBXwZQ3Fds5zEWT1vweNvql4JsHgU"
+        }
+      ]
+    },
+    {
+      "query": "dallas cowboys injury",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-28T02:10:00Z",
+      "related_news_urls": [
+        "https://www.rotowire.com/football/headlines/luke-schoonmaker-injury-injures-ankle-on-snf-655610",
+        "https://www.si.com/nfl/cowboys/onsi/luke-schoonmaker-injury-update-latest-news-dallas-cowboys-nfl-week-16",
+        "https://bsinews.id/en/cowboys-schoonmaker-ankle-injury-jaguars"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1P2uA-xdRKpXuiI8Bgl-bHMlfp3pZAlj4Eqt5iISWO5ToVeLQCyi0M5XLQ5Q",
+      "image_credit": "RotoWire",
+      "news": [
+        {
+          "url": "https://www.rotowire.com/football/headlines/luke-schoonmaker-injury-injures-ankle-on-snf-655610",
+          "title": "Luke Schoonmaker Injury: Injures ankle on SNF",
+          "publisher": "RotoWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1P2uA-xdRKpXuiI8Bgl-bHMlfp3pZAlj4Eqt5iISWO5ToVeLQCyi0M5XLQ5Q"
+        },
+        {
+          "url": "https://www.si.com/nfl/cowboys/onsi/luke-schoonmaker-injury-update-latest-news-dallas-cowboys-nfl-week-16",
+          "title": "Luke Schoonmaker Injury Update: Latest News On Cowboys TE's Week 16 Status",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvdttSprpt7pDVtfZALy5XR1xcYVRJVSwe3qN69y_5lPUANx9KJ80YYP-P1bE"
+        },
+        {
+          "url": "https://bsinews.id/en/cowboys-schoonmaker-ankle-injury-jaguars",
+          "title": "Cowboys Lose Luke Schoonmaker to Ankle Injury Against Jaguars",
+          "publisher": "bsinews.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJsz-kWWLDbiT7nj13A5JTmxCGf3EDwHUXroJcnCYHnrvpUjsQJYDXM-2JU8s"
+        }
+      ]
+    },
+    {
+      "query": "von miller",
+      "approx_searches": "500+",
+      "published_at": "2026-12-28T02:10:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/nik-bonitto-joins-von-miller-194211934.html",
+        "https://www.cbssports.com/nfl/news/dallas-cowboys-coach-jerry-jones-brian-schottenheimers/",
+        "https://www.yardbarker.com/nfl/articles/ian_rapoport_says_change_appears_coming_for_cowboys_brian_schottenheimer_after_season/s1_17615_44765646"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOZa0uvZp5amqevqx9b5cXg1NS5fbuBOUazq7Ge6eJVElJHOz7HZh_jVbb_-M",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/nik-bonitto-joins-von-miller-194211934.html",
+          "title": "Nik Bonitto Joins Von Miller, Simon Fletcher in Exclusive Broncos Sack Club",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOZa0uvZp5amqevqx9b5cXg1NS5fbuBOUazq7Ge6eJVElJHOz7HZh_jVbb_-M"
+        },
+        {
+          "url": "https://www.cbssports.com/nfl/news/dallas-cowboys-coach-jerry-jones-brian-schottenheimers/",
+          "title": "Jerry Jones drops telling hint about Brian Schottenheimer's future as Cowboys coach",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyRXZ0tfQScY4aYvCEaoDBEIE-oZT42GlYIb6jt1LclSOlzdmPVj4DDtq8kjg"
+        },
+        {
+          "url": "https://www.yardbarker.com/nfl/articles/ian_rapoport_says_change_appears_coming_for_cowboys_brian_schottenheimer_after_season/s1_17615_44765646",
+          "title": "Ian Rapoport Says Change Appears Coming for Cowboys, Brian Schottenheimer After Season",
+          "publisher": "Yardbarker",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQaQFfzG8R4B2yqTGXf4rwjvgKRgqkWLt8EnljuMu_uAvA78pm0qV8vQBPciJ0"
+        }
+      ]
+    },
+    {
+      "query": "cowboys coach",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-28T02:10:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7893147/2026/12/27/mike-tomlin-cowboys-coach-jason-garrett-jerry-jones/",
+        "https://www.usatoday.com/story/sports/nfl/cowboys/2026/12/27/mike-tomlin-cowboys-coaching-search-jason-garret/93391527007/",
+        "https://www.nbcsports.com/pressbox/press-releases/notes-quotes-from-2026-week-16-edition-of-football-night-in-america-on-nbc-and-peacock"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2EqQ0QrFGwnJAr9a3lkQC_jv7BDWMF0-cYG08NaJ7g8TK79tKeJDYyb2MtYo",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7893147/2026/12/27/mike-tomlin-cowboys-coach-jason-garrett-jerry-jones/",
+          "title": "Jason Garrett stumps for Mike Tomlin as next Cowboys coach on SNF pregame show - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2EqQ0QrFGwnJAr9a3lkQC_jv7BDWMF0-cYG08NaJ7g8TK79tKeJDYyb2MtYo"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/nfl/cowboys/2026/12/27/mike-tomlin-cowboys-coaching-search-jason-garret/93391527007/",
+          "title": "Jason Garrett implores Jerry Jones to hire Mike Tomlin as next Cowboys head coach",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRxeeW6Bb-Ppl3vlfvTP43jjXegd1-vnjUG-zrUxKWGkks7nm5GyEfQlmZ6RM"
+        },
+        {
+          "url": "https://www.nbcsports.com/pressbox/press-releases/notes-quotes-from-2026-week-16-edition-of-football-night-in-america-on-nbc-and-peacock",
+          "title": "NOTES & QUOTES FROM 2026 WEEK 16 EDITION OF FOOTBALL NIGHT IN AMERICA ON NBC AND PEACOCK",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1pH8yZjUrnYk_RPLLDJHX7_dvoDtObjkvbs5GMCs_VECCZFGdizqGd2WZMXU"
+        }
+      ]
+    }
+  ]
+}
