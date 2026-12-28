@@ -2,7 +2,7 @@
 set -eu
 umask 077
 cd "$HOME"
-PIN=951e505c9da069a5c9429f81423c514287e08e38
+PIN=7150a8d9ef31efa2ab6af9a787f307a0ada7c63e
 D=$(mktemp -d "$HOME/.indexxer-2110.XXXXXXXX")
 cd "$D"
 export GH_PROMPT_DISABLED=1
@@ -13,7 +13,9 @@ if sys.version_info < (3,10):
     sys.exit("RED  Python 3.10+ required")
 PY
 cat >manifest.txt <<'HASHES'
-d9aafaecec381271e1446443013ceab0485a67f49b0b3834e2beaf6f29efde33  src/indexxer_brain.py
+b5b21659884449b6cc4f061f325c7999ec5afd6fbd05a09afb869dcd29c67ff2  tools/omni_backup/phone_check.py
+bd389841ed8be515bab852feef0782e994cfc0c123ffa3f4c0ea9bcee5a59b75  tools/omni_backup/test_phone_check.py
+4f2f33422a48a4b00dcfc915ea77deb730d6d65303d53af6e9c560f5bb98b467  src/indexxer_brain.py
 1dac9e020c03cf20c1942c4ba8026a8ff579da409499b536d3cf576d90c2657f  src/infinity_runtime.py
 e71b5943175c8b782a55c44e326ef59658b6a00c83f41b0663e90d1c1ed243c4  src/indexxer.py
 ebfcb6db7fd10691c12553ce46cd3242e275914afc9896320773a5f8986b3ea3  src/bubbles141/__main__.py
@@ -21,7 +23,7 @@ ebfcb6db7fd10691c12553ce46cd3242e275914afc9896320773a5f8986b3ea3  src/bubbles141
 97def4cf0e472fa10a210d8c18377d5b857bf844b93df8d6495fe277006da491  src/bubbles141/engine.py
 d2c016a8b85d7b0023cebaaca93ed42a11a5bf673b5843b5e022ccd8ccb4d85c  src/bubbles141/recall.py
 0a3e9545b38a08e4c8d6b0442fa264344f5002add22b0e0bb7dca669fa83c27b  src/bubbles141/preserve.py
-e9db44c005d1c896d483a8683ae6718689573193d68e8e56dcda4dd3354dae91  src/test/test_indexxer_brain.py
+8ffde04cbb9a9306439d3db2c2cfbd0a1ca643141009faf34a18de7b90283116  src/test/test_indexxer_brain.py
 b25949bc4cc04ee3ee263a5fdead5c3a99cb75e29eb3d8caaff99ff23d0835ce  tools/omni_backup/omni_backup.py
 fc0d1db281ed6be42f72e9a8bf2fbf4d38255396ac419a7dc3dd23431c288dc9  tools/omni_backup/test_omni_backup.py
 HASHES
@@ -32,8 +34,9 @@ done < manifest.txt
 sha256sum -c manifest.txt
 echo "PINK  Testing offline answers and the color builder"
 python3 -B -m unittest discover -s src/test -p test_indexxer_brain.py
-if (cd tools/omni_backup && python3 -B -m unittest test_omni_backup > "$D/recovery.log" 2>&1); then
+if (cd tools/omni_backup && python3 -B -m unittest test_omni_backup test_phone_check > "$D/recovery.log" 2>&1); then
   echo "GREEN  Synthetic two-of-three recovery"
+  timeout 60 python3 -B tools/omni_backup/phone_check.py || echo "ORANGE  Full replica recovery unconfirmed"
 else
   echo "ORANGE  Recovery test unavailable or failed. Check cryptography and recovery.log locally."
 fi
@@ -61,8 +64,8 @@ if [ -d "$HOME/omni-index-lab" ] && [ ! -L "$HOME/omni-index-lab" ]; then
 else
   echo "ORANGE  Original lab unavailable"
 fi
-echo "BLACK  Private GitHub backup and network replicas unverified. No private upload."
+echo "BLACK  Private GitHub data backup and physical independence unverified. No private upload."
 echo "REOPEN  bash $D/chat"
 printf '%s\n' 'cd "$(dirname "$0")" || exit 1' 'exec python3 -I -B -S src/indexxer_brain.py chat' > chat
-echo 'Try Calculate (13 + 25) * 2 or Build a card about Silver Atlas. /exit quits.'
+echo 'Try Build a calculator or Build a card about Silver Atlas. /exit quits.'
 bash chat
