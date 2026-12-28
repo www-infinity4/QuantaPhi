@@ -76,3 +76,29 @@ class LocalBrain(unittest.TestCase):
     def test_secret_filtered(self):
         self.seed("North Star password should never appear")
         self.assertEqual(self.ask("Describe North Star")["status"], "knowledge_gap")
+
+    def test_calculator_build(self):
+        self.docs.unlink()
+        a = self.ask("Build a calculator")
+        self.assertEqual(a["status"], "built_local")
+        self.assertIn("green", a["route"])
+        path = self.home / a["artifact"]
+        self.assertEqual(path.name, "calculator.py")
+        for expr, expected in [("(12+3)/2", "15/2"), ("1/0", "Invalid expression"),
+                               ("open('x')", "Invalid expression")]:
+            p = subprocess.run([sys.executable, "-I", "-S", str(path)], input=expr,
+                               text=True, capture_output=True, check=True, timeout=5)
+            self.assertEqual(p.stdout.strip(), expected)
+        self.assertNotEqual(self.ask("Build a calculator")["artifact"], a["artifact"])
+
+    def test_math_in_english(self):
+        for q, value in [("What is 13 plus 25?", "38"), ("Multiply 7 by 6", "42"),
+                         ("Subtract 3 from 10", "7"), ("Divide 7 by 2", "7/2"),
+                         ("What is 25 percent of 60?", "15")]:
+            self.assertEqual(self.ask(q)["reply"], value)
+        self.assertEqual(self.ask("Divide 3 by 0")["status"], "invalid_input")
+
+    def test_build_followup(self):
+        self.assertEqual(self.ask("Build a card about it")["status"], "clarify")
+        a = self.ask("Build a card about it", "North Star")
+        self.assertIn("<h1>North Star</h1>", (self.home / a["artifact"]).read_text())
