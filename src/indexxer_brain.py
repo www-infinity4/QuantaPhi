@@ -123,17 +123,80 @@ def build_card(topic, answer):
     return str(target.relative_to(Path.home()))
 
 
+def english_math(question):
+    number = r"(-?[0-9]{1,24})"
+    for verb, join, op in (("multiply", "by", "*"), ("divide", "by", "/"),
+                           ("add", "and", "+"), ("subtract", "from", "-")):
+        m = re.fullmatch(fr"{verb} {number} {join} {number}", question, re.I)
+        if m:
+            a, b = m.groups()
+            return b + op + a if verb == "subtract" else a + op + b
+    words = {"plus": "+", "minus": "-", "times": "*", "multiplied by": "*",
+             "divided by": "/", "percent of": "/100*"}
+    for phrase, op in words.items():
+        m = re.fullmatch(fr"{number} {phrase} {number}", question, re.I)
+        if m:
+            return m[1] + op + m[2]
+    return question
+
+
+def build_calculator():
+    # Only the reviewed arithmetic function is copied. No prompt enters source.
+    import inspect
+    chain = [s["color"] for s in route("build calculator code")]
+    if "green" not in chain:
+        raise RuntimeError
+    root = Path(tempfile.mkdtemp(dir=Path.home(), prefix="bubbles-math-"))
+    target = root / "calculator.py"
+    target.write_text("""import ast
+import re
+import sys
+from fractions import Fraction
+
+class BadInput(Exception):
+    pass
+
+# INSERT_ARITHMETIC
+
+if __name__ == "__main__":
+    if sys.argv[1:] == ["--test"]:
+        if calculate("(13+25)*2") != "76" or calculate("7/2") != "7/2":
+            sys.exit(1)
+        try:
+            calculate("2**100")
+        except BadInput:
+            sys.exit(0)
+        sys.exit(1)
+    for line in sys.stdin:
+        try:
+            print(calculate(line.strip()))
+        except (BadInput, SyntaxError, ZeroDivisionError, ValueError):
+            print("Invalid expression")
+""")
+    check = [sys.executable, "-I", "-B", "-S", target.name, "--test"]
+    job, _ = feed_job(root, target.name, "# INSERT_ARITHMETIC",
+                      inspect.getsource(calculate), check)
+    if not job or apply_job(root, job) != "applied":
+        raise RuntimeError
+    path = str(target.relative_to(Path.home()))
+    return dict(result("built_local", "Tested. Run python3 -I -S ~/" + path),
+                route=chain, artifact=path)
+
+
 def answer(q, prior):
     q = clean_input(q).rstrip("?").strip()
     prior = clean_input(prior, 240)
     if not q:
         raise BadInput
     expr = re.sub(r"^(?:what is|calculate|compute)\s+", "", q, flags=re.I)
+    if re.fullmatch(r"build (?:a )?(?:standalone )?calculator", q, re.I):
+        return build_calculator()
+    expr = english_math(expr)
     if re.fullmatch(r"[0-9 ()+*/-]+", expr) and re.search(r"[+*/-]", expr):
         return result("calculated", calculate(expr))
     card = CARD.fullmatch(q)
     if re.match(r"^(build|fix|implement|deploy|run|delete)\b", q, re.I) and not card:
-        return dict(result("needs_spec", "Try Build a card about <topic>. No code ran."),
+        return dict(result("needs_spec", "Try Build a calculator or Build a card about <topic>. No code ran."),
                     route=[s["color"] for s in route(q)])
     prompt = "Tell me about " + card[1] if card else q
     data = json.dumps(dict(question=prompt, prior=prior))
@@ -145,8 +208,8 @@ def answer(q, prior):
         chain = [s["color"] for s in route("build card import evidence")]
         if "green" not in chain:
             raise RuntimeError
-        path = build_card(card[1], clean_input_for_card(item["reply"]))
-        return dict(result("built_local", "Created and tested ~/" + path, item["evidence"], card[1]),
+        path = build_card(item["topic"], clean_input_for_card(item["reply"]))
+        return dict(result("built_local", "Created and tested ~/" + path, item["evidence"], item["topic"]),
                     artifact=path, route=chain)
     return item
 
