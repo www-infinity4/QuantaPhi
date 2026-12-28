@@ -33,3 +33,12 @@ test("QuantaPhi calls local Python, isolates follow-ups, and fails closed", asyn
   assert.equal(separate.status, "clarify");
   assert.equal((await askLocalBrain("/exit")).status, "invalid_input");
 });
+
+test("explicit Indexxer runs offline and preserves evidence status", async () => {
+  const { askIndexxer } = await import("../brain-unified-adapter.mjs");
+  const item = await askIndexxer("Calculate 6 * 7");
+  assert.equal(item.reply, "42");
+  assert.equal(item.status, "calculated");
+  assert.equal(item.evidence, 0);
+  await assert.rejects(askIndexxer(""), /Invalid/);
+});
