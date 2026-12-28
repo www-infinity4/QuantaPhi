@@ -7,7 +7,19 @@ import { homedir } from "node:os";
 const source = fileURLToPath(new URL("./bubbles141/", import.meta.url));
 const allowed = new Set(["library_based_unverified", "knowledge_gap", "clarify", "conflict", "invalid_input"]);
 
+const indexxer = fileURLToPath(new URL("./indexxer_brain.py", import.meta.url));
+const localStatuses = new Set([...allowed, "calculated", "needs_spec", "unavailable", "built_local"]);
+
 export function askLocalBrain(question, prior = "") {
+  return request(source, allowed, question, prior);
+}
+
+// Owner-local entry only. Never expose the on-device library to public traffic.
+export function askIndexxer(question, prior = "") {
+  return request(indexxer, localStatuses, question, prior);
+}
+
+function request(app, statuses, question, prior) {
   if (typeof question !== "string" || typeof prior !== "string" ||
       !question.trim() || question.length > 1024 || prior.length > 240) {
     return Promise.reject(new Error("Invalid local question or topic"));
@@ -24,12 +36,12 @@ export function askLocalBrain(question, prior = "") {
   }
   return new Promise((resolve, reject) => {
     const fail = () => reject(new Error("Local Brain unavailable"));
-    const child = execFile("python3", ["-I", "-B", "-S", source, "ask"],
+    const child = execFile("python3", ["-I", "-B", "-S", app, "ask"],
       { env, timeout: 22000, maxBuffer: 32768, killSignal: "SIGKILL" }, (error, output) => {
         if (error) return fail();
         try {
           const { reply, status, topic, evidence } = JSON.parse(output);
-          if (!allowed.has(status) || typeof reply !== "string" || typeof topic !== "string" ||
+          if (!statuses.has(status) || typeof reply !== "string" || typeof topic !== "string" ||
               !Number.isSafeInteger(evidence) || evidence < 0) return fail();
           resolve({ reply, status, topic, evidence });
         } catch { fail(); }
