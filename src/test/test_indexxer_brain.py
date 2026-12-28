@@ -65,3 +65,14 @@ class LocalBrain(unittest.TestCase):
         self.docs.write_text("open('should_never_exist','w')")
         self.assertEqual(self.ask("Describe North Star")["status"], "unavailable")
         self.assertFalse((self.lab / "should_never_exist").exists())
+
+    def test_html_escaped(self):
+        self.seed("North Star contains <script>alert(1)</script>")
+        item = self.ask("Build a card about North Star")
+        page = (self.home / item["artifact"]).read_text()
+        self.assertIn("&lt;script&gt;", page)
+        self.assertNotIn("<script>", page)
+
+    def test_secret_filtered(self):
+        self.seed("North Star password should never appear")
+        self.assertEqual(self.ask("Describe North Star")["status"], "knowledge_gap")
