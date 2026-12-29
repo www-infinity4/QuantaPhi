@@ -3,356 +3,340 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-29T03:47:21.251386Z",
+  "checked_at": "2026-12-29T11:45:52.485995Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "jordan walsh",
-      "approx_searches": "500+",
-      "published_at": "2026-12-29T03:20:00Z",
+      "query": "sports",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-29T11:30:00Z",
       "related_news_urls": [
-        "https://nesn.com/boston-celtics/news/celtics-derrick-white-singles-out-unsung-hero-after-shutting-down-giannis-antetokounmpo/5be676803cb7cf4319599ec8",
-        "https://hardwoodhoudini.com/jordan-walsh-leveling-celtics-deserves-that-recognition",
-        "https://hardwoodhoudini.com/jordan-walsh-being-giannis-stopper-makes-him-even-more-vital-celtics"
+        "https://www.nytimes.com/athletic/7894525/2026/12/29/nfl-week-17-power-rankings-standings-playoffs/",
+        "https://sports.yahoo.com/nfl/article/nfl-power-rankings-entering-week-17-one-ugly-loss-for-49ers-doesnt-change-their-status-atop-the-league-044308577.html",
+        "https://fansided.com/nfl/nfl-power-rankings-entering-week-17-bears-bills-chiefs-among-the-8-real-super-bowl-contenders"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZLSpqudN638EWatMGZGT6EttEAb1agwbdVW__V6KQxg7qwej2-EN_RPp_AIY",
-      "image_credit": "NESN",
-      "news": [
-        {
-          "url": "https://nesn.com/boston-celtics/news/celtics-derrick-white-singles-out-unsung-hero-after-shutting-down-giannis-antetokounmpo/5be676803cb7cf4319599ec8",
-          "title": "Celtics' Derrick White Singles Out Unsung Hero After Shutting Down Giannis Antetokounmpo",
-          "publisher": "NESN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZLSpqudN638EWatMGZGT6EttEAb1agwbdVW__V6KQxg7qwej2-EN_RPp_AIY"
-        },
-        {
-          "url": "https://hardwoodhoudini.com/jordan-walsh-leveling-celtics-deserves-that-recognition",
-          "title": "Jordan Walsh is leveling up for the Celtics: 'He deserves that recognition'",
-          "publisher": "Hardwood Houdini",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwVy5seNK2swS-Q1NOr90u3_XjEya_FX32IMhKOsT35porH5gTtQ-KiG2y-uw"
-        },
-        {
-          "url": "https://hardwoodhoudini.com/jordan-walsh-being-giannis-stopper-makes-him-even-more-vital-celtics",
-          "title": "Jordan Walsh being a Giannis stopper makes him even more vital to the Celtics",
-          "publisher": "Hardwood Houdini",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNmPQwsReLk36fFdcSNo-xADSf_HTJGOuoYYyCFX-HgfG_iIkVvXtBrpcS9ZM"
-        }
-      ]
-    },
-    {
-      "query": "neemias queta",
-      "approx_searches": "200+",
-      "published_at": "2026-12-29T03:20:00Z",
-      "related_news_urls": [
-        "https://www.bostonglobe.com/2026/12/28/sports/neemias-queta-celtics/",
-        "https://nesn.com/boston-celtics/news/celtics-neemias-queta-suddenly-becoming-entirely-different-offensive-threat/0915131b829229dab27fa885",
-        "https://www.masslive.com/celtics/2026/12/celtics-centers-unexpected-skill-creates-new-possibilities-for-boston.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsJ8IC-H_xb2zWaQ3xgvRZtH90IqjM4SsctTlUbUyTa2DqkKLh9pE6Gqd9YTs",
-      "image_credit": "The Boston Globe",
-      "news": [
-        {
-          "url": "https://www.bostonglobe.com/2026/12/28/sports/neemias-queta-celtics/",
-          "title": "Finding Neemi: The discovery and unlikely rise of Celtics center Neemias Queta",
-          "publisher": "The Boston Globe",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsJ8IC-H_xb2zWaQ3xgvRZtH90IqjM4SsctTlUbUyTa2DqkKLh9pE6Gqd9YTs"
-        },
-        {
-          "url": "https://nesn.com/boston-celtics/news/celtics-neemias-queta-suddenly-becoming-entirely-different-offensive-threat/0915131b829229dab27fa885",
-          "title": "Celtics’ Neemias Queta Is Suddenly Becoming An Entirely Different Offensive Threat",
-          "publisher": "NESN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQ2S48fGW53Zn5AuNa2Jq4qY-dJzfoY0TcsfPeS9c0sfz2WCIKUPRgm-Sksk4"
-        },
-        {
-          "url": "https://www.masslive.com/celtics/2026/12/celtics-centers-unexpected-skill-creates-new-possibilities-for-boston.html",
-          "title": "Celtics center’s unexpected skill creates new possibilities for Boston",
-          "publisher": "MassLive",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRlM6t3K_DnYBSvDIiJ8rSD51hy-4JWwHGqkYTQlAptkxHqZyjjRzlyEAXRtA"
-        }
-      ]
-    },
-    {
-      "query": "sam merrill",
-      "approx_searches": "200+",
-      "published_at": "2026-12-29T03:20:00Z",
-      "related_news_urls": [
-        "https://www.hoopsrumors.com/2026/12/central-notes-merrill-wesley-siakam-essengue.html",
-        "https://www.cleveland.com/cavs/2026/12/how-sam-merrill-has-become-the-unheralded-linchpin-to-the-cavs-star-studded-starting-lineup.html",
-        "https://www.nbcsports.com/watch/nba/cleveland-cavaliers-beginning-to-build-the-right-habits-says-sam-merrill"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmJUJhRgPa_ox39aRc85TZ879Hjkj3t2RskI-KtLx8L7JJUVj-czkjKkywHq4",
-      "image_credit": "Hoops Rumors",
-      "news": [
-        {
-          "url": "https://www.hoopsrumors.com/2026/12/central-notes-merrill-wesley-siakam-essengue.html",
-          "title": "Central Notes: Merrill, Wesley, Siakam, Essengue",
-          "publisher": "Hoops Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmJUJhRgPa_ox39aRc85TZ879Hjkj3t2RskI-KtLx8L7JJUVj-czkjKkywHq4"
-        },
-        {
-          "url": "https://www.cleveland.com/cavs/2026/12/how-sam-merrill-has-become-the-unheralded-linchpin-to-the-cavs-star-studded-starting-lineup.html",
-          "title": "How one unheralded player is making a huge difference in the Cavs’ star-studded starting lineup",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_ssMRfM_fjO0EVwhOldWHyT_FNgOWVoZp05pIdG11RVwH2qXMHK0Y2ZArPSU"
-        },
-        {
-          "url": "https://www.nbcsports.com/watch/nba/cleveland-cavaliers-beginning-to-build-the-right-habits-says-sam-merrill",
-          "title": "Merrill: Cavs beginning to build the right habits",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnYmLoJlZA2Liu0IVf1pIHeZqQF0t3YC8gaQxMO7Aa49hsP-kva2-SBAn7Hew"
-        }
-      ]
-    },
-    {
-      "query": "why is teslaa inactive",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-29T03:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50904576/lions-wr-amon-ra-st-brown-active-mnf-broken-rib",
-        "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/28/amon-ra-st-brown-plays-through-rib-injury-for-detroit-lions-vs-giants/93404751007/",
-        "https://www.detroitlions.com/news/inactives-lions-vs-giants-stbrown-teslaa-vaki"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMpC03vVty6Y7Sf0vhb95tvjjD4P6PZCfOvXw_OSW_11mk9ZufhA66XqW5WNo",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50904576/lions-wr-amon-ra-st-brown-active-mnf-broken-rib",
-          "title": "Lions WR Amon-Ra St. Brown active for MNF despite broken rib",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMpC03vVty6Y7Sf0vhb95tvjjD4P6PZCfOvXw_OSW_11mk9ZufhA66XqW5WNo"
-        },
-        {
-          "url": "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/28/amon-ra-st-brown-plays-through-rib-injury-for-detroit-lions-vs-giants/93404751007/",
-          "title": "Amon-Ra St. Brown showing no signs of injury in first half of Lions-Giants",
-          "publisher": "The Detroit News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLieahFjBMMdXGcqtHx9Fm7UATuxinNlc51P57xRnnI-fb0Tove1Zg9lxJRTE"
-        },
-        {
-          "url": "https://www.detroitlions.com/news/inactives-lions-vs-giants-stbrown-teslaa-vaki",
-          "title": "INACTIVES: Lions vs. Giants",
-          "publisher": "Detroit Lions",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUpLVdP9QVLwgLvU2gpLmsk75R4dal4bM30fkNt_M59Z0cR48y0_p9RjRDvhE"
-        }
-      ]
-    },
-    {
-      "query": "cedrick wilson jr.",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-29T03:10:00Z",
-      "related_news_urls": [
-        "https://www.sbnation.com/nfl/1141039/rams-playoff-picture-elimination-scenarios-week-16",
-        "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-giants-vs-lions-nfl-monday-night-football/",
-        "https://www.seattletimes.com/sports/seahawks/seahawks-vs-rams-what-to-watch-prediction-for-week-16-christmas-game/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgW8hzUD4ZRO8IQy96i7K9H1OJaCoIS8U4eItMPpnqfuvKzFoHlXs1MxQ7S4U",
-      "image_credit": "SB Nation",
-      "news": [
-        {
-          "url": "https://www.sbnation.com/nfl/1141039/rams-playoff-picture-elimination-scenarios-week-16",
-          "title": "NFL playoff picture: How the Rams can be eliminated in Week 16",
-          "publisher": "SB Nation",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgW8hzUD4ZRO8IQy96i7K9H1OJaCoIS8U4eItMPpnqfuvKzFoHlXs1MxQ7S4U"
-        },
-        {
-          "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-giants-vs-lions-nfl-monday-night-football/",
-          "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Giants vs. Lions, NFL Monday Night Football",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnrfzmZeWglIoRznqZnGDqP0LJKBcEunIHzysQ9EYeI8BAqcU6PX5jiZaY_pI"
-        },
-        {
-          "url": "https://www.seattletimes.com/sports/seahawks/seahawks-vs-rams-what-to-watch-prediction-for-week-16-christmas-game/",
-          "title": "What to watch for when Seahawks face Rams, plus Bob Condotta’s prediction",
-          "publisher": "The Seattle Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWBI2OCRn3oWgawWUJUV87p8DR3rIZIOJhsIISfbQXpR3PT2bQK-zc5chGqd4"
-        }
-      ]
-    },
-    {
-      "query": "star trek actress dies",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-29T03:10:00Z",
-      "related_news_urls": [
-        "https://www.hollywoodreporter.com/tv/tv-news/eve-brenner-dead-great-mouse-detective-baskets-star-trek-1236786408/",
-        "https://www.cleveland.com/entertainment/2026/12/hollywood-legend-dies-at-101.html",
-        "https://deadline.com/2026/12/eve-brenner-dead-great-mouse-detective-1237259324/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStGeHOY_eSEHtRlfSg5hoJTPCQnp2dSLqWJzV9p6JRGCfkUUQCOi7uov9tKaY",
-      "image_credit": "The Hollywood Reporter",
-      "news": [
-        {
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/eve-brenner-dead-great-mouse-detective-baskets-star-trek-1236786408/",
-          "title": "Eve Brenner, Actress in ‘The Great Mouse Detective’ and ‘Baskets,’ Dies at 101",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStGeHOY_eSEHtRlfSg5hoJTPCQnp2dSLqWJzV9p6JRGCfkUUQCOi7uov9tKaY"
-        },
-        {
-          "url": "https://www.cleveland.com/entertainment/2026/12/hollywood-legend-dies-at-101.html",
-          "title": "Hollywood legend dies at 101",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc3JV0l2hwIpQJvwzFI0_uGyxWSu8pX4Xdj4Dz1bSD4Bkteyrf7w57Lun_ZUQ"
-        },
-        {
-          "url": "https://deadline.com/2026/12/eve-brenner-dead-great-mouse-detective-1237259324/",
-          "title": "Eve Brenner Dies: ‘Great Mouse Detective’s Mouse Queen, Longtime TV & Film Character Actor Was 101",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ5PKzAOQWbFE8xU9Oe8vZFLCCxk0N8Wu9MHCSa9Ms0GiiV7potm2RPxFAKuQ"
-        }
-      ]
-    },
-    {
-      "query": "drew petzing",
-      "approx_searches": "200+",
-      "published_at": "2026-12-29T03:10:00Z",
-      "related_news_urls": [
-        "https://steelerswire.usatoday.com/story/sports/nfl/steelers/2026/12/28/steelers-head-coach-options-mike-mccarthy-fired-nfl-news/93387759007/",
-        "https://steelersdepot.com/2026/12/analyst-patrick-graham-should-become-steelers-new-head-coach/",
-        "https://stillcurtain.com/steelers-can-already-cross-out-2-coaching-candidates-if-they-fire-mike-mccarthy-01"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTE8WdxK-Qbn_vBihbCEOKm79eftfBmSELN7KdH4X3dVYlMRdhqHcW4fcPLsDc",
-      "image_credit": "Steelers Wire",
-      "news": [
-        {
-          "url": "https://steelerswire.usatoday.com/story/sports/nfl/steelers/2026/12/28/steelers-head-coach-options-mike-mccarthy-fired-nfl-news/93387759007/",
-          "title": "Steelers' head coach candidates if Mike McCarthy is fired before 2027 season",
-          "publisher": "Steelers Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTE8WdxK-Qbn_vBihbCEOKm79eftfBmSELN7KdH4X3dVYlMRdhqHcW4fcPLsDc"
-        },
-        {
-          "url": "https://steelersdepot.com/2026/12/analyst-patrick-graham-should-become-steelers-new-head-coach/",
-          "title": "Analyst: Patrick Graham Should Become Steelers’ New Head Coach",
-          "publisher": "Steelers Depot",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYqjE6muprnZnmlaDiyt_8uyKGhQtQbRWxk7yTenDtzTyFYdIszxMFcwHnrjE"
-        },
-        {
-          "url": "https://stillcurtain.com/steelers-can-already-cross-out-2-coaching-candidates-if-they-fire-mike-mccarthy-01",
-          "title": "Steelers can already cross out 2 coaching candidates if they fire Mike McCarthy",
-          "publisher": "Still Curtain",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0Vl_MrLV0wy8R7bvCiezQ_bZsHNlJLSPLrr-L3VkqDWmMNfg1KPSGCN5PhsA"
-        }
-      ]
-    },
-    {
-      "query": "antonio cipriano halftime show",
-      "approx_searches": "500+",
-      "published_at": "2026-12-29T03:10:00Z",
-      "related_news_urls": [
-        "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/27/antonio-cipriano-gets-lions-halftime-show-for-monday-night-football/93390007007/",
-        "https://www.mlive.com/detroit/2026/12/detroit-lions-tap-young-actor-singer-for-monday-night-football-halftime-show.html",
-        "https://www.justjared.com/2026/12/28/monday-night-football-halftime-show-antonio-cipriano-cassadee-pope-december-28-2026/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIXyZgZpqmjpZj4AFplaexUay5lml4eplwWooDs2GjGiJAAE1wT2IXx0bT3qI",
-      "image_credit": "The Detroit News",
-      "news": [
-        {
-          "url": "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/27/antonio-cipriano-gets-lions-halftime-show-for-monday-night-football/93390007007/",
-          "title": "Diehard Lions fan gets the halftime show for 'Monday Night Football'",
-          "publisher": "The Detroit News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIXyZgZpqmjpZj4AFplaexUay5lml4eplwWooDs2GjGiJAAE1wT2IXx0bT3qI"
-        },
-        {
-          "url": "https://www.mlive.com/detroit/2026/12/detroit-lions-tap-young-actor-singer-for-monday-night-football-halftime-show.html",
-          "title": "Detroit Lions tap young actor, singer for ‘Monday Night Football’ halftime show",
-          "publisher": "MLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLqgYXns-VGU16zYT7st49Xyd7w3quo7DmEnVqeNuYGK18E2vLfW6G8QgPPIo"
-        },
-        {
-          "url": "https://www.justjared.com/2026/12/28/monday-night-football-halftime-show-antonio-cipriano-cassadee-pope-december-28-2026/",
-          "title": "'Off Campus' Star Antonio Cipriano to Perform at Monday Night Football Halftime Show, Cassadee Pope to Sing National Anthem",
-          "publisher": "Just Jared",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgtmeaXPluLU8hxHTBbW1cGiIMDkMgwhf8eO5LCow9TSRDGOwQk6rK2CLYmJY"
-        }
-      ]
-    },
-    {
-      "query": "charles barkley",
-      "approx_searches": "500+",
-      "published_at": "2026-12-29T03:00:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7887047/2026/12/25/nfl-christmas-nba-tv-ratings-grinch/",
-        "https://www.cbssports.com/nba/news/nba-take-back-christmas-from-nfl-three-ways-adam-silver-can-try/",
-        "https://sports.yahoo.com/nba/articles/m-mad-y-charles-barkley-113800242.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1kyFF6Aa0TyHtE1EKGe1lUvUj5pvY3HWoAwZ4MIgkQJ9_xutr9VHEQShnOHM",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREzHxI_uSfv9tZK6szGP4UlmZCOp2AUZvjVNQkdyW3EnkJGLDG0POOR3272Pk",
       "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.nytimes.com/athletic/7887047/2026/12/25/nfl-christmas-nba-tv-ratings-grinch/",
-          "title": "How the (NFL) Grinch stole the NBA’s Christmas - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7894525/2026/12/29/nfl-week-17-power-rankings-standings-playoffs/",
+          "title": "NFL Week 17 power rankings: A new No. 1 as Jets soar and we pick an MVP for each team - The Athletic",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1kyFF6Aa0TyHtE1EKGe1lUvUj5pvY3HWoAwZ4MIgkQJ9_xutr9VHEQShnOHM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREzHxI_uSfv9tZK6szGP4UlmZCOp2AUZvjVNQkdyW3EnkJGLDG0POOR3272Pk"
         },
         {
-          "url": "https://www.cbssports.com/nba/news/nba-take-back-christmas-from-nfl-three-ways-adam-silver-can-try/",
-          "title": "The NBA will never be able to take back Christmas from the NFL, but here are three ways Adam Silver can try",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQa1rEDUBlz8PP0rvFst0V1JbIryMsHBjfoqzal88PovxQT62NDr6Iz-QAjySo"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/m-mad-y-charles-barkley-113800242.html",
-          "title": "“I’m So Mad at Y’all”: Charles Barkley Blasts NFL’s “Greedy Pigs” Over Christmas Day Competition With NBA",
+          "url": "https://sports.yahoo.com/nfl/article/nfl-power-rankings-entering-week-17-one-ugly-loss-for-49ers-doesnt-change-their-status-atop-the-league-044308577.html",
+          "title": "NFL Power Rankings entering Week 17: One ugly loss for 49ers doesn't change their status atop the league",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3hY9gN2zsHMo5PzFiUsORgZ4_A53nSmfsCfiCCDFLVP9f2EilagWLozWGwqA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhUlJYPM7veiQSYz_dH9Au_UwWpJPem_97AM4rRPoKzO_qtDRUy5sjCun0ezg"
+        },
+        {
+          "url": "https://fansided.com/nfl/nfl-power-rankings-entering-week-17-bears-bills-chiefs-among-the-8-real-super-bowl-contenders",
+          "title": "NFL Power Rankings entering Week 17: Bears, Bills, Chiefs among the 8 real Super Bowl contenders",
+          "publisher": "FanSided",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbQPB-8TUXmEPeT0PA3SXdFbCjEXbwsYNJhP0hDNTitygTprRhanuAKMICXCc"
         }
       ]
     },
     {
-      "query": "devin booker",
-      "approx_searches": "500+",
-      "published_at": "2026-12-29T03:00:00Z",
+      "query": "nieve",
+      "approx_searches": "200+",
+      "published_at": "2026-12-29T11:30:00Z",
       "related_news_urls": [
-        "https://bleacherreport.com/articles/25549291-cooper-flagg-makes-nba-history-mavs-win-vs-devin-bookers-suns-box-score-stats-highlights",
-        "https://www.espn.com/nba/recap/_/gameId/401910193",
-        "https://www.brightsideofthesun.com/phoenx-suns-player-of-the-game/116658/dallas-mavericks-loss-cooper-flagg-fourth-quarter-offensive-execution-shot-quality-interior-pressure"
+        "https://www.ondacero.es/noticias/eltiempo/masa-aire-polar-amenaza-nochevieja-zonas-espana-que-podria-nevar_202612286b329f93182d56027dbb53e0.html",
+        "https://www.tiempo.com/noticias/prediccion/campanadas-bajo-cero-las-siete-capitales-de-provincia-que-recibiran-2027-con-heladas.html",
+        "https://www.levante-emv.com/videos/levante-tv/2026/12/29/cambio-tiempo-despedir-ano-137900144.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT36B3MzVwkXQbSgtaxKut8EFfFj_2ArMJ02vvBVWpIidugqEvxj7sz837fICs",
-      "image_credit": "Bleacher Report",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7x7I329aG_iYSroQRWNYz9VeAlFEX-qlpQVaHmo7IBOR6jaPVW1AWXcz5r9o",
+      "image_credit": "Onda Cero",
       "news": [
         {
-          "url": "https://bleacherreport.com/articles/25549291-cooper-flagg-makes-nba-history-mavs-win-vs-devin-bookers-suns-box-score-stats-highlights",
-          "title": "Cooper Flagg Makes NBA History in Mavs' Win vs. Devin Booker's Suns, Box Score Stats & Highlights",
-          "publisher": "Bleacher Report",
+          "url": "https://www.ondacero.es/noticias/eltiempo/masa-aire-polar-amenaza-nochevieja-zonas-espana-que-podria-nevar_202612286b329f93182d56027dbb53e0.html",
+          "title": "Una masa de aire polar amenaza la Nochevieja: las zonas de España en las que podría nevar",
+          "publisher": "Onda Cero",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT36B3MzVwkXQbSgtaxKut8EFfFj_2ArMJ02vvBVWpIidugqEvxj7sz837fICs"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7x7I329aG_iYSroQRWNYz9VeAlFEX-qlpQVaHmo7IBOR6jaPVW1AWXcz5r9o"
         },
         {
-          "url": "https://www.espn.com/nba/recap/_/gameId/401910193",
-          "title": "Mavericks 117-109 Suns (Dec 26, 2026) Game Recap",
+          "url": "https://www.tiempo.com/noticias/prediccion/campanadas-bajo-cero-las-siete-capitales-de-provincia-que-recibiran-2027-con-heladas.html",
+          "title": "Campanadas bajo cero: las siete capitales de provincia que recibirán 2027 con heladas",
+          "publisher": "Meteored España",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWyebeOC8t6yoO47mVVOObWGc5wOlbTZ6vlLvMahgLyDhOUQ-n3zqoB2HHE0k"
+        },
+        {
+          "url": "https://www.levante-emv.com/videos/levante-tv/2026/12/29/cambio-tiempo-despedir-ano-137900144.html",
+          "title": "Cambio de tiempo para despedir el año",
+          "publisher": "Levante-EMV",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8fCh31N1c4LEUV_cGMF2lmAqwlurfN0Bz7MB8T4IuQUftx1UJa9RpZcicHww"
+        }
+      ]
+    },
+    {
+      "query": "wmur",
+      "approx_searches": "200+",
+      "published_at": "2026-12-29T11:30:00Z",
+      "related_news_urls": [
+        "https://www.wmur.com/article/wmur-weather-videocast-morning-12292026/74809156",
+        "https://www.wmtw.com/article/noreaster-bringing-heavy-precipitation-and-high-winds-to-maine/74801669",
+        "https://www.newscentermaine.com/article/weather/severe-weather/maine-emergency-officials-warn-of-more-flooding-another-dose-of-heavy-rain-incoming-monday-weather/97-d047d3bb-9cf4-43c2-a44e-ac6168c168b5"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbrCAq_0lNmSglfJ4rrcIRlBqbuJA7UgaGV43pmYhp0o6PFizTDY8yKOEJHdI",
+      "image_credit": "WMUR",
+      "news": [
+        {
+          "url": "https://www.wmur.com/article/wmur-weather-videocast-morning-12292026/74809156",
+          "title": "Video: Flood watch still in effect until this afternoon",
+          "publisher": "WMUR",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbrCAq_0lNmSglfJ4rrcIRlBqbuJA7UgaGV43pmYhp0o6PFizTDY8yKOEJHdI"
+        },
+        {
+          "url": "https://www.wmtw.com/article/noreaster-bringing-heavy-precipitation-and-high-winds-to-maine/74801669",
+          "title": "Nor'easter bringing heavy precipitation and high winds to Maine",
+          "publisher": "WMTW",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8F3S7G9UFLGKwM2-9osRBWHT--JPQ3jBSPvHkzfoUy4fKMwlht5G2Mu1zw6g"
+        },
+        {
+          "url": "https://www.newscentermaine.com/article/weather/severe-weather/maine-emergency-officials-warn-of-more-flooding-another-dose-of-heavy-rain-incoming-monday-weather/97-d047d3bb-9cf4-43c2-a44e-ac6168c168b5",
+          "title": "Thousands remain without power in Maine as another storm brings heavy rain, damaging winds",
+          "publisher": "newscentermaine.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYrqAZNoBLCHKrYVaEc-MBETVuA-Gawtvhzhkis-j3op-dLNDe50HG4LWfDlE"
+        }
+      ]
+    },
+    {
+      "query": "new southwest airlines routes list",
+      "approx_searches": "100+",
+      "published_at": "2026-12-29T11:30:00Z",
+      "related_news_urls": [
+        "https://simpleflying.com/southwest-airlines-launches-6-new-nonstop-routes-in-january-see-full-list/",
+        "https://www.caribjournal.com/2026/12/24/southwest-airlines-caribbean-islands-nonstop/",
+        "https://travel.yahoo.com/flights/articles/southwest-airlines-adding-over-20-044500597.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2moxx2csooLYbCI1L6QLJc7m4BEBaHsQyQAtkBHaSvV4atsz7Apcl-2cWZQY",
+      "image_credit": "Simple Flying",
+      "news": [
+        {
+          "url": "https://simpleflying.com/southwest-airlines-launches-6-new-nonstop-routes-in-january-see-full-list/",
+          "title": "Southwest Airlines Launches 6 New Nonstop Routes In January: See Full List",
+          "publisher": "Simple Flying",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2moxx2csooLYbCI1L6QLJc7m4BEBaHsQyQAtkBHaSvV4atsz7Apcl-2cWZQY"
+        },
+        {
+          "url": "https://www.caribjournal.com/2026/12/24/southwest-airlines-caribbean-islands-nonstop/",
+          "title": "Southwest Is Adding Nonstops to More Caribbean Islands in 2027, From Aruba and Jamaica to Puerto Rico",
+          "publisher": "Caribbean Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf8m0ppyvkwowjK0wcV0LAePHs_Elsa8ZngIxCnL_5YZuTgEV9PCqrUbaGiGM"
+        },
+        {
+          "url": "https://travel.yahoo.com/flights/articles/southwest-airlines-adding-over-20-044500597.html",
+          "title": "Southwest Airlines Is Adding Over 20 New Routes In 2027 — Including These Island And Beach Destinations",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWqWFiLDpORsHFU5W4QrUREu7MtR1mBEb5u5VNRHUn5tOGXnR8ELPInEV4TzU"
+        }
+      ]
+    },
+    {
+      "query": "2027",
+      "approx_searches": "100+",
+      "published_at": "2026-12-29T11:30:00Z",
+      "related_news_urls": [
+        "https://www.newsweek.com/economists-raise-2027-inflation-interest-rate-fears-ahead-of-new-year-12879550",
+        "https://www.economist.com/the-world-in-brief/2026/12/25/6ed2da16-a9ea-462d-b4a0-a39be13e78fe",
+        "https://news.alphastreet.com/treasury-yields-and-equity-valuations-three-signals-investors-should-track-into-2027-tlt/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYLN5H_6N0zjUFQvbCEUap_BLFY_ZqSzd5Nh9X902LYIHmcSVC0ySnliPrP_g",
+      "image_credit": "Newsweek",
+      "news": [
+        {
+          "url": "https://www.newsweek.com/economists-raise-2027-inflation-interest-rate-fears-ahead-of-new-year-12879550",
+          "title": "Economists Raise 2027 Inflation, Interest Rate Fears Ahead of New Year",
+          "publisher": "Newsweek",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYLN5H_6N0zjUFQvbCEUap_BLFY_ZqSzd5Nh9X902LYIHmcSVC0ySnliPrP_g"
+        },
+        {
+          "url": "https://www.economist.com/the-world-in-brief/2026/12/25/6ed2da16-a9ea-462d-b4a0-a39be13e78fe",
+          "title": "Will America beat inflation?",
+          "publisher": "The Economist",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThwv785tIanfdgm2LtU67iWKkSykoRpEcK88FlDqEv-sul6QtZIvDDq_2N-W4"
+        },
+        {
+          "url": "https://news.alphastreet.com/treasury-yields-and-equity-valuations-three-signals-investors-should-track-into-2027-tlt/",
+          "title": "Treasury Yields and Equity Valuations: Three Signals Investors Should Track Into 2027 (TLT)",
+          "publisher": "AlphaStreet",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXWt_0H8-DRsYcoBcLmyntDRpZddTPPaN_C8vQu0_oLxO1pG08KXUEBAHfaDU"
+        }
+      ]
+    },
+    {
+      "query": "trump approval rating",
+      "approx_searches": "100+",
+      "published_at": "2026-12-29T11:30:00Z",
+      "related_news_urls": [
+        "https://www.thedailybeast.com/damning-new-poll-reveals-depth-of-donald-trumps-popularity-crisis",
+        "https://www.newsweek.com/map-shows-donald-trump-approval-rating-in-every-state-on-christmas-day-12872716",
+        "https://politicalwire.com/2026/12/28/trumps-approval-at-33/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHHhfOhCqd5VGEAKGlsLjxoA7meCJm0QJIZ4ZSVSuBHTncIESeMoulF3HRzT4",
+      "image_credit": "The Daily Beast",
+      "news": [
+        {
+          "url": "https://www.thedailybeast.com/damning-new-poll-reveals-depth-of-donald-trumps-popularity-crisis",
+          "title": "Damning New Poll Reveals Depth of Trump’s Popularity Crisis",
+          "publisher": "The Daily Beast",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHHhfOhCqd5VGEAKGlsLjxoA7meCJm0QJIZ4ZSVSuBHTncIESeMoulF3HRzT4"
+        },
+        {
+          "url": "https://www.newsweek.com/map-shows-donald-trump-approval-rating-in-every-state-on-christmas-day-12872716",
+          "title": "Map Shows Donald Trump’s Approval Rating in Every State on Christmas Day",
+          "publisher": "Newsweek",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPbd3GOfhmmLp7VayRestKwTPBgL0d8g1R2CifNs5ylWzIMFHycC2sVw9XANg"
+        },
+        {
+          "url": "https://politicalwire.com/2026/12/28/trumps-approval-at-33/",
+          "title": "Trump’s Approval at 33%",
+          "publisher": "Political Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOE4BxAqMY_vvGKL9oZu5oxQC4XQ7ska3io-s-Vgs-zq4XhOzwqpMM1RnJ4dM"
+        }
+      ]
+    },
+    {
+      "query": "ohio lottery",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-29T11:20:00Z",
+      "related_news_urls": [
+        "https://www.freep.com/story/news/lottery/2026/12/28/powerball-numbers-monday-december-28-2026-results/92992496007/",
+        "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-116-million-jackpot-saturday-dec-26-2026-all-prizes-ohio-lottery-results/95-3daf3df5-6860-43f4-920a-6bc6fa050a26",
+        "https://www.wwbl.com/2026/12/28/washington-new-years-closings-and-trash-schedule-changes/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT68gMZI-TMzgiS7eGAUXMgISfEUdMcrCjlak8OX0i1AruwiqXWy2TOpMY_Kec",
+      "image_credit": "Detroit Free Press",
+      "news": [
+        {
+          "url": "https://www.freep.com/story/news/lottery/2026/12/28/powerball-numbers-monday-december-28-2026-results/92992496007/",
+          "title": "Powerball winning numbers, results for Monday, Dec. 28, 2026",
+          "publisher": "Detroit Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT68gMZI-TMzgiS7eGAUXMgISfEUdMcrCjlak8OX0i1AruwiqXWy2TOpMY_Kec"
+        },
+        {
+          "url": "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-116-million-jackpot-saturday-dec-26-2026-all-prizes-ohio-lottery-results/95-3daf3df5-6860-43f4-920a-6bc6fa050a26",
+          "title": "Winning Powerball numbers for the $116 million jackpot on Saturday, Dec. 26, 2026: See all the prizes hit in Ohio",
+          "publisher": "WKYC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQF-BY4XE7bj5x7nuCJgzWIQduoQMaHfUOv2WheYjijZDHNZGVIJ61t0OOA4"
+        },
+        {
+          "url": "https://www.wwbl.com/2026/12/28/washington-new-years-closings-and-trash-schedule-changes/",
+          "title": "Washington New Year’s Closings and Trash Schedule Changes",
+          "publisher": "WWBL",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQU6wqB4NaSitNSGg9aHRv4gB-K8HOayJ34T82fdunjGtvk66ysestNNHbODwQ"
+        }
+      ]
+    },
+    {
+      "query": "michael hawkins west virginia football",
+      "approx_searches": "500+",
+      "published_at": "2026-12-29T11:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50902635/west-virginia-star-qb-michael-hawkins-jr-return-2027",
+        "https://247sports.com/college/west-virginia/article/breaking-qb-michael-hawkins-to-return-to-wvu-294401097/",
+        "https://www.wboy.com/goldandbluenation/wvu-football/mike-hawkins-announces-return-to-wvu-in-2027/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJYb5vADYJi2HAayhws54jFuZWwb2sko9D85WLekpMaX0oJQ9AEK5e5U8W8EE",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50902635/west-virginia-star-qb-michael-hawkins-jr-return-2027",
+          "title": "West Virginia star quarterback Michael Hawkins Jr. announces he'll return in 2027",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQT08NN7942S7WGHHZAVqnZmREL-5ZJ6z1n8letvTuBbpc79yd0F40Lk3bjd1k"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJYb5vADYJi2HAayhws54jFuZWwb2sko9D85WLekpMaX0oJQ9AEK5e5U8W8EE"
         },
         {
-          "url": "https://www.brightsideofthesun.com/phoenx-suns-player-of-the-game/116658/dallas-mavericks-loss-cooper-flagg-fourth-quarter-offensive-execution-shot-quality-interior-pressure",
-          "title": "Three quarters of quality basketball and another Dallas disaster",
-          "publisher": "Bright Side Of The Sun",
+          "url": "https://247sports.com/college/west-virginia/article/breaking-qb-michael-hawkins-to-return-to-wvu-294401097/",
+          "title": "BREAKING: QB Michael Hawkins to return to WVU",
+          "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr_DXVNtlYeYdyw2tOL6TBL1FWZ9wz9cV0Ue4uAzMtufFMq2wVURo85LqiyN0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMVsdSf-6Xu2WJq_MEdr0kZJaVjPXBNElnhGgjhxaqXHal-3AQm3C5peeKcNs"
+        },
+        {
+          "url": "https://www.wboy.com/goldandbluenation/wvu-football/mike-hawkins-announces-return-to-wvu-in-2027/",
+          "title": "Mike Hawkins announces return to WVU in 2027",
+          "publisher": "WBOY.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgPiQh23UhwtSW_bLX5l21YQhCvm0wqi5o4IBRhqCtub2W-bmn0_kjQDPrnPY"
+        }
+      ]
+    },
+    {
+      "query": "marilee fiebig",
+      "approx_searches": "100+",
+      "published_at": "2026-12-29T11:00:00Z",
+      "related_news_urls": [
+        "https://www.newsbreak.com/daily-mail-560402/5095474206529-tj-holmes-ex-wife-breaks-silence-on-her-romance-with-amy-robach-s-husband",
+        "https://www.newsbreak.com/reality-tea-1552139/5095289028049-t-j-holmes-ex-defends-marriage-to-andrew-shue-after-gma-scandal",
+        "https://www.newsbreak.com/inquisitr-news-522568/5095379033025-t-j-holmes-ex-felt-branded-half-of-the-wife-swap-couple"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-KsPigR4ot8Nah1ZxNeF9vFpVlFkVOTGFkM_vk4-h7Y0pm4nHFhQt-QzrAlc",
+      "image_credit": "NewsBreak: Local News & Alerts",
+      "news": [
+        {
+          "url": "https://www.newsbreak.com/daily-mail-560402/5095474206529-tj-holmes-ex-wife-breaks-silence-on-her-romance-with-amy-robach-s-husband",
+          "title": "TJ Holmes' ex-wife breaks silence on her romance with Amy Robach's husband",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-KsPigR4ot8Nah1ZxNeF9vFpVlFkVOTGFkM_vk4-h7Y0pm4nHFhQt-QzrAlc"
+        },
+        {
+          "url": "https://www.newsbreak.com/reality-tea-1552139/5095289028049-t-j-holmes-ex-defends-marriage-to-andrew-shue-after-gma-scandal",
+          "title": "T.J. Holmes’ Ex Defends Marriage to Andrew Shue After GMA Scandal",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5TXLyHV07xECDhXen9CTY3750ZwJ3t0Z0YUniEnZ9jeoZnduEvF92uplFqkM"
+        },
+        {
+          "url": "https://www.newsbreak.com/inquisitr-news-522568/5095379033025-t-j-holmes-ex-felt-branded-half-of-the-wife-swap-couple",
+          "title": "T.J. Holmes' ex felt branded half of 'the wife-swap couple'",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKepU7B4Fu3qq52hNst3wmUBOLHWSf4_HPKymr44LlDWsNB3nnjqFQSMOGQ7g"
+        }
+      ]
+    },
+    {
+      "query": "sadie sink",
+      "approx_searches": "100+",
+      "published_at": "2026-12-29T10:50:00Z",
+      "related_news_urls": [
+        "https://pursuitist.com/how-sadie-sink-and-hand-drawn-mice-put-pradas-holiday-loafer-in-focus/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQH90hBw5fX2cjjnMJfYxNftGN78qak5ZtwkC_1Ac6uJfkL-oMs9aHUORgi8kE",
+      "image_credit": "Pursuitist",
+      "news": [
+        {
+          "url": "https://pursuitist.com/how-sadie-sink-and-hand-drawn-mice-put-pradas-holiday-loafer-in-focus/",
+          "title": "How Sadie Sink and Hand-Drawn Mice Put Prada’s Holiday Loafer in Focus",
+          "publisher": "Pursuitist",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQH90hBw5fX2cjjnMJfYxNftGN78qak5ZtwkC_1Ac6uJfkL-oMs9aHUORgi8kE"
         }
       ]
     }
