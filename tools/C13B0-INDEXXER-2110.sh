@@ -1,0 +1,76 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -eu
+umask 077
+cd "$HOME"
+PIN=b6d3d04e5d6060e3313b29421047e9a4945425bf
+D=$(mktemp -d "$HOME/.indexxer-2110.XXXXXXXX")
+cd "$D"
+export GH_PROMPT_DISABLED=1
+echo "BLUE  Staging Bubbles Indexxer in a new private directory"
+python3 -I -B -S - <<'PY'
+import sys
+if sys.version_info < (3,10):
+    sys.exit("RED  Python 3.10+ required")
+PY
+cat >manifest.txt <<'HASHES'
+a5477d90b315903407a47124212853c835a5b543df50a04015adf8432b09a86a  brain/bubbles_color_builder.py
+b5b21659884449b6cc4f061f325c7999ec5afd6fbd05a09afb869dcd29c67ff2  tools/omni_backup/phone_check.py
+bd389841ed8be515bab852feef0782e994cfc0c123ffa3f4c0ea9bcee5a59b75  tools/omni_backup/test_phone_check.py
+3e2bd1196817e6fc4f3eae9cff1ac38aba050f9f3cec1175bfc2e529a57cbfe1  src/indexxer_brain.py
+1dac9e020c03cf20c1942c4ba8026a8ff579da409499b536d3cf576d90c2657f  src/infinity_runtime.py
+e71b5943175c8b782a55c44e326ef59658b6a00c83f41b0663e90d1c1ed243c4  src/indexxer.py
+ebfcb6db7fd10691c12553ce46cd3242e275914afc9896320773a5f8986b3ea3  src/bubbles141/__main__.py
+216ae0b9ba171e74784f1f961f082357032c8e227c3c0951f02ca698c9729c72  src/bubbles141/bubbles_141.py
+97def4cf0e472fa10a210d8c18377d5b857bf844b93df8d6495fe277006da491  src/bubbles141/engine.py
+d2c016a8b85d7b0023cebaaca93ed42a11a5bf673b5843b5e022ccd8ccb4d85c  src/bubbles141/recall.py
+0a3e9545b38a08e4c8d6b0442fa264344f5002add22b0e0bb7dca669fa83c27b  src/bubbles141/preserve.py
+96e7ecb1e9178d8f0b7c0527b4ecc2f45e2dd841f7914e2d904ceccf55a4e030  src/test/test_indexxer_brain.py
+b25949bc4cc04ee3ee263a5fdead5c3a99cb75e29eb3d8caaff99ff23d0835ce  tools/omni_backup/omni_backup.py
+fc0d1db281ed6be42f72e9a8bf2fbf4d38255396ac419a7dc3dd23431c288dc9  tools/omni_backup/test_omni_backup.py
+00a79d922b3c39e61a0643e4fdda247a99ec1a7a4d538f54221ba86bdbdc006b  src/indexxer_wake.py
+04632b98848ee1228a8b416a5bc9c61512616382ad94bfdbd56cadadfb8b4139  src/test/test_indexxer_wake.py
+HASHES
+while read -r digest file; do
+  mkdir -p "$(dirname "$file")"
+  timeout 45 gh api -H 'Accept: application/vnd.github.raw+json' "repos/www-infinity4/QuantaPhi/contents/$file?ref=$PIN" > "$file"
+done < manifest.txt
+sha256sum -c manifest.txt
+echo "PINK  Testing offline answers and the color builder"
+python3 -B -m unittest discover -s src/test -p 'test_indexxer*.py'
+if (cd tools/omni_backup && python3 -B -m unittest test_omni_backup test_phone_check > "$D/recovery.log" 2>&1); then
+  echo "GREEN  Synthetic two-of-three recovery"
+  timeout 60 python3 -B tools/omni_backup/phone_check.py || echo "ORANGE  Full replica recovery unconfirmed"
+else
+  echo "ORANGE  Recovery test unavailable or failed. Check cryptography and recovery.log locally."
+fi
+if timeout 20 gh api "repos/www-infinity4/QuantaPhi/commits/$PIN" --jq .sha 2>/dev/null | grep -qx "$PIN"; then
+  echo "GREEN  GitHub code commit readable"
+else
+  echo "ORANGE  GitHub access unverified"
+fi
+if [ -d "$HOME/omni-index-lab" ] && [ ! -L "$HOME/omni-index-lab" ]; then
+  if python3 -I -B -S src/bubbles141 backup-live > capture.log 2>&1; then
+    cat capture.log
+    ID=$(sed -n 's/.* ID=\([^ ]*\).*/\1/p' capture.log)
+    if python3 -I -B -S src/bubbles141 verify "$ID"; then
+      echo "GREEN  Local backup readback"
+    else
+      echo "RED  Backup verification failed"
+    fi
+  else
+    cat capture.log
+    echo "RED  No verified new backup"
+  fi
+  echo '{"question":"How many records does Silver Atlas contain?"}' |
+    python3 -I -B -S src/indexxer_brain.py ask |
+    python3 -I -B -S -c 'import json,sys,re; a=json.load(sys.stdin); print("GREEN  Silver Atlas recall" if a["evidence"] and re.search(r"\b73 records\b", a["reply"],re.I) else "ORANGE  Silver Atlas not confirmed "+a["status"])'
+else
+  echo "ORANGE  Original lab unavailable"
+fi
+echo "BLACK  Private GitHub data backup and physical independence unverified. No private upload."
+echo "REOPEN  bash $D/chat"
+printf '%s\n' 'cd "$(dirname "$0")" || exit 1' 'exec python3 -I -B -S src/indexxer_brain.py responses' > chat
+echo 'Bubbles answers from Indexxer. Try What is 15 percent of 80? /reset clears topic. /exit quits.'
+echo "OWNER BUILDER  cd $D && python3 -I -B -S src/indexxer_brain.py chat"
+echo "OPTIONAL QUEUE  cd $D && python3 -I -B -S src/indexxer_wake.py init"
+bash chat

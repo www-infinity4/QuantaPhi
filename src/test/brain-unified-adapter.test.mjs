@@ -33,3 +33,18 @@ test("QuantaPhi calls local Python, isolates follow-ups, and fails closed", asyn
   assert.equal(separate.status, "clarify");
   assert.equal((await askLocalBrain("/exit")).status, "invalid_input");
 });
+
+test("explicit Indexxer runs offline and preserves evidence status", async () => {
+  const { askIndexxer } = await import("../brain-unified-adapter.mjs");
+  const item = await askIndexxer("Calculate 6 * 7");
+  assert.equal(item.reply, "42");
+  assert.equal(item.status, "calculated");
+  assert.equal(item.evidence, 0);
+  await assert.rejects(askIndexxer(""), /Invalid/);
+});
+
+
+test("Bubbles answers through Indexxer without builder privileges", async () => {
+  assert.equal((await askLocalBrain("What is 15 percent of 80?")).reply, "12");
+  assert.equal((await askLocalBrain("Build a calculator")).status, "needs_spec");
+});

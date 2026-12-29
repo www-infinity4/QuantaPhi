@@ -72,3 +72,39 @@ Pilot tasks:
 Bubbles / Red: inventory read from connected sources. Orange: platform choice blocked by unverified real destination. Blue: no database import authorized. Green: no production code changed. Pink: no test run. Purple: no approved deployment decision. Black: issue/branch record only.
 
 **Next executable action:** locate the actual owner-controlled Google compute resource (or identify an existing self-hosted always-on runtime), and independently verify its hosting, billing limits, persistence, URL and auth. Then build the non-destructive static page pilot on this issue's branch and test it. Track M01–M08 on issue #2110; do not create another migration ticket.
+
+## 2026-12-28 · Indexxer owner-local AI pilot · Codex · 🟡
+
+Scope from owner request on Dec 28. Replace Bubbles Cloudflare AI using existing Indexxer, English recall, math and color builder. Preserve hosting and other services. Base 1011d3104efec8faf199c8a4c40a765ee0538412, branch codex/2110-indexxer-phone-20261228, tested code 951e505c9da069a5c9429f81423c514287e08e38. One pilot session, estimated 2 of 6 stages complete, at least four follow-up sessions depending on device and independent storage access. Does not change overall migration percentage.
+
+1. Done. Inventory #2393 runtime and #2395 Primary and Meta, Script 141 recall, #2297 recovery. Workers inference remains in workers/bubbles-tools/owner-inference.mjs and other consumers. Guido building references do not establish post-quantum encryption.
+2. Done in source. Explicit askIndexxer or python3 -I -B -S src/indexxer_brain.py chat. Trusted lab only. First 30 recall candidates, normalized phrase matching, evidence limited to excerpts. Integer expressions with rational results. Build a card about SUBJECT creates private escaped HTML via feed_job and apply_job with fixed digest check. Never pass free-form test commands. Use /reset between topics and /exit to stop. No automatic remote inference.
+3. Next action. Run tools/C13B0-INDEXXER-2110.sh on the owner phone. Check Silver Atlas, follow-up, reset, limits, latency and compare memory counts with prior trusted backup. Live copies are per-database and can use substantial disk space.
+4. Verify approved private code and data destinations separately. Restore to a clean device, compare counts and manifests, check actual network disconnection and replay. No private uploads from this cart. Validate separate Gaido implementation and key recovery with owner evidence.
+5. Check English and math coverage, multi-step jobs through signed executor, tool receipts and rollback. Run owner-only comparisons on the existing chat UI before any inference switch. Keep users isolated.
+6. Only after review, approval, exact-head CI and device acceptance, route supported traffic with rollback, verify remote invocation counts and retain original backups. Rollback now is simply exiting local chat.
+
+Tests initially failed without the new entry points. 124 Python tests, two Node adapter tests, one separate synthetic encrypted recovery test passed. Phone cart tested in disposable homes with synthetic documents and a simulated GitHub CLI for the network variant. Independent phone, live network, deployment, CI and customer traffic unverified.
+
+### 2026-12-28 · Codex session 2 · 🟡 · #2396
+
+Pilot remains at 2/6 stages with four or more sessions estimated. Original head a5f0bdf passed five general workflows. V2 code 7150a8d9ef31efa2ab6af9a787f307a0ada7c63e passes 127 Python suite tests, two Node adapter tests and two recovery tests locally. The new calculator job generates a standalone Python file, validates arithmetic and rejection cases and returns its private path. English arithmetic and follow-up titles covered. Read-only pair checks require optional private ~/.bubbles-141/replica-check.json as described in tools/omni_backup/phone_check.py. Never commit this file. All three pairs passed with synthetic storage. Device separation, actual remote data, Android and production still pending. Next run V2 on phone and review aggregate results. Stop with /exit.
+
+### 2026-12-29 · Codex session 3 · 🟡 · #2396
+
+Pilot 2/6 stages, four or more remaining. V2 df032d46 passed five general workflows. V3 code 1aaff4a4fbbec11679d4d5441076799b040b9836 passed 130 Python, 2 Node and 2 recovery tests. All 14 packaged files matched the pinned source. Check builder queue reads aggregate field counts only. Build a search tool uses brain/bubbles_color_builder.py on a fixed private job, reruns the generated tool and records a local receipt. Tested in a temporary home including actual line search. No arbitrary phone queue execution or remote push from chat. Moltnook bubbles-owner-message.yml exposes fixed tasks only. No general dispatch or new permissions added. Next run V3 on the phone, check original queue and real memory, and verify remote restore. Android, signed build handoff, production inference change and independent backup storage pending.
+
+### 2026-12-29 · Codex session 4 · 🔵 · #2396
+
+Owner requested Bubbles program responses and optional Termux wake queue.
+Branch codex/2110-indexxer-phone-20261228 from ef5754b2fb0d9e2c35e1ec9abd391255fb5871a7.
+Source b6d3d04e5d6060e3313b29421047e9a4945425bf. The new default adapter
+arithmetic regression failed before routing and passes now. 69 Python
+Indexxer/queue, 3 Node and 2 synthetic recovery tests passed. Verified 16
+cart inputs against GitHub. Reviewed the separate builder mode, HMAC before
+IRC, private pipe and absence of network command execution. Simulated mu,
+UDP and IRC with real Unix socketpair for IRC framing. No device or live
+service acceptance. Pilot remains 2/6 stages (33% estimated), 4+ sessions
+remaining. Next run tools/C13B0-INDEXXER-2110.sh on Android and check
+arithmetic plus a known document. See docs/indexxer-responses.md. Hosted
+routing unchanged. CI and merge receipts tracked on #2110.
