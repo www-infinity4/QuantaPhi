@@ -8,7 +8,7 @@ const source = fileURLToPath(new URL("./bubbles141/", import.meta.url));
 const allowed = new Set(["library_based_unverified", "knowledge_gap", "clarify", "conflict", "invalid_input"]);
 
 const indexxer = fileURLToPath(new URL("./indexxer_brain.py", import.meta.url));
-const localStatuses = new Set([...allowed, "calculated", "needs_spec", "unavailable", "built_local"]);
+const localStatuses = new Set([...allowed, "calculated", "needs_spec", "unavailable", "built_local", "queue_summary"]);
 
 export function askLocalBrain(question, prior = "") {
   return request(source, allowed, question, prior);
