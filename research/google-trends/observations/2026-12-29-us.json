@@ -3,340 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-29T11:45:52.485995Z",
+  "checked_at": "2026-12-29T19:15:42.778034Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "sports",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-29T11:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7894525/2026/12/29/nfl-week-17-power-rankings-standings-playoffs/",
-        "https://sports.yahoo.com/nfl/article/nfl-power-rankings-entering-week-17-one-ugly-loss-for-49ers-doesnt-change-their-status-atop-the-league-044308577.html",
-        "https://fansided.com/nfl/nfl-power-rankings-entering-week-17-bears-bills-chiefs-among-the-8-real-super-bowl-contenders"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREzHxI_uSfv9tZK6szGP4UlmZCOp2AUZvjVNQkdyW3EnkJGLDG0POOR3272Pk",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7894525/2026/12/29/nfl-week-17-power-rankings-standings-playoffs/",
-          "title": "NFL Week 17 power rankings: A new No. 1 as Jets soar and we pick an MVP for each team - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREzHxI_uSfv9tZK6szGP4UlmZCOp2AUZvjVNQkdyW3EnkJGLDG0POOR3272Pk"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/article/nfl-power-rankings-entering-week-17-one-ugly-loss-for-49ers-doesnt-change-their-status-atop-the-league-044308577.html",
-          "title": "NFL Power Rankings entering Week 17: One ugly loss for 49ers doesn't change their status atop the league",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhUlJYPM7veiQSYz_dH9Au_UwWpJPem_97AM4rRPoKzO_qtDRUy5sjCun0ezg"
-        },
-        {
-          "url": "https://fansided.com/nfl/nfl-power-rankings-entering-week-17-bears-bills-chiefs-among-the-8-real-super-bowl-contenders",
-          "title": "NFL Power Rankings entering Week 17: Bears, Bills, Chiefs among the 8 real Super Bowl contenders",
-          "publisher": "FanSided",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbQPB-8TUXmEPeT0PA3SXdFbCjEXbwsYNJhP0hDNTitygTprRhanuAKMICXCc"
-        }
-      ]
-    },
-    {
-      "query": "nieve",
-      "approx_searches": "200+",
-      "published_at": "2026-12-29T11:30:00Z",
-      "related_news_urls": [
-        "https://www.ondacero.es/noticias/eltiempo/masa-aire-polar-amenaza-nochevieja-zonas-espana-que-podria-nevar_202612286b329f93182d56027dbb53e0.html",
-        "https://www.tiempo.com/noticias/prediccion/campanadas-bajo-cero-las-siete-capitales-de-provincia-que-recibiran-2027-con-heladas.html",
-        "https://www.levante-emv.com/videos/levante-tv/2026/12/29/cambio-tiempo-despedir-ano-137900144.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7x7I329aG_iYSroQRWNYz9VeAlFEX-qlpQVaHmo7IBOR6jaPVW1AWXcz5r9o",
-      "image_credit": "Onda Cero",
-      "news": [
-        {
-          "url": "https://www.ondacero.es/noticias/eltiempo/masa-aire-polar-amenaza-nochevieja-zonas-espana-que-podria-nevar_202612286b329f93182d56027dbb53e0.html",
-          "title": "Una masa de aire polar amenaza la Nochevieja: las zonas de España en las que podría nevar",
-          "publisher": "Onda Cero",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7x7I329aG_iYSroQRWNYz9VeAlFEX-qlpQVaHmo7IBOR6jaPVW1AWXcz5r9o"
-        },
-        {
-          "url": "https://www.tiempo.com/noticias/prediccion/campanadas-bajo-cero-las-siete-capitales-de-provincia-que-recibiran-2027-con-heladas.html",
-          "title": "Campanadas bajo cero: las siete capitales de provincia que recibirán 2027 con heladas",
-          "publisher": "Meteored España",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWyebeOC8t6yoO47mVVOObWGc5wOlbTZ6vlLvMahgLyDhOUQ-n3zqoB2HHE0k"
-        },
-        {
-          "url": "https://www.levante-emv.com/videos/levante-tv/2026/12/29/cambio-tiempo-despedir-ano-137900144.html",
-          "title": "Cambio de tiempo para despedir el año",
-          "publisher": "Levante-EMV",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8fCh31N1c4LEUV_cGMF2lmAqwlurfN0Bz7MB8T4IuQUftx1UJa9RpZcicHww"
-        }
-      ]
-    },
-    {
-      "query": "wmur",
-      "approx_searches": "200+",
-      "published_at": "2026-12-29T11:30:00Z",
-      "related_news_urls": [
-        "https://www.wmur.com/article/wmur-weather-videocast-morning-12292026/74809156",
-        "https://www.wmtw.com/article/noreaster-bringing-heavy-precipitation-and-high-winds-to-maine/74801669",
-        "https://www.newscentermaine.com/article/weather/severe-weather/maine-emergency-officials-warn-of-more-flooding-another-dose-of-heavy-rain-incoming-monday-weather/97-d047d3bb-9cf4-43c2-a44e-ac6168c168b5"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbrCAq_0lNmSglfJ4rrcIRlBqbuJA7UgaGV43pmYhp0o6PFizTDY8yKOEJHdI",
-      "image_credit": "WMUR",
-      "news": [
-        {
-          "url": "https://www.wmur.com/article/wmur-weather-videocast-morning-12292026/74809156",
-          "title": "Video: Flood watch still in effect until this afternoon",
-          "publisher": "WMUR",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbrCAq_0lNmSglfJ4rrcIRlBqbuJA7UgaGV43pmYhp0o6PFizTDY8yKOEJHdI"
-        },
-        {
-          "url": "https://www.wmtw.com/article/noreaster-bringing-heavy-precipitation-and-high-winds-to-maine/74801669",
-          "title": "Nor'easter bringing heavy precipitation and high winds to Maine",
-          "publisher": "WMTW",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8F3S7G9UFLGKwM2-9osRBWHT--JPQ3jBSPvHkzfoUy4fKMwlht5G2Mu1zw6g"
-        },
-        {
-          "url": "https://www.newscentermaine.com/article/weather/severe-weather/maine-emergency-officials-warn-of-more-flooding-another-dose-of-heavy-rain-incoming-monday-weather/97-d047d3bb-9cf4-43c2-a44e-ac6168c168b5",
-          "title": "Thousands remain without power in Maine as another storm brings heavy rain, damaging winds",
-          "publisher": "newscentermaine.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYrqAZNoBLCHKrYVaEc-MBETVuA-Gawtvhzhkis-j3op-dLNDe50HG4LWfDlE"
-        }
-      ]
-    },
-    {
-      "query": "new southwest airlines routes list",
-      "approx_searches": "100+",
-      "published_at": "2026-12-29T11:30:00Z",
-      "related_news_urls": [
-        "https://simpleflying.com/southwest-airlines-launches-6-new-nonstop-routes-in-january-see-full-list/",
-        "https://www.caribjournal.com/2026/12/24/southwest-airlines-caribbean-islands-nonstop/",
-        "https://travel.yahoo.com/flights/articles/southwest-airlines-adding-over-20-044500597.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2moxx2csooLYbCI1L6QLJc7m4BEBaHsQyQAtkBHaSvV4atsz7Apcl-2cWZQY",
-      "image_credit": "Simple Flying",
-      "news": [
-        {
-          "url": "https://simpleflying.com/southwest-airlines-launches-6-new-nonstop-routes-in-january-see-full-list/",
-          "title": "Southwest Airlines Launches 6 New Nonstop Routes In January: See Full List",
-          "publisher": "Simple Flying",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2moxx2csooLYbCI1L6QLJc7m4BEBaHsQyQAtkBHaSvV4atsz7Apcl-2cWZQY"
-        },
-        {
-          "url": "https://www.caribjournal.com/2026/12/24/southwest-airlines-caribbean-islands-nonstop/",
-          "title": "Southwest Is Adding Nonstops to More Caribbean Islands in 2027, From Aruba and Jamaica to Puerto Rico",
-          "publisher": "Caribbean Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf8m0ppyvkwowjK0wcV0LAePHs_Elsa8ZngIxCnL_5YZuTgEV9PCqrUbaGiGM"
-        },
-        {
-          "url": "https://travel.yahoo.com/flights/articles/southwest-airlines-adding-over-20-044500597.html",
-          "title": "Southwest Airlines Is Adding Over 20 New Routes In 2027 — Including These Island And Beach Destinations",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWqWFiLDpORsHFU5W4QrUREu7MtR1mBEb5u5VNRHUn5tOGXnR8ELPInEV4TzU"
-        }
-      ]
-    },
-    {
-      "query": "2027",
-      "approx_searches": "100+",
-      "published_at": "2026-12-29T11:30:00Z",
-      "related_news_urls": [
-        "https://www.newsweek.com/economists-raise-2027-inflation-interest-rate-fears-ahead-of-new-year-12879550",
-        "https://www.economist.com/the-world-in-brief/2026/12/25/6ed2da16-a9ea-462d-b4a0-a39be13e78fe",
-        "https://news.alphastreet.com/treasury-yields-and-equity-valuations-three-signals-investors-should-track-into-2027-tlt/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYLN5H_6N0zjUFQvbCEUap_BLFY_ZqSzd5Nh9X902LYIHmcSVC0ySnliPrP_g",
-      "image_credit": "Newsweek",
-      "news": [
-        {
-          "url": "https://www.newsweek.com/economists-raise-2027-inflation-interest-rate-fears-ahead-of-new-year-12879550",
-          "title": "Economists Raise 2027 Inflation, Interest Rate Fears Ahead of New Year",
-          "publisher": "Newsweek",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYLN5H_6N0zjUFQvbCEUap_BLFY_ZqSzd5Nh9X902LYIHmcSVC0ySnliPrP_g"
-        },
-        {
-          "url": "https://www.economist.com/the-world-in-brief/2026/12/25/6ed2da16-a9ea-462d-b4a0-a39be13e78fe",
-          "title": "Will America beat inflation?",
-          "publisher": "The Economist",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThwv785tIanfdgm2LtU67iWKkSykoRpEcK88FlDqEv-sul6QtZIvDDq_2N-W4"
-        },
-        {
-          "url": "https://news.alphastreet.com/treasury-yields-and-equity-valuations-three-signals-investors-should-track-into-2027-tlt/",
-          "title": "Treasury Yields and Equity Valuations: Three Signals Investors Should Track Into 2027 (TLT)",
-          "publisher": "AlphaStreet",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXWt_0H8-DRsYcoBcLmyntDRpZddTPPaN_C8vQu0_oLxO1pG08KXUEBAHfaDU"
-        }
-      ]
-    },
-    {
-      "query": "trump approval rating",
-      "approx_searches": "100+",
-      "published_at": "2026-12-29T11:30:00Z",
-      "related_news_urls": [
-        "https://www.thedailybeast.com/damning-new-poll-reveals-depth-of-donald-trumps-popularity-crisis",
-        "https://www.newsweek.com/map-shows-donald-trump-approval-rating-in-every-state-on-christmas-day-12872716",
-        "https://politicalwire.com/2026/12/28/trumps-approval-at-33/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHHhfOhCqd5VGEAKGlsLjxoA7meCJm0QJIZ4ZSVSuBHTncIESeMoulF3HRzT4",
-      "image_credit": "The Daily Beast",
-      "news": [
-        {
-          "url": "https://www.thedailybeast.com/damning-new-poll-reveals-depth-of-donald-trumps-popularity-crisis",
-          "title": "Damning New Poll Reveals Depth of Trump’s Popularity Crisis",
-          "publisher": "The Daily Beast",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHHhfOhCqd5VGEAKGlsLjxoA7meCJm0QJIZ4ZSVSuBHTncIESeMoulF3HRzT4"
-        },
-        {
-          "url": "https://www.newsweek.com/map-shows-donald-trump-approval-rating-in-every-state-on-christmas-day-12872716",
-          "title": "Map Shows Donald Trump’s Approval Rating in Every State on Christmas Day",
-          "publisher": "Newsweek",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPbd3GOfhmmLp7VayRestKwTPBgL0d8g1R2CifNs5ylWzIMFHycC2sVw9XANg"
-        },
-        {
-          "url": "https://politicalwire.com/2026/12/28/trumps-approval-at-33/",
-          "title": "Trump’s Approval at 33%",
-          "publisher": "Political Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOE4BxAqMY_vvGKL9oZu5oxQC4XQ7ska3io-s-Vgs-zq4XhOzwqpMM1RnJ4dM"
-        }
-      ]
-    },
-    {
-      "query": "ohio lottery",
+      "query": "yaxel lendeborg",
       "approx_searches": "2000+",
-      "published_at": "2026-12-29T11:20:00Z",
+      "published_at": "2026-12-29T19:00:00Z",
       "related_news_urls": [
-        "https://www.freep.com/story/news/lottery/2026/12/28/powerball-numbers-monday-december-28-2026-results/92992496007/",
-        "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-116-million-jackpot-saturday-dec-26-2026-all-prizes-ohio-lottery-results/95-3daf3df5-6860-43f4-920a-6bc6fa050a26",
-        "https://www.wwbl.com/2026/12/28/washington-new-years-closings-and-trash-schedule-changes/"
+        "https://www.espn.com/nba/story/_/id/50905088/warriors-stephen-curry-day-day-right-knee-bone-bruise",
+        "https://sports.yahoo.com/nba/articles/warriors-catch-break-stephen-curry-174936565.html",
+        "https://www.nba.com/watch/video/fantastic-finish-yaxel-lendeborg-comes-in-clutch-vs-timberwolves"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT68gMZI-TMzgiS7eGAUXMgISfEUdMcrCjlak8OX0i1AruwiqXWy2TOpMY_Kec",
-      "image_credit": "Detroit Free Press",
-      "news": [
-        {
-          "url": "https://www.freep.com/story/news/lottery/2026/12/28/powerball-numbers-monday-december-28-2026-results/92992496007/",
-          "title": "Powerball winning numbers, results for Monday, Dec. 28, 2026",
-          "publisher": "Detroit Free Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT68gMZI-TMzgiS7eGAUXMgISfEUdMcrCjlak8OX0i1AruwiqXWy2TOpMY_Kec"
-        },
-        {
-          "url": "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-116-million-jackpot-saturday-dec-26-2026-all-prizes-ohio-lottery-results/95-3daf3df5-6860-43f4-920a-6bc6fa050a26",
-          "title": "Winning Powerball numbers for the $116 million jackpot on Saturday, Dec. 26, 2026: See all the prizes hit in Ohio",
-          "publisher": "WKYC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQF-BY4XE7bj5x7nuCJgzWIQduoQMaHfUOv2WheYjijZDHNZGVIJ61t0OOA4"
-        },
-        {
-          "url": "https://www.wwbl.com/2026/12/28/washington-new-years-closings-and-trash-schedule-changes/",
-          "title": "Washington New Year’s Closings and Trash Schedule Changes",
-          "publisher": "WWBL",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQU6wqB4NaSitNSGg9aHRv4gB-K8HOayJ34T82fdunjGtvk66ysestNNHbODwQ"
-        }
-      ]
-    },
-    {
-      "query": "michael hawkins west virginia football",
-      "approx_searches": "500+",
-      "published_at": "2026-12-29T11:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50902635/west-virginia-star-qb-michael-hawkins-jr-return-2027",
-        "https://247sports.com/college/west-virginia/article/breaking-qb-michael-hawkins-to-return-to-wvu-294401097/",
-        "https://www.wboy.com/goldandbluenation/wvu-football/mike-hawkins-announces-return-to-wvu-in-2027/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJYb5vADYJi2HAayhws54jFuZWwb2sko9D85WLekpMaX0oJQ9AEK5e5U8W8EE",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1cq2On0Y7GawwNiS6wDPEL7F9IKa8DqTbkjjWQ-KDHmow0ZbbxlvgjbD2MOQ",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/college-football/story/_/id/50902635/west-virginia-star-qb-michael-hawkins-jr-return-2027",
-          "title": "West Virginia star quarterback Michael Hawkins Jr. announces he'll return in 2027",
+          "url": "https://www.espn.com/nba/story/_/id/50905088/warriors-stephen-curry-day-day-right-knee-bone-bruise",
+          "title": "Warriors' Stephen Curry day-to-day with right knee bone bruise",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJYb5vADYJi2HAayhws54jFuZWwb2sko9D85WLekpMaX0oJQ9AEK5e5U8W8EE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1cq2On0Y7GawwNiS6wDPEL7F9IKa8DqTbkjjWQ-KDHmow0ZbbxlvgjbD2MOQ"
         },
         {
-          "url": "https://247sports.com/college/west-virginia/article/breaking-qb-michael-hawkins-to-return-to-wvu-294401097/",
-          "title": "BREAKING: QB Michael Hawkins to return to WVU",
-          "publisher": "247Sports",
+          "url": "https://sports.yahoo.com/nba/articles/warriors-catch-break-stephen-curry-174936565.html",
+          "title": "Warriors catch break: Stephen Curry listed as day-to-day with knee bone bruise, should return soon",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMVsdSf-6Xu2WJq_MEdr0kZJaVjPXBNElnhGgjhxaqXHal-3AQm3C5peeKcNs"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-5pigM6_SL27DXbGxhEFju7ensz7C98tml8-qf0rPrh7EUlQd0F7Z7IDl7ok"
         },
         {
-          "url": "https://www.wboy.com/goldandbluenation/wvu-football/mike-hawkins-announces-return-to-wvu-in-2027/",
-          "title": "Mike Hawkins announces return to WVU in 2027",
-          "publisher": "WBOY.com",
+          "url": "https://www.nba.com/watch/video/fantastic-finish-yaxel-lendeborg-comes-in-clutch-vs-timberwolves",
+          "title": "Fantastic Finish: Warriors deliver in final minute, poaching victory vs. Timberwolves",
+          "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgPiQh23UhwtSW_bLX5l21YQhCvm0wqi5o4IBRhqCtub2W-bmn0_kjQDPrnPY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGTdrZPgytdKlnf6acsga0fzr5YV_vEnUJys6Oa7KbOMUXn6UGrUMDFOgGaKc"
         }
       ]
     },
     {
-      "query": "marilee fiebig",
-      "approx_searches": "100+",
-      "published_at": "2026-12-29T11:00:00Z",
+      "query": "the rookie",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-29T19:00:00Z",
       "related_news_urls": [
-        "https://www.newsbreak.com/daily-mail-560402/5095474206529-tj-holmes-ex-wife-breaks-silence-on-her-romance-with-amy-robach-s-husband",
-        "https://www.newsbreak.com/reality-tea-1552139/5095289028049-t-j-holmes-ex-defends-marriage-to-andrew-shue-after-gma-scandal",
-        "https://www.newsbreak.com/inquisitr-news-522568/5095379033025-t-j-holmes-ex-felt-branded-half-of-the-wife-swap-couple"
+        "https://deadline.com/2026/12/the-rookie-north-jay-ellis-crossovers-tim-lucy-interview-1237258244/",
+        "https://collider.com/the-rookie-season-9-rookie-north-crossover-chenford/",
+        "https://ew.com/the-rookie-showrunner-details-tim-lucy-north-crossover-exclusive-12418831"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-KsPigR4ot8Nah1ZxNeF9vFpVlFkVOTGFkM_vk4-h7Y0pm4nHFhQt-QzrAlc",
-      "image_credit": "NewsBreak: Local News & Alerts",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-fsjXvWyMst4Wo8Ck487gIgXm2zA7TNNQQ6V-ysukyh48j14DHVfZDKPzktU",
+      "image_credit": "Deadline",
       "news": [
         {
-          "url": "https://www.newsbreak.com/daily-mail-560402/5095474206529-tj-holmes-ex-wife-breaks-silence-on-her-romance-with-amy-robach-s-husband",
-          "title": "TJ Holmes' ex-wife breaks silence on her romance with Amy Robach's husband",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://deadline.com/2026/12/the-rookie-north-jay-ellis-crossovers-tim-lucy-interview-1237258244/",
+          "title": "'The Rookie: North's Jay Ellis Talks Playing Black Cop On TV In 2027 & More",
+          "publisher": "Deadline",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-KsPigR4ot8Nah1ZxNeF9vFpVlFkVOTGFkM_vk4-h7Y0pm4nHFhQt-QzrAlc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-fsjXvWyMst4Wo8Ck487gIgXm2zA7TNNQQ6V-ysukyh48j14DHVfZDKPzktU"
         },
         {
-          "url": "https://www.newsbreak.com/reality-tea-1552139/5095289028049-t-j-holmes-ex-defends-marriage-to-andrew-shue-after-gma-scandal",
-          "title": "T.J. Holmes’ Ex Defends Marriage to Andrew Shue After GMA Scandal",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://collider.com/the-rookie-season-9-rookie-north-crossover-chenford/",
+          "title": "‘The Rookie’ Season 9 Officially Confirms a Major Crossover Event",
+          "publisher": "Collider",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5TXLyHV07xECDhXen9CTY3750ZwJ3t0Z0YUniEnZ9jeoZnduEvF92uplFqkM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA_zpWG8nn5ma0LELy8g-VXtN9viJqLbA1o6iacUTgw0iqPMiDcnESEtKQcjc"
         },
         {
-          "url": "https://www.newsbreak.com/inquisitr-news-522568/5095379033025-t-j-holmes-ex-felt-branded-half-of-the-wife-swap-couple",
-          "title": "T.J. Holmes' ex felt branded half of 'the wife-swap couple'",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://ew.com/the-rookie-showrunner-details-tim-lucy-north-crossover-exclusive-12418831",
+          "title": "‘The Rookie’ showrunner spills new details on Tim and Lucy’s ‘North’ crossover (exclusive)",
+          "publisher": "Entertainment Weekly",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKepU7B4Fu3qq52hNst3wmUBOLHWSf4_HPKymr44LlDWsNB3nnjqFQSMOGQ7g"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfg1M1ROCONMmKmNVwC8E3LEcI0BTj7DdVvk_sxvnxGFWdOUdJAukkmGgyaCg"
         }
       ]
     },
     {
-      "query": "sadie sink",
-      "approx_searches": "100+",
-      "published_at": "2026-12-29T10:50:00Z",
+      "query": "aj dybantsa",
+      "approx_searches": "500+",
+      "published_at": "2026-12-29T19:00:00Z",
       "related_news_urls": [
-        "https://pursuitist.com/how-sadie-sink-and-hand-drawn-mice-put-pradas-holiday-loafer-in-focus/"
+        "https://www.nba.com/blazers/videos/ja-morant-highlights-35-pts-9-ast-trail-blazers-113-washington-wizards-123-dec-26-2026",
+        "https://www.espn.com/nba/recap/_/gameId/401910187",
+        "https://www.oregonlive.com/blazers/2026/12/ja-morant-scores-season-high-in-blazers-loss-to-washington.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQH90hBw5fX2cjjnMJfYxNftGN78qak5ZtwkC_1Ac6uJfkL-oMs9aHUORgi8kE",
-      "image_credit": "Pursuitist",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3pivi9_gmU8FlrWjSjT5RSCtIhEQ3p5Baahf6YoGPBlhw2K2AZzNnUeznyRg",
+      "image_credit": "NBA.com",
       "news": [
         {
-          "url": "https://pursuitist.com/how-sadie-sink-and-hand-drawn-mice-put-pradas-holiday-loafer-in-focus/",
-          "title": "How Sadie Sink and Hand-Drawn Mice Put Prada’s Holiday Loafer in Focus",
-          "publisher": "Pursuitist",
+          "url": "https://www.nba.com/blazers/videos/ja-morant-highlights-35-pts-9-ast-trail-blazers-113-washington-wizards-123-dec-26-2026",
+          "title": "Ja Morant Highlights (35 PTS, 9 AST ) | Trail Blazers 113, Washington Wizards 123 | Dec. 26, 2026",
+          "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQH90hBw5fX2cjjnMJfYxNftGN78qak5ZtwkC_1Ac6uJfkL-oMs9aHUORgi8kE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3pivi9_gmU8FlrWjSjT5RSCtIhEQ3p5Baahf6YoGPBlhw2K2AZzNnUeznyRg"
+        },
+        {
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910187",
+          "title": "Wizards 123-113 Trail Blazers (Dec 26, 2026) Game Recap",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIzr_nkXLxCUwlgLMS7qVsXwr5TQLEpTYyXrQRai5Z7710BvFBF1Gz7xARQ-A"
+        },
+        {
+          "url": "https://www.oregonlive.com/blazers/2026/12/ja-morant-scores-season-high-in-blazers-loss-to-washington.html",
+          "title": "Ja Morant scored 35 and it still wasn't enough — the Blazers' road trip keeps unraveling",
+          "publisher": "OregonLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYt0-0qOGz_NDTkxpDlyPnyDx4TzS_HGvCHBTyk2_5WbFotN2yjhZ8XxIe0oQ"
+        }
+      ]
+    },
+    {
+      "query": "jakarta",
+      "approx_searches": "200+",
+      "published_at": "2026-12-29T19:00:00Z",
+      "related_news_urls": [
+        "https://www.broadwayworld.com/indonesia/article/WONDER-BALLET-SERIES-TRIBUTE-TO-TCHAIKOVSKY-Will-Be-Staged-in-Jakarta-in-January-2027-20261229",
+        "https://en.antaranews.com/news/451568/indonesia-secures-70-radio-frequencies-for-bts-jakarta-concert",
+        "https://www.thejakartapost.com/indonesia/2026/12/29/jakarta-clears-roads-for-final-bts-show?utm_source=(direct)&utm_medium=single_more"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREWLPgA17qVF9iO1YgCWQgO4cNxOmqskRmcboxmcjR47k1ZcPvMjSLjCoOq1c",
+      "image_credit": "BroadwayWorld",
+      "news": [
+        {
+          "url": "https://www.broadwayworld.com/indonesia/article/WONDER-BALLET-SERIES-TRIBUTE-TO-TCHAIKOVSKY-Will-Be-Staged-in-Jakarta-in-January-2027-20261229",
+          "title": "WONDER BALLET SERIES: TRIBUTE TO TCHAIKOVSKY Will Be Staged in Jakarta in January 2027",
+          "publisher": "BroadwayWorld",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREWLPgA17qVF9iO1YgCWQgO4cNxOmqskRmcboxmcjR47k1ZcPvMjSLjCoOq1c"
+        },
+        {
+          "url": "https://en.antaranews.com/news/451568/indonesia-secures-70-radio-frequencies-for-bts-jakarta-concert",
+          "title": "Indonesia secures 70 radio frequencies for BTS Jakarta concert",
+          "publisher": "ANTARA News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8jZScicsCXl9-YiIIQONlF8zyEyXYQ3hgq6S9a8-PP9np5fwZkDdr-8qR9DU"
+        },
+        {
+          "url": "https://www.thejakartapost.com/indonesia/2026/12/29/jakarta-clears-roads-for-final-bts-show?utm_source=(direct)&utm_medium=single_more",
+          "title": "Jakarta clears roads for final BTS show",
+          "publisher": "The Jakarta Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsBuZ4tyMEY9yv7oWwAupAe3gVeqQ4D3ddyU-H5m85tEffLTT1u8mkU9EHZSY"
+        }
+      ]
+    },
+    {
+      "query": "steph curry",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-29T18:50:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/jemele-hill-problem-fans-treating-152049563.html",
+        "https://www.marca.com/en/basketball/nba/2026/12/29/first-lebron-and-steph-now-savannah-james-and-ayesha-curry-nba-wives-face-the-shut-up-and-play-treatment.html",
+        "https://www.basketballnetwork.net/off-the-court/jason-whitlock-warns-lebron-james-to-buckle-up-as-savannah-reveals-she-wants-to-find-a-new-identity"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJQV3KA849qeqIgYf4Tg6W5aWgP4W7aGjgIqwqDx7gS35ggZ11ifV0HXzWLoE",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/jemele-hill-problem-fans-treating-152049563.html",
+          "title": "Jemele Hill Has Problem With How Fans Are Treating LeBron's Wife, Savannah James",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJQV3KA849qeqIgYf4Tg6W5aWgP4W7aGjgIqwqDx7gS35ggZ11ifV0HXzWLoE"
+        },
+        {
+          "url": "https://www.marca.com/en/basketball/nba/2026/12/29/first-lebron-and-steph-now-savannah-james-and-ayesha-curry-nba-wives-face-the-shut-up-and-play-treatment.html",
+          "title": "First LeBron and Steph, now Savannah James and Ayesha Curry: NBA wives face the “shut up and play” treatment",
+          "publisher": "MARCA",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiedyWPzTbg8PALa2r0kkFl7a202JjMUtbSFlBPOhHR6rsa-55plTRdaZjgxQ"
+        },
+        {
+          "url": "https://www.basketballnetwork.net/off-the-court/jason-whitlock-warns-lebron-james-to-buckle-up-as-savannah-reveals-she-wants-to-find-a-new-identity",
+          "title": "\"She's not satisfied\" - Jason Whitlock warns LeBron James to buckle up as Savannah reveals she wants to find a new identity",
+          "publisher": "Basketball Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLiSrneGlcUr5TePbuikiOKjyo1TYS92y1e7lXToPDZfOVazjFiq0gHJpNf34"
+        }
+      ]
+    },
+    {
+      "query": "bryce harper",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-29T18:50:00Z",
+      "related_news_urls": [
+        "https://athlonsports.com/mlb/philadelphia-phillies/bryce-harper-kollective-nashville-investment-phillies-lockout",
+        "https://sports.yahoo.com/mlb/articles/key-area-major-concern-phillies-120006814.html",
+        "https://www.si.com/mlb/phillies/onsi/phillies-in-great-spot-with-bryce-harper-locked-in-at-first-base"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ49mUzfiBaLmKr0tbue2gg7RQaGHqPDAzJSz5EcL4cwIyt4QynU0Pz1ZXnrJA",
+      "image_credit": "Athlon Sports",
+      "news": [
+        {
+          "url": "https://athlonsports.com/mlb/philadelphia-phillies/bryce-harper-kollective-nashville-investment-phillies-lockout",
+          "title": "Bryce Harper Sends Message After Career Decision",
+          "publisher": "Athlon Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ49mUzfiBaLmKr0tbue2gg7RQaGHqPDAzJSz5EcL4cwIyt4QynU0Pz1ZXnrJA"
+        },
+        {
+          "url": "https://sports.yahoo.com/mlb/articles/key-area-major-concern-phillies-120006814.html",
+          "title": "This Key Area Will Be Major Concern for Phillies Until Proven Otherwise",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQp06aKNhKj0SD8oylv4ZcnkCJ5m6KwYlTC2rd_eP04JSVtJAmepi-X_S3CfIM"
+        },
+        {
+          "url": "https://www.si.com/mlb/phillies/onsi/phillies-in-great-spot-with-bryce-harper-locked-in-at-first-base",
+          "title": "Phillies in Great Spot With Bryce Harper Locked in at First Base",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2ITt8MD0FM_g7Eu5BJiRpxWA16rwl9Di4cz9q1fmV5FUfbUqC3dCO__UBVSs"
+        }
+      ]
+    },
+    {
+      "query": "what team is jordan poole on",
+      "approx_searches": "200+",
+      "published_at": "2026-12-29T18:50:00Z",
+      "related_news_urls": [
+        "https://www.audacy.com/957thegame/video/the-warriors-back-to-back-problem-is-getting-worse-xc9cd2m",
+        "https://bvmsports.com/2026/12/27/warriors-2027-roster-dilemma-moody-poole-and-curry/",
+        "https://bluemanhoop.com/warriors-underwhelming-christmas-record-should-surprise-absolutely-no-one"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRJxJNsH74VzcBkiyUheRtEllLvOxUQ2_DxUsTgD-7njej4AlkvLLDUOF5DmA",
+      "image_credit": "Audacy",
+      "news": [
+        {
+          "url": "https://www.audacy.com/957thegame/video/the-warriors-back-to-back-problem-is-getting-worse-xc9cd2m",
+          "title": "The Warriors’ Back-to-Back Problem Is Getting Worse",
+          "publisher": "Audacy",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRJxJNsH74VzcBkiyUheRtEllLvOxUQ2_DxUsTgD-7njej4AlkvLLDUOF5DmA"
+        },
+        {
+          "url": "https://bvmsports.com/2026/12/27/warriors-2027-roster-dilemma-moody-poole-and-curry/",
+          "title": "Warriors’ 2027 Roster Dilemma: Moody, Poole and Curry",
+          "publisher": "BVM Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuThEb-CNsZax2NpqULzgK3PwKecpPefWQ81yL8TbGHJoe7FUQVN1ZSe0B3C8"
+        },
+        {
+          "url": "https://bluemanhoop.com/warriors-underwhelming-christmas-record-should-surprise-absolutely-no-one",
+          "title": "Warriors are exactly where they are supposed to be at Christmas, for better or worse",
+          "publisher": "Blue Man Hoop",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR843q091weW0nUVW1teIwgbOgmIoJrFeSChPZ72Yvim-XpoP0WzoLclnsoQlk"
+        }
+      ]
+    },
+    {
+      "query": "casa pia vs famalicão",
+      "approx_searches": "200+",
+      "published_at": "2026-12-29T18:50:00Z",
+      "related_news_urls": [
+        "https://www.sportsmole.co.uk/football/famalicao/preview/casa-pia-vs-famalicao-prediction-team-news-lineups_611909.html",
+        "https://www.tufutbolero.com/en/news/famalicao-paulo-moreira-and-finn-van-breemen-ruled-out-vs-afddfe",
+        "https://m.dongqiudi.com/en/live/4578286"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOiP1fdtOcT-WMM-6dJLFU_nTbgYiXlExxVEFDkJr3VMG1rCG8jvdX8dNfLuQ",
+      "image_credit": "Sports Mole",
+      "news": [
+        {
+          "url": "https://www.sportsmole.co.uk/football/famalicao/preview/casa-pia-vs-famalicao-prediction-team-news-lineups_611909.html",
+          "title": "Preview: Casa Pia vs Famalicao - prediction, team news, lineups",
+          "publisher": "Sports Mole",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOiP1fdtOcT-WMM-6dJLFU_nTbgYiXlExxVEFDkJr3VMG1rCG8jvdX8dNfLuQ"
+        },
+        {
+          "url": "https://www.tufutbolero.com/en/news/famalicao-paulo-moreira-and-finn-van-breemen-ruled-out-vs-afddfe",
+          "title": "Famalicão: Paulo Moreira and Finn van Breemen ruled out vs Casa Pia",
+          "publisher": "Tu Futbolero",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd9ZUpDlc5pw91OGNrGP5DufNpjQZAz-W8Goc8unoKxohLa8r3TMKJHSEkDAU"
+        },
+        {
+          "url": "https://m.dongqiudi.com/en/live/4578286",
+          "title": "Casa Pia vs Famalicão – Confirmed XI | All Football",
+          "publisher": "懂球帝",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPOlZiIiMATcNr0mHFJPKNG1t3dLQeKj1z1zVNTKzfVfnOkfuyseR0pRccMWI"
+        }
+      ]
+    },
+    {
+      "query": "spurs vs brighton",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-29T18:40:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/c9144l1lke20t",
+        "https://www.tottenhamhotspur.com/news/1272352/confirmed-line-ups-spurs-vs-brighton-december-2026-premier-league",
+        "https://www.skysports.com/football/news/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR16oI99FtbYwqfvpxiDngean9uS9DPkrBzxKwRqZUUUk2P_qOmVD49GESMQsc",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/c9144l1lke20t",
+          "title": "Tottenham Hotspur vs Brighton & Hove Albion: Premier League preview, team news, stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR16oI99FtbYwqfvpxiDngean9uS9DPkrBzxKwRqZUUUk2P_qOmVD49GESMQsc"
+        },
+        {
+          "url": "https://www.tottenhamhotspur.com/news/1272352/confirmed-line-ups-spurs-vs-brighton-december-2026-premier-league",
+          "title": "Confirmed line-ups: Spurs vs Brighton",
+          "publisher": "Tottenham Hotspur",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRe2tUsl0TLna-Yiq8iSFnrtAbPI9oLfMf5xwwzfPJcmI6fcbsAYJZLk0gR5Fk"
+        },
+        {
+          "url": "https://www.skysports.com/football/news/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+          "title": "Premier League talking points as Spurs face Brighton test, Man Utd chase back-to-back wins, Aston Villa and Liverpool prepare for shoot-out",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTE5x-6NvGCRSpCnImcAEt3yT2S3azxSjuyQxzTnZIOCi5Pci3reYEs8RwEN8w"
+        }
+      ]
+    },
+    {
+      "query": "hull vs leeds",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-29T18:40:00Z",
+      "related_news_urls": [
+        "https://www.skysports.com/football/live-blog/13610510/hull-city-vs-leeds-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+        "https://www.leedsunited.com/en/news/farke-gives-updates-on-ampadu-okafor-and-gudmundsson-ahead-of-hull-trip",
+        "https://www.bbc.com/sport/football/live/ckreez4znq0jt"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOKwvtBQvuzYnX7Rz0zVr4yv892nJQvGx7bTqBpE0rg9wMtEKAKngHf1VD-Nk",
+      "image_credit": "Sky Sports",
+      "news": [
+        {
+          "url": "https://www.skysports.com/football/live-blog/13610510/hull-city-vs-leeds-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "title": "Hull City vs Leeds LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOKwvtBQvuzYnX7Rz0zVr4yv892nJQvGx7bTqBpE0rg9wMtEKAKngHf1VD-Nk"
+        },
+        {
+          "url": "https://www.leedsunited.com/en/news/farke-gives-updates-on-ampadu-okafor-and-gudmundsson-ahead-of-hull-trip",
+          "title": "Farke gives updates on Ampadu, Okafor & Gudmundsson ahead of Hull trip",
+          "publisher": "Leeds United | Official Website",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRj1Hg5HhCwlpBKUvn0-xPmMcciKzrYw1MBZ_ulNWxOeWq-DM-181bZsfH0FCg"
+        },
+        {
+          "url": "https://www.bbc.com/sport/football/live/ckreez4znq0jt",
+          "title": "Hull City vs Leeds United: Premier League preview, team news, stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUG9ujP2BxW6_1fT8ZTCOtcPhRUBLL0KFRRBaScJuMjaCQr1no1XqEu8RSwis"
         }
       ]
     }
