@@ -42,3 +42,9 @@ test("explicit Indexxer runs offline and preserves evidence status", async () =>
   assert.equal(item.evidence, 0);
   await assert.rejects(askIndexxer(""), /Invalid/);
 });
+
+
+test("Bubbles answers through Indexxer without builder privileges", async () => {
+  assert.equal((await askLocalBrain("What is 15 percent of 80?")).reply, "12");
+  assert.equal((await askLocalBrain("Build a calculator")).status, "needs_spec");
+});

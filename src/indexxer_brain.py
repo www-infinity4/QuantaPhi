@@ -275,11 +275,13 @@ def build_search():
                        ' "north star" < notes.txt'), artifact=path)
 
 
-def answer(q, prior):
+def answer(q, prior, *, responses_only=False):
     q = clean_input(q).rstrip("?").strip()
     prior = clean_input(prior, 240)
     if not q:
         raise BadInput
+    if responses_only and re.match(r"^(build|fix|implement|deploy|run|delete|check builder queue)\b", q, re.I):
+        return result("needs_spec", "This Bubbles session only answers questions.")
     if q.casefold() == "check builder queue":
         return queue_summary()
     if q.casefold() in ("build a search tool", "build a search engine"):
@@ -316,9 +318,9 @@ def clean_input_for_card(text):
     return "\n".join(clean_input(line) for line in text.splitlines())
 
 
-def dispatch(q, prior):
+def dispatch(q, prior, *, responses_only=False):
     try:
-        return answer(q, prior)
+        return answer(q, prior, responses_only=responses_only)
     except (BadInput, SyntaxError, ZeroDivisionError):
         return result("invalid_input", "Use a short question or integer arithmetic with + - * /.")
     except Exception:
@@ -327,7 +329,7 @@ def dispatch(q, prior):
 
 if __name__ == "__main__":
     os.umask(0o077)
-    if sys.argv[1:] == ["chat"]:
+    if sys.argv[1:] in (["chat"], ["responses"]):
         prior = ""
         while True:
             try:
@@ -339,12 +341,13 @@ if __name__ == "__main__":
             if q == "/reset":
                 prior = ""
                 continue
-            item = dispatch(q, prior)
+            item = dispatch(q, prior, responses_only=sys.argv[1] == "responses")
             prior = item["topic"]
             print("BUBBLES", item["status"], item["reply"])
-    elif sys.argv[1:] in (["ask"], ["_lookup"]):
+    elif sys.argv[1:] in (["ask"], ["respond"], ["_lookup"]):
         req = json.loads(sys.stdin.buffer.read(16385))
         fn = lookup if sys.argv[1] == "_lookup" else dispatch
-        print(json.dumps(fn(req["question"], req.get("prior", ""))))
+        opts = {"responses_only": True} if sys.argv[1] == "respond" else {}
+        print(json.dumps(fn(req["question"], req.get("prior", ""), **opts)))
     else:
-        sys.exit("Use chat or ask.")
+        sys.exit("Use responses or respond for answers, chat or ask for owner tools.")
