@@ -80,44 +80,64 @@ def verify(key, path):
     return clean_input(question)
 
 
+def credential(name):
+    path = ROOT / name
+    private(path, stat.S_ISREG)
+    value = path.read_bytes().removesuffix(b"\n")
+    if not re.fullmatch(rb"[!-~]{1,200}", value):
+        raise PermissionError("Invalid downstream credential")
+    return value
+
+
 def gate():
-    # Use the normal downstream listener. Never put mail or answers on IRC.
-    password = ROOT / "soju.pass"
-    private(password, stat.S_ISREG)
-    secret = password.read_bytes().removesuffix(b"\n")
-    if not re.fullmatch(rb"[!-~]{1,200}", secret):
-        raise ValueError
     endpoint = ROOT / "soju.sock"
-    if not stat.S_ISSOCK(endpoint.lstat().st_mode) or endpoint.stat().st_uid != os.getuid():
+    info = endpoint.lstat()
+    if not stat.S_ISSOCK(info.st_mode) or info.st_uid != os.getuid():
         raise PermissionError
-    with socket.socket(socket.AF_UNIX) as client:
-        client.settimeout(5)
-        client.connect(str(endpoint))
-        handshake(client, secret)
+    with socket.socket(socket.AF_UNIX) as sender, socket.socket(socket.AF_UNIX) as receiver:
+        for client in (sender, receiver):
+            client.settimeout(5)
+            client.connect(str(endpoint))
+        cross(sender, receiver, credential("soju.pass"), credential("modcore.pass"))
 
 
-def handshake(client, secret):
-    nonce = secrets.token_hex(24).encode()
-    client.sendall(b"PASS :" + secret + b"\r\nNICK bubbles\r\nUSER bubbles 0 * :Bubbles\r\n")
-    ready = False
-    deadline = time.monotonic() + 10
-    with client.makefile("rb") as stream:
-        for _ in range(128):
-            line = stream.readline(2049)
-            if not line.endswith(b"\r\n") or len(line) > 2048 or time.monotonic() > deadline:
-                break
-            parts = line[:-2].split()
-            if parts[:1] == [b"PING"] and len(parts) == 2:
-                client.sendall(b"PONG " + parts[1] + b"\r\n")
-            elif len(parts) >= 3 and parts[0].startswith(b":"):
-                if parts[1] in (b"464", b"465", b"ERROR"):
-                    break
-                if parts[1:3] == [b"001", b"bubbles"] and not ready:
-                    ready = True
-                    client.sendall(b"PING :" + nonce + b"\r\n")
-                elif ready and parts[1] == b"PONG" and parts[-1].removeprefix(b":") == nonce:
-                    return
-    raise PermissionError("Missing authenticated soju receipt")
+def expect(client, stream, pattern, deadline):
+    for _ in range(128):
+        left = deadline - time.monotonic()
+        if left <= 0:
+            break
+        client.settimeout(min(left, 5))
+        line = stream.readline(2049)
+        if len(line) > 2048 or not line.endswith(b"\r\n"):
+            break
+        frame = line[:-2]
+        if re.fullmatch(pattern, frame):
+            return
+        if re.fullmatch(rb"PING :?[^\x00\r\n ]+", frame):
+            client.sendall(b"PONG " + frame[5:] + b"\r\n")
+        elif re.match(rb"(?::\S+ )?(?:ERROR|4[0-9]{2}|5[0-9]{2}) ", frame):
+            break
+    raise PermissionError("Missing paired IRC delivery receipt")
+
+
+def cross(sender, receiver, sender_pass, receiver_pass):
+    # Independent sessions on one private upstream. No question, path, or
+    # queue identifier leaves this process. Never dispatch IRC text.
+    deadline = time.monotonic() + 15
+    with sender.makefile("rb") as a, receiver.makefile("rb") as b:
+        for client, stream, nick, password in (
+                (sender, a, b"bubbles", sender_pass),
+                (receiver, b, b"modcore", receiver_pass)):
+            client.sendall(b"PASS :" + password + b"\r\nNICK " + nick +
+                           b"\r\nUSER " + nick + b"/mod-core 0 * :Local check\r\n")
+            expect(client, stream, rb":\S+ 001 " + nick + rb" .*", deadline)
+        nonce = secrets.token_hex(24).encode()
+        request = b"PRIVMSG modcore :CHECK " + nonce
+        sender.sendall(request + b"\r\n")
+        expect(receiver, b, rb":bubbles![^ @]+@\S+ " + request, deadline)
+        ack = b"PRIVMSG bubbles :ACK " + nonce
+        receiver.sendall(ack + b"\r\n")
+        expect(sender, a, rb":modcore![^ @]+@\S+ " + ack, deadline)
 
 
 def process(key, path):
@@ -180,9 +200,12 @@ if __name__ == "__main__":
             mu("init", "--maildir=" + str(ROOT / "mail"))
         case ["queue"]:
             print(enqueue(key, input()))
+        case ["probe"]:
+            gate()
+            print("PASS bubbles -> modcore CHECK and modcore -> bubbles ACK")
         case ["once"]:
             drain(key)
         case ["listen", ip, mac]:
             listen(key, ip, mac)
         case _:
-            sys.exit("Use init, queue, once or listen LOCAL_IPV4 MAC")
+            sys.exit("Use init, queue, probe, once or listen LOCAL_IPV4 MAC")

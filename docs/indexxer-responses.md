@@ -1,7 +1,17 @@
 # Bubbles on Termux
 
 Run bash tools/C13B0-INDEXXER-2110.sh with authenticated gh and Python 3.10+.
-The cart stages a verified private copy and attempts a local backup of the trusted lab.
+Default chat skips live backup and replica access. Choose only one option.
+Use --backup-live for a local copy and readback or --check-replicas for private
+recovery verification. Each exits after the selected action.
+
+    bash tools/C13B0-INDEXXER-2110.sh --network-check
+
+This standalone diagnostic needs Python only. It checks PATH and verifies a
+random UDP packet on an ephemeral loopback port using busybox nc, nc, then
+Python as needed. It skips downloads, chat, recovery, and the real queue.
+A loopback pass says nothing about LAN delivery, IRC, or Android sleep.
+
 Check free space first. For answers alone, from a trusted checkout run
 
     python3 -I -B -S src/indexxer_brain.py responses
@@ -14,7 +24,7 @@ Only trusted local lab modules may be installed. Python process separation
 does not sandbox malicious modules. Library evidence is unverified.
 
 The Node askLocalBrain adapter uses Indexxer first with Script 141 fallback
-on missing knowledge or unavailable lookup. Owner-only chat, ask and
+only on a knowledge gap. Unavailable lookup stays local and returns unavailable. Owner-only chat, ask and
 askIndexxer retain file-building privileges. Never expose these to web users.
 
 ## Optional local wake queue
@@ -26,16 +36,38 @@ It cannot wake suspended Android hardware. No boot service is installed.
     wake() { python3 -I -B -S src/indexxer_wake.py "$@"; }
     wake init
 
-Configure a separate soju instance with a non-admin user named bubbles,
-no upstream networks and these directives, substituting the absolute path
-of your home. Keep the socket inside the private directory created by init.
+Use a dedicated soju instance with two non-admin accounts, bubbles and
+modcore. Use the actual absolute home path. The first listener is for
+clients. The second is for local administration only. Protect the enclosing
+directory with mode 700.
 
     listen unix:///data/data/com.termux/files/home/.bubbles-wake/soju.sock
+    listen unix+admin:///data/data/com.termux/files/home/.bubbles-wake/admin.sock
     auth internal
 
-Place that account's password (printable ASCII without spaces) in
-~/.bubbles-wake/soju.pass with mode 600. Keep it out of shell history.
-Start that instance using its private configuration. Test locally first.
+This setup requires a separate running private IRC server. Configure its
+Unix listener at ~/.bubbles-wake/upstream.sock with access limited to this
+account. Never use the soju downstream or admin socket as the upstream.
+If your server lacks Unix listener support, stop here. No public fallback.
+
+Check the installed soju version and network help first. In the dedicated
+instance's administrative console, for accounts without this network, run
+
+    user run bubbles network create -addr irc+unix:///data/data/com.termux/files/home/.bubbles-wake/upstream.sock -name mod-core -nick bubbles
+    user run modcore network create -addr irc+unix:///data/data/com.termux/files/home/.bubbles-wake/upstream.sock -name mod-core -nick modcore
+
+Keep the two downstream passwords in ~/.bubbles-wake/soju.pass and
+~/.bubbles-wake/modcore.pass respectively (mode 600, printable ASCII,
+no spaces). Never paste credentials into logs or shell history. Run
+
+    wake probe
+
+Require PASS in both directions before testing the queue. The probe
+authenticates two downstream users and exchanges a fresh random challenge
+and acknowledgment by direct PRIVMSG. It never calls the answer process.
+A successful probe proves delivery between the configured accounts. Check
+the upstream server logs independently to establish the server path.
+No real phone installation or Muse mod integration has been verified.
 
     printf '%s\n' 'What is 6 times 7?' | wake queue
     wake once
@@ -51,9 +83,9 @@ For loopback testing use two terminals in the same checkout.
 For LAN use bind the specific phone IPv4 and send unicast to it.
 A 102-byte magic packet requests one scan per 30 seconds. It carries no
 authority. mu selects up to 32 candidates per pass. Local HMAC, ID and
-24-hour expiry checks precede soju registration and a fresh PING/PONG.
-Only a successful check opens the response subprocess pipe (the mod role).
-No PRIVMSG, mail header, network text or shell command becomes a job.
+24-hour expiry checks precede paired IRC delivery.
+Only a successful check opens the response subprocess pipe for Indexxer.
+No received PRIVMSG payload, mail header, network text or shell command becomes a job.
 Questions are independent. Keep the private answer files for deduplication.
 Inspect failed or expired entries in mail/new if the queue stalls. Mail,
 mu indexes and answers are private plaintext. Same-account processes are

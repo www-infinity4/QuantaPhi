@@ -14,7 +14,7 @@ test("QuantaPhi calls local Python, isolates follow-ups, and fails closed", asyn
     else process.env.HOME = old;
     rmSync(home, { recursive: true, force: true });
   });
-  await assert.rejects(askLocalBrain("What is Indigo Sound?"), /unavailable/);
+  assert.equal((await askLocalBrain("What is Indigo Sound?")).status, "unavailable");
   await assert.rejects(askLocalBrain(null), /Invalid/);
   const lab = join(home, "omni-index-lab");
   mkdirSync(lab);

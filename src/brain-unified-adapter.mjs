@@ -13,7 +13,7 @@ const localStatuses = new Set([...allowed, "calculated", "needs_spec", "unavaila
 export function askLocalBrain(question, prior = "") {
   return request(indexxer, new Set([...allowed, "calculated", "needs_spec", "unavailable"]),
                  question, prior, "respond").then(item => {
-    if (item.status === "unavailable" || item.status === "knowledge_gap") {
+    if (item.status === "knowledge_gap") {
       return request(source, allowed, question, prior);
     }
     return item;
