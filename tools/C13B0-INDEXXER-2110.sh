@@ -2,7 +2,7 @@
 set -eu
 umask 077
 cd "$HOME"
-PIN=b6d3d04e5d6060e3313b29421047e9a4945425bf
+PIN=293b78fdaffc79d99536455501c51dfbb5f14edb
 D=$(mktemp -d "$HOME/.indexxer-2110.XXXXXXXX")
 cd "$D"
 export GH_PROMPT_DISABLED=1
@@ -27,8 +27,8 @@ d2c016a8b85d7b0023cebaaca93ed42a11a5bf673b5843b5e022ccd8ccb4d85c  src/bubbles141
 96e7ecb1e9178d8f0b7c0527b4ecc2f45e2dd841f7914e2d904ceccf55a4e030  src/test/test_indexxer_brain.py
 b25949bc4cc04ee3ee263a5fdead5c3a99cb75e29eb3d8caaff99ff23d0835ce  tools/omni_backup/omni_backup.py
 fc0d1db281ed6be42f72e9a8bf2fbf4d38255396ac419a7dc3dd23431c288dc9  tools/omni_backup/test_omni_backup.py
-00a79d922b3c39e61a0643e4fdda247a99ec1a7a4d538f54221ba86bdbdc006b  src/indexxer_wake.py
-04632b98848ee1228a8b416a5bc9c61512616382ad94bfdbd56cadadfb8b4139  src/test/test_indexxer_wake.py
+25338e10fb39b28873b1c720af7662704d4f1d9f011635e6c9ad70b04c4f4773  src/indexxer_wake.py
+7fd22de286ea4f87c542bce910336011a471fb51fea8cc724ea40699e02751b2  src/test/test_indexxer_wake.py
 HASHES
 while read -r digest file; do
   mkdir -p "$(dirname "$file")"

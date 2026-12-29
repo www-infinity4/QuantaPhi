@@ -108,3 +108,15 @@ service acceptance. Pilot remains 2/6 stages (33% estimated), 4+ sessions
 remaining. Next run tools/C13B0-INDEXXER-2110.sh on Android and check
 arithmetic plus a known document. See docs/indexxer-responses.md. Hosted
 routing unchanged. CI and merge receipts tracked on #2110.
+
+### 2026-12-29 · Codex session 5 · 🔵 · paired IRC delivery
+
+Branch codex/2110-paired-irc from 1b6d9b875ea7edcec13a50638bb148ad0317cb39.
+Source 293b78fdaffc79d99536455501c51dfbb5f14edb. Regression initially
+failed for missing cross(). 70 Python and 3 Node tests passed. Socket
+pairs simulated two IRC clients, including PONG-only, sender mismatch
+and stale ACK rejection. Unavailable no longer invokes fallback.
+No phone, installed soju, upstream or original mod source in the test
+environment. Pilot still 2/6 stages (33% estimated), 4+ sessions left.
+Next run the paired probe per docs/indexxer-responses.md on the private
+network and compare with upstream logs. No deployment or merge claimed.
