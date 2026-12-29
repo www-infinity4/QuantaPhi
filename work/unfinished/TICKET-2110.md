@@ -93,3 +93,18 @@ Pilot remains at 2/6 stages with four or more sessions estimated. Original head 
 ### 2026-12-29 · Codex session 3 · 🟡 · #2396
 
 Pilot 2/6 stages, four or more remaining. V2 df032d46 passed five general workflows. V3 code 1aaff4a4fbbec11679d4d5441076799b040b9836 passed 130 Python, 2 Node and 2 recovery tests. All 14 packaged files matched the pinned source. Check builder queue reads aggregate field counts only. Build a search tool uses brain/bubbles_color_builder.py on a fixed private job, reruns the generated tool and records a local receipt. Tested in a temporary home including actual line search. No arbitrary phone queue execution or remote push from chat. Moltnook bubbles-owner-message.yml exposes fixed tasks only. No general dispatch or new permissions added. Next run V3 on the phone, check original queue and real memory, and verify remote restore. Android, signed build handoff, production inference change and independent backup storage pending.
+
+### 2026-12-29 · Codex session 4 · 🔵 · #2396
+
+Owner requested Bubbles program responses and optional Termux wake queue.
+Branch codex/2110-indexxer-phone-20261228 from ef5754b2fb0d9e2c35e1ec9abd391255fb5871a7.
+Source b6d3d04e5d6060e3313b29421047e9a4945425bf. The new default adapter
+arithmetic regression failed before routing and passes now. 69 Python
+Indexxer/queue, 3 Node and 2 synthetic recovery tests passed. Verified 16
+cart inputs against GitHub. Reviewed the separate builder mode, HMAC before
+IRC, private pipe and absence of network command execution. Simulated mu,
+UDP and IRC with real Unix socketpair for IRC framing. No device or live
+service acceptance. Pilot remains 2/6 stages (33% estimated), 4+ sessions
+remaining. Next run tools/C13B0-INDEXXER-2110.sh on Android and check
+arithmetic plus a known document. See docs/indexxer-responses.md. Hosted
+routing unchanged. CI and merge receipts tracked on #2110.
