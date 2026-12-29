@@ -1,7 +1,17 @@
 # Bubbles on Termux
 
 Run bash tools/C13B0-INDEXXER-2110.sh with authenticated gh and Python 3.10+.
-The cart stages a verified private copy and attempts a local backup of the trusted lab.
+Default chat skips live backup and replica access. Choose only one option.
+Use --backup-live for a local copy and readback or --check-replicas for private
+recovery verification. Each exits after the selected action.
+
+    bash tools/C13B0-INDEXXER-2110.sh --network-check
+
+This standalone diagnostic needs Python only. It checks PATH and verifies a
+random UDP packet on an ephemeral loopback port using busybox nc, nc, then
+Python as needed. It skips downloads, chat, recovery, and the real queue.
+A loopback pass says nothing about LAN delivery, IRC, or Android sleep.
+
 Check free space first. For answers alone, from a trusted checkout run
 
     python3 -I -B -S src/indexxer_brain.py responses
