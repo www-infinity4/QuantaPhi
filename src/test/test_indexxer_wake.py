@@ -26,29 +26,59 @@ class Wake(unittest.TestCase):
         self.uid = wake.enqueue(self.key, "What is 6 times 7?")
         self.path = self.root / "mail/new" / self.uid
 
-    def test_auth_and_reply(self):
-        def serve():
-            with conn, conn.makefile("rb") as stream:
-                conn.settimeout(3)
-                received.extend(stream.readline() for _ in range(3))
-                conn.sendall(b":soju 001 bubbles :ok\r\n")
-                ping = stream.readline()
-                received.append(ping)
-                conn.sendall(b":soju PONG soju " + ping[5:])
+    def relay(self, fault=""):
+        def network():
+            with tx, rx, tx.makefile("rb") as a, rx.makefile("rb") as b:
+                for sock, stream, nick in [(tx, a, b"bubbles"), (rx, b, b"modcore")]:
+                    received.extend(stream.readline() for _ in range(3))
+                    sock.sendall(b":soju 001 " + nick + b" :welcome\r\n")
+                request = a.readline()
+                received.append(request)
+                if fault == "pong":
+                    rx.sendall(b":soju PONG :ok\r\n")
+                    return
+                prefix = b":other!u@local " if fault == "sender" else b":bubbles!u@local "
+                rx.sendall(prefix + request)
+                if fault == "sender":
+                    return
+                ack = b.readline()
+                received.append(ack)
+                if fault == "replay":
+                    ack = b"PRIVMSG bubbles :ACK stale\r\n"
+                tx.sendall(b":modcore!u@local " + ack)
         received = []
-        client, conn = socket.socketpair()
-        client.settimeout(3)
-        with client, patch.object(wake, "gate", lambda: wake.handshake(client, b"fixture")):
-            server = threading.Thread(target=serve, daemon=True)
+        sender, tx = socket.socketpair()
+        receiver, rx = socket.socketpair()
+        for sock in (sender, receiver, tx, rx):
+            sock.settimeout(2)
+        with sender, receiver, patch.object(wake, "gate", lambda: wake.cross(
+                sender, receiver, b"fixture", b"second")):
+            server = threading.Thread(target=network, daemon=True)
             server.start()
-            with patch.object(wake, "mu", return_value=os.fsencode(self.path)):
-                wake.drain(self.key)
-            server.join(4)
-        self.assertEqual(received[0], b"PASS :fixture\r\n")
+            try:
+                wake.process(self.key, self.path)
+            finally:
+                server.join(3)
+        return received
+
+    def test_auth_and_reply(self):
+        received = self.relay()
+        self.assertIn(b"USER bubbles/mod-core ", received[2])
+        self.assertIn(b"USER modcore/mod-core ", received[5])
+        self.assertTrue(received[6].startswith(b"PRIVMSG modcore :CHECK "))
+        self.assertTrue(received[7].startswith(b"PRIVMSG bubbles :ACK "))
         self.assertNotIn(b"times", b"".join(received))
         reply = self.root / "answers" / (self.uid + ".json")
         self.assertEqual(json.loads(reply.read_text())["reply"], "42")
         self.assertFalse(self.path.exists())
+
+    def test_failed_crossing_keeps_mail(self):
+        for fault in ("pong", "sender", "replay"):
+            with self.subTest(fault=fault), patch.object(wake.subprocess, "run") as run:
+                with self.assertRaises(PermissionError):
+                    self.relay(fault)
+                run.assert_not_called()
+                self.assertTrue(self.path.exists())
 
     def test_rejected_irc(self):
         with patch.object(wake, "gate", side_effect=PermissionError), patch.object(wake.subprocess, "run") as run:
