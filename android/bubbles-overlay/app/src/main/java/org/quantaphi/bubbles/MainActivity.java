@@ -26,6 +26,7 @@ public final class MainActivity extends Activity {
     private static final int OVERLAY_REQUEST = 61;
     private static final int TERMUX_PERMISSION_REQUEST = 68;
     private String pendingTermuxKind = "python";
+    private static final int TERMUX_SETTINGS_PERMISSION_REQUEST = 69;
     private static final int PERMISSIONS_REQUEST = 62;
     private TextView state;
     private final android.os.Handler ui = new android.os.Handler(android.os.Looper.getMainLooper());
@@ -337,6 +338,23 @@ public final class MainActivity extends Activity {
                 + "No XRecorder or DU Recorder installation is needed. The microphone voice stream is shared for recording.");
         captureInfo.setTextColor(Color.rgb(101, 83, 111));
         advancedCapture.addView(captureInfo);
+        // One-time Android permission only. Individual scripts still need owner confirmation
+        // in the shared Bubbles chat. No code executes just by enabling this permission.
+        Button termuxPermission = new Button(this);
+        termuxPermission.setText("Allow Termux commands · once");
+        termuxPermission.setOnClickListener(view -> {
+            if (!TermuxBridge.installed(this)) {
+                state.setText("Install the official Termux app first. No terminal was started.");
+                return;
+            }
+            if (TermuxBridge.permitted(this)) {
+                state.setText("Bubbles has Android's Termux command permission. In Termux set allow-external-apps=true, then ask Bubbles: check termux.");
+                return;
+            }
+            requestPermissions(new String[]{TermuxProbe.PERMISSION}, TERMUX_SETTINGS_PERMISSION_REQUEST);
+            state.setText("Android Termux command permission requested. Script execution still requires separate approval.");
+        });
+        advancedCapture.addView(termuxPermission);
         Button sound = new Button(this);
         sound.setText("Record sound");
         sound.setOnClickListener(v -> {
@@ -1101,6 +1119,12 @@ public final class MainActivity extends Activity {
 
     @Override public void onRequestPermissionsResult(int requestCode, String[] permissions, int[] results) {
         super.onRequestPermissionsResult(requestCode, permissions, results);
+        if (requestCode == TERMUX_SETTINGS_PERMISSION_REQUEST) {
+            state.setText(TermuxProbe.permitted(this)
+                ? "Termux command permission granted. Each command still requires separate approval."
+                : "Termux command permission not granted. Nothing was run.");
+            return;
+        }
         if (requestCode == TERMUX_PERMISSION_REQUEST) {
             if (TermuxProbe.permitted(this)) ui.post(this::offerTermuxProbe);
             else state.setText("Termux command permission not granted. Nothing was run. Check Bubbles Additional permissions.");
