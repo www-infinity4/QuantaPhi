@@ -102,3 +102,36 @@ class LocalBrain(unittest.TestCase):
         self.assertEqual(self.ask("Build a card about it")["status"], "clarify")
         a = self.ask("Build a card about it", "North Star")
         self.assertIn("<h1>North Star</h1>", (self.home / a["artifact"]).read_text())
+
+    def test_queue_summary_only(self):
+        folder = self.home / ".omni-builder"
+        folder.mkdir()
+        path = folder / "queue.json"
+        raw = json.dumps([{"edit": {"path": "private.py", "create": "private"},
+                           "test": ["touch", "unexpected"]}, {"source":"Steer"}, None])
+        path.write_text(raw)
+        a = self.ask("Check builder queue")
+        self.assertEqual(a["status"], "queue_summary")
+        self.assertIn("3 entries", a["reply"])
+        self.assertIn("1 with edit and test", a["reply"])
+        self.assertNotIn("private", str(a))
+        self.assertEqual(path.read_text(), raw)
+        self.assertFalse((self.home / "unexpected").exists())
+
+    def test_queue_symlink(self):
+        folder = self.home / ".omni-builder"
+        folder.mkdir()
+        (folder / "queue.json").symlink_to(self.docs)
+        self.assertEqual(self.ask("Check builder queue")["status"], "unavailable")
+
+    def test_build_index(self):
+        a = self.ask("Build a search tool")
+        self.assertEqual(a["status"], "built_local")
+        target = self.home / a["artifact"]
+        receipt = json.loads((target.parent / "receipt.json").read_text())
+        self.assertEqual(receipt["builder"], "bubbles_color_builder")
+        self.assertEqual(receipt["outcome"], "applied")
+        p = subprocess.run([sys.executable, "-I", "-B", "-S", str(target), "north star"],
+                           input="Star North\nNorth STAR has 12 records.\n", text=True,
+                           capture_output=True, timeout=8, check=True)
+        self.assertEqual(p.stdout.strip(), "2  North STAR has 12 records.")
