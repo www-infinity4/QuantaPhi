@@ -108,3 +108,13 @@ service acceptance. Pilot remains 2/6 stages (33% estimated), 4+ sessions
 remaining. Next run tools/C13B0-INDEXXER-2110.sh on Android and check
 arithmetic plus a known document. See docs/indexxer-responses.md. Hosted
 routing unchanged. CI and merge receipts tracked on #2110.
+
+### 2026-12-29 · Codex · launcher safeguards and UDP diagnostics · 🔵
+
+Base 1b6d9b875ea7edcec13a50638bb148ad0317cb39. Both launcher regression tests failed before the repair.
+Three tests passed after separating backup and replica modes and adding
+loopback-only --network-check. Both pins verified 16/16 against GitHub.
+Real Python UDP, simulated nc senders, disposable homes and stub recovery.
+No device, real BusyBox, private backup or live IRC acceptance. Pilot
+2/6 estimated, session 6, 4+ remaining. Next verify --network-check on
+Termux separately from the held chat and recovery launchers.
