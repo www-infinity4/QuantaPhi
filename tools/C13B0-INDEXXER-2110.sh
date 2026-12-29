@@ -1,5 +1,55 @@
 #!/data/data/com.termux/files/usr/bin/bash
 set -eu
+if [ "$#" -gt 1 ]; then echo "Choose one action" >&2; exit 2; fi
+mode=${1---chat}
+case "$mode" in
+  --chat|--backup-live|--check-replicas) ;;
+  --network-check)
+    exec python3 -I -B -S - <<'CHECK'
+import secrets
+import shutil
+import socket
+import subprocess
+
+# Only a disposable IPv4 loopback socket. Never send a real queue trigger.
+def check():
+    for label, command in (("busybox nc", ["busybox", "nc"]), ("nc", ["nc"]),
+                           ("python", [])):
+        if command and not shutil.which(command[0]):
+            continue
+        token = secrets.token_hex(16).encode()
+        with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as rx:
+            rx.bind(("127.0.0.1", 0))
+            addr = rx.getsockname()
+            rx.settimeout(0.6)
+            try:
+                if command:
+                    run = subprocess.run(command + ["-u", "-w", "1", addr[0], str(addr[1])],
+                                         input=token, stdout=subprocess.DEVNULL,
+                                         stderr=subprocess.DEVNULL, timeout=3)
+                    if run.returncode:
+                        continue
+                else:
+                    with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as tx:
+                        tx.sendto(token, addr)
+                data, peer = rx.recvfrom(128)
+                if peer[0] == addr[0] and data == token:
+                    print("PASS  UDP loopback via", label)
+                    return
+            except (OSError, subprocess.TimeoutExpired):
+                continue
+    raise SystemExit("BLOCKED  No verified UDP loopback sender")
+
+for name in ("busybox", "nc", "wol", "mu", "soju", "sojuctl", "mod"):
+    print(name, "found" if shutil.which(name) else "absent")
+try:
+    check()
+except OSError:
+    raise SystemExit("BLOCKED  Local UDP socket unavailable")
+CHECK
+    ;;
+  *) echo "Unknown action" >&2; exit 2 ;;
+esac
 umask 077
 cd "$HOME"
 PIN=293b78fdaffc79d99536455501c51dfbb5f14edb
@@ -37,36 +87,27 @@ done < manifest.txt
 sha256sum -c manifest.txt
 echo "PINK  Testing offline answers and the color builder"
 python3 -B -m unittest discover -s src/test -p 'test_indexxer*.py'
-if (cd tools/omni_backup && python3 -B -m unittest test_omni_backup test_phone_check > "$D/recovery.log" 2>&1); then
-  echo "GREEN  Synthetic two-of-three recovery"
-  timeout 60 python3 -B tools/omni_backup/phone_check.py || echo "ORANGE  Full replica recovery unconfirmed"
-else
-  echo "ORANGE  Recovery test unavailable or failed. Check cryptography and recovery.log locally."
-fi
-if timeout 20 gh api "repos/www-infinity4/QuantaPhi/commits/$PIN" --jq .sha 2>/dev/null | grep -qx "$PIN"; then
-  echo "GREEN  GitHub code commit readable"
-else
-  echo "ORANGE  GitHub access unverified"
-fi
-if [ -d "$HOME/omni-index-lab" ] && [ ! -L "$HOME/omni-index-lab" ]; then
-  if python3 -I -B -S src/bubbles141 backup-live > capture.log 2>&1; then
-    cat capture.log
-    ID=$(sed -n 's/.* ID=\([^ ]*\).*/\1/p' capture.log)
-    if python3 -I -B -S src/bubbles141 verify "$ID"; then
-      echo "GREEN  Local backup readback"
-    else
-      echo "RED  Backup verification failed"
+case "$mode" in
+  --check-replicas|--backup-live)
+    (cd tools/omni_backup && python3 -B -m unittest test_omni_backup test_phone_check > "$D/recovery.log" 2>&1) ||
+      { echo "RED  Recovery prerequisites failed"; exit 1; }
+    if [ "$mode" = --check-replicas ]; then
+      exec timeout 60 python3 -B tools/omni_backup/phone_check.py
     fi
-  else
-    cat capture.log
-    echo "RED  No verified new backup"
-  fi
-  echo '{"question":"How many records does Silver Atlas contain?"}' |
-    python3 -I -B -S src/indexxer_brain.py ask |
-    python3 -I -B -S -c 'import json,sys,re; a=json.load(sys.stdin); print("GREEN  Silver Atlas recall" if a["evidence"] and re.search(r"\b73 records\b", a["reply"],re.I) else "ORANGE  Silver Atlas not confirmed "+a["status"])'
-else
-  echo "ORANGE  Original lab unavailable"
-fi
+    if [ ! -d "$HOME/omni-index-lab" ] || [ -L "$HOME/omni-index-lab" ]; then
+      echo "RED  Original lab unavailable"; exit 1
+    fi
+    python3 -I -B -S src/bubbles141 backup-live > capture.log
+    grep -q '^BACKUP OK ' capture.log || { echo "RED  Missing completion receipt"; exit 1; }
+    ID=$(awk '/^SNAPSHOT MATCHED / {print $3}' capture.log)
+    [[ "$ID" =~ ^ID=[0-9]{8}T[0-9]{6}Z-[0-9a-f]{10}$ ]] || exit 1
+    python3 -I -B -S src/bubbles141 verify "${ID#ID=}" > verify.log
+    grep -q '^VERIFY OK ' verify.log || exit 1
+    cat capture.log verify.log
+    exit 0
+    ;;
+esac
+echo "BLACK  Recovery and live backup skipped"
 echo "BLACK  Private GitHub data backup and physical independence unverified. No private upload."
 echo "REOPEN  bash $D/chat"
 printf '%s\n' 'cd "$(dirname "$0")" || exit 1' 'exec python3 -I -B -S src/indexxer_brain.py responses' > chat

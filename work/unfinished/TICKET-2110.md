@@ -120,3 +120,13 @@ No phone, installed soju, upstream or original mod source in the test
 environment. Pilot still 2/6 stages (33% estimated), 4+ sessions left.
 Next run the paired probe per docs/indexxer-responses.md on the private
 network and compare with upstream logs. No deployment or merge claimed.
+
+### 2026-12-29 · Codex · launcher safeguards and UDP diagnostics · 🔵
+
+Base 6bf47b335ac5550c61030b772b7412c6647dce4d. Both launcher regression tests failed before the repair.
+Three tests passed after separating backup and replica modes and adding
+loopback-only --network-check. Both pins verified 16/16 against GitHub.
+Real Python UDP, simulated nc senders, disposable homes and stub recovery.
+No device, real BusyBox, private backup or live IRC acceptance. Pilot
+2/6 estimated, session 6, 4+ remaining. Next verify --network-check on
+Termux separately from the held chat and recovery launchers.
