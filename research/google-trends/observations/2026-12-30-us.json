@@ -3,356 +3,330 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-30T15:20:56.247539Z",
+  "checked_at": "2026-12-30T21:29:21.511924Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "pltr",
-      "approx_searches": "200+",
-      "published_at": "2026-12-30T15:00:00Z",
-      "related_news_urls": [
-        "https://www.newyorker.com/magazine/2027/01/04/is-michael-burry-right-about-the-ai-boom",
-        "https://finance.yahoo.com/markets/stocks/articles/short-getting-close-says-michael-164831198.html",
-        "https://www.benzinga.com/markets/tech/26/12/64469818/michael-burry-nvidia-trouble-ai-financing-bubble-busted-drawdown-for-years"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAPr9-ucFHYaDkgvfPwD0AKc_TZLN9k4QXoLL7AFEzlWESf8WJQdRc0CYO9zE",
-      "image_credit": "The New Yorker",
-      "news": [
-        {
-          "url": "https://www.newyorker.com/magazine/2027/01/04/is-michael-burry-right-about-the-ai-boom",
-          "title": "Is Michael Burry Right About the A.I. Boom?",
-          "publisher": "The New Yorker",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAPr9-ucFHYaDkgvfPwD0AKc_TZLN9k4QXoLL7AFEzlWESf8WJQdRc0CYO9zE"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/short-getting-close-says-michael-164831198.html",
-          "title": "‘Right, It Would Be a Short, and It Is Getting Close,’ Says Michael Burry About Anthropic. The Stock Has Soared 89% in a Month",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeoMpvo3wlvHL-hYJXvkgWp5Spz78ev6_ZD9CFiYHYQddZrIwFJePWOJpVSNA"
-        },
-        {
-          "url": "https://www.benzinga.com/markets/tech/26/12/64469818/michael-burry-nvidia-trouble-ai-financing-bubble-busted-drawdown-for-years",
-          "title": "Michael Burry Says Nvidia Trouble Threatens AI Buildout - NVIDIA (NASDAQ:NVDA)",
-          "publisher": "Benzinga",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPI5SQ-516j-VXibKJJxgOzCy1gStEwdMACQWlfs05uKcxcrfoOeCIdAU0zvw"
-        }
-      ]
-    },
-    {
-      "query": "pltr stock",
+      "query": "trey nyoni",
       "approx_searches": "500+",
-      "published_at": "2026-12-30T14:50:00Z",
+      "published_at": "2026-12-30T21:10:00Z",
       "related_news_urls": [
-        "https://finance.yahoo.com/technology/ai/articles/pltr-vs-cohr-ai-driven-171900866.html",
-        "https://www.zacks.com/stock/news/3051511/pltr-vs-cohr-which-ai-driven-tech-stock-is-a-better-buy",
-        "https://www.gurufocus.com/news/9272978/etfs-are-net-sellers-of-palantir-pltr-on-thursday"
+        "https://www.bbc.com/sport/football/articles/cxj00r620qvjo",
+        "https://www.nytimes.com/athletic/7884599/2026/12/26/hull-1-liverpool-1-gomez-mac-allister-isak/",
+        "https://www.espn.com/soccer/report/_/gameId/401878733"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwroNidUfcG7WbSgDTK88M_lk4GsEe-3_NtQ9ka7p0JicNXpmkXT8ekVPX0nQ",
-      "image_credit": "Yahoo Finance",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcFPtRhbb-WS_Ez2WtdQxeQq3RpTYcBtIQFM7VpY72-3tnlMhwER46BoiuhYg",
+      "image_credit": "BBC",
       "news": [
         {
-          "url": "https://finance.yahoo.com/technology/ai/articles/pltr-vs-cohr-ai-driven-171900866.html",
-          "title": "PLTR vs. COHR: Which AI-Driven Tech Stock Is a Better Buy?",
-          "publisher": "Yahoo Finance",
+          "url": "https://www.bbc.com/sport/football/articles/cxj00r620qvjo",
+          "title": "Hull 1-1 Liverpool: Andoni Iraola angry at John Egan equaliser",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwroNidUfcG7WbSgDTK88M_lk4GsEe-3_NtQ9ka7p0JicNXpmkXT8ekVPX0nQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcFPtRhbb-WS_Ez2WtdQxeQq3RpTYcBtIQFM7VpY72-3tnlMhwER46BoiuhYg"
         },
         {
-          "url": "https://www.zacks.com/stock/news/3051511/pltr-vs-cohr-which-ai-driven-tech-stock-is-a-better-buy",
-          "title": "PLTR vs. COHR: Which AI-Driven Tech Stock Is a Better Buy?",
-          "publisher": "Zacks Investment Research",
+          "url": "https://www.nytimes.com/athletic/7884599/2026/12/26/hull-1-liverpool-1-gomez-mac-allister-isak/",
+          "title": "Hull 1 Liverpool 1: Explaining Joe Gomez controversy for Hull equaliser - The Athletic",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTVTjkf22H2VZmvrwbc_t_AY5y2Hl-lIonD6gqKHPNLf6zcLXKvVxPNUXBH_Zk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU6AfOuHpcNKEgY61tGsR6ZyO9zB-lXrc9moxNMx4smzXkhS2gorRFh8rSyKw"
         },
         {
-          "url": "https://www.gurufocus.com/news/9272978/etfs-are-net-sellers-of-palantir-pltr-on-thursday",
-          "title": "ETFs Are Net Sellers of Palantir (PLTR) on Thursday",
-          "publisher": "GuruFocus",
+          "url": "https://www.espn.com/soccer/report/_/gameId/401878733",
+          "title": "Hull 1-1 Liverpool (Dec 26, 2026) Game Analysis",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSn-qjulYVde1mqhmURMG00hb8Q4dC7m_kyHd6tK3jEXoEAAAg1OrnsjKt6hxw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQN-vrSRCO2Wv4RMiphVEgsDL5-R07Vv8kGzKMEL2uIDs4aBrdDa1RrjSsJp4w"
         }
       ]
     },
     {
-      "query": "okta stock",
-      "approx_searches": "200+",
-      "published_at": "2026-12-30T14:50:00Z",
+      "query": "oregon vs ohio state",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-30T21:10:00Z",
       "related_news_urls": [
-        "https://finance.yahoo.com/markets/article/wyomings-cyberattack-emergency-puts-cybersecurity-stocks-in-the-spotlight-122933664.html",
-        "https://www.tipranks.com/news/okta-stock-rises-as-wyoming-declares-cyberattack-emergency",
-        "https://www.orcarouter.ai/blog/okta-okta-looks-116-overvalued-gurufocus"
+        "https://247sports.com/college/ohio-state/longformarticle/ohio-state-buckeyes-mens-basketball-ready-for-resumption-of-big-ten-play-294986421/",
+        "https://www.dispatch.com/story/sports/college/basketball/2026/12/30/jake-diebler-says-big-ten-has-to-be-a-new-season-for-buckeyes/93408817007/",
+        "https://www.actionnetwork.com/ncaab/oregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk3gMERiArZUAbztKtji6oZbcNdgpBGbHit4AlDCUZrMjO0kRINl8v_nbjGgU",
-      "image_credit": "Yahoo Finance",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZfYq-Y-OdAgJ4Y7fiQa1b_ZUYIQLN985l3Z_1AQ8mDZlRckLIewgiRsbnPJA",
+      "image_credit": "247Sports",
       "news": [
         {
-          "url": "https://finance.yahoo.com/markets/article/wyomings-cyberattack-emergency-puts-cybersecurity-stocks-in-the-spotlight-122933664.html",
-          "title": "Wyoming's cyberattack emergency puts cybersecurity stocks in the spotlight",
-          "publisher": "Yahoo Finance",
+          "url": "https://247sports.com/college/ohio-state/longformarticle/ohio-state-buckeyes-mens-basketball-ready-for-resumption-of-big-ten-play-294986421/",
+          "title": "Ohio State men's basketball team embracing resumption of Big Ten play",
+          "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk3gMERiArZUAbztKtji6oZbcNdgpBGbHit4AlDCUZrMjO0kRINl8v_nbjGgU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZfYq-Y-OdAgJ4Y7fiQa1b_ZUYIQLN985l3Z_1AQ8mDZlRckLIewgiRsbnPJA"
         },
         {
-          "url": "https://www.tipranks.com/news/okta-stock-rises-as-wyoming-declares-cyberattack-emergency",
-          "title": "OKTA Stock Rises as Wyoming Declares Cyberattack Emergency",
-          "publisher": "TipRanks",
+          "url": "https://www.dispatch.com/story/sports/college/basketball/2026/12/30/jake-diebler-says-big-ten-has-to-be-a-new-season-for-buckeyes/93408817007/",
+          "title": "Ohio State hoping for Big Ten reset starting with Oregon game",
+          "publisher": "The Columbus Dispatch",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZJ9RuU7hf6NFc9412Nmw2kam1tn0sHjuLPXkuiglUa97OX6l66hemk2bDHd4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCi2bVqnT2SDewFevf_rB6cLmpKBdMG9QPY18Ol9YOZOgtahvaRmWkHD_Tth4"
         },
         {
-          "url": "https://www.orcarouter.ai/blog/okta-okta-looks-116-overvalued-gurufocus",
-          "title": "Okta (OKTA) Looks 116% Overvalued: GuruFocus Stock Alert, No Security Event",
-          "publisher": "OrcaRouter",
+          "url": "https://www.actionnetwork.com/ncaab/oregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30",
+          "title": "Oregon vs Ohio State Predictions, Picks, Odds — 12/30",
+          "publisher": "Action Network",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1x0008RgiMbL9OHCh_mEkTtlzkpLXrQbXxBPqz32mpUay-YdHbsDtT1QhnxE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1xPwWLqYGT59yrxwOhMlkEDXuNgaX4iaL3XFbWRWgRqQckpVmcsfLef8O-Vs"
         }
       ]
     },
     {
-      "query": "meghan markle",
+      "query": "fireworks near me",
       "approx_searches": "500+",
-      "published_at": "2026-12-30T14:30:00Z",
+      "published_at": "2026-12-30T21:10:00Z",
       "related_news_urls": [
-        "https://pagesix.com/2026/12/30/royal-family/prince-william-and-kate-middleton-send-clear-message-about-rift-with-prince-harry-and-meghan-markle-in-2026-wrap-up-video/",
-        "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-william-kate-middleton-send-142556573.html",
-        "https://www.geo.tv/latest/697031-kensington-palace-drops-exciting-william-kate-video-as-they-gear-up-for-2027"
+        "https://secretnyc.co/where-watch-new-years-eve-fireworks-nyc-guide/",
+        "https://www.democratandchronicle.com/story/news/2026/12/30/new-years-eve-ny-2026-fireworks-events-near-me/93393630007/",
+        "https://marathonjournal.com/nyrr-midnight-run-2026-central-park-new-years-eve/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYPZ9QkQme0iyqGFodjhenXrAqWJ5fhBYP_eUQXfkdn7LxFLdBDyqoiA9HNYM",
-      "image_credit": "Page Six",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQawUTIFfFtLbEj7SuQukSe1X6R1ZPKTB1mBr4aYUNwSrbdqsNc5TzXJ1zby6w",
+      "image_credit": "Secret NYC",
       "news": [
         {
-          "url": "https://pagesix.com/2026/12/30/royal-family/prince-william-and-kate-middleton-send-clear-message-about-rift-with-prince-harry-and-meghan-markle-in-2026-wrap-up-video/",
-          "title": "Prince William and Kate Middleton send clear message about Prince Harry, Meghan Markle rift in 2026 wrap-up video",
-          "publisher": "Page Six",
+          "url": "https://secretnyc.co/where-watch-new-years-eve-fireworks-nyc-guide/",
+          "title": "Where to see New Year’s Eve fireworks in NYC, from Central Park to Brooklyn",
+          "publisher": "Secret NYC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYPZ9QkQme0iyqGFodjhenXrAqWJ5fhBYP_eUQXfkdn7LxFLdBDyqoiA9HNYM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQawUTIFfFtLbEj7SuQukSe1X6R1ZPKTB1mBr4aYUNwSrbdqsNc5TzXJ1zby6w"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-william-kate-middleton-send-142556573.html",
-          "title": "Prince William and Kate Middleton send clear message about rift with Prince Harry and Meghan Markle in 2026 wrap-up video",
-          "publisher": "Yahoo",
+          "url": "https://www.democratandchronicle.com/story/news/2026/12/30/new-years-eve-ny-2026-fireworks-events-near-me/93393630007/",
+          "title": "New Year's Eve in NY: Fireworks, ball drops and events near you",
+          "publisher": "Democrat and Chronicle",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7Hsec9wNr-DO_Ykg0FArYuwcjGbPlLQLvPfJSOHBNY8GzTDOux0FltaDvM6M"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3WyV0a1jl-vUgLzf0n9HVzqzHSvn9BNzWDXgy8oKGmkYlcu6S0CDPYLBFFe8"
         },
         {
-          "url": "https://www.geo.tv/latest/697031-kensington-palace-drops-exciting-william-kate-video-as-they-gear-up-for-2027",
-          "title": "Kensington Palace drops exciting William, Kate video as they gear up for 2027",
-          "publisher": "Geo News",
+          "url": "https://marathonjournal.com/nyrr-midnight-run-2026-central-park-new-years-eve/",
+          "title": "NYRR Midnight Run 2026: Why 4,000+ Runners Trade Champagne for Central Park",
+          "publisher": "Marathon Journal",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2OL5HheLE2CayNxRqMd511PWlNgAhQuRAgK6tHoKn8M6sNp1xxvpUS1rsHW4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDgkw8G3hBxPrPkx7rWsmUrVJuVfjWspcLAPF_dPuY7TuDVJ6BkdzbBMzIxo8"
         }
       ]
     },
     {
-      "query": "apple tv sci-fi series axed",
+      "query": "alex manske",
       "approx_searches": "200+",
-      "published_at": "2026-12-30T14:30:00Z",
-      "related_news_urls": [
-        "https://deadline.com/lists/streaming-series-quiet-cancelations-trend-explained-2026/",
-        "https://gizmodo.com/dark-matter-is-over-and-that-cliffhanger-might-haunt-us-forever-2000857190",
-        "https://www.statesman.com/entertainment/article/brothers-canceled-mcconaughey-harrelson-austin-22599937.php"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0puvdNBtxlXLTl1HffFvse1dxiWFYyPrmtPL9FDEaw_MQYklXHGRD-7E4eJ8",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/lists/streaming-series-quiet-cancelations-trend-explained-2026/",
-          "title": "Quiet TV Show Cancellations By Streamers In 2026: 'XO, Kitty' & More",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0puvdNBtxlXLTl1HffFvse1dxiWFYyPrmtPL9FDEaw_MQYklXHGRD-7E4eJ8"
-        },
-        {
-          "url": "https://gizmodo.com/dark-matter-is-over-and-that-cliffhanger-might-haunt-us-forever-2000857190",
-          "title": "'Dark Matter' Cancelled by Apple TV, Leaving Show on Cliffhanger",
-          "publisher": "Gizmodo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyV5LuEgoGLFT-7IK9XnQay5HgOb7rhQ6T786OCceeqqTdYyNWALUZ0r8NaBM"
-        },
-        {
-          "url": "https://www.statesman.com/entertainment/article/brothers-canceled-mcconaughey-harrelson-austin-22599937.php",
-          "title": "'Brothers' starring McConaughey, Harrelson canceled by Apple TV",
-          "publisher": "Austin American-Statesman",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStmkvZb7GoInCYt78vSeaTZg4tIYo3F6ZCwodKgl_MY6JzORRstu5MyMWXqQs"
-        }
-      ]
+      "published_at": "2026-12-30T21:10:00Z",
+      "related_news_urls": [],
+      "image_url": null,
+      "image_credit": "",
+      "news": []
     },
     {
-      "query": "panw stock",
+      "query": "depaul basketball",
       "approx_searches": "200+",
-      "published_at": "2026-12-30T14:30:00Z",
+      "published_at": "2026-12-30T21:10:00Z",
       "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/palo-alto-stock-closes-above-123217742.html",
-        "https://www.trefis.com/stock/panw/articles/639739/after-167-palo-alto-networks-upside-starts-small/2026-12-29",
-        "https://www.tipranks.com/news/panw-stock-stonex-downgrades-palo-alto-networks-as-valuation-looks-stretched"
+        "https://www.actionnetwork.com/ncaab/seton-hall-pirates-vs-depaul-blue-demons-prediction-pick-odds-college-basketball-wednesday-december-30",
+        "https://depauliaonline.com/87281/sports/live-updates-depaul-mens-basketball-vs-seton-hall-2/",
+        "https://athlonsports.com/college-basketball/seton-hall-pirates-at-depaul-blue-demons-ncaab-prediction-picks-odds-dec30-2026"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsDrfPcT0SnwXsHl-qc4l8NflaF3oknVUSluaGC36v3GGfRSDXEKIgGS67t_A",
-      "image_credit": "Yahoo Finance",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWBOtvuCJI48X02TFyryZRDoKCbiczSeDt1UVG-Q-8PnNYUhiX5vPdr9_PYqg",
+      "image_credit": "Action Network",
       "news": [
         {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-stock-closes-above-123217742.html",
-          "title": "Palo Alto Stock Closes Above $500 for the First Time, Up 172% in 2026. Buy or Sell?",
-          "publisher": "Yahoo Finance",
+          "url": "https://www.actionnetwork.com/ncaab/seton-hall-pirates-vs-depaul-blue-demons-prediction-pick-odds-college-basketball-wednesday-december-30",
+          "title": "Seton Hall vs DePaul Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30",
+          "publisher": "Action Network",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsDrfPcT0SnwXsHl-qc4l8NflaF3oknVUSluaGC36v3GGfRSDXEKIgGS67t_A"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWBOtvuCJI48X02TFyryZRDoKCbiczSeDt1UVG-Q-8PnNYUhiX5vPdr9_PYqg"
         },
         {
-          "url": "https://www.trefis.com/stock/panw/articles/639739/after-167-palo-alto-networks-upside-starts-small/2026-12-29",
-          "title": "After 167%, Palo Alto Networks’ Upside Starts Small",
-          "publisher": "Trefis",
+          "url": "https://depauliaonline.com/87281/sports/live-updates-depaul-mens-basketball-vs-seton-hall-2/",
+          "title": "Live Updates: DePaul men’s basketball vs. Seton Hall",
+          "publisher": "The DePaulia",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSvKvtwjyliWACw-s71xd2bKLkjHsu_kMDPjV6vlHdI21XNSbk8fmHipVdYU0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFoA0GEeGZqG9bS8HdkWGkH3B5khRiQIrn9x7USCQgYPb2PoCwrw5Iap8oGKw"
         },
         {
-          "url": "https://www.tipranks.com/news/panw-stock-stonex-downgrades-palo-alto-networks-as-valuation-looks-stretched",
-          "title": "PANW Stock: StoneX Downgrades Palo Alto Networks as Valuation Looks Stretched",
-          "publisher": "TipRanks",
+          "url": "https://athlonsports.com/college-basketball/seton-hall-pirates-at-depaul-blue-demons-ncaab-prediction-picks-odds-dec30-2026",
+          "title": "DePaul vs. Seton Hall Preview: Blue Demons and Pirates Set for Defensive Showdown",
+          "publisher": "Athlon Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbAMqDy1kzCcuLIzwRBxXCmPIpqXQ52FxKTC4yKSt7qTI4zWDanIcTrfreZHM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZhAZrjl1p_jkYjdNMlR-vF9Ck2jnKh7DnAXBRJ0tIR0G1MTyPSnraZ8dGGxI"
         }
       ]
     },
     {
-      "query": "crwd stock",
+      "query": "willie rodriguez",
+      "approx_searches": "200+",
+      "published_at": "2026-12-30T21:10:00Z",
+      "related_news_urls": [
+        "https://www.kentucky.com/sports/college/kentucky-sports/uk-football/article318750055.html",
+        "https://www.yoursportsedge.com/2026/12/29/banged-up-jordan-castell-will-play-in-bowl-game/vaughts-views/larryvaught/",
+        "https://www.newsbreak.com/lexington-herald-leader-1592576/5094937372221-opt-outs-are-common-in-bowls-but-will-stein-s-wildcats-have-avoided-them-so-far"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz2Y8HYafPaYEaejIC7TwUMwZB0Q3p749_F31THvPdrQssWO8K4xsLoKLzmEI",
+      "image_credit": "Lexington Herald Leader",
+      "news": [
+        {
+          "url": "https://www.kentucky.com/sports/college/kentucky-sports/uk-football/article318750055.html",
+          "title": "Opt-outs are common in bowls, but Will Stein’s Wildcats have avoided them so far",
+          "publisher": "Lexington Herald Leader",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz2Y8HYafPaYEaejIC7TwUMwZB0Q3p749_F31THvPdrQssWO8K4xsLoKLzmEI"
+        },
+        {
+          "url": "https://www.yoursportsedge.com/2026/12/29/banged-up-jordan-castell-will-play-in-bowl-game/vaughts-views/larryvaught/",
+          "title": "Banged Up Jordan Castell Will Play In Bowl Game",
+          "publisher": "Your Sports Edge",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ064lyeaq2CBw8fUOzVe9as-y7kG6Z7-KSG1MiKfAcnwa1uBSJppVRJBkt5mk"
+        },
+        {
+          "url": "https://www.newsbreak.com/lexington-herald-leader-1592576/5094937372221-opt-outs-are-common-in-bowls-but-will-stein-s-wildcats-have-avoided-them-so-far",
+          "title": "Opt-outs are common in bowls, but Will Stein's Wildcats have avoided them so far",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmodp5c5J6Ctfw0jiLLsc-HoWH9CHkymTPBXXenndCw48nAjXUTzcuGSLiPJM"
+        }
+      ]
+    },
+    {
+      "query": "new year's eve",
+      "approx_searches": "200+",
+      "published_at": "2026-12-30T21:10:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/30/us/new-years-eve-ball-drop-times-square-security",
+        "https://abcnews.com/US/nyc-deploy-thousands-officers-preparation-new-years-eve/story?id=139263334",
+        "https://www.nydailynews.com/2026/12/30/nypd-deploying-massive-police-response-to-times-square-new-years-eve-celebration/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSqxSuQVfGh5c6H5rmKtVRn7Vl4peJBGywlY_7iZjNYb_lbnCFLyTGWwaBJBo",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/30/us/new-years-eve-ball-drop-times-square-security",
+          "title": "New York City adds tightened security for Times Square ball drop amid evolving threats",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSqxSuQVfGh5c6H5rmKtVRn7Vl4peJBGywlY_7iZjNYb_lbnCFLyTGWwaBJBo"
+        },
+        {
+          "url": "https://abcnews.com/US/nyc-deploy-thousands-officers-preparation-new-years-eve/story?id=139263334",
+          "title": "NYC to deploy thousands of officers in preparation for New Year's Eve celebration",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr0MIgdFx2rr0y55Wgb17QclTsCVPuFSZZ52GZogB1QEY98iuB_fFeKLrKbu4"
+        },
+        {
+          "url": "https://www.nydailynews.com/2026/12/30/nypd-deploying-massive-police-response-to-times-square-new-years-eve-celebration/",
+          "title": "NYPD deploying ‘massive’ police response to Times Square New Year’s Eve celebration",
+          "publisher": "New York Daily News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjpwdLDu2beG7GKETuMEOvbaCZ44ZzJBBkeeIVUH6c931Xvwa1mz52cnSBNNE"
+        }
+      ]
+    },
+    {
+      "query": "california vs unc",
       "approx_searches": "1000+",
-      "published_at": "2026-12-30T14:30:00Z",
+      "published_at": "2026-12-30T21:00:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
-        "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-        "https://www.washingtonpost.com/technology/2026/12/29/google-is-latest-victim-cyberattack/"
+        "https://247sports.com/college/north-carolina/article/north-carolina-tar-heels-basketball-coach-michael-malone-294972941/",
+        "https://sports.yahoo.com/mens-college-basketball/articles/unc-basketball-vs-cal-live-203044511.html",
+        "https://goheels.com/news/2026/12/28/mens-basketball-mbb-opens-acc-play-vs-cal-wednesday-afternoon"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOjSNdz_8XPIOhu_UhTACyVO3olfKjpiuASb3OqMc7BqqzFkKGWSsgMyQLVMw",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXHMAfLUIPHJbMgvenihX1jP_nse0GtOIUaw_dZ9aX0oJkyryDJzguboAS52M",
+      "image_credit": "247Sports",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
-          "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
-          "publisher": "The New York Times",
+          "url": "https://247sports.com/college/north-carolina/article/north-carolina-tar-heels-basketball-coach-michael-malone-294972941/",
+          "title": "5 Keys for UNC to Beat Cal (and loads of info)",
+          "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOjSNdz_8XPIOhu_UhTACyVO3olfKjpiuASb3OqMc7BqqzFkKGWSsgMyQLVMw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXHMAfLUIPHJbMgvenihX1jP_nse0GtOIUaw_dZ9aX0oJkyryDJzguboAS52M"
         },
         {
-          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-          "publisher": "The Verge",
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/unc-basketball-vs-cal-live-203044511.html",
+          "title": "UNC Basketball vs. Cal live blog, analysis, score updates",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQegXeJjWsFM8I4CGcrv3m6a746iqG7oviTUB5q5qr-jZqDvMY0JaNneX1E4t8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRONqko8muCN7FCDdm9sG5wxjfGwGFPuzYgAuU-0zjlWEdfmtpjmxH_Rru5TOU"
         },
         {
-          "url": "https://www.washingtonpost.com/technology/2026/12/29/google-is-latest-victim-cyberattack/",
-          "title": "Google is the latest victim of a cyberattack",
-          "publisher": "The Washington Post",
+          "url": "https://goheels.com/news/2026/12/28/mens-basketball-mbb-opens-acc-play-vs-cal-wednesday-afternoon",
+          "title": "MBB Opens ACC Play Vs. Cal Wednesday Afternoon",
+          "publisher": "University of North Carolina Athletics",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTexHyValxbozfBPDNHQtTCsrAlium8Wznv-sjE6JPNWgiOFT7ivUzM8qDbtf0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBf4bVyqVSCVVB-y2ozeexjbdiNHU8gHoj5Qg-2UmTTW3B1tbBfcKYvLKz8VU"
         }
       ]
     },
     {
-      "query": "minnesota",
+      "query": "tyrone mings",
       "approx_searches": "200+",
-      "published_at": "2026-12-30T14:30:00Z",
+      "published_at": "2026-12-30T21:00:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/2026/12/29/us/politics/trump-cuba-protesters-anti-left.html",
-        "https://www.mprnews.org/story/2026/12/29/trump-claim-cuba-directed-money-minnesota-prompts-quick-pushback",
-        "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter"
+        "https://www.independent.co.uk/sport/football/tyrone-mings-red-card-liverpool-aston-villa-b3110358.html",
+        "https://www.daveockop.com/latest-news/premier-league-officially-release-statement-on-tyrone-mings-red-card-incident-vs-liverpool/",
+        "https://www.bbc.com/sport/football/live/cqx22nk38rdxt"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfRXpyPY1lwJHak0HVmgLzzjiWWASPx2ETxyXSm2EE2nRyGVuMSeOJMGb9PwA",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkHR0jADO-zg1uU-xmCRkBmhdJtDuGPFVXQZ58Y8jDgAG0HIk4QhxzMInn_wI",
+      "image_credit": "The Independent",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/12/29/us/politics/trump-cuba-protesters-anti-left.html",
-          "title": "Trump’s Effort to Link U.S. Protesters to Cuba Reflects Broader Anti-Left Drive",
-          "publisher": "The New York Times",
+          "url": "https://www.independent.co.uk/sport/football/tyrone-mings-red-card-liverpool-aston-villa-b3110358.html",
+          "title": "Why was Tyrone Mings sent off against Liverpool?",
+          "publisher": "The Independent",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfRXpyPY1lwJHak0HVmgLzzjiWWASPx2ETxyXSm2EE2nRyGVuMSeOJMGb9PwA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkHR0jADO-zg1uU-xmCRkBmhdJtDuGPFVXQZ58Y8jDgAG0HIk4QhxzMInn_wI"
         },
         {
-          "url": "https://www.mprnews.org/story/2026/12/29/trump-claim-cuba-directed-money-minnesota-prompts-quick-pushback",
-          "title": "Trump's claim that Cuba directed money to Minnesota prompts quick pushback",
-          "publisher": "MPR News",
+          "url": "https://www.daveockop.com/latest-news/premier-league-officially-release-statement-on-tyrone-mings-red-card-incident-vs-liverpool/",
+          "title": "Premier League officially release statement on Tyrone Mings red card incident vs Liverpool",
+          "publisher": "DaveOCKOP",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEQPaZIPO-vIg9UU3OYKoVE9cOyBpxaUOaD0MHPz6ulZWY5cCE3U2miK39zJg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxzcaNYlxqvYJCrLzM8J2lohsGx_4FfxjkaGKWtmd2OFzQIgClUKUFRsa21Us"
         },
         {
-          "url": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter",
-          "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
-          "publisher": "Al Jazeera",
+          "url": "https://www.bbc.com/sport/football/live/cqx22nk38rdxt",
+          "title": "Aston Villa vs Liverpool: Premier League preview, team news, stats & head-to-head",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMAJOP9z1N6FvxD3hu3bxknFIFien4FSEtMb69aEzihIaUWHZA9L272SvuqiU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzL4Va7AolcIrBV3w41KaR9MS5P56y-vSw6DReEtzYZMCynwD-c7ffu09DZ3w"
         }
       ]
     },
     {
-      "query": "andy kim",
+      "query": "manchester united standings",
       "approx_searches": "500+",
-      "published_at": "2026-12-30T14:20:00Z",
+      "published_at": "2026-12-30T21:00:00Z",
       "related_news_urls": [
-        "https://www.chosun.com/english/world-en/2026/12/30/B7AFWYVT45DZXPZ3PNE556ODL4/",
-        "https://www.forth.news/lists/ussen-kim/CiWRpveq2i6mgFiBFcQse",
-        "https://thehill.com/the-120/6306695-schumer-unveils-senate-committee-assignments/"
+        "https://www.si.com/soccer/supercomputer-predicts-final-premier-league-standings-christmas-day-2026",
+        "https://www.nytimes.com/athletic/7886742/2026/12/24/premier-league-projections-26-27/",
+        "https://www.mirror.co.uk/sport/football/news/premier-league-supercomputer-table-predicted-38021926"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjPLimHDR0ywQDzXDJNcDu11bVBkwX070oba9iSldYv4fmEXPcjXvtle-_6_E",
-      "image_credit": "조선일보",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAL-SQegVLrkR-RdqI2sU3z_cJEwE4mBUadRzykjqGInCWDk79UJyyl7DfnKQ",
+      "image_credit": "Sports Illustrated",
       "news": [
         {
-          "url": "https://www.chosun.com/english/world-en/2026/12/30/B7AFWYVT45DZXPZ3PNE556ODL4/",
-          "title": "Andy Kim Assigned to Senate Foreign Relations Committee",
-          "publisher": "조선일보",
+          "url": "https://www.si.com/soccer/supercomputer-predicts-final-premier-league-standings-christmas-day-2026",
+          "title": "Supercomputer Predicts Final Premier League Standings on Christmas Day",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjPLimHDR0ywQDzXDJNcDu11bVBkwX070oba9iSldYv4fmEXPcjXvtle-_6_E"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAL-SQegVLrkR-RdqI2sU3z_cJEwE4mBUadRzykjqGInCWDk79UJyyl7DfnKQ"
         },
         {
-          "url": "https://www.forth.news/lists/ussen-kim/CiWRpveq2i6mgFiBFcQse",
-          "title": "FOR IMMEDIATE RELEASE: Senator Kim Named to Key National Security and Care Committees for 120th Congress",
-          "publisher": "Forth.News",
+          "url": "https://www.nytimes.com/athletic/7886742/2026/12/24/premier-league-projections-26-27/",
+          "title": "Introducing the 2026-27 Premier League Projections: Forecast, schedule and odds for every club - The Athletic",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVpzZEObAZznT4ix2uKKve9yAd977gSG2Eve0iVOMuCR4MEqVwBpiLmp4OExE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQb7CwtJkipX5YRXpo8g6U8bhAsmKt2Bq8NaprBL7DooMwoO3Ci5J8bh6Mv8PI"
         },
         {
-          "url": "https://thehill.com/the-120/6306695-schumer-unveils-senate-committee-assignments/",
-          "title": "Which committee assignments did new Senate Democrats land?",
-          "publisher": "The Hill",
+          "url": "https://www.mirror.co.uk/sport/football/news/premier-league-supercomputer-table-predicted-38021926",
+          "title": "Supercomputer makes confident Man Utd relegation prediction and who will win title",
+          "publisher": "The Mirror",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrjMLrUsIbB0zEHPgBxWATht6aBhxeb0yqCX8sBFWT-V-w7pbEmqpqBmCKuoE"
-        }
-      ]
-    },
-    {
-      "query": "líder espiritual",
-      "approx_searches": "200+",
-      "published_at": "2026-12-30T14:20:00Z",
-      "related_news_urls": [
-        "https://www.expressnews.com/news/world/article/mongolia-entroniza-a-un-ni-o-de-11-a-os-como-su-22600859.php",
-        "https://elpais.com/internacional/2026-12-29/mongolia-entroniza-a-un-nino-de-11-anos-como-lider-budista-espiritual.html",
-        "https://www.gazettextra.com/news/nation_world/mongolia-lider-espiritual/image_e180886d-9b88-52e7-9710-24dac18ab0b6.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQA8ApURRsBbDJqv6Tr4YP3jd2zW5hOkombKp_SlnMbLbMB2WqeTsq09mGdgw",
-      "image_credit": "San Antonio Express-News",
-      "news": [
-        {
-          "url": "https://www.expressnews.com/news/world/article/mongolia-entroniza-a-un-ni-o-de-11-a-os-como-su-22600859.php",
-          "title": "Mongolia entroniza a un niño de 11 años como su nuevo líder espiritual",
-          "publisher": "San Antonio Express-News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQA8ApURRsBbDJqv6Tr4YP3jd2zW5hOkombKp_SlnMbLbMB2WqeTsq09mGdgw"
-        },
-        {
-          "url": "https://elpais.com/internacional/2026-12-29/mongolia-entroniza-a-un-nino-de-11-anos-como-lider-budista-espiritual.html",
-          "title": "Mongolia entroniza a un niño de 11 años como líder budista espiritual",
-          "publisher": "EL PAÍS",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQY9w2BnVuoESVUp8FswIQBKLif4CcGB-aZQHKWxIFCFiWgPfp5WdMsS0YG3t0"
-        },
-        {
-          "url": "https://www.gazettextra.com/news/nation_world/mongolia-lider-espiritual/image_e180886d-9b88-52e7-9710-24dac18ab0b6.html",
-          "title": "MONGOLIA-LIDER ESPIRITUAL",
-          "publisher": "GazetteXtra",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8qqI0qj9LUs-dR4ClAkz6S76ozt7yVEiOg9s4zXkADvOlEK8vSD8bhKFI3sA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaug7lcUNBerCryFtEg51fsCWiMMhGQAkR6-dc0kXQaa3xrJzDyg55s8TQ6z0"
         }
       ]
     }
