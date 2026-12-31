@@ -3,356 +3,324 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-31T01:49:24.139783Z",
+  "checked_at": "2026-12-31T08:40:39.434960Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "meg ryan",
+      "query": "blood donation",
+      "approx_searches": "200+",
+      "published_at": "2026-12-31T08:20:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/articles/c6djjyxm394lo",
+        "https://www.wbko.com/2026/12/30/blood-donors-needed-tennessee-kentucky-supplies-run-low/",
+        "https://www.mckenziebanner.com/stories/lifeline-needs-o-neg-blood"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmFQTK3kSCmmw_6EC1ZGthZlqt_6Uquk4SaTzZcDz7fDgoUyKk8ENWwb7PnzE",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/news/articles/c6djjyxm394lo",
+          "title": "Blood donors urgently needed as stocks fall critically low",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmFQTK3kSCmmw_6EC1ZGthZlqt_6Uquk4SaTzZcDz7fDgoUyKk8ENWwb7PnzE"
+        },
+        {
+          "url": "https://www.wbko.com/2026/12/30/blood-donors-needed-tennessee-kentucky-supplies-run-low/",
+          "title": "Blood donors needed as Tennessee, Kentucky supplies run low",
+          "publisher": "WBKO",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6znIm47KbPdab2mgQY3pfqfxWXpns6iQxhMVTFI10mn3OO1uePVk0PXwLaas"
+        },
+        {
+          "url": "https://www.mckenziebanner.com/stories/lifeline-needs-o-neg-blood",
+          "title": "LIFELINE Issues Critical Appeal for O-Negative Blood, Announces Upcoming Blood Drives",
+          "publisher": "The McKenzie Banner",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiueEaRxnHY8zxHq-DRLTTfTTmzRoFoSQkSqvVoulh2xxtzzNDTruBbvop7z4"
+        }
+      ]
+    },
+    {
+      "query": "gael garcia bernal",
+      "approx_searches": "200+",
+      "published_at": "2026-12-31T08:10:00Z",
+      "related_news_urls": [
+        "https://www.noticias24hrs.com.ve/gael-garcia-bernal-reflexiona-sobre-el-valor-de-la-madurez-en-el-cine-actual/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdMeryS1sfcrgI1HNJJb1unDH2Al3a1JKvR0y_Rn2uhMHKf-K9l5SRtTl2vJk",
+      "image_credit": "Noticias24hrs.com.ve",
+      "news": [
+        {
+          "url": "https://www.noticias24hrs.com.ve/gael-garcia-bernal-reflexiona-sobre-el-valor-de-la-madurez-en-el-cine-actual/",
+          "title": "Gael García Bernal reflexiona sobre el valor de la madurez en el cine actual",
+          "publisher": "Noticias24hrs.com.ve",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdMeryS1sfcrgI1HNJJb1unDH2Al3a1JKvR0y_Rn2uhMHKf-K9l5SRtTl2vJk"
+        }
+      ]
+    },
+    {
+      "query": "invincible",
+      "approx_searches": "100+",
+      "published_at": "2026-12-31T08:10:00Z",
+      "related_news_urls": [
+        "https://bleedingcool.com/collectibles/super7-debuts-invincible-mark-grayson-black-blue-shirt-dx-figure/",
+        "https://bleedingcool.com/collectibles/atom-eve-joins-the-fight-with-super7s-newest-invincible-dx-figure/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-vDS9ruvP8501kKuINvIw-O8HQOgUK52nC6t6BJamSh2wtV4-sOgiJkl7q7s",
+      "image_credit": "Bleeding Cool News",
+      "news": [
+        {
+          "url": "https://bleedingcool.com/collectibles/super7-debuts-invincible-mark-grayson-black-blue-shirt-dx-figure/",
+          "title": "Super7 Debuts Invincible Mark Grayson (Black & Blue Shirt) DX Figure",
+          "publisher": "Bleeding Cool News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-vDS9ruvP8501kKuINvIw-O8HQOgUK52nC6t6BJamSh2wtV4-sOgiJkl7q7s"
+        },
+        {
+          "url": "https://bleedingcool.com/collectibles/atom-eve-joins-the-fight-with-super7s-newest-invincible-dx-figure/",
+          "title": "Atom Eve Joins the Fight with Super7's Newest Invincible DX Figure",
+          "publisher": "Bleeding Cool News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMNgDSGMlqa5uX0VMG5SwdU89q1wPfayr3qsIjx1eUy7X99wi9HDi8jXfb0ug"
+        }
+      ]
+    },
+    {
+      "query": "the middle",
+      "approx_searches": "100+",
+      "published_at": "2026-12-31T08:10:00Z",
+      "related_news_urls": [
+        "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us",
+        "https://thehill.com/opinion/technology/6292105-the-coming-ai-global-disruption/",
+        "https://blogs.timesofisrael.com/embrace-ais-power-without-surrendering-your-mind/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3w4oiEK31lfHe8iPUH_b-pwSW9ExfCj-hxha01_X8hl9HBo9zzP1yN14n7KQ",
+      "image_credit": "Electronic Frontier Foundation",
+      "news": [
+        {
+          "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us",
+          "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
+          "publisher": "Electronic Frontier Foundation",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3w4oiEK31lfHe8iPUH_b-pwSW9ExfCj-hxha01_X8hl9HBo9zzP1yN14n7KQ"
+        },
+        {
+          "url": "https://thehill.com/opinion/technology/6292105-the-coming-ai-global-disruption/",
+          "title": "The coming AI global disruption",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSweJ12D4doHtGiJ9okh1jhOH4AkprFT9OFcwphKkt2vlM4_g3M9kT22RQmc_0"
+        },
+        {
+          "url": "https://blogs.timesofisrael.com/embrace-ais-power-without-surrendering-your-mind/",
+          "title": "The Blogs: Embrace AI's power without surrendering your mind | Chaim Gilon",
+          "publisher": "The Times of Israel",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxj1kpd31-maFUclY0dY9yyrMqucsySudgiyAV-kYLLWB1j6Ye6UisTd_xKKo"
+        }
+      ]
+    },
+    {
+      "query": "austin butler",
+      "approx_searches": "200+",
+      "published_at": "2026-12-31T08:00:00Z",
+      "related_news_urls": [
+        "https://www.thepinknews.com/2026/12/29/austin-butler-camila-morrone-miami-vice/",
+        "https://www.thesun.co.uk/tvandshowbiz/41535067/camila-morrone-kiss-austin-butler-miami-vice/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtc8r10h0PL50voErZVWA1HIp4AVJOixPIuexCGMFy-0ZM82NXhLfRFB4zIXo",
+      "image_credit": "PinkNews",
+      "news": [
+        {
+          "url": "https://www.thepinknews.com/2026/12/29/austin-butler-camila-morrone-miami-vice/",
+          "title": "Austin Butler and Camila Morrone spotted kissing on a yacht while filming Miami Vice",
+          "publisher": "PinkNews",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtc8r10h0PL50voErZVWA1HIp4AVJOixPIuexCGMFy-0ZM82NXhLfRFB4zIXo"
+        },
+        {
+          "url": "https://www.thesun.co.uk/tvandshowbiz/41535067/camila-morrone-kiss-austin-butler-miami-vice/",
+          "title": "Camila Morrone shares steamy kiss with Austin Butler on Miami Vice reboot set",
+          "publisher": "The Sun",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWObfB0BuKtSIQ84CJj4bBndx4qM5Iyoq0zg3baa5M-H6Eb6S8_DwycRBrhmE"
+        }
+      ]
+    },
+    {
+      "query": "countdown",
+      "approx_searches": "100+",
+      "published_at": "2026-12-31T07:50:00Z",
+      "related_news_urls": [
+        "https://roastbrief.us/spa-turns-the-new-years-eve-countdown-into-a-reminder-to-drink-water/",
+        "https://people.com/ryan-seacrest-shares-dick-clark-advice-for-hosting-new-years-rockin-eve-exclusive-12428301",
+        "https://www.cnet.com/tech/services-and-software/new-years-eve-2027-how-to-watch-ball-drop-without-cable/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlUktRi2YoBRVud75dvPgIa99a0xxlxmUZt6offoS1FxzK-fm1GUzyHmqjCIU",
+      "image_credit": "Roastbrief US",
+      "news": [
+        {
+          "url": "https://roastbrief.us/spa-turns-the-new-years-eve-countdown-into-a-reminder-to-drink-water/",
+          "title": "SPA Turns the New Year’s Eve Countdown Into a Reminder to Drink Water",
+          "publisher": "Roastbrief US",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlUktRi2YoBRVud75dvPgIa99a0xxlxmUZt6offoS1FxzK-fm1GUzyHmqjCIU"
+        },
+        {
+          "url": "https://people.com/ryan-seacrest-shares-dick-clark-advice-for-hosting-new-years-rockin-eve-exclusive-12428301",
+          "title": "Ryan Seacrest Shares the Late Dick Clark’s ‘Really Good’ Advice for Hosting New Year’s Rockin’ Eve (Exclusive)",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZpEHxCM-v3i7E8pnmTxSHqhLyEQ8dqnElQYzYNrFchUHJ5nRamxK5sKdAmZ0"
+        },
+        {
+          "url": "https://www.cnet.com/tech/services-and-software/new-years-eve-2027-how-to-watch-ball-drop-without-cable/",
+          "title": "New Year’s Eve 2027: How to Watch the Countdown Celebrations Without Cable",
+          "publisher": "CNET",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQCghgDRnuXJHftMXoFYohBDwlg4hoOHVv_Kb_6W6lXDTKGq37uS2LfLQ24Ik"
+        }
+      ]
+    },
+    {
+      "query": "surgeon",
       "approx_searches": "500+",
-      "published_at": "2026-12-31T01:30:00Z",
+      "published_at": "2026-12-31T07:40:00Z",
       "related_news_urls": [
-        "https://graziamagazine.com/us/articles/meg-ryan-once-straightened-her-hair-her-daughter-asked-her-to-say-i-love-you-again-with-messy-hair/",
-        "https://pagesix.com/2026/12/27/photos/stars-show-up-for-the-knicks-ben-stiller-ryan-reynolds-john-legend-and-more/",
-        "https://www.si.com/nba/every-celebrity-spotted-at-nba-2026-christmas-day-games"
+        "https://nymag.com/strategist/article/what-plastic-surgeon-amir-karam-buys-at-the-drugstore.html",
+        "https://bioengineer.org/one-surgeons-robot-assisted-shoulder-times-plateaued-after-about-eight-cases/",
+        "https://cwibc.co.id/en/surgeons-research-professional-insights"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWck2eLS9aErQpgg8V49wEaPJIxvSoTynoLlqtpWzFHEmGn7skxZyyv6wmBVQ",
-      "image_credit": "Grazia",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-ApU0pyA-_HmDIdHktJNNsyeexKbSHRMl29Zl20Jcg0IlbcnhqHrh21PN5C0",
+      "image_credit": "New York Magazine",
       "news": [
         {
-          "url": "https://graziamagazine.com/us/articles/meg-ryan-once-straightened-her-hair-her-daughter-asked-her-to-say-i-love-you-again-with-messy-hair/",
-          "title": "Meg Ryan Once Straightened Her Hair. Her Daughter Asked Her to Say ‘I Love You’ Again With Messy Hair",
-          "publisher": "Grazia",
+          "url": "https://nymag.com/strategist/article/what-plastic-surgeon-amir-karam-buys-at-the-drugstore.html",
+          "title": "What Plastic Surgeon Amir Karam Buys at the Drugstore",
+          "publisher": "New York Magazine",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWck2eLS9aErQpgg8V49wEaPJIxvSoTynoLlqtpWzFHEmGn7skxZyyv6wmBVQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-ApU0pyA-_HmDIdHktJNNsyeexKbSHRMl29Zl20Jcg0IlbcnhqHrh21PN5C0"
         },
         {
-          "url": "https://pagesix.com/2026/12/27/photos/stars-show-up-for-the-knicks-ben-stiller-ryan-reynolds-john-legend-and-more/",
-          "title": "Stars show up for the Knicks: Ben Stiller, Ryan Reynolds, John Legend and more",
-          "publisher": "Page Six",
+          "url": "https://bioengineer.org/one-surgeons-robot-assisted-shoulder-times-plateaued-after-about-eight-cases/",
+          "title": "One Surgeon’s Robot-Assisted Shoulder Times Plateaued After About Eight Cases",
+          "publisher": "Bioengineer.org",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_jbg9Gd3tUIsUGikhW2vUOylLwDVxbMy3FNS9NPzIBPlvMDOkdnaZiCmBPik"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQe6TrGqK3IULyLmZY8gQA93jljZs0o_RwLqPBuGr3NykCYJmr_LLnvBRKF6ao"
         },
         {
-          "url": "https://www.si.com/nba/every-celebrity-spotted-at-nba-2026-christmas-day-games",
-          "title": "Every Celebrity Spotted at the NBA’s 2026 Christmas Day Games",
-          "publisher": "Sports Illustrated",
+          "url": "https://cwibc.co.id/en/surgeons-research-professional-insights",
+          "title": "Three Reports Detail Surgeons’ Work and Professional Insights",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYdgbiCQKFwQxPfWWKRbmxX0-eOQRyE4Xhsbkw5ELpdHa70uaFjdZB2LFnxZo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdM3FURthA-oUkVruNpnJNOYzi9sAHUsdaTI0FvhDZlpz7JOe6KjmGvz3Iu5U"
         }
       ]
     },
     {
-      "query": "bruins score",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-31T01:30:00Z",
-      "related_news_urls": [
-        "https://www.latimes.com/sports/ucla/story/2026-12-29/ucla-mens-basketball-defeats-san-diego-state",
-        "https://247sports.com/college/ucla/article/ucla-mens-basketball-takeaways-85-84-win-over-san-diego-state-294999945/",
-        "https://www.nbcsandiego.com/news/sports/shorthanded-aztecs-come-up-just-short-at-no-10-ucla/4119408/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9eREd02iH2V7bpeZl6Ilo1sFVuNq6Q0Hom0liCmzbSNjJCK791OX5cxpoWm4",
-      "image_credit": "Los Angeles Times",
-      "news": [
-        {
-          "url": "https://www.latimes.com/sports/ucla/story/2026-12-29/ucla-mens-basketball-defeats-san-diego-state",
-          "title": "No. 10 UCLA survives late scare in wild win over San Diego State",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9eREd02iH2V7bpeZl6Ilo1sFVuNq6Q0Hom0liCmzbSNjJCK791OX5cxpoWm4"
-        },
-        {
-          "url": "https://247sports.com/college/ucla/article/ucla-mens-basketball-takeaways-85-84-win-over-san-diego-state-294999945/",
-          "title": "Takeaways From UCLA’s 85-84 Win Over San Diego State",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNJDCBH9JctcJXbSueKCk9whNeaSgC575uNTMnOwOIfmWJ-PXzd7NqYgP0bEc"
-        },
-        {
-          "url": "https://www.nbcsandiego.com/news/sports/shorthanded-aztecs-come-up-just-short-at-no-10-ucla/4119408/",
-          "title": "Shorthanded Aztecs come up just short at No. 10 UCLA",
-          "publisher": "NBC 7 San Diego",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTirBfQHGFri4nHOWbkMXF6u7QFzs9aLSGzK7pdn_0pifM49ootgn3_0vkXuf8"
-        }
-      ]
-    },
-    {
-      "query": "christian elliss",
-      "approx_searches": "200+",
-      "published_at": "2026-12-31T01:30:00Z",
-      "related_news_urls": [
-        "https://www.patspulpit.com/new-england-patriots-injuries/149099/patriots-vs-jets-injury-analysis-nfl-week-16-broncos",
-        "https://www.bostonherald.com/2026/12/28/mike-vrabel-provides-injury-updates-on-multiple-patriots-defensive-starters/",
-        "https://www.cbssports.com/fantasy/football/news/patriots-christian-elliss-not-practicing-wednesday/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU4tPRulguNeJI8dCZUzhcWwqPz0JgOJaBQL7QHkwqrgBqamXJfj8bi1MR46Q",
-      "image_credit": "Pats Pulpit",
-      "news": [
-        {
-          "url": "https://www.patspulpit.com/new-england-patriots-injuries/149099/patriots-vs-jets-injury-analysis-nfl-week-16-broncos",
-          "title": "Patriots injury analysis: Linebacker group a concern before Broncos game",
-          "publisher": "Pats Pulpit",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU4tPRulguNeJI8dCZUzhcWwqPz0JgOJaBQL7QHkwqrgBqamXJfj8bi1MR46Q"
-        },
-        {
-          "url": "https://www.bostonherald.com/2026/12/28/mike-vrabel-provides-injury-updates-on-multiple-patriots-defensive-starters/",
-          "title": "Mike Vrabel provides injury updates on multiple Patriots defensive starters",
-          "publisher": "Boston Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEVzgKgIfeDMuH5Hv5vugsHIhUIbo35iiqqQ_ogccGYFVC-PlktkyPXNgHIts"
-        },
-        {
-          "url": "https://www.cbssports.com/fantasy/football/news/patriots-christian-elliss-not-practicing-wednesday/",
-          "title": "Patriots' Christian Elliss: Not practicing Wednesday",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQp1pm0ayn3I9KdXSoYcP-_lwPHk2OnLl3JH4vXW1-d051Xqfoj9dKlOp94Suo"
-        }
-      ]
-    },
-    {
-      "query": "jonah elliss",
-      "approx_searches": "200+",
-      "published_at": "2026-12-31T01:30:00Z",
-      "related_news_urls": [
-        "https://www.si.com/nfl/broncos/onsi/broncos-designate-saivion-jones-return-injured-reserve",
-        "https://sports.yahoo.com/nfl/articles/broncos-designate-saivion-jones-return-205345000.html",
-        "https://broncoswire.usatoday.com/story/sports/nfl/broncos/2026/12/30/denver-broncos-injury-report-jonathon-cooper-riley-moss-updates/93416947007/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuTQWVePJ-ZahOGLqraPAohoGA4vLFMKNd_J_NVO0ov6WjMy3RdMv8xpDCIMA",
-      "image_credit": "Sports Illustrated",
-      "news": [
-        {
-          "url": "https://www.si.com/nfl/broncos/onsi/broncos-designate-saivion-jones-return-injured-reserve",
-          "title": "Broncos Getting Former Third-Rounder Back From IR",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuTQWVePJ-ZahOGLqraPAohoGA4vLFMKNd_J_NVO0ov6WjMy3RdMv8xpDCIMA"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/broncos-designate-saivion-jones-return-205345000.html",
-          "title": "Broncos Designate Sai'Vion Jones to Return; Jonah Elliss Can't Come Back Until Playoffs",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSblko-YpddRtyXpF4oxngoojDeWjE83-8lbRWDPX3TeBpyFeFyzXpGR3-BtPE"
-        },
-        {
-          "url": "https://broncoswire.usatoday.com/story/sports/nfl/broncos/2026/12/30/denver-broncos-injury-report-jonathon-cooper-riley-moss-updates/93416947007/",
-          "title": "Denver Broncos injury report: Jonathon Cooper and Riley Moss updates",
-          "publisher": "Broncos Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCN83dxdFsPY_zGd6DNJSj6RTfv7Hd6YptuGzMaCSAmyOyPXIZMniOtubsPXM"
-        }
-      ]
-    },
-    {
-      "query": "new years eve movie",
-      "approx_searches": "200+",
-      "published_at": "2026-12-31T01:30:00Z",
-      "related_news_urls": [
-        "https://www.mentalfloss.com/entertainment/movies/best-new-years-eve-movies-ranked-rotten-tomatoes",
-        "https://www.yahoo.com/entertainment/movies/article/the-17-best-films-to-watch-on-new-years-eve-191020744.html",
-        "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/five-romantic-movies-to-watch-this-new-years-eve-when-harry-met-sally-to-the-holiday/photostory/137168611.cms"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR54QHTjrQHAq54LEQwHOM_GuSXRCJAEQthSa76kqqBGq9BaagYXKTslW9Yvqs",
-      "image_credit": "Mental Floss",
-      "news": [
-        {
-          "url": "https://www.mentalfloss.com/entertainment/movies/best-new-years-eve-movies-ranked-rotten-tomatoes",
-          "title": "The 20 Best New Year's Eve Movies, Ranked by Rotten Tomatoes",
-          "publisher": "Mental Floss",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR54QHTjrQHAq54LEQwHOM_GuSXRCJAEQthSa76kqqBGq9BaagYXKTslW9Yvqs"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/article/the-17-best-films-to-watch-on-new-years-eve-191020744.html",
-          "title": "The 17 best films to watch on New Year's Eve",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrvz4y2SsBu2IvkRyKlbgFFHeq6Qz-U2ak7JdO_YMzi-B_I7hqBONXUHAP47o"
-        },
-        {
-          "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/five-romantic-movies-to-watch-this-new-years-eve-when-harry-met-sally-to-the-holiday/photostory/137168611.cms",
-          "title": "Five romantic movies to watch this New Year’s Eve: ‘When Harry Met Sally’ to ‘The Holiday’",
-          "publisher": "The Times of India",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGXNLqRbrL2DVX_zxEWYzEr3r6UVn9RKw3XOmKSyZhY4bEcwt9a8V32HHohpc"
-        }
-      ]
-    },
-    {
-      "query": "mark fletcher",
+      "query": "lake tahoe snow storm",
       "approx_searches": "500+",
-      "published_at": "2026-12-31T01:20:00Z",
+      "published_at": "2026-12-31T07:30:00Z",
       "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50913816/miami-running-backs-fletcher-mallory-full-go-fiesta-bowl",
-        "https://247sports.com/college/miami/article/josh-moore-expected-to-return-for-the-fiesta-bowl-against-utah-utes-miami-hurricanes-football-wide-receiver-more-294972439/",
-        "https://sports.yahoo.com/college-football/articles/josh-moore-returns-boost-miami-235700709.html"
+        "https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html",
+        "https://www.seattletimes.com/nation-world/nation/extreme-avalanche-threat-in-the-sierra-as-storms-slam-california/",
+        "https://www.rgj.com/story/weather/2026/12/30/snow-dumps-in-tahoe-wednesday-nws-warns-against-new-years-travel/93417053007/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnTJ2juM0bv1MLKFkRKGQa3DwJTxyX08IfpBgHBQOqyrDxo8PRg58R6xU2nTk",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSb1exkP52tLxMFocEN8euuNNsuajjnQwxMne-Bhnzab5DuYBlOVknLh1CHVzo",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.espn.com/college-football/story/_/id/50913816/miami-running-backs-fletcher-mallory-full-go-fiesta-bowl",
-          "title": "Miami running backs Fletcher, Mallory 'full go' for Fiesta Bowl",
-          "publisher": "ESPN",
+          "url": "https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html",
+          "title": "‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnTJ2juM0bv1MLKFkRKGQa3DwJTxyX08IfpBgHBQOqyrDxo8PRg58R6xU2nTk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSb1exkP52tLxMFocEN8euuNNsuajjnQwxMne-Bhnzab5DuYBlOVknLh1CHVzo"
         },
         {
-          "url": "https://247sports.com/college/miami/article/josh-moore-expected-to-return-for-the-fiesta-bowl-against-utah-utes-miami-hurricanes-football-wide-receiver-more-294972439/",
-          "title": "Inside the significance of Miami getting starting WR Josh Moore back for the Fiesta Bowl",
-          "publisher": "247Sports",
+          "url": "https://www.seattletimes.com/nation-world/nation/extreme-avalanche-threat-in-the-sierra-as-storms-slam-california/",
+          "title": "‘Extreme’ avalanche threat in the Sierra as storms slam California",
+          "publisher": "The Seattle Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQeA0yt_lhBDkG6WE9V5zhNTbYmB37l1d9JgpesqqBnT4NL4LUjsGvYVEPAHfk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJjKr7pMobnDGJO9atFS77DNPR3EJYPQNezOtrLdymBWLQiLcr9UKtJOSeI9c"
         },
         {
-          "url": "https://sports.yahoo.com/college-football/articles/josh-moore-returns-boost-miami-235700709.html",
-          "title": "Josh Moore Returns To Boost Miami’s Attack Against Utah",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.rgj.com/story/weather/2026/12/30/snow-dumps-in-tahoe-wednesday-nws-warns-against-new-years-travel/93417053007/",
+          "title": "Wednesday storm update: Wind hits 75 mph in Reno, 100+ mph in Sierra",
+          "publisher": "Reno Gazette Journal",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrOAHQQaS_7_H5o4UnbL3j8Sc942azkmBOAumGem-oeTIW3GAr4P06ndtDII0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSO08BKd7RsmxkJrtGbWMgHj66SjtdFAzcVTWIx8FxgxHYjTewVcn9dPnvA5C4"
         }
       ]
     },
     {
-      "query": "aj dybantsa",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-31T01:20:00Z",
-      "related_news_urls": [
-        "https://www.nba.com/news/kia-rookie-ladder-december-30-2026",
-        "https://www.cbssports.com/nba/news/nba-rookie-rankings-darius-acuff-jr-mikel-brown-jr/",
-        "https://www.detroitnews.com/story/sports/nba/2026/12/30/detroits-darius-acuff-jr-leads-cbs-sports-rookie-rankings/93427636007/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2VLRmxnzkwfmbCTWrjXZ2yMi1loILG7yOcWt4p3Zq8bkR0Il_HfHeyca8MD8",
-      "image_credit": "NBA.com",
-      "news": [
-        {
-          "url": "https://www.nba.com/news/kia-rookie-ladder-december-30-2026",
-          "title": "Kia Rookie Ladder: Darius Acuff Jr. holds top spot, while AJ Dybantsa jumps to No. 2",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2VLRmxnzkwfmbCTWrjXZ2yMi1loILG7yOcWt4p3Zq8bkR0Il_HfHeyca8MD8"
-        },
-        {
-          "url": "https://www.cbssports.com/nba/news/nba-rookie-rankings-darius-acuff-jr-mikel-brown-jr/",
-          "title": "NBA Rookie Rankings: Darius Acuff Jr. remains No. 1, Mikel Brown Jr. enters list for the first time",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKWQtfh5AMvbnD9b2BBCwt_9b4ER0FllZP_MQAEvmKDX2NA2cZa99FHZe9UDM"
-        },
-        {
-          "url": "https://www.detroitnews.com/story/sports/nba/2026/12/30/detroits-darius-acuff-jr-leads-cbs-sports-rookie-rankings/93427636007/",
-          "title": "Detroit's Darius Acuff Jr. leads CBS Sports rookie rankings",
-          "publisher": "The Detroit News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT19dEEqRZWP8yguVSCCiKC8T7yqSwxR7ZDVo4R6HgshdKc4NqLGNywQM6Qg0E"
-        }
-      ]
-    },
-    {
-      "query": "goliath on netflix",
+      "query": "bar",
       "approx_searches": "200+",
-      "published_at": "2026-12-31T01:20:00Z",
+      "published_at": "2026-12-31T07:30:00Z",
       "related_news_urls": [
-        "https://www.imdb.com/news/ni66164343/?ref_=ttnw_art_perm",
-        "https://parade.com/tv/billy-bob-thorntons-forgotten-legal-drama-is-suddenly-one-of-the-most-watched-shows-on-netflix",
-        "https://adigitalboom.com/culture/where-to-watch-goliath/"
+        "https://www.nytimes.com/2026/12/30/nyregion/harry-potter-phoenix-bar-nyc-lgbtq.html",
+        "https://thehill.com/homenews/state-watch/6308638-ny-lgbtq-bar-apologizes/",
+        "https://www.nydailynews.com/2026/12/30/nyc-gay-bar-apologizes-showing-harry-potter-death-threats/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSip3VX77T5j1EaC0vmYPzSTim3l1-w0YgHfp0wr8zTsIDsEMTSTsL3vRmszls",
-      "image_credit": "IMDb",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREcC5eHD3dfg69frygqYIQKwslzP93wK_FRVm-ob3YTVhMui2nRYIqk2Dv7bo",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.imdb.com/news/ni66164343/?ref_=ttnw_art_perm",
-          "title": "Billy Bob Thornton's Legal Thriller From ‘The Lincoln Lawyer’ Creator Hits Netflix",
-          "publisher": "IMDb",
+          "url": "https://www.nytimes.com/2026/12/30/nyregion/harry-potter-phoenix-bar-nyc-lgbtq.html",
+          "title": "What Happened When a Gay Bar Aired the New ‘Harry Potter’ Series",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSip3VX77T5j1EaC0vmYPzSTim3l1-w0YgHfp0wr8zTsIDsEMTSTsL3vRmszls"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREcC5eHD3dfg69frygqYIQKwslzP93wK_FRVm-ob3YTVhMui2nRYIqk2Dv7bo"
         },
         {
-          "url": "https://parade.com/tv/billy-bob-thorntons-forgotten-legal-drama-is-suddenly-one-of-the-most-watched-shows-on-netflix",
-          "title": "Billy Bob Thornton's Forgotten Legal Drama Is Suddenly One of the Most-Watched Shows on Netflix",
-          "publisher": "Parade Magazine",
+          "url": "https://thehill.com/homenews/state-watch/6308638-ny-lgbtq-bar-apologizes/",
+          "title": "LGBTQ bar in New York City apologizes for screening ‘Harry Potter’ after death threats",
+          "publisher": "The Hill",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCbxVIehPHxjh1r2Qig31XBWkzbk-1gVWBBsj3E7czP96IFBULXUkNbjcI9bg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdmLpcaM_nFWD1F3V11n1U_XA8l8zCmNxk56D_F1BVUG3puobIye_ZGWt9b5I"
         },
         {
-          "url": "https://adigitalboom.com/culture/where-to-watch-goliath/",
-          "title": "Where to Watch Goliath: All Four Seasons Are Now on Netflix",
-          "publisher": "Digital Boom",
+          "url": "https://www.nydailynews.com/2026/12/30/nyc-gay-bar-apologizes-showing-harry-potter-death-threats/",
+          "title": "NYC gay bar apologizes for showing ‘Harry Potter’ after getting death threats",
+          "publisher": "New York Daily News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5GOv3e11QcHATMIIgtRwULn2IJEVZieqorOabhair-imQ80tXRSAVsabLVes"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSuzArLDD849TqwghpHdPTpv9feHBtMVYESJsWOTOhcWA4lQ6JF__Nmf1dy9bk"
         }
       ]
     },
     {
-      "query": "karrueche tran",
-      "approx_searches": "200+",
-      "published_at": "2026-12-31T01:20:00Z",
+      "query": "alix earle",
+      "approx_searches": "100+",
+      "published_at": "2026-12-31T07:30:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/deion-sanders-gets-surprise-christmas-140613183.html",
-        "https://www.instagram.com/reel/DhetUM-y_8c/",
-        "https://www.newsbreak.com/essentially-sports-363861119/5092433107204-you-got-one-of-them-deion-sanders-son-shilo-in-disbelief-as-stepmom-karrueche-tran-flaunts-christmas-gift-from-his-father"
+        "https://people.com/alix-earle-reveals-why-she-dissolved-her-lip-filler-12424149",
+        "https://www.indulgexpress.com/entertainment/celebs/2026/Dec/29/alix-earle-dissolves-lip-fillers-after-years-of-injections-says-she-felt-like-a-duck",
+        "https://www.realitytea.com/2026/12/29/alix-earle-dissolves-lip-filler-duck-confession/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpG4SSoL6xLpHSAl2qkM44rNFT5hVGr7dShN0KxRUGYx4Hckn6N75i5lAFbkA",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGsmUbKVXtm8d3CSS0_txHzoMP19Zax_fn-DhEP3PsSKRSKvwQGFXMUo0G4vI",
+      "image_credit": "People.com",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/deion-sanders-gets-surprise-christmas-140613183.html",
-          "title": "Deion Sanders gets surprise Christmas gift from Karrueche Tran, and Shilo Sanders can’t resist",
-          "publisher": "Yahoo",
+          "url": "https://people.com/alix-earle-reveals-why-she-dissolved-her-lip-filler-12424149",
+          "title": "Alix Earle Teases ‘Fully’ Dissolving Her Lip Filler After First Session Left Her Feeling ‘So Good’",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpG4SSoL6xLpHSAl2qkM44rNFT5hVGr7dShN0KxRUGYx4Hckn6N75i5lAFbkA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGsmUbKVXtm8d3CSS0_txHzoMP19Zax_fn-DhEP3PsSKRSKvwQGFXMUo0G4vI"
         },
         {
-          "url": "https://www.instagram.com/reel/DhetUM-y_8c/",
-          "title": "#TSRArt: Ohkay! #KarruecheTran gifted a one of a kind painting to her man #DeionSanders for Christmas! 📹 (Shilo Sanders) ✍🏽 #TSRStaffAS",
-          "publisher": "Instagram",
+          "url": "https://www.indulgexpress.com/entertainment/celebs/2026/Dec/29/alix-earle-dissolves-lip-fillers-after-years-of-injections-says-she-felt-like-a-duck",
+          "title": "Alix Earle dissolves lip fillers after years of injections, says she felt ‘like a duck’",
+          "publisher": "IndulgExpress",
           "description": "",
-          "image_url": null
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0Bc3RMzGMwTiiY1OZ0Z96td7KgVIPorDrYTVH1nEDKU5aI3gFeUzg9GxWLLg"
         },
         {
-          "url": "https://www.newsbreak.com/essentially-sports-363861119/5092433107204-you-got-one-of-them-deion-sanders-son-shilo-in-disbelief-as-stepmom-karrueche-tran-flaunts-christmas-gift-from-his-father",
-          "title": "\"You Got One of Them?\": Deion Sanders’ Son Shilo in Disbelief as ‘Stepmom’ Karrueche Tran Flaunts Christmas Gift From His Father",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://www.realitytea.com/2026/12/29/alix-earle-dissolves-lip-filler-duck-confession/",
+          "title": "Alix Earle Ditches Lip Filler After Years of Injections — ‘Felt Like a Duck’",
+          "publisher": "Reality Tea",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrdDbpYuDkBIj9aeS7-y8blxNKq0--qqtNW6ENoAF7D3pcyYfm4fsvo7PcyPw"
-        }
-      ]
-    },
-    {
-      "query": "co state vs wisconsin",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-31T01:10:00Z",
-      "related_news_urls": [
-        "https://www.jsonline.com/story/sports/college/uw/2026/12/30/colorado-state-wisconsin-badgers-basketball-nonconference-schedule-buy-game/93419160007/",
-        "https://sports.yahoo.com/mens-college-basketball/articles/wisconsin-badgers-vs-colorado-state-010403594.html",
-        "https://uwbadgers.com/news/2026/12/28/mens-basketball-five-things-to-know-wisconsin-to-host-colorado-state"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsVXLvpdnlr0XVg9giGNVIw9Ro50A5zC5wqa1ZLnbI08r-CTCp7YtRYWB4Ok0",
-      "image_credit": "Milwaukee Journal Sentinel",
-      "news": [
-        {
-          "url": "https://www.jsonline.com/story/sports/college/uw/2026/12/30/colorado-state-wisconsin-badgers-basketball-nonconference-schedule-buy-game/93419160007/",
-          "title": "Why Colorado State fits into Wisconsin basketball's scheduling strategy",
-          "publisher": "Milwaukee Journal Sentinel",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsVXLvpdnlr0XVg9giGNVIw9Ro50A5zC5wqa1ZLnbI08r-CTCp7YtRYWB4Ok0"
-        },
-        {
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/wisconsin-badgers-vs-colorado-state-010403594.html",
-          "title": "Wisconsin Badgers vs. Colorado State Rams Game Thread: Final non conference game of the season",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRU9wtjl4dupsknKRfssXMOU2ZX0Voq8smntGxJB9MaWy8EEXyOWv7YNJIr6no"
-        },
-        {
-          "url": "https://uwbadgers.com/news/2026/12/28/mens-basketball-five-things-to-know-wisconsin-to-host-colorado-state",
-          "title": "Five Things to Know: Wisconsin to host Colorado State",
-          "publisher": "Wisconsin Badgers",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIgo01WxFXIp_uRK21kCYJl-LWlSTYQ-2kFWv1aYpWs8G_nIahQoYHj9yBYrQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkJEwFKMZFGLbNcyuP3gUPG1iJn2s7RTK7GiBKSblg2moZKGJeg9XYAqvJ2R0"
         }
       ]
     }
