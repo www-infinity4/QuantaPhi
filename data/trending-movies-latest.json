@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-31T00:46:59.583487Z",
+  "checked_at": "2026-12-31T15:54:45.083592Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -679,30 +679,6 @@
       "published_at": "2026-12-02T15:32:32Z",
       "source_url": "https://www.youtube.com/watch?v=Q59KhQqKRqU",
       "poster": "https://i.ytimg.com/vi/Q59KhQqKRqU/hqdefault.jpg",
-      "google_trending": false
-    },
-    {
-      "id": "Ma-tyVyq5uQ",
-      "title": "Voltron",
-      "video_id": "Ma-tyVyq5uQ",
-      "video_title": "Voltron Teaser Trailer (2027)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-12-01T15:31:22Z",
-      "source_url": "https://www.youtube.com/watch?v=Ma-tyVyq5uQ",
-      "poster": "https://i.ytimg.com/vi/Ma-tyVyq5uQ/hqdefault.jpg",
-      "google_trending": false
-    },
-    {
-      "id": "1BMRuNyx6FQ",
-      "title": "The Take",
-      "video_id": "1BMRuNyx6FQ",
-      "video_title": "The Take Teaser Trailer (2027)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-12-01T14:41:24Z",
-      "source_url": "https://www.youtube.com/watch?v=1BMRuNyx6FQ",
-      "poster": "https://i.ytimg.com/vi/1BMRuNyx6FQ/hqdefault.jpg",
       "google_trending": false
     }
   ]
