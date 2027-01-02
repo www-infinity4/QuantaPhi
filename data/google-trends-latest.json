@@ -3,356 +3,348 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2027-01-02T03:45:51.543769Z",
+  "checked_at": "2027-01-02T10:55:23.834145Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "jaylen brown",
+      "query": "sydney fc",
+      "approx_searches": "100+",
+      "published_at": "2027-01-02T10:30:00Z",
+      "related_news_urls": [
+        "https://www.sportsgambler.com/betting-tips/football/sydney-fc-vs-brisbane-roar-prediction-lineups-odds-2027-01-02/",
+        "https://www.bbc.com/sport/football/live/cwe88vy523ydt",
+        "https://aleagues.com.au/videos/id/goal-natalie-tobin-49/6410397043112/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRp5V2OfVqG0OpyNilfAZw8_T_dF5J7rdd5uZ95VklfhVfZEOvxM3dUiPtXQE",
+      "image_credit": "Sportsgambler",
+      "news": [
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/football/sydney-fc-vs-brisbane-roar-prediction-lineups-odds-2027-01-02/",
+          "title": "Sydney FC vs Brisbane Roar Prediction, Betting Tips, Lineups & Odds | 02 Jan 2027",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRp5V2OfVqG0OpyNilfAZw8_T_dF5J7rdd5uZ95VklfhVfZEOvxM3dUiPtXQE"
+        },
+        {
+          "url": "https://www.bbc.com/sport/football/live/cwe88vy523ydt",
+          "title": "Sydney vs Brisbane Roar: A-League Men stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+        },
+        {
+          "url": "https://aleagues.com.au/videos/id/goal-natalie-tobin-49/6410397043112/",
+          "title": "Goal: Natalie Tobin 49′",
+          "publisher": "A-Leagues",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhtDfDL6pGkuAhJStvdUkP1F_4Ljctm7hGGcKialbGDZ0NF2Sb8EwpOuo4gtc"
+        }
+      ]
+    },
+    {
+      "query": "la habana",
+      "approx_searches": "100+",
+      "published_at": "2027-01-02T10:20:00Z",
+      "related_news_urls": [
+        "https://www.telemundo.com/noticias/la-habana-bajo-tension-tres-dias-despues-de-los-ataques-de-ee-uu-contra-cuba-tmvo9946328",
+        "https://www.telemundo.com/noticias/diaz-canel-convoca-a-una-concentracion-en-la-habana-tras-los-ataques-de-ee-uu-tmvo9946328",
+        "https://abcnews.com/US/wireStory/cuban-military-increases-havana-presence-days-after-trump-139288274"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxtVxAXSKl-fmomVq7jw2BQrmPDAr4MI6H8w7SyFDC1qKdWF007oEVdHcBX3s",
+      "image_credit": "Telemundo",
+      "news": [
+        {
+          "url": "https://www.telemundo.com/noticias/la-habana-bajo-tension-tres-dias-despues-de-los-ataques-de-ee-uu-contra-cuba-tmvo9946328",
+          "title": "En Vivo La Habana bajo tensión tres días después de los ataques de EE.UU. contra Cuba",
+          "publisher": "Telemundo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxtVxAXSKl-fmomVq7jw2BQrmPDAr4MI6H8w7SyFDC1qKdWF007oEVdHcBX3s"
+        },
+        {
+          "url": "https://www.telemundo.com/noticias/diaz-canel-convoca-a-una-concentracion-en-la-habana-tras-los-ataques-de-ee-uu-tmvo9946328",
+          "title": "En Vivo Díaz-Canel convoca a una concentración en La Habana tras los ataques de EE.UU.",
+          "publisher": "Telemundo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxtVxAXSKl-fmomVq7jw2BQrmPDAr4MI6H8w7SyFDC1qKdWF007oEVdHcBX3s"
+        },
+        {
+          "url": "https://abcnews.com/US/wireStory/cuban-military-increases-havana-presence-days-after-trump-139288274",
+          "title": "Cuban military increases Havana presence days after Trump ordered strikes",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwRMUoQ6LVMYBjO0rblFxIdbeJ4SYpMt0_UGBPVN3gu6N82JhwwCeDC-v1v0s"
+        }
+      ]
+    },
+    {
+      "query": "ai chat",
       "approx_searches": "500+",
-      "published_at": "2027-01-02T03:30:00Z",
+      "published_at": "2027-01-02T10:20:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50931878/sixers-tyrese-maxey-defends-response-devin-booker-foul",
-        "https://www.nytimes.com/athletic/7901369/2026/12/31/tyrese-maxey-76ers-vj-edgecombe-hard-foul-reaction/",
-        "https://www.inquirer.com/sixers/devin-booker-vj-edgecombe-foul-suns-loss-20261231.html"
+        "https://www.wsj.com/tech/ai/ai-companies-face-backlash-over-mishandling-of-user-data-e7187356",
+        "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html",
+        "https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2Ca2Py9FFMi976smrwxTCKJQUI1KNOI3ozESRTnibe-gssuihL1MFoGcy1zo",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nba/story/_/id/50931878/sixers-tyrese-maxey-defends-response-devin-booker-foul",
-          "title": "Sixers' Tyrese Maxey defends response to Devin Booker foul",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2Ca2Py9FFMi976smrwxTCKJQUI1KNOI3ozESRTnibe-gssuihL1MFoGcy1zo"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7901369/2026/12/31/tyrese-maxey-76ers-vj-edgecombe-hard-foul-reaction/",
-          "title": "Tyrese Maxey fires back at criticism of 76ers’ response to hard foul on VJ Edgecombe - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUl3Gx2NVvqF28_V7jTQtYDKjPEp4Opwkfew8YCzLwMXvn9fUWgMjHAFvXqCc"
-        },
-        {
-          "url": "https://www.inquirer.com/sixers/devin-booker-vj-edgecombe-foul-suns-loss-20261231.html",
-          "title": "Devin Booker ‘didn’t mean to’ flagrantly foul VJ Edgecombe, but Nick Nurse upset call was not upgraded",
-          "publisher": "Inquirer.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKrfoIlFelZM4LjlyRTzcJ5ep9K5J7yhwbU_8huM34Nj4re6fbxpEl5y9AWxg"
-        }
-      ]
-    },
-    {
-      "query": "las vegas weather",
-      "approx_searches": "2000+",
-      "published_at": "2027-01-02T03:30:00Z",
-      "related_news_urls": [
-        "https://www.fox5vegas.com/2026/12/31/rain-mountain-snow-gusty-winds-expected-across-southern-nevada-through-saturday/",
-        "https://www.reviewjournal.com/local/weather/las-vegas-welcomes-2027-with-a-wave-of-rain-3933997/",
-        "https://news3lv.com/news/local/nearly-10-inches-of-snow-falls-at-lee-canyon-as-storm-continues-into-evening"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5_BVXndzeGTOFdchUYNdgT3Uu4BF4x9IRC648p1jzR1W05X48ZHtsH_9616g",
-      "image_credit": "FOX5 Vegas",
-      "news": [
-        {
-          "url": "https://www.fox5vegas.com/2026/12/31/rain-mountain-snow-gusty-winds-expected-across-southern-nevada-through-saturday/",
-          "title": "Heavy rain, mountain snow and gusty winds sweep across southern Nevada",
-          "publisher": "FOX5 Vegas",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5_BVXndzeGTOFdchUYNdgT3Uu4BF4x9IRC648p1jzR1W05X48ZHtsH_9616g"
-        },
-        {
-          "url": "https://www.reviewjournal.com/local/weather/las-vegas-welcomes-2027-with-a-wave-of-rain-3933997/",
-          "title": "Las Vegas under flood advisory as heavy rain soaks valley",
-          "publisher": "Las Vegas Review-Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBWxsK9yBv1as-_4vBkrS1e-90YyOkJnD9HzF_qo7lCYbDPnUuMQnn1Jpdahw"
-        },
-        {
-          "url": "https://news3lv.com/news/local/nearly-10-inches-of-snow-falls-at-lee-canyon-as-storm-continues-into-evening",
-          "title": "Nearly 10 inches of snow falls at Lee Canyon as storm continues into evening",
-          "publisher": "KSNV",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdo9yhMgrp_eKnPowcM8r3p3jvC5dms3Xbc9E1nC8NIzDYG1KafOIksCWviPk"
-        }
-      ]
-    },
-    {
-      "query": "alperen sengun",
-      "approx_searches": "200+",
-      "published_at": "2027-01-02T03:30:00Z",
-      "related_news_urls": [
-        "https://dallassportsjournal.com/alperen-sengun-point-center-dusty-may-ime-udoka/",
-        "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/65161/mavericks-vs-rockets-preview-start-time-tv-stream-injury-report-how-to-watch",
-        "https://sports.yahoo.com/nba/articles/rockets-bring-versus-mavericks-230000365.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIkQYtw5kUmBBoHuJOGTnDH3kQOXyo65bsnMnXnp6OTQtWJgDV2Jc83-nGOVM",
-      "image_credit": "Dallas Hoops Journal",
-      "news": [
-        {
-          "url": "https://dallassportsjournal.com/alperen-sengun-point-center-dusty-may-ime-udoka/",
-          "title": "Ime Udoka Explains Alperen Şengün’s Leap After Dusty May Praise",
-          "publisher": "Dallas Hoops Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIkQYtw5kUmBBoHuJOGTnDH3kQOXyo65bsnMnXnp6OTQtWJgDV2Jc83-nGOVM"
-        },
-        {
-          "url": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/65161/mavericks-vs-rockets-preview-start-time-tv-stream-injury-report-how-to-watch",
-          "title": "Mavericks vs Rockets Preview and Injury Update: You, yes you, are suiting up versus Houston",
-          "publisher": "Mavs Moneyball",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwbWA2FFcemVHZ1ucQ0CjZjGvto11c0Vls9_1IuagmDIiX5XT_vkXzWMYVdEI"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/rockets-bring-versus-mavericks-230000365.html",
-          "title": "Rockets bring in New Year versus Mavericks",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7eIs-Qq4Mj6oHFisqn-uuKwYThT4-o7ln9hsRrE2Q-af5HH2XqpCOlvUj-iM"
-        }
-      ]
-    },
-    {
-      "query": "miles teller",
-      "approx_searches": "500+",
-      "published_at": "2027-01-02T03:30:00Z",
-      "related_news_urls": [
-        "https://www.thejc.com/life/film/the-director-of-scarlett-johanssons-new-film-on-how-his-jewish-heritage-has-shaped-his-career-f2v7kh32",
-        "https://www.ft.com/content/b4ee2579-b464-44d5-bea2-ace9c25b2f74?syn-25a6b1a6=1",
-        "https://www.joe.ie/movies-tv/paper-tiger-review-best-crime-thriller-2027-900397"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZKbSYREF0VgcEDn1p-8y2RPnpQpAVm9VJbEVvjU9pnCHDYkMOiFKj2Q_aZaA",
-      "image_credit": "The Jewish Chronicle",
-      "news": [
-        {
-          "url": "https://www.thejc.com/life/film/the-director-of-scarlett-johanssons-new-film-on-how-his-jewish-heritage-has-shaped-his-career-f2v7kh32",
-          "title": "The director of Scarlett Johansson’s new film on how his Jewish heritage has shaped his career",
-          "publisher": "The Jewish Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZKbSYREF0VgcEDn1p-8y2RPnpQpAVm9VJbEVvjU9pnCHDYkMOiFKj2Q_aZaA"
-        },
-        {
-          "url": "https://www.ft.com/content/b4ee2579-b464-44d5-bea2-ace9c25b2f74?syn-25a6b1a6=1",
-          "title": "Paper Tiger film review — 1980s New Yorkers make a perilous Russian connection",
-          "publisher": "Financial Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4xjEuZVDSC1qB1zkEwhkA4qbHdkXS_shdMKXJANraxZWeCo427WlYc1HEseU"
-        },
-        {
-          "url": "https://www.joe.ie/movies-tv/paper-tiger-review-best-crime-thriller-2027-900397",
-          "title": "A new 5/5 crime thriller movie is available to watch right now",
-          "publisher": "JOE.ie",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuQCzLYKg-0H9mAZ_sDgj_HIPGlGtAF2_BfE7U66A77ETrV4dtK53jJBQWB8o"
-        }
-      ]
-    },
-    {
-      "query": "tom holland",
-      "approx_searches": "5000+",
-      "published_at": "2027-01-02T03:20:00Z",
-      "related_news_urls": [
-        "https://people.com/zendaya-details-decision-disappear-little-bit-after-busy-projects-12437585",
-        "https://ew.com/how-zendaya-tom-holland-celebrating-christmas-12389924",
-        "https://www.geo.tv/latest/697382-zendaya-drops-2027-filming-plans-after-jampacked-2026"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbf01X8Iu0f9pJP4htoJwaYeugmsWb-VCxOpYlmoFRS9wlVKiUnASb3xOwMC0",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/zendaya-details-decision-disappear-little-bit-after-busy-projects-12437585",
-          "title": "Zendaya Explains Her Decision to ‘Disappear for a Little Bit’ After Busy Run of Projects",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbf01X8Iu0f9pJP4htoJwaYeugmsWb-VCxOpYlmoFRS9wlVKiUnASb3xOwMC0"
-        },
-        {
-          "url": "https://ew.com/how-zendaya-tom-holland-celebrating-christmas-12389924",
-          "title": "Zendaya reveals how she and Tom Holland are planning their first Christmas as husband and wife",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8Ax8PV80hI4OJTlt1lcgSYPNHu02xE3oGe2MMnJRiy3LjnuKEj0hv7DEWoxY"
-        },
-        {
-          "url": "https://www.geo.tv/latest/697382-zendaya-drops-2027-filming-plans-after-jampacked-2026",
-          "title": "Zendaya drops 2027 filming plans after jampacked 2026",
-          "publisher": "Geo News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXqswbFuPYXbO3ajPkxoy4CayqGmbyJuOi-dWFO8HpJ9c9w63BIKwohi6VRlY"
-        }
-      ]
-    },
-    {
-      "query": "ban cigarettes",
-      "approx_searches": "5000+",
-      "published_at": "2027-01-02T03:20:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/health/lifetime-ban-cigarette-sales-officially-takes-hold-nationwide-crackdown",
-        "https://apnews.com/article/britain-smoking-ban-cigarettes-6822cdaf7dbe5037a5693da2c9b52af3",
-        "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAnHyV9z5Uqcg-GH9DQaghzuyUwFbVdtm_NSRA-hwgj4fIqO7RUbO50NlMgtI",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/health/lifetime-ban-cigarette-sales-officially-takes-hold-nationwide-crackdown",
-          "title": "Lifetime ban on cigarette sales officially takes hold in nationwide crackdown",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAnHyV9z5Uqcg-GH9DQaghzuyUwFbVdtm_NSRA-hwgj4fIqO7RUbO50NlMgtI"
-        },
-        {
-          "url": "https://apnews.com/article/britain-smoking-ban-cigarettes-6822cdaf7dbe5037a5693da2c9b52af3",
-          "title": "Britain enacts groundbreaking law to create a smoke-free generation",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_AfmWHP7ko0u9ZNW9Eu8D2dLPSsYzQF-deRXqDXvJ07H3JiGH83oLCdxQn6c"
-        },
-        {
-          "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
-          "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwYLvGhp_uRLTzurpbvCIp3djMBJHvT-CneyQ2AK6Pi21TN8ovqkQ99x1XU9Y"
-        }
-      ]
-    },
-    {
-      "query": "jessica alba",
-      "approx_searches": "1000+",
-      "published_at": "2027-01-02T03:20:00Z",
-      "related_news_urls": [
-        "https://people.com/jessica-alba-ex-cash-warren-to-receive-share-of-her-acting-pension-for-life-exclusive-12438269",
-        "https://ew.com/jessica-alba-to-pay-ex-husband-cash-warren-half-of-her-acting-pension-for-life-following-divorce-12438685",
-        "https://pagesix.com/2027/01/01/celebrity-news/jessica-albas-ex-cash-warren-secures-lifelong-payout-from-actress-pension-after-3m-divorce-settlement/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyyAtDJ4YkEx8A96-oRGAmbvP-sGS2DEcv_ijM1ef5CCmVjAeYDsi8GMcI8lQ",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/jessica-alba-ex-cash-warren-to-receive-share-of-her-acting-pension-for-life-exclusive-12438269",
-          "title": "Jessica Alba’s Ex Cash Warren to Receive Share of Her Acting Pension for Life (Exclusive)",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyyAtDJ4YkEx8A96-oRGAmbvP-sGS2DEcv_ijM1ef5CCmVjAeYDsi8GMcI8lQ"
-        },
-        {
-          "url": "https://ew.com/jessica-alba-to-pay-ex-husband-cash-warren-half-of-her-acting-pension-for-life-following-divorce-12438685",
-          "title": "Jessica Alba to pay ex-husband Cash Warren half of her acting pension for life following divorce",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0ygtJCpnCLG6EHq6dm-yZC-edYIK6IWnbkrkNP39T0AY6c3x6FtEhXKsJYyE"
-        },
-        {
-          "url": "https://pagesix.com/2027/01/01/celebrity-news/jessica-albas-ex-cash-warren-secures-lifelong-payout-from-actress-pension-after-3m-divorce-settlement/",
-          "title": "Jessica Alba's ex Cash Warren secures lifelong payout from actress' pension after $3M divorce settlement",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9-61AzthqmPxKlGOqH1l-ZG5Wkfnl7msPHn3oF6tZTs8JR7wobAqHPryk9D0"
-        }
-      ]
-    },
-    {
-      "query": "warriors missed opportunity anthony davis",
-      "approx_searches": "2000+",
-      "published_at": "2027-01-02T03:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50942653/steph-curry-steve-kerr-warriors-trade-draymond-green",
-        "https://www.mercurynews.com/2027/01/01/warriors-steph-curry-anthony-davis-draymond-green-trade/",
-        "https://www.theringer.com/2026/12/30/nba/draymond-green-golden-state-warriors-anthony-davis-trade"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSn47lc0ycSldIuX_Wyqr6ShbY2suj2W0pvV8-gBRh53cHdmFr9x49QkTpYMQE",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nba/story/_/id/50942653/steph-curry-steve-kerr-warriors-trade-draymond-green",
-          "title": "Steph Curry, Steve Kerr not part of Warriors' decision to trade Draymond Green",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSn47lc0ycSldIuX_Wyqr6ShbY2suj2W0pvV8-gBRh53cHdmFr9x49QkTpYMQE"
-        },
-        {
-          "url": "https://www.mercurynews.com/2027/01/01/warriors-steph-curry-anthony-davis-draymond-green-trade/",
-          "title": "Warriors’ Curry, Kerr ‘devastated’ and ‘excited’ after Green-Davis trade",
-          "publisher": "The Mercury News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa2Jnu51mr3OL51zhtmaB7LiJhMBMkGsdGmu5hlD4CL8msvYh_ugbDoXrUBUg"
-        },
-        {
-          "url": "https://www.theringer.com/2026/12/30/nba/draymond-green-golden-state-warriors-anthony-davis-trade",
-          "title": "Draymond Green and the End of Golden State as We Knew It",
-          "publisher": "The Ringer",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmaPgQraGJEtyQnX23uklPdwwP9u7LmpvgMXqlQq2_9bWG9CcSW3agTYhOQxI"
-        }
-      ]
-    },
-    {
-      "query": "shia labeouf",
-      "approx_searches": "500+",
-      "published_at": "2027-01-02T03:10:00Z",
-      "related_news_urls": [
-        "https://ew.com/emily-blunt-says-steven-spielberg-director-chair-says-dad-on-it-12429190",
-        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/emily-blunt-reveals-word-steven-173027673.html",
-        "https://cwibc.co.id/en/spielberg-disclosure-day-indiana-jones"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY4ZexSheJyau66BgcCw5bH2YyPSBmActRgeVq5rw3mdxRaSVG-3oMYiqRdhs",
-      "image_credit": "Entertainment Weekly",
-      "news": [
-        {
-          "url": "https://ew.com/emily-blunt-says-steven-spielberg-director-chair-says-dad-on-it-12429190",
-          "title": "Emily Blunt explains why Steven Spielberg’s unusual director’s chair doesn’t have his name on it",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY4ZexSheJyau66BgcCw5bH2YyPSBmActRgeVq5rw3mdxRaSVG-3oMYiqRdhs"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/emily-blunt-reveals-word-steven-173027673.html",
-          "title": "Emily Blunt Reveals the Word on Steven Spielberg’s Chair That Shia LaBeouf Mentioned in 2008",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSv65E2tBp9tacfW8vI7DG3MvyIk3bmwJNHbd_fOVuc7vtIqmcb6lVDI2yhyxA"
-        },
-        {
-          "url": "https://cwibc.co.id/en/spielberg-disclosure-day-indiana-jones",
-          "title": "Spielberg Draws New Attention Through Disclosure Day and Indiana Jones",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZCfIedtoRKjfqPvwXc7nEUIqLwFiQjJ-CC5oNVJsHRFFAOWrQcc7hWHsH8NU"
-        }
-      ]
-    },
-    {
-      "query": "bahrain",
-      "approx_searches": "500+",
-      "published_at": "2027-01-02T03:00:00Z",
-      "related_news_urls": [
-        "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/bahrain-warns-of-potential-incoming-threat-pQYjvIR8ICJyd0c0n0HU",
-        "https://breakingthenews.net/Article/Loud-blasts-reported-in-Bahrain/67862270",
-        "https://qa.usembassy.gov/security-alert-u-s-embassy-doha-january-02-2027/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXSfUhrnrC5g8YAVk21ni_1pb3GjwpcYE5UfyQHrh2vGrVuFDvE2YMjb1-CSo",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7H3KF10Nv9R-i9NakjNfu-_EU0rYCQlvtAGyaucP1mTUlDsX131Dad_Jqgcw",
       "image_credit": "WSJ",
       "news": [
         {
-          "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/bahrain-warns-of-potential-incoming-threat-pQYjvIR8ICJyd0c0n0HU",
-          "title": "Bahrain Warns of Potential Incoming Threat",
+          "url": "https://www.wsj.com/tech/ai/ai-companies-face-backlash-over-mishandling-of-user-data-e7187356",
+          "title": "AI Companies Face Backlash Over Mishandling of User Data",
           "publisher": "WSJ",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXSfUhrnrC5g8YAVk21ni_1pb3GjwpcYE5UfyQHrh2vGrVuFDvE2YMjb1-CSo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7H3KF10Nv9R-i9NakjNfu-_EU0rYCQlvtAGyaucP1mTUlDsX131Dad_Jqgcw"
         },
         {
-          "url": "https://breakingthenews.net/Article/Loud-blasts-reported-in-Bahrain/67862270",
-          "title": "Loud blasts reported in Bahrain",
-          "publisher": "Breakingthenews.net",
+          "url": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html",
+          "title": "Anthropic's privacy problem just hit Wall Street",
+          "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCoClmD4bFaRko9gUjQogDt0e96FUM4dcpo9yDcXUyE0qE4n9awEJSc-HZIHs"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6tmCaAzEm6Rp5yJX598jEnVFz4--l6VJ1zaLXPp5GktX5cDw2RCOX1KnIE84"
         },
         {
-          "url": "https://qa.usembassy.gov/security-alert-u-s-embassy-doha-january-02-2027/",
-          "title": "Security Alert: U.S. Embassy Doha – January 02, 2027",
-          "publisher": "U.S. Embassy Doha – Qatar (.gov)",
+          "url": "https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude",
+          "title": "Anthropic's data scandal grows as more tracking tools surface",
+          "publisher": "Axios",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkAh8lpzELDU_DyWAEGaMzBiYphMZMJCa-Tvjxgg2y-3tHG03Goh9XgygqDQM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzVcLxGOa-F6hxjprq8NG9Nu8Pm23NlAuODzTaq548Su-ZjqKs6vofFYLFaXY"
+        }
+      ]
+    },
+    {
+      "query": "michelle randolph",
+      "approx_searches": "100+",
+      "published_at": "2027-01-02T10:00:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/entertainment/landman-star-michelle-randolph-welcomes-new-year-new-bikini-photo",
+        "https://cwibc.co.id/en/michelle-randolph-bikini-photo-2027",
+        "https://www.dukagjini.com/en/2027/1/landman-star-michelle-randolph-welcomes-2027-bikini-photo/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlgbBGPjkMd7UB_CrZuU0T7qE8YX0o8HDOEv8K7d6BL7lKwfM93Ph1EJ-haqY",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/entertainment/landman-star-michelle-randolph-welcomes-new-year-new-bikini-photo",
+          "title": "'Landman' star Michelle Randolph welcomes the new year with a new bikini photo",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlgbBGPjkMd7UB_CrZuU0T7qE8YX0o8HDOEv8K7d6BL7lKwfM93Ph1EJ-haqY"
+        },
+        {
+          "url": "https://cwibc.co.id/en/michelle-randolph-bikini-photo-2027",
+          "title": "Michelle Randolph Shares Bikini Photo to Welcome 2027",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5diFcVcq2S2ngdemiQ5OqEZuduHj_p3G65TmD8mntmBNRON5UWYihwXQtyhE"
+        },
+        {
+          "url": "https://www.dukagjini.com/en/2027/1/landman-star-michelle-randolph-welcomes-2027-bikini-photo/",
+          "title": "‘Landman’ Star Michelle Randolph Welcomes 2027 With a New Bikini Photo",
+          "publisher": "dukagjini.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgTykkOE2bj-jDb0r2MrpLq0RqeMmbYTZnBwUOOol-kDL8vr43-dCIx21wPqw"
+        }
+      ]
+    },
+    {
+      "query": "chuck schumer",
+      "approx_searches": "5000+",
+      "published_at": "2027-01-02T09:50:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
+        "https://www.cnn.com/2027/01/01/politics/democrats-congress-iran-war-trump",
+        "https://www.axios.com/2027/01/02/trump-eisenkot-decision-strike-iran-war"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyRJEFI5-tyLGSePulVUOHM8cgF83FEOftBn3XJZrMSJRUcEdAdLkxRAGKWXk",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
+          "title": "Massive Strikes and an Unclear End Game",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyRJEFI5-tyLGSePulVUOHM8cgF83FEOftBn3XJZrMSJRUcEdAdLkxRAGKWXk"
+        },
+        {
+          "url": "https://www.cnn.com/2027/01/01/politics/democrats-congress-iran-war-trump",
+          "title": "Schumer, Jeffries vow Democrats will use every tool to rein in Trump’s Iran war in coming days",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOOJqLLdM2qWGKytZEsKKKo3zjc2Cg1X9QCjnQgOguA5yyTXTEb-gipOAitfM"
+        },
+        {
+          "url": "https://www.axios.com/2027/01/02/trump-eisenkot-decision-strike-iran-war",
+          "title": "The road back to war: Inside Trump's decision to strike Iran again",
+          "publisher": "Axios",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRURoQFGRsRs9FFDba1khsCsqOX5-UWg_-mM9fmPzXndS_lM-Wp1UJ5BL9s-GM"
+        }
+      ]
+    },
+    {
+      "query": "us embassy",
+      "approx_searches": "500+",
+      "published_at": "2027-01-02T09:40:00Z",
+      "related_news_urls": [
+        "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-embassy-in-riyadh-is-hit-sxM8WBGNDThKx2aDoOKK",
+        "https://www.bloomberg.com/news/live-blog/2027-01-01/us-israel-launch-strikes-against-iran",
+        "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2fJlOjn-3jVEdDcJske0AsOxAbQllO3zMBrxXKtdnOXTtlPg4q7Vhlbjeerk",
+      "image_credit": "WSJ",
+      "news": [
+        {
+          "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-embassy-in-riyadh-is-hit-sxM8WBGNDThKx2aDoOKK",
+          "title": "U.S. Embassy in Riyadh Is Hit",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2fJlOjn-3jVEdDcJske0AsOxAbQllO3zMBrxXKtdnOXTtlPg4q7Vhlbjeerk"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/live-blog/2027-01-01/us-israel-launch-strikes-against-iran",
+          "title": "US Embassy in Saudi Arabia Targeted After Attacks on Iran",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRo9rdBkJ6hdqbrl28pVPgfFxwSOyJ6oSOmuDZTwI3l7Fa9xEpwZdYXqB3idpE"
+        },
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters",
+          "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNqd1SeP2Cz_Lq5g7tibC7BOEg0gfUcfQfO79PSHAcyiglGgkYrATeg4bin_U"
+        }
+      ]
+    },
+    {
+      "query": "石油",
+      "approx_searches": "100+",
+      "published_at": "2027-01-02T09:30:00Z",
+      "related_news_urls": [
+        "https://www.worldjournal.com/wj/story/121209/9975131?zh-cn",
+        "https://www.zaobao.com.sg/news/world/story20261226-10207689"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBNFGhkBT75nKD6RPIaZLfustFc8HKFyk9UaLD1y9VJDnmwzHJSnmPGVpwBCQ",
+      "image_credit": "世界新聞網",
+      "news": [
+        {
+          "url": "https://www.worldjournal.com/wj/story/121209/9975131?zh-cn",
+          "title": "全球去年「3原因」躲過經濟危機 分析示警今年注意2大風險",
+          "publisher": "世界新聞網",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBNFGhkBT75nKD6RPIaZLfustFc8HKFyk9UaLD1y9VJDnmwzHJSnmPGVpwBCQ"
+        },
+        {
+          "url": "https://www.zaobao.com.sg/news/world/story20261226-10207689",
+          "title": "战火推高油气价 今年全球额外能源支出达8830亿新元",
+          "publisher": "联合早报",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTP3T621bupgGoGt9wFPn1akqKHrup76DhTdIpqSXdNmT2lX5XF9oI0WtRXW6E"
+        }
+      ]
+    },
+    {
+      "query": "coco gauff",
+      "approx_searches": "200+",
+      "published_at": "2027-01-02T09:20:00Z",
+      "related_news_urls": [
+        "https://www.unitedcup.com/en/media/news/united-cup-2027-perth-media-day-2",
+        "https://www.forbes.com/sites/merlisalawrencecorbett/2026/12/31/coco-gauff-and-ben-shelton-lead-team-usas-bid-for-third-united-cup/",
+        "https://sports.inquirer.net/713464/coco-gauff-confident-off-season-tweaks-to-game-will-pay-off"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSGS1q2uv6hjZSvkXTuUkAWArpbv7J2iYOzV-XWuTBQr3hpJ0eN-cvsV7GZCE",
+      "image_credit": "United Cup",
+      "news": [
+        {
+          "url": "https://www.unitedcup.com/en/media/news/united-cup-2027-perth-media-day-2",
+          "title": "United Cup 2027 Perth Media Day 2 | United Cup | Tennis",
+          "publisher": "United Cup",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSGS1q2uv6hjZSvkXTuUkAWArpbv7J2iYOzV-XWuTBQr3hpJ0eN-cvsV7GZCE"
+        },
+        {
+          "url": "https://www.forbes.com/sites/merlisalawrencecorbett/2026/12/31/coco-gauff-and-ben-shelton-lead-team-usas-bid-for-third-united-cup/",
+          "title": "Coco Gauff And Ben Shelton Lead Team USA’s Bid For Third United Cup",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS02pZyneelyua7Y8DWXthoy2kyajAaqNVFQQ6L6LxzpTKKPj-y7AGXdKE3pAQ"
+        },
+        {
+          "url": "https://sports.inquirer.net/713464/coco-gauff-confident-off-season-tweaks-to-game-will-pay-off",
+          "title": "Coco Gauff confident off-season tweaks to game ‘will pay off’",
+          "publisher": "Inquirer.net",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRg79_umlX2aik9BTFO7u9v6AKWlCqwDN_exf3yUenw-bcLPURraJRPqpYojE"
+        }
+      ]
+    },
+    {
+      "query": "bobby fischer",
+      "approx_searches": "100+",
+      "published_at": "2027-01-02T09:20:00Z",
+      "related_news_urls": [
+        "https://en.chessbase.com/post/fischer-on-the-five-greatest-players",
+        "https://peradaban.id/en/fischer-greatest-chess-opponents",
+        "https://www.limapagi.id/en/fischer-greatest-chess-rivals"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGNHUCU2pEGhEiY5QYmi-Yq9_jsmu1ER-D9VT4W2y7ltE0575P7ljUDGFeBX8",
+      "image_credit": "ChessBase",
+      "news": [
+        {
+          "url": "https://en.chessbase.com/post/fischer-on-the-five-greatest-players",
+          "title": "Fischer on the five greatest players",
+          "publisher": "ChessBase",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGNHUCU2pEGhEiY5QYmi-Yq9_jsmu1ER-D9VT4W2y7ltE0575P7ljUDGFeBX8"
+        },
+        {
+          "url": "https://peradaban.id/en/fischer-greatest-chess-opponents",
+          "title": "Fischer Ranks Spassky Among His Greatest Chess Opponents",
+          "publisher": "Peradaban.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGsnrtMzc31NHowyWV-Ufpxdukk2DxtHTLGeA9BwikpoMdPXrdyk2KdxIAvYI"
+        },
+        {
+          "url": "https://www.limapagi.id/en/fischer-greatest-chess-rivals",
+          "title": "Fischer Ranks Spassky Among His Five Greatest Chess Rivals",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTldHwmkJmh-8BweorRJEV9mUsNJaat0JtcoPFI5MyUeXr9HnFJ9M-i0oKVq78"
+        }
+      ]
+    },
+    {
+      "query": "newark liberty international airport",
+      "approx_searches": "200+",
+      "published_at": "2027-01-02T09:10:00Z",
+      "related_news_urls": [
+        "https://simpleflying.com/newark-liberty-transformation-advances-approval-new-terminal-b-plans/",
+        "https://karlobag.eu/en/travel/newark-airport-approves-230-million-for-new-terminal-b-and-major-international-a-aqetx/",
+        "https://avi-go.com/news/articles/df687a0fcce8a30020776ef5bcb85053"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsmW68CwCJTiEMf7ul6N1WX5u-Zvo6VMrUmq6JjvAmw7ArZ25-SMakqqYjC90",
+      "image_credit": "Simple Flying",
+      "news": [
+        {
+          "url": "https://simpleflying.com/newark-liberty-transformation-advances-approval-new-terminal-b-plans/",
+          "title": "$230 Million: Newark Liberty’s Transformation Advances With Approval Of New Terminal B Plans",
+          "publisher": "Simple Flying",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsmW68CwCJTiEMf7ul6N1WX5u-Zvo6VMrUmq6JjvAmw7ArZ25-SMakqqYjC90"
+        },
+        {
+          "url": "https://karlobag.eu/en/travel/newark-airport-approves-230-million-for-new-terminal-b-and-major-international-a-aqetx/",
+          "title": "Newark Airport: $230 Million for a New Terminal B",
+          "publisher": "KarloBag.eu",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbAQqRKmQvVQqNWYK-VeGwJkgenrNeAk3O4725hU3o8ilIa7NN4oZiM6inJTM"
+        },
+        {
+          "url": "https://avi-go.com/news/articles/df687a0fcce8a30020776ef5bcb85053",
+          "title": "Port Authority Approves $230 Million for Design and Early Works on New Terminal B at Newark Liberty",
+          "publisher": "Avi-Go",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzfWz750kZLLbF_AWzB1R2KuBPjcht15cBY1T1YQkJ37ToZdqoGtl7jSXp2O4"
         }
       ]
     }
